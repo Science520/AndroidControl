@@ -1,0 +1,14 @@
+# Paths are relative to this file. Never place credentials here.
+data_root: data
+state_root: state
+checkpoints_root: checkpoints
+exports_root: exports
+backups_root: backups
+label_studio_url: http://127.0.0.1:8080
+download_budget_mib: 256
+candidate_seed: 20261108
+max_states_per_episode: 3
+pilot_size: 20
+target_groups: 100
+annotator_id: local_annotator
+# LABEL_STUDIO_API_KEY / LABEL_STUDIO_USERNAME / LABEL_STUDIO_PASSWORD via env

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "androidcontrol-annotation"
+version = "0.1.0"
+description = "Local, provenance-preserving four-instruction AndroidControl annotation"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "label-studio==1.23.2",
+  "label-studio-sdk==2.1.2",
+  "protobuf==6.33.5",
+  "google-crc32c==1.8.0",
+  "Pillow==12.3.0",
+  "PyYAML==6.0.3",
+  "jsonschema==4.26.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.2", "grpcio-tools==1.78.0"]
+
+[project.scripts]
+ac-annotate = "androidcontrol_annotation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+androidcontrol_annotation = ["resources/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

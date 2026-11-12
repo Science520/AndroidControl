@@ -1,0 +1,627 @@
+{
+  "$defs": {
+    "AcceptedAction": {
+      "additionalProperties": false,
+      "properties": {
+        "action_type": {
+          "const": "click",
+          "default": "click",
+          "title": "Action Type",
+          "type": "string"
+        },
+        "target_id": {
+          "title": "Target Id",
+          "type": "string"
+        },
+        "bbox_xyxy_pixels": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "title": "Bbox Xyxy Pixels",
+          "type": "array"
+        },
+        "representative_xy_pixels": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "title": "Representative Xy Pixels",
+          "type": "array"
+        },
+        "node_ref": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Node Ref"
+        },
+        "evidence_note": {
+          "minLength": 1,
+          "title": "Evidence Note",
+          "type": "string"
+        },
+        "target_origin": {
+          "enum": [
+            "manual_visible_grounding",
+            "source_action_observed"
+          ],
+          "title": "Target Origin",
+          "type": "string"
+        },
+        "verification_level": {
+          "enum": [
+            "manual_visible_unexecuted",
+            "source_action_observed_human_target_checked"
+          ],
+          "title": "Verification Level",
+          "type": "string"
+        }
+      },
+      "required": [
+        "target_id",
+        "bbox_xyxy_pixels",
+        "representative_xy_pixels",
+        "evidence_note",
+        "target_origin",
+        "verification_level"
+      ],
+      "title": "AcceptedAction",
+      "type": "object"
+    },
+    "ActionSets": {
+      "additionalProperties": false,
+      "properties": {
+        "A": {
+          "items": {
+            "$ref": "#/$defs/AcceptedAction"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "A",
+          "type": "array"
+        },
+        "B": {
+          "items": {
+            "$ref": "#/$defs/AcceptedAction"
+          },
+          "maxItems": 1,
+          "minItems": 1,
+          "title": "B",
+          "type": "array"
+        }
+      },
+      "required": [
+        "A",
+        "B"
+      ],
+      "title": "ActionSets",
+      "type": "object"
+    },
+    "Lineage": {
+      "additionalProperties": false,
+      "properties": {
+        "source_family_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Family Id"
+        },
+        "family_provenance": {
+          "title": "Family Provenance",
+          "type": "string"
+        },
+        "duplicate_cluster_id": {
+          "title": "Duplicate Cluster Id",
+          "type": "string"
+        },
+        "protocol_pilot": {
+          "title": "Protocol Pilot",
+          "type": "boolean"
+        },
+        "candidate_sampling_seed": {
+          "title": "Candidate Sampling Seed",
+          "type": "integer"
+        },
+        "sampling_rule_version": {
+          "title": "Sampling Rule Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_family_id",
+        "family_provenance",
+        "duplicate_cluster_id",
+        "protocol_pilot",
+        "candidate_sampling_seed",
+        "sampling_rule_version"
+      ],
+      "title": "Lineage",
+      "type": "object"
+    },
+    "ObservationSpec": {
+      "additionalProperties": false,
+      "properties": {
+        "scope": {
+          "const": "screen_local_next_action",
+          "default": "screen_local_next_action",
+          "title": "Scope",
+          "type": "string"
+        },
+        "model_visible": {
+          "default": [
+            "raw_screenshot",
+            "variant_instruction"
+          ],
+          "items": {
+            "enum": [
+              "raw_screenshot",
+              "variant_instruction"
+            ],
+            "type": "string"
+          },
+          "title": "Model Visible",
+          "type": "array"
+        },
+        "history_policy": {
+          "const": "none",
+          "default": "none",
+          "title": "History Policy",
+          "type": "string"
+        }
+      },
+      "title": "ObservationSpec",
+      "type": "object"
+    },
+    "Reference": {
+      "additionalProperties": false,
+      "properties": {
+        "goal_original": {
+          "title": "Goal Original",
+          "type": "string"
+        },
+        "step_instruction_original": {
+          "title": "Step Instruction Original",
+          "type": "string"
+        },
+        "action_original": {
+          "additionalProperties": true,
+          "title": "Action Original",
+          "type": "object"
+        },
+        "accessibility_reference": {
+          "additionalProperties": true,
+          "title": "Accessibility Reference",
+          "type": "object"
+        },
+        "context_reference": {
+          "additionalProperties": true,
+          "title": "Context Reference",
+          "type": "object"
+        }
+      },
+      "required": [
+        "goal_original",
+        "step_instruction_original",
+        "action_original",
+        "accessibility_reference",
+        "context_reference"
+      ],
+      "title": "Reference",
+      "type": "object"
+    },
+    "Review": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "const": "approved",
+          "title": "Status",
+          "type": "string"
+        },
+        "annotator_id": {
+          "title": "Annotator Id",
+          "type": "string"
+        },
+        "reviewer_id": {
+          "title": "Reviewer Id",
+          "type": "string"
+        },
+        "review_type": {
+          "enum": [
+            "self_review",
+            "independently_reviewed"
+          ],
+          "title": "Review Type",
+          "type": "string"
+        },
+        "review_source_revision_hash": {
+          "title": "Review Source Revision Hash",
+          "type": "string"
+        },
+        "approved_revision_hash": {
+          "title": "Approved Revision Hash",
+          "type": "string"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "title": "Confidence",
+          "type": "string"
+        },
+        "reason_codes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reason Codes",
+          "type": "array"
+        },
+        "notes": {
+          "title": "Notes",
+          "type": "string"
+        },
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "updated_at": {
+          "title": "Updated At",
+          "type": "string"
+        },
+        "reviewed_at": {
+          "title": "Reviewed At",
+          "type": "string"
+        },
+        "source_annotation_id": {
+          "title": "Source Annotation Id",
+          "type": "integer"
+        },
+        "review_annotation_id": {
+          "title": "Review Annotation Id",
+          "type": "integer"
+        },
+        "source_revision": {
+          "title": "Source Revision",
+          "type": "integer"
+        },
+        "checkpoint_id": {
+          "title": "Checkpoint Id",
+          "type": "string"
+        },
+        "review_project_id": {
+          "title": "Review Project Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "status",
+        "annotator_id",
+        "reviewer_id",
+        "review_type",
+        "review_source_revision_hash",
+        "approved_revision_hash",
+        "confidence",
+        "reason_codes",
+        "notes",
+        "created_at",
+        "updated_at",
+        "reviewed_at",
+        "source_annotation_id",
+        "review_annotation_id",
+        "source_revision",
+        "checkpoint_id",
+        "review_project_id"
+      ],
+      "title": "Review",
+      "type": "object"
+    },
+    "Semantics": {
+      "additionalProperties": false,
+      "properties": {
+        "contrast_type": {
+          "enum": [
+            "object",
+            "attribute",
+            "function",
+            "spatial",
+            "condition_or_scope",
+            "other"
+          ],
+          "title": "Contrast Type",
+          "type": "string"
+        },
+        "decisive_difference": {
+          "minLength": 1,
+          "title": "Decisive Difference",
+          "type": "string"
+        },
+        "a_paraphrases_equivalent": {
+          "title": "A Paraphrases Equivalent",
+          "type": "boolean"
+        },
+        "b_paraphrases_equivalent": {
+          "title": "B Paraphrases Equivalent",
+          "type": "boolean"
+        },
+        "action_sets_distinct": {
+          "title": "Action Sets Distinct",
+          "type": "boolean"
+        },
+        "screen_sufficient": {
+          "title": "Screen Sufficient",
+          "type": "boolean"
+        },
+        "targets_checked": {
+          "title": "Targets Checked",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "contrast_type",
+        "decisive_difference",
+        "a_paraphrases_equivalent",
+        "b_paraphrases_equivalent",
+        "action_sets_distinct",
+        "screen_sufficient",
+        "targets_checked"
+      ],
+      "title": "Semantics",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "dataset": {
+          "const": "AndroidControl",
+          "title": "Dataset",
+          "type": "string"
+        },
+        "episode_id": {
+          "title": "Episode Id",
+          "type": "string"
+        },
+        "step_index": {
+          "minimum": 0,
+          "title": "Step Index",
+          "type": "integer"
+        },
+        "source_shard": {
+          "title": "Source Shard",
+          "type": "string"
+        },
+        "source_record_index": {
+          "minimum": 0,
+          "title": "Source Record Index",
+          "type": "integer"
+        },
+        "source_checksum": {
+          "additionalProperties": true,
+          "title": "Source Checksum",
+          "type": "object"
+        },
+        "source_memberships": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Memberships",
+          "type": "array"
+        },
+        "source_split_raw": {
+          "additionalProperties": true,
+          "title": "Source Split Raw",
+          "type": "object"
+        },
+        "image_relpath": {
+          "title": "Image Relpath",
+          "type": "string"
+        },
+        "image_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Image Sha256",
+          "type": "string"
+        },
+        "width": {
+          "exclusiveMinimum": 0,
+          "title": "Width",
+          "type": "integer"
+        },
+        "height": {
+          "exclusiveMinimum": 0,
+          "title": "Height",
+          "type": "integer"
+        },
+        "app_or_package": {
+          "title": "App Or Package",
+          "type": "string"
+        },
+        "app_identity_provenance": {
+          "title": "App Identity Provenance",
+          "type": "string"
+        },
+        "source_manifest_id": {
+          "title": "Source Manifest Id",
+          "type": "string"
+        },
+        "importer_version": {
+          "title": "Importer Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dataset",
+        "episode_id",
+        "step_index",
+        "source_shard",
+        "source_record_index",
+        "source_checksum",
+        "source_memberships",
+        "source_split_raw",
+        "image_relpath",
+        "image_sha256",
+        "width",
+        "height",
+        "app_or_package",
+        "app_identity_provenance",
+        "source_manifest_id",
+        "importer_version"
+      ],
+      "title": "Source",
+      "type": "object"
+    },
+    "Variant": {
+      "additionalProperties": false,
+      "properties": {
+        "variant_id": {
+          "enum": [
+            "A1",
+            "A2",
+            "B1",
+            "B2"
+          ],
+          "title": "Variant Id",
+          "type": "string"
+        },
+        "intent_id": {
+          "enum": [
+            "A",
+            "B"
+          ],
+          "title": "Intent Id",
+          "type": "string"
+        },
+        "action_set_id": {
+          "enum": [
+            "A",
+            "B"
+          ],
+          "title": "Action Set Id",
+          "type": "string"
+        },
+        "instruction": {
+          "minLength": 1,
+          "title": "Instruction",
+          "type": "string"
+        },
+        "language": {
+          "minLength": 2,
+          "title": "Language",
+          "type": "string"
+        },
+        "text_origin": {
+          "enum": [
+            "source_exact",
+            "human_paraphrase",
+            "human_counterfactual",
+            "source_correction"
+          ],
+          "title": "Text Origin",
+          "type": "string"
+        },
+        "source_text_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Text Reference"
+        },
+        "image_sha256": {
+          "title": "Image Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "variant_id",
+        "intent_id",
+        "action_set_id",
+        "instruction",
+        "language",
+        "text_origin",
+        "image_sha256"
+      ],
+      "title": "Variant",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "group_id": {
+      "title": "Group Id",
+      "type": "string"
+    },
+    "revision": {
+      "minimum": 1,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "source": {
+      "$ref": "#/$defs/Source"
+    },
+    "observation_spec": {
+      "$ref": "#/$defs/ObservationSpec"
+    },
+    "source_reference": {
+      "$ref": "#/$defs/Reference"
+    },
+    "action_sets": {
+      "$ref": "#/$defs/ActionSets"
+    },
+    "variants": {
+      "items": {
+        "$ref": "#/$defs/Variant"
+      },
+      "maxItems": 4,
+      "minItems": 4,
+      "title": "Variants",
+      "type": "array"
+    },
+    "semantics": {
+      "$ref": "#/$defs/Semantics"
+    },
+    "lineage": {
+      "$ref": "#/$defs/Lineage"
+    },
+    "review": {
+      "$ref": "#/$defs/Review"
+    }
+  },
+  "required": [
+    "schema_version",
+    "group_id",
+    "revision",
+    "source",
+    "observation_spec",
+    "source_reference",
+    "action_sets",
+    "variants",
+    "semantics",
+    "lineage",
+    "review"
+  ],
+  "title": "Group",
+  "type": "object"
+}
