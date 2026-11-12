@@ -1,0 +1,16 @@
+{
+  "created_at": "2026-11-12T07:59:05.101129+00:00",
+  "format": "checkpoint-v1",
+  "source_manifest_id": "a881dcac55084408baf4d059b79d2bc0521f18d1c78c23ef15eab75bedbc5e66",
+  "files": {
+    "candidates.json": "f0fbd21c84729663edff7b290bd04661f223f497ef7d95ae07d2c9a82f192377",
+    "config_snapshot.json": "44b8fa54458ec19d1bcc4cdf2c6cb8d6ba70ab2a57b7484af28d71f665fcf0eb",
+    "ls_initial.json": "c961daf41a58479e5c17e6b72cb23be2a891a8153a20390718aacebe8d9a9281",
+    "ls_reviews.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "projects_state.json": "b46dbac41f151ec3c228aa015ba2dd07ac4ac65deb277e3e72ce0b18c6d8e3c3",
+    "revisions.json": "c868a2cd28ea0ef7cf0317a84b741d3b63338cb52ae8f5765e8c0957c3da1b82",
+    "source_manifest.json": "e69d355de3727ed5d99d46d0178237d60e524c4943ab8096ab085fd2a41ee10d",
+    "split_grouping_manifest.json": "6f2e8174c61b4e4955fe20fdb2b9da622df9e6ecd896da49434c8741dd1bb956"
+  },
+  "checkpoint_id": "ebd298c382f1e2e722dde77348e6a23d5b1b7fe9599d1a7b164605a055414066"
+}

@@ -1,0 +1,96 @@
+{
+  "ac-b31b499067956f95033326cb": {
+    "annotation_id": 3,
+    "hash": "19901fcffe80a1e224ddef0d7d74b5b30f42c6dab645fd593484cb855a87e583",
+    "revision": 1
+  },
+  "ac-82aa9120fbbb521ef1efb884": {
+    "annotation_id": 4,
+    "hash": "746db71afeed7a41a3d17512c60e4867da125de7df3fcdcc70ec44ecc47647d1",
+    "revision": 1
+  },
+  "ac-ec00064962457b59fa4f8c1d": {
+    "annotation_id": 5,
+    "hash": "27e890966595d07b7c3619262ce68d208bde22d552ba16e5b12faf216d2ddcf7",
+    "revision": 1
+  },
+  "ac-7f4ab17f8de19be2afbb7ced": {
+    "error": "saved_draft_present"
+  },
+  "ac-61d0585c61f114c25c6adced": {
+    "error": "saved_draft_present"
+  },
+  "ac-5f7557052ab5e72106c154a3": {
+    "annotation_id": 8,
+    "hash": "be4b232f79969903565beb447f9bb25427797d4d64dd194f272186792a7dbad0",
+    "revision": 1
+  },
+  "ac-66e0ca6ccebaa5031408e9f8": {
+    "annotation_id": 9,
+    "hash": "0bebd4571020079a6292ec37db09cafa4dfa28b6d5ea517a3bc86acee5f04998",
+    "revision": 1
+  },
+  "ac-8654b9f9a8c2aef1f954274a": {
+    "annotation_id": 10,
+    "hash": "1bb8b34bea6b812c62820fe1d2f133ce5d2906b195c5059a03d67bf99bc561dc",
+    "revision": 1
+  },
+  "ac-98c93bfba46bb71feaa72b70": {
+    "annotation_id": 11,
+    "hash": "3902ed7c1e9def1c488f0ebe41646a590a9ca3710d91808125f43a52b7f3c134",
+    "revision": 1
+  },
+  "ac-8023f9672d560057fca23bf1": {
+    "annotation_id": 12,
+    "hash": "52d7262a2c394c04ccbcbdb7036b5ed9af4e11a2bf074b91a37b4bb2c656cb64",
+    "revision": 1
+  },
+  "ac-6bbc4492888852cbc9fb5456": {
+    "annotation_id": 13,
+    "hash": "2b2ac48576dbf7f86ce52a6d94bbcadf36a5d9bc7c0e9841f2ffa697834cf626",
+    "revision": 1
+  },
+  "ac-7e0614812885d56abb6b12b2": {
+    "annotation_id": 14,
+    "hash": "0b1d48c229d9ba587c109915ea6686961cf8fc92015dc33baf0d96284b9d841a",
+    "revision": 1
+  },
+  "ac-7a52f012f26d0c8c07476d39": {
+    "error": "saved_draft_present"
+  },
+  "ac-fbfe8b77cf58aca2b3ae3d3e": {
+    "annotation_id": 16,
+    "hash": "dbe680023f89e245cc6c9a9926bea957bfc883a6bd0428cf3cc2a68ab79ada93",
+    "revision": 1
+  },
+  "ac-474d11677d1c6cabc81c9529": {
+    "annotation_id": 17,
+    "hash": "0abf7cae6b0dc725610c0344fcaae5601047a72ebfd60883ab6aca8f7688c39f",
+    "revision": 1
+  },
+  "ac-d848a4b9bc2f9efffc3c9b66": {
+    "annotation_id": 18,
+    "hash": "b132c1f9e49cf6314900ce985f40e925cabb891efcfdea5354066b5d719b0561",
+    "revision": 1
+  },
+  "ac-66e08c12be5ed0fbfa0401d5": {
+    "annotation_id": 19,
+    "hash": "41165cf662c6a61d5b94759a8b13612e3b5ba91f73f2425feb5ec9fc81812730",
+    "revision": 1
+  },
+  "ac-af925da7dc2c07f709330b44": {
+    "annotation_id": 20,
+    "hash": "2b152e79202d6fc4238b26292a8346df7a38ea6d4cd4db13e4f8cc2379574275",
+    "revision": 1
+  },
+  "ac-097cdd6de4908af7b9af78f7": {
+    "annotation_id": 21,
+    "hash": "8267f9e65c02d9b8497f9640dd8431ce64fe1f26d5dc2d9f9812a657393e12b8",
+    "revision": 1
+  },
+  "ac-41ec59a036a5b0ca7eaab514": {
+    "annotation_id": 22,
+    "hash": "00d887d3b02241216e02a9fea123132a6009f39b523548adf99231a0c1515c2e",
+    "revision": 1
+  }
+}

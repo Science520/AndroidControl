@@ -197,3 +197,10 @@ pytest -q
 本工具仅准备人工数据，不证明研究假设，也不把四条指令视作四个独立状态。
 
 官方格式、版本、许可与参考链接见 [upstream_references](docs/upstream_references.md)。
+
+## 已上传的原始标注与备份
+
+经用户授权，首批 20 个任务的原始服务器标注、3 份独立草稿、对应原图和冻结快照已归档至
+[pilot20 原始资料](artifacts/pilot20/20261112T075905Z/README.md)。这不是 approved 导出。
+完整可恢复备份以 AES256 加密附件保存在该目录所链接的 GitHub Release；解密口令单独留在原机器，未上传。
+日常运行的 data/state/backups 等目录继续由 .gitignore 排除，只有明确选择的归档副本进入仓库。
