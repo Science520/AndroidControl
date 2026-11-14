@@ -156,3 +156,7 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **Completed:** Prepared annotation review/reconciliation code, reusable pilot and remote scripts, tests, and the latest grounding adjudication report for version control. Runtime data, private backups, model files, and original evaluation evidence remain local.
 - **Validation:** 46 annotation/pilot tests and 8 mocked downloader tests pass with CUDA devices hidden; initial test-environment setup failures retained in /tmp/androidcontrol-precommit-*.log.
 - **Publishing:** Target origin is https://github.com/Science520/AndroidControl.git. HTTPS Git authentication is unavailable and the connected GitHub app returns 404 for the repository; local commit can be created, remote publication requires repository access. No GPU or Pancancer changes.
+
+## 2026-11-14 14:59 UTC — dedicated server GitHub authentication prepared
+- **Changed:** Created a dedicated Ed25519 key outside the repository and configured repository-local core.sshCommand plus the SSH origin for Science520/AndroidControl. Existing server key and global SSH configuration unchanged.
+- **Result:** Existing server identity hannshu authenticates to GitHub but cannot access the target repository. New public key must be registered by the repository owner before pushing; no private key is included in Git.
