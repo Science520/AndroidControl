@@ -20,6 +20,8 @@ def collect(cfg, path, language="en", exclude_pilot=False):
     current = cfg.verify_manifest()
     candidates = {c["group_id"]: c for c in read_jsonl(cfg.canonical / "candidates.jsonl")}
     initial = {}
+    pilot_bundle = read_json(p / "pilot_resolution.json", {})
+    pilot_proofs = pilot_bundle.get("records", {})
     for project in read_json(p / "ls_initial.json"):
         for task in project["tasks"]:
             gid = task["data"]["group_id"]
@@ -46,8 +48,13 @@ def collect(cfg, path, language="en", exclude_pilot=False):
             if not task:
                 raise ValueError("not_imported")
             obs = verify_task(cfg, task, candidate)
-            a = select_annotation(task)
-            if choice(a["result"], "status") != "submitted":
+            proof = pilot_proofs.get(gid)
+            if proof:
+                from .pilot_review import validated_proof
+                a = validated_proof(task, proof)
+            else:
+                a = select_annotation(task)
+            if not proof and choice(a["result"], "status") != "submitted":
                 raise ValueError("initial_status_" + choice(a["result"], "status"))
             if exclude_pilot and candidate["protocol_pilot"]:
                 raise ValueError("pilot_excluded_from_final_test")
@@ -55,6 +62,11 @@ def collect(cfg, path, language="en", exclude_pilot=False):
                 raise ValueError("not_reviewed")
             project, review_task, link = max(reviews[gid], key=lambda item: (item[0]["created_at"], item[0]["project_id"]))
             verify_task(cfg, review_task, candidate, review=True)
+            if project.get("pilot_session_id"):
+                if digest(review_task["data"]) != link.get("review_data_hash"):
+                    raise IntegrityError("Pilot review comparison data mismatch")
+                if link.get("resolution_proof_hash") != (digest(proof) if proof else None):
+                    raise ValueError("pilot_resolution_revision_mismatch")
             for k in ["checkpoint_id", "source_annotation_id", "source_revision_hash"]:
                 if review_task["data"].get(k) != link[k]:
                     raise IntegrityError("Review task association changed: " + gid)
@@ -62,6 +74,15 @@ def collect(cfg, path, language="en", exclude_pilot=False):
             if a["id"] != link["source_annotation_id"] or initial_hash != link["source_revision_hash"]:
                 raise ValueError("review_source_revision_mismatch")
             reviewed = select_annotation(review_task)
+            if project.get("pilot_session_id"):
+                if choice(reviewed["result"], "review_type") != "self_review":
+                    raise ValueError("pilot_requires_self_review")
+                if choice(reviewed["result"], "proposal_disposition") not in {"accept", "modify", "reject", "no_proposal_checked"}:
+                    raise ValueError("pilot_proposal_decision_missing")
+                text(reviewed["result"], "proposal_response")
+            if proof and proof.get("format") == "explicit-source-versions-v1":
+                from .source_reconciliation import validate_review
+                validate_review(task, proof, reviewed)
             decision = choice(reviewed["result"], "review_decision")
             stats["review_" + decision] += 1
             if decision != "approved":

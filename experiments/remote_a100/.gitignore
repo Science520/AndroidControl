@@ -1,0 +1,12 @@
+runtime/
+run-*/private/
+run-*/code_before/
+run-*/code_snapshot/
+*.log
+
+# Private database and launch/environment backups for remote access repairs.
+port-fix-*/private/
+
+holder-lifecycle-*/private/
+
+holder_state/

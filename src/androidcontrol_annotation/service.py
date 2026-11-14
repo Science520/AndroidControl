@@ -65,7 +65,7 @@ def start(cfg, detach=False):
                 "LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED": "true", "LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT": str(cfg.media),
                 "LABEL_STUDIO_USERNAME": c["username"], "LABEL_STUDIO_PASSWORD": c["password"], "LABEL_STUDIO_USER_TOKEN": c["api_key"],
                 "LABEL_STUDIO_COLLECT_ANALYTICS": "false", "LABEL_STUDIO_DISABLE_SIGNUP_WITHOUT_LINK": "true",
-                "LABEL_STUDIO_LATEST_VERSION_CHECK": "false", "SENTRY_DSN": "", "LABEL_STUDIO_HOST": cfg.url})
+                "LABEL_STUDIO_LATEST_VERSION_CHECK": "false", "SENTRY_DSN": "", "LABEL_STUDIO_HOST": os.environ.get("LABEL_STUDIO_HOST", cfg.url)})
     cmd = [str(Path(sys.executable).parent / "label-studio"), "start", "--no-browser", "--internal-host", parsed.hostname,
            "--port", str(parsed.port or 8080), "--enable-legacy-api-token", "--log-level", "WARNING"]
     if not detach:

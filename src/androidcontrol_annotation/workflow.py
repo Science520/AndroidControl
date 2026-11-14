@@ -36,16 +36,21 @@ def verify_task(cfg, task, candidate, review=False):
         actual.pop("checkpoint_id", None)
         actual.pop("source_annotation_id", None)
         actual.pop("source_revision_hash", None)
+        actual.pop("comparison_html", None)
+        actual.pop("pilot_session_id", None)
         expected.pop("review_reference", None)
     if actual != expected:
         raise IntegrityError("Task data/source binding changed: " + gid)
     return obs
 
 
-def checkpoint(cfg):
+def checkpoint(cfg, pilot_resolution=None):
     manifest = cfg.verify_manifest()
     candidates = {c["group_id"]: c for c in read_jsonl(cfg.canonical / "candidates.jsonl")}
     state = cfg.state()
+    if pilot_resolution is None and state.get("active_pilot_session"):
+        from .pilot_review import resolution_records
+        pilot_resolution = resolution_records(cfg, state["active_pilot_session"])
     out = unique_dir(cfg.checkpoints_root, "checkpoint")
     initial, reviews, versions = [], [], {}
     for queue, meta in state["initial"].items():
@@ -69,12 +74,31 @@ def checkpoint(cfg):
             if gid not in candidates:
                 raise IntegrityError("Unrecognized review task: " + str(gid))
             verify_task(cfg, task, candidates[gid], review=True)
+            if meta.get("pilot_session_id"):
+                link = meta["tasks"].get(gid, {})
+                if digest(task["data"]) != link.get("review_data_hash"):
+                    raise IntegrityError("Pilot review comparison/source data changed: " + gid)
         reviews.append({"review_key": key, **meta, "tasks_native": tasks})
     for name, value in [("ls_initial.json", initial), ("ls_reviews.json", reviews), ("source_manifest.json", manifest),
                         ("projects_state.json", state), ("revisions.json", versions), ("candidates.json", list(candidates.values())),
                         ("split_grouping_manifest.json", read_jsonl(cfg.canonical / "split_grouping_manifest.jsonl")),
                         ("config_snapshot.json", cfg.values)]:
         write_json(out / name, value, immutable=True)
+    reconciliations = []
+    for meta in state.get("pilot_sessions", {}).values():
+        from .pilot_review import load_session
+        session_path, session = load_session(meta["path"])
+        progress = read_json(session_path / "progress.json", {})
+        reconciliations.append({"session": session, "progress": progress,
+                               "tasks_native": native_tasks(cfg, progress["project_id"]) if progress.get("project_id") else []})
+    if reconciliations:
+        write_json(out / "ls_reconciliations.json", reconciliations, immutable=True)
+    if pilot_resolution is not None:
+        from .pilot_review import validated_proof
+        by_gid = {t["data"]["group_id"]: t for pr in initial for t in pr["tasks"]}
+        for gid, proof in pilot_resolution["records"].items():
+            validated_proof(by_gid[gid], proof)
+        write_json(out / "pilot_resolution.json", pilot_resolution, immutable=True)
     record = {"created_at": now(), "format": "checkpoint-v1", "source_manifest_id": manifest["manifest_id"],
               "files": {p.name: file_hash(p) for p in sorted(out.iterdir()) if p.is_file()}}
     record["checkpoint_id"] = digest(record)
@@ -95,8 +119,11 @@ def load_checkpoint(cfg, path):
     return p, meta
 
 
-def make_review_tasks(cfg, path):
+def make_review_tasks(cfg, path, pilot=False):
     p, cp = load_checkpoint(cfg, path)
+    if pilot:
+        from .pilot_review import make_pilot_review_tasks
+        return make_pilot_review_tasks(cfg, p, cp)
     key = cp["checkpoint_id"]
     state = cfg.state()
     client = api(cfg)

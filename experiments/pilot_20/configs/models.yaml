@@ -1,0 +1,55 @@
+# Only metadata is fetched. local_path must point to an already downloaded,
+# hash-matching snapshot before a model can load; there is no download command.
+models:
+  - id: qwen25_vl_3b
+    repo_id: Qwen/Qwen2.5-VL-3B-Instruct
+    revision: 66285546d2b821cf421d4f5eb2576359d3770cd3
+    family: qwen25_vl
+    local_path: null
+    backend: transformers_local
+    device: mps
+    dtype: float16
+    output_adapter: json_unit
+    processor_kwargs: {min_pixels: 200704, max_pixels: 1003520}
+    max_new_tokens: 128
+    seed: 13
+  - id: qwen25_vl_7b
+    repo_id: Qwen/Qwen2.5-VL-7B-Instruct
+    revision: cc594898137f460bfe9f0759e9844b3ce807cfb5
+    family: qwen25_vl
+    local_path: null
+    backend: transformers_local
+    device: mps
+    dtype: float16
+    output_adapter: json_unit
+    processor_kwargs: {min_pixels: 200704, max_pixels: 1003520}
+    max_new_tokens: 128
+    seed: 13
+  - id: uitars15_7b
+    repo_id: ByteDance-Seed/UI-TARS-1.5-7B
+    revision: 683d002dd99d8f95104d31e70391a39348857f4e
+    family: qwen25_vl_gui_specialized
+    local_path: null
+    backend: transformers_local
+    device: mps
+    dtype: float16
+    output_adapter: json_unit
+    processor_kwargs: {min_pixels: 200704, max_pixels: 1003520}
+    max_new_tokens: 128
+    seed: 13
+  - id: smolvlm2_2p2b
+    repo_id: HuggingFaceTB/SmolVLM2-2.2B-Instruct
+    revision: be92141c8d0ceb98596a923c308ac2bbb4a7c466
+    family: smolvlm2_idefics3
+    local_path: null
+    backend: transformers_local
+    device: mps
+    dtype: float16
+    output_adapter: json_unit
+    processor_kwargs: {}
+    max_new_tokens: 128
+    seed: 13
+bootstrap:
+  unit: episode_id
+  seed: 20261113
+  replicates: 2000

@@ -8,12 +8,12 @@ from .io import IntegrityError, digest
 from .models import Group
 
 SEMANTIC_FLAGS = ["a_paraphrases_equivalent", "b_paraphrases_equivalent", "action_sets_distinct", "screen_sufficient", "targets_checked"]
-NON_CONTENT = {"status", "review_decision", "review_type"}
+NON_CONTENT = {"status", "review_decision", "review_type", "resolution_decision", "resolution_confirmed", "proposal_disposition", "proposal_response", "source_version_decision", "rejection_override", "rejection_evidence"}
 
 
 def content_hash(result, binding):
     content = [{k: r[k] for k in ["from_name", "to_name", "type", "value", "original_width", "original_height", "image_rotation"] if k in r}
-               for r in result if r.get("from_name") not in NON_CONTENT]
+               for r in result if r.get("from_name") not in NON_CONTENT and not r.get("from_name", "").startswith("reference_")]
     return digest({"source_binding_hash": binding, "results": sorted(content, key=digest)})
 
 

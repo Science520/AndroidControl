@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "prior_files_unchanged": 192,
+  "additional_sources_unchanged": 50,
+  "copied_screenshots_verified": 10,
+  "report_examples_verified": 10,
+  "local_links_verified": true,
+  "inference_rerun": false,
+  "gpu_commands_run": false,
+  "annotations_changed": false,
+  "metrics_changed": false,
+  "completed_at": "2026-11-14T14:29:44.908003+00:00"
+}

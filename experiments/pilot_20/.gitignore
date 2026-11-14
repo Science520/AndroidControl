@@ -1,0 +1,9 @@
+# Local native annotation snapshots and screenshots stay local unless separately
+# selected for publication. Reports and source code remain reviewable in Git.
+runs/
+code_snapshots/
+.pytest_cache/
+test_artifacts/
+models/
+*.safetensors
+*.gguf

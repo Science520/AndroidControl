@@ -41,6 +41,13 @@ def parser():
     sub.add_parser("checkpoint")
     s = sub.add_parser("make-review-tasks")
     s.add_argument("--checkpoint", type=Path, required=True)
+    s.add_argument("--pilot", action="store_true", help="仅从含人工草稿确认记录的 checkpoint 创建 pilot 对比复核")
+    s = sub.add_parser("prepare-draft-review", help="创建独立草稿确认工作副本，不写入原始项目")
+    s.add_argument("--checkpoint", type=Path, required=True)
+    s.add_argument("--proposals", type=Path, required=True)
+    for command in ("advance-pilot-review", "finish-pilot-review", "reconcile-pilot-source-versions"):
+        s = sub.add_parser(command, help="验证人工提交后制作 checkpoint；禁止自动决策")
+        s.add_argument("--session", type=Path, required=True)
     for name in ["validate", "export-approved"]:
         s = sub.add_parser(name)
         s.add_argument("--checkpoint", type=Path, help="省略时从服务制作最新 checkpoint；指定时导出该固定时刻的版本")
@@ -56,6 +63,10 @@ def parser():
 
 
 def dispatch(cfg, a):
+    if a.command == "reconcile-pilot-source-versions":
+        from .source_reconciliation import prepare
+        from .pilot_review import advance_pilot_review
+        return advance_pilot_review(cfg, prepare(cfg, a.session))
     if a.command == "doctor":
         deps = {k: version(k) for k in ["label-studio", "label-studio-sdk", "protobuf", "Pillow", "google-crc32c"]}
         report = {"python": sys.version.split()[0], "tool": __version__, "dependencies": deps,
@@ -109,7 +120,12 @@ def dispatch(cfg, a):
         return bootstrap(cfg, a.queue) if a.command == "bootstrap-project" else import_tasks(cfg, a.queue)
     if a.command in ["checkpoint", "make-review-tasks"]:
         from .workflow import checkpoint, make_review_tasks
-        return {"path": str(checkpoint(cfg))} if a.command == "checkpoint" else make_review_tasks(cfg, a.checkpoint)
+        return {"path": str(checkpoint(cfg))} if a.command == "checkpoint" else make_review_tasks(cfg, a.checkpoint, pilot=a.pilot)
+    if a.command in {"prepare-draft-review", "advance-pilot-review", "finish-pilot-review"}:
+        from .pilot_review import prepare_draft_review, advance_pilot_review, finish_pilot_review
+        if a.command == "prepare-draft-review":
+            return prepare_draft_review(cfg, a.checkpoint, a.proposals)
+        return (advance_pilot_review if a.command == "advance-pilot-review" else finish_pilot_review)(cfg, a.session)
     if a.command in ["validate", "export-approved"]:
         from .workflow import checkpoint
         from .exporter import collect, export_approved
