@@ -160,3 +160,7 @@ Running record of work done on this project. Append entries; preserve prior hist
 ## 2026-11-14 14:59 UTC — dedicated server GitHub authentication prepared
 - **Changed:** Created a dedicated Ed25519 key outside the repository and configured repository-local core.sshCommand plus the SSH origin for Science520/AndroidControl. Existing server key and global SSH configuration unchanged.
 - **Result:** Existing server identity hannshu authenticates to GitHub but cannot access the target repository. New public key must be registered by the repository owner before pushing; no private key is included in Git.
+
+## 2026-11-14 15:08 UTC — GitHub upload completed
+- **Completed:** Verified dedicated SSH repository access after the user registered the public key. Fetched main, confirmed no remote divergence, and pushed a01efff (validated code/adjudication update) and ee396b7 (server authentication setup) to Science520/AndroidControl main.
+- **Preserved:** Uncommitted runtime evidence, model files, private backups, and all GPU/Pancancer processes remain untouched.
