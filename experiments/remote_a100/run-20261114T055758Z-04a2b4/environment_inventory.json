@@ -1,0 +1,11 @@
+{
+  "args": [
+    "python",
+    "-B",
+    "-c",
+    "import importlib.metadata as m,json,sys; names=['torch','torchvision','transformers','accelerate','qwen-vl-utils']; print(json.dumps({'python':sys.version,'executable':sys.executable,'packages':{n:next((d.version for d in m.distributions() if d.metadata['Name'].lower()==n),None) for n in names}}))"
+  ],
+  "exit": 0,
+  "stdout": "{\"python\": \"3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]\", \"executable\": \"/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python\", \"packages\": {\"torch\": \"2.13.0+cu126\", \"torchvision\": \"0.28.0+cu126\", \"transformers\": null, \"accelerate\": null, \"qwen-vl-utils\": null}}\n",
+  "stderr": ""
+}

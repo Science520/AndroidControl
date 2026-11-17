@@ -1,0 +1,27 @@
+{
+  "project": {
+    "old_rows": 8,
+    "current_rows": 9,
+    "changed_or_deleted_old_ids": []
+  },
+  "task": {
+    "old_rows": 87,
+    "current_rows": 97,
+    "changed_or_deleted_old_ids": []
+  },
+  "task_completion": {
+    "old_rows": 77,
+    "current_rows": 77,
+    "changed_or_deleted_old_ids": []
+  },
+  "tasks_annotationdraft": {
+    "old_rows": 1,
+    "current_rows": 1,
+    "changed_or_deleted_old_ids": []
+  },
+  "prediction": {
+    "old_rows": 25,
+    "current_rows": 25,
+    "changed_or_deleted_old_ids": []
+  }
+}

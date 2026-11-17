@@ -1,0 +1,22 @@
+{
+  "pid": 8888,
+  "launched_at": "2026-11-14T02:53:01.307712+00:00",
+  "public_host": "http://127.0.0.1:8081",
+  "command": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/python",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/label-studio",
+    "start",
+    "--no-browser",
+    "--internal-host",
+    "127.0.0.1",
+    "--port",
+    "8080",
+    "--enable-legacy-api-token",
+    "--log-level",
+    "WARNING"
+  ],
+  "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+  "changed_application_environment_keys": [
+    "LABEL_STUDIO_HOST"
+  ]
+}

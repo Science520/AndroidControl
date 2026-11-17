@@ -1,0 +1,14 @@
+{
+  "nodes": 41,
+  "edges": 406,
+  "types": {
+    "uncertain_relation": 268,
+    "temporal_dependency": 35,
+    "action_similarity": 103
+  },
+  "exact_duplicate_clusters": 0,
+  "queue_size": 10,
+  "seconds": 0.47711435705423355,
+  "confirmed_complementarity": 0,
+  "human_approved_relations": 0
+}

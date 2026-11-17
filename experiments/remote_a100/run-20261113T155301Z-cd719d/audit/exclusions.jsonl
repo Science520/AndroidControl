@@ -1,0 +1,20 @@
+{"group_id": "ac-b31b499067956f95033326cb", "source_task_id": 1, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission", "working_content_check:all_five_human_semantic_checks_required"]}
+{"group_id": "ac-82aa9120fbbb521ef1efb884", "source_task_id": 2, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission", "source_annotation_rejected", "working_content_check:initial_status_rejected"]}
+{"group_id": "ac-ec00064962457b59fa4f8c1d", "source_task_id": 3, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-7f4ab17f8de19be2afbb7ced", "source_task_id": 4, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission", "working_content_check:A_source_click_outside_target_record_source_correction"]}
+{"group_id": "ac-61d0585c61f114c25c6adced", "source_task_id": 5, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-5f7557052ab5e72106c154a3", "source_task_id": 6, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-66e0ca6ccebaa5031408e9f8", "source_task_id": 7, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-8654b9f9a8c2aef1f954274a", "source_task_id": 8, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-98c93bfba46bb71feaa72b70", "source_task_id": 9, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-8023f9672d560057fca23bf1", "source_task_id": 10, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-6bbc4492888852cbc9fb5456", "source_task_id": 11, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-7e0614812885d56abb6b12b2", "source_task_id": 12, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-7a52f012f26d0c8c07476d39", "source_task_id": 13, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-fbfe8b77cf58aca2b3ae3d3e", "source_task_id": 14, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-474d11677d1c6cabc81c9529", "source_task_id": 15, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-d848a4b9bc2f9efffc3c9b66", "source_task_id": 16, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-66e08c12be5ed0fbfa0401d5", "source_task_id": 17, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-af925da7dc2c07f709330b44", "source_task_id": 18, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}
+{"group_id": "ac-097cdd6de4908af7b9af78f7", "source_task_id": 19, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission", "working_content_check:A_source_click_outside_target_record_source_correction"]}
+{"group_id": "ac-41ec59a036a5b0ca7eaab514", "source_task_id": 20, "reasons": ["not_reviewed", "no_frozen_human_self_review_submission"]}

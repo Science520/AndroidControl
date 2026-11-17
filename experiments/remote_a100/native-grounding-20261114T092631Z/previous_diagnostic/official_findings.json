@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "url": "https://qwenlm.github.io/blog/qwen2.5-vl/",
+      "finding": "Qwen release describes point/box localization and structured JSON; training coordinates use actual image scale without traditional normalization."
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3-VL/issues/830",
+      "finding": "Upstream Qwen project discussion clarifies absolute coordinates refer to resized image shape; grid height/width times patch size recover processed shape."
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers/v4.51.3/en/model_doc/qwen2_5_vl",
+      "finding": "Version-specific native conditional generation and AutoProcessor interface."
+    }
+  ],
+  "installed_implementation": [
+    {
+      "path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/lib/python3.12/site-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py",
+      "sha256": "06d72059abedc4e6b8fa693be9f2b51da3fe11a09dfc0ff456c578951e269c1f"
+    },
+    {
+      "path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/lib/python3.12/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py",
+      "sha256": "72bdd5615b7527543ea7e6d69fbe194c40bddd94cab13e2e83696ff1cfb10719"
+    }
+  ],
+  "interpretation": "Normalized A/B/C are explicit instruction-following conditions; not claimed to be the pretrained native convention. No post-hoc output reinterpretation. Native absolute interface recommended for separate predeclared validation, not executed here."
+}

@@ -1,0 +1,11 @@
+{
+  "initial": {
+    "protocol_pilot": {
+      "project_id": 1,
+      "tasks": {
+        "synthetic-never-approved": 4
+      }
+    }
+  },
+  "reviews": {}
+}

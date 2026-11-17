@@ -1,0 +1,128 @@
+{
+  "created_at": "2026-11-14T04:34:01.656050+00:00",
+  "projects_unchanged": {
+    "1": true,
+    "5": true,
+    "6": true
+  },
+  "latest_checkpoint_unchanged": true,
+  "sqlite_integrity": [
+    [
+      "ok"
+    ]
+  ],
+  "backup_hash_verified": true,
+  "affected_tasks": [
+    {
+      "original_task_id": 1,
+      "review_task_id": 44,
+      "group_id": "ac-b31b499067956f95033326cb",
+      "errors": [
+        "source_version: Selected source version differs from edited content; choose manual_reconciliation"
+      ],
+      "annotation_id": 33,
+      "reviewer_id": "ls_user:1",
+      "original_annotator_id": "ls_user:1",
+      "review_type": "self_review",
+      "review_decision": "approved",
+      "source_version_decision": "use_current_source",
+      "proposal_disposition": "accept",
+      "source_content_hash": "19901fcffe80a1e224ddef0d7d74b5b30f42c6dab645fd593484cb855a87e583",
+      "review_content_hash": "de39d429a30a303c840c2a08b1babca77ae71236f58292644a4e40e1875be407",
+      "review_data_hash": "1973718cda42520cc44ddc99214099949e41586e4f1c768230a0111eae497954",
+      "resolution_proof_hash": "bacf41a01052fcf1db78993f8037740fda7f4d4c31ac66fbe5737c240890426b",
+      "screenshot_sha256": "f857787db39538f29b67e7003582a87902444c3f386edbc4a1da2e764bfa230f",
+      "content_validation": "pass",
+      "version_mismatch_fields": [
+        "semantics"
+      ],
+      "changed_fields_from_selected_version": [
+        "semantics"
+      ],
+      "matches_current_source": false,
+      "required_selection_for_current_content": "manual_reconciliation"
+    },
+    {
+      "original_task_id": 4,
+      "review_task_id": 38,
+      "group_id": "ac-7f4ab17f8de19be2afbb7ced",
+      "errors": [
+        "source_version: Selected source version differs from edited content; choose manual_reconciliation"
+      ],
+      "annotation_id": 27,
+      "reviewer_id": "ls_user:1",
+      "original_annotator_id": "ls_user:1",
+      "review_type": "self_review",
+      "review_decision": "approved",
+      "source_version_decision": "use_submitted_working_copy",
+      "proposal_disposition": "accept",
+      "source_content_hash": "3d00de84d03cf1c8921c35f839f2dcf2143de6485eca05570d12f25b0a95c684",
+      "review_content_hash": "dec02a3bef9eb24995b767fb4db57743d107753e6a27ccaf4ada7457dcf11df4",
+      "review_data_hash": "9ba2ebcb6e286cff809610c6b81a65aa25810e58afc693393c664b6c99c75eaa",
+      "resolution_proof_hash": "6ed269fe71df5fa5c0d4dce7d092b508c7a84bf7cdb0ffc668106e198847b103",
+      "screenshot_sha256": "4fcc73198b83b361da343e356b2e0fffe0f2ea3ad14144a967f20d9d09a70b94",
+      "content_validation": "pass",
+      "changed_fields_from_selected_version": [
+        "notes",
+        "target_origin_a"
+      ],
+      "matches_current_source": false,
+      "required_selection_for_current_content": "manual_reconciliation"
+    },
+    {
+      "original_task_id": 19,
+      "review_task_id": 43,
+      "group_id": "ac-097cdd6de4908af7b9af78f7",
+      "errors": [
+        "source_version: Selected source version differs from edited content; choose manual_reconciliation"
+      ],
+      "annotation_id": 32,
+      "reviewer_id": "ls_user:1",
+      "original_annotator_id": "ls_user:1",
+      "review_type": "self_review",
+      "review_decision": "approved",
+      "source_version_decision": "use_current_source",
+      "proposal_disposition": "accept",
+      "source_content_hash": "8267f9e65c02d9b8497f9640dd8431ce64fe1f26d5dc2d9f9812a657393e12b8",
+      "review_content_hash": "9273c72f93bd5e8f57c8e2b15214e3599c5f489a4ae96cc78787529d9fbc97fe",
+      "review_data_hash": "0bbd020d9615e061091866fa7a8f6227ab426205bf78b34c38447542a4015533",
+      "resolution_proof_hash": "ab4ac3c67daafb5cb36af307230dcb30f1ad5ef3268d9447414eb737dc7386d3",
+      "screenshot_sha256": "71d8998b16949dee5ff3d6cb4638263037f8d1b19c6c0306470a708c8073c982",
+      "content_validation": "pass",
+      "version_mismatch_fields": [
+        "target_origin_a",
+        "notes"
+      ],
+      "changed_fields_from_selected_version": [
+        "notes",
+        "target_origin_a"
+      ],
+      "matches_current_source": false,
+      "required_selection_for_current_content": "manual_reconciliation"
+    },
+    {
+      "original_task_id": 20,
+      "review_task_id": 57,
+      "group_id": "ac-41ec59a036a5b0ca7eaab514",
+      "errors": [
+        "source_version: No submitted working copy for this group"
+      ],
+      "annotation_id": 46,
+      "reviewer_id": "ls_user:1",
+      "original_annotator_id": "ls_user:1",
+      "review_type": "self_review",
+      "review_decision": "approved",
+      "source_version_decision": "use_submitted_working_copy",
+      "proposal_disposition": "accept",
+      "source_content_hash": "00d887d3b02241216e02a9fea123132a6009f39b523548adf99231a0c1515c2e",
+      "review_content_hash": "00d887d3b02241216e02a9fea123132a6009f39b523548adf99231a0c1515c2e",
+      "review_data_hash": "a4bb259ad1b27d6ccd78fecd7ed6f364e0dda10c1f9530b7e7c29c41290bd017",
+      "resolution_proof_hash": "8c75f8fe6034ce96a3165620b8956d7bf556b8c3822355d3aa5034a24e215477",
+      "screenshot_sha256": "4c34c181834bde50ebbb2e3ea4fc497c97697d717aaa51fb717caf69c3171a2f",
+      "content_validation": "pass",
+      "changed_fields_from_selected_version": null,
+      "matches_current_source": true,
+      "required_selection_for_current_content": "use_current_source"
+    }
+  ]
+}

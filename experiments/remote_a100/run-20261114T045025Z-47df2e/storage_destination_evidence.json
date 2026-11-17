@@ -1,0 +1,72 @@
+{
+  "observed_at": "2026-11-14T04:57:01.134571+00:00",
+  "destination": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models",
+  "commands": [
+    {
+      "command": [
+        "df",
+        "-h",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models"
+      ],
+      "exit": 0,
+      "stdout": "Filesystem      Size  Used Avail Use% Mounted on\ncpfs01          391T  307T   84T  79% /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "df",
+        "-i",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models"
+      ],
+      "exit": 0,
+      "stdout": "Filesystem          Inodes       IUsed     IFree IUse% Mounted on\ncpfs01         20600357888 19696459052 903898836   96% /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "df",
+        "-B1",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models"
+      ],
+      "exit": 0,
+      "stdout": "Filesystem           1B-blocks            Used      Available Use% Mounted on\ncpfs01         429496729600000 337306032537600 92190697062400  79% /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "df",
+        "-T",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models"
+      ],
+      "exit": 0,
+      "stdout": "Filesystem     Type    1K-blocks         Used   Available Use% Mounted on\ncpfs01         gpfs 419430400000 329400422400 90029977600  79% /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "findmnt",
+        "-T",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models",
+        "-o",
+        "TARGET,SOURCE,FSTYPE,OPTIONS"
+      ],
+      "exit": 0,
+      "stdout": "TARGET                                            SOURCE                                             FSTYPE OPTIONS\n/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan cpfs01[/projects-HDD/cfff-a2c078b2901c_HDD/shuhan] gpfs   rw,relatime\n",
+      "stderr": ""
+    }
+  ],
+  "quota_client_absolute_paths": {
+    "/usr/lpp/mmfs/bin/mmlsquota": false,
+    "/usr/sbin/quota": false,
+    "/usr/bin/quota": false,
+    "/sbin/quota": false,
+    "/usr/bin/lfs": false,
+    "/usr/sbin/xfs_quota": false
+  },
+  "filesystem_available_bytes": 92190697062400,
+  "filesystem_available_inodes": 903898836,
+  "personal_quota_verified": false,
+  "group_quota_verified": false,
+  "fileset_quota_verified": false,
+  "gate": "blocked_pending_administrator_quota_evidence"
+}

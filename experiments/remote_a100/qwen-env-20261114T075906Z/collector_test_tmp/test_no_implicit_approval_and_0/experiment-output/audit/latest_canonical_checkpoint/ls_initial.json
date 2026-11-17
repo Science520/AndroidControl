@@ -1,0 +1,33 @@
+[
+  {
+    "tasks": [
+      {
+        "id": 4,
+        "data": {
+          "group_id": "synthetic-never-approved",
+          "source_binding_hash": "synthetic-binding"
+        },
+        "drafts": [],
+        "annotations": [
+          {
+            "id": 6,
+            "updated_at": "2026-01-01T00:00:00Z",
+            "completed_by": 1,
+            "result": [
+              {
+                "from_name": "status",
+                "to_name": "screen",
+                "type": "choices",
+                "value": {
+                  "choices": [
+                    "submitted"
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

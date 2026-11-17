@@ -1,0 +1,38 @@
+{
+  "conditions": {
+    "A": {
+      "prompt": "Locate the single screen control requested by the instruction in the image.\nReturn exactly one JSON object, without reasoning or Markdown.\nFor a click: {\"state\":\"click\",\"x\":0.5,\"y\":0.5}.\nx and y must be numbers in [0,1], measured from the left and top of the image.\nIf the requested action cannot be grounded from this image, return\n{\"state\":\"abstain\",\"reason\":\"brief reason\"}.\nInstruction (JSON string): {instruction}",
+      "prompt_sha256": "9054d35ef4c271b118fcea454d9958efaca764e858660366d3bfbd3033921538",
+      "coordinate_convention": "normalized [0,1], full original image width/height"
+    },
+    "B": {
+      "prompt": "Locate the single screen control requested by the instruction in the image.\nReturn exactly one JSON object, without reasoning or Markdown.\nFor a target: {\"state\":\"target\",\"box\":[0.1,0.2,0.4,0.5]}.\nbox is [left,top,right,bottom]. All four coordinates must be numbers in [0,1], normalized by the full image width and height, measured from the left and top of the image. Enclose the complete requested control tightly.\nIf the requested action cannot be grounded from this image, return\n{\"state\":\"abstain\",\"reason\":\"brief reason\"}.\nInstruction (JSON string): {instruction}",
+      "prompt_sha256": "d724b9736cc6908f4a37b8cbc0c97adf21a73958d1a8ce850335b7d4a92d3741",
+      "coordinate_convention": "normalized [0,1], full original image width/height"
+    },
+    "C": {
+      "prompt": "Locate the single screen control requested by the instruction in the image.\nFirst identify the visible target using a short description, then give one click point.\nReturn exactly one JSON object, without reasoning or Markdown.\nFor a click: {\"target_description\":\"short description of the visible control\",\"state\":\"click\",\"x\":0.5,\"y\":0.5}.\nx and y must be numbers in [0,1], measured from the left and top of the image.\nIf the requested action cannot be grounded from this image, return\n{\"state\":\"abstain\",\"reason\":\"brief reason\"}.\nInstruction (JSON string): {instruction}",
+      "prompt_sha256": "562db5456e342fb4a24a284a7ee23b5b1dd32422ba04ca5eca02abfe22d61867",
+      "coordinate_convention": "normalized [0,1], full original image width/height"
+    }
+  },
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "examples_selected_before_predictions": [
+    "synthetic-development:open",
+    "synthetic-development:save"
+  ],
+  "unique_screenshots": 1,
+  "selection": "all existing synthetic development instructions; no pilot groups loaded",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 128,
+    "seed": 13
+  },
+  "condition_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "box_diagnostic_point": "predeclared box center; report IoU separately; not an evaluation adapter"
+}

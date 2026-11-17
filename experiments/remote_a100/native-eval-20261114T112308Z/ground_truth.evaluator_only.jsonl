@@ -1,0 +1,10 @@
+{"example_id": "ac-0299abda112efe53265e33cb", "task_id": 58, "episode_id": "1018", "box": [964.7577092511012, 1419.3832599118944, 1078.4140969162995, 1530.3964757709252], "contrast": "function", "annotation_id": 47}
+{"example_id": "ac-10ccf5e92358f6c5607dbfb0", "task_id": 59, "episode_id": "477", "box": [77.67857142857142, 776.7857142857143, 249.10714285714286, 953.5714285714286], "contrast": "object", "annotation_id": 48}
+{"example_id": "ac-183f94e6059387a69c4f17e6", "task_id": 60, "episode_id": "255", "box": [48.21428571428567, 2086.6071428571436, 225.00000000000003, 2258.035153753882], "contrast": "object", "annotation_id": 49}
+{"example_id": "ac-199a63e49dc33d80cf4e2876", "task_id": 61, "episode_id": "557", "box": [32.14285714285714, 329.4642857142857, 112.5, 407.14285714285717], "contrast": "object", "annotation_id": 50}
+{"example_id": "ac-19e11bc7396e132ff6fc5adb", "task_id": 62, "episode_id": "276", "box": [913.392857142857, 918.75, 1044.642857142857, 1031.25], "contrast": "attribute", "annotation_id": 51}
+{"example_id": "ac-1b505a6af5ddea31bb2fdca4", "task_id": 63, "episode_id": "858", "box": [34.82142857142857, 586.6071428571428, 913.392857142857, 747.3214285714286], "contrast": "object", "annotation_id": 52}
+{"example_id": "ac-1d1eaefb29c60a222185ca8a", "task_id": 64, "episode_id": "798", "box": [163.39285714285714, 171.42857142857142, 752.6785714285714, 257.1428571428571], "contrast": "object", "annotation_id": 53}
+{"example_id": "ac-1e016ddb1faafacc7e1699ea", "task_id": 65, "episode_id": "738", "box": [56.25, 833.0357142857143, 1036.6071428571427, 999.1071428571429], "contrast": "object", "annotation_id": 54}
+{"example_id": "ac-2fc82dfffb380caafde0bc74", "task_id": 66, "episode_id": "135", "box": [728.5714285714286, 152.67857142857142, 950.8928571428571, 251.78571428571428], "contrast": "function", "annotation_id": 55}
+{"example_id": "ac-32ea906595089c450f877aee", "task_id": 67, "episode_id": "1058", "box": [573.2142857142856, 1384.8214285714287, 1007.142857142857, 1489.2857142857142], "contrast": "object", "annotation_id": 56}

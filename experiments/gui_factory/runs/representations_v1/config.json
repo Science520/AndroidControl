@@ -1,0 +1,21 @@
+{
+  "input_sha256": "8a4557f216e6d47fbfd012d29e9841ec6d21cc86f6e3b3bf6891f90afc346d3d",
+  "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "registry_sha256": "488a49798df8397d2470bafa6208e0fe3bee642605ab8b43affc210b44f4f5ef",
+  "code_sha256": "8b3be63c9026faf780fea70acbdf588ddc05c3f96edeb5665136272be908b7a4",
+  "batch_size": 4,
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "global_pixels": [
+    50176,
+    200704
+  ],
+  "region_pixels": [
+    50176,
+    100352
+  ],
+  "text_max_tokens": 256,
+  "vision_pool": "mean native visual merger tokens, L2 normalized",
+  "text_pool": "masked mean last text decoder states, L2 normalized; uncalibrated semantic similarity",
+  "source_label_input": false
+}

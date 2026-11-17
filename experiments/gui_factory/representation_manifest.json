@@ -1,0 +1,7 @@
+{
+  "kind": "pointer_to_immutable_representation_manifest",
+  "path": "runs/representations_v1/manifest.json",
+  "sha256": "071e2ed49205e67627da990e68710d9c135990631237adc8d90ad1b5a3f09c0b",
+  "encoder_registry_sha256": "488a49798df8397d2470bafa6208e0fe3bee642605ab8b43affc210b44f4f5ef",
+  "input_manifest_sha256": "f81fbd0128112d7e0bafaf42472cb7d66882d4cce146a20bee0569f98e48b70a"
+}

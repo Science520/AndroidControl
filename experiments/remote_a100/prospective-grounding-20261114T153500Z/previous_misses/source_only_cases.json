@@ -1,0 +1,59 @@
+[
+  {
+    "task_id": 58,
+    "instruction": "click on similar product",
+    "original_approved_visual_rectangle": [
+      964.7577092511012,
+      1419.3832599118944,
+      1078.4140969162995,
+      1530.3964757709252
+    ],
+    "original_image_sha256": "b10aec79bcf2396fc521cce9372674e0a1609fb6233cd3fb65556cf88eff3e71",
+    "original_annotation_id": 47,
+    "source_action": {
+      "action_type": "click",
+      "x": 518,
+      "y": 1477
+    },
+    "verified_action_region": [],
+    "model_outputs_included": false
+  },
+  {
+    "task_id": 61,
+    "instruction": "Click on the more icon at the top left corner of the screen.",
+    "original_approved_visual_rectangle": [
+      32.14285714285714,
+      329.4642857142857,
+      112.5,
+      407.14285714285717
+    ],
+    "original_image_sha256": "c287baf5c4fedd0001f74d5ac75a6ec95df6cec85404b777dfa7810f893c0a96",
+    "original_annotation_id": 50,
+    "source_action": {
+      "action_type": "click",
+      "x": 71,
+      "y": 372
+    },
+    "verified_action_region": [],
+    "model_outputs_included": false
+  },
+  {
+    "task_id": 62,
+    "instruction": "Select the Difficulty level as Easy",
+    "original_approved_visual_rectangle": [
+      913.392857142857,
+      918.75,
+      1044.642857142857,
+      1031.25
+    ],
+    "original_image_sha256": "31f1152ea499011c2e432f9b5b7c99b136f960cf380c4fa59ff3c61649b36048",
+    "original_annotation_id": 51,
+    "source_action": {
+      "action_type": "click",
+      "x": 966,
+      "y": 976
+    },
+    "verified_action_region": [],
+    "model_outputs_included": false
+  }
+]

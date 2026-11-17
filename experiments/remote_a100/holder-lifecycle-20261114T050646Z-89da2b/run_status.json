@@ -1,0 +1,23 @@
+{
+  "at": "2026-11-14T05:11:41.122913+00:00",
+  "status": "identified_preserved_no_signals_due_existing_genuine_controller_ownership",
+  "holder_parent_pid": 39703,
+  "holder_worker_pids": [
+    39706,
+    39707,
+    39708,
+    39709
+  ],
+  "genuine_controller_pid": 26041,
+  "holders_stopped_by_androidcontrol": [],
+  "holders_restarted_by_androidcontrol": [],
+  "genuine_jobs_interrupted": [],
+  "androidcontrol_cuda_jobs": [],
+  "remaining_issues": [
+    "genuine controller owns existing PID/start-time holder restoration",
+    "personal/group/fileset available quota bytes not verified"
+  ],
+  "storage_location_confirmed": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science",
+  "quota_capacity_confirmed": false,
+  "home_directory_writes": false
+}

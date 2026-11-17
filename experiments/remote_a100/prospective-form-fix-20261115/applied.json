@@ -1,0 +1,56 @@
+{
+  "at": "2026-11-15T10:57:39.173182+00:00",
+  "project_id": 8,
+  "url": "http://127.0.0.1:8081/projects/8/data/",
+  "before": {
+    "task": {
+      "count": 87,
+      "sha256": "13f04c65364ebd0db77bdf5a248206affccf6006bbac05a7897c66834e52e1cf"
+    },
+    "task_completion": {
+      "count": 57,
+      "sha256": "00321ed0b8088e9654f42a1e38cb5dbd5d8c43e63bb13bb5c9e94077ee16cd9a"
+    },
+    "tasks_annotationdraft": {
+      "count": 1,
+      "sha256": "eb06ecfac62110ded0b3fa34ef5b641704bbf508c4691ed2f51eb85c443a15b5"
+    },
+    "prediction": {
+      "count": 25,
+      "sha256": "70041c7a68b4a8b10b44615d2aca760b711faa3abeb63c0248781622200e10db"
+    },
+    "project": {
+      "count": 7,
+      "sha256": "e37949623bbc1a86cf6fb02672747e66f1035aa636f6bdf2d8c0382314ff202c"
+    }
+  },
+  "after": {
+    "task": {
+      "count": 87,
+      "sha256": "13f04c65364ebd0db77bdf5a248206affccf6006bbac05a7897c66834e52e1cf"
+    },
+    "task_completion": {
+      "count": 57,
+      "sha256": "00321ed0b8088e9654f42a1e38cb5dbd5d8c43e63bb13bb5c9e94077ee16cd9a"
+    },
+    "tasks_annotationdraft": {
+      "count": 1,
+      "sha256": "eb06ecfac62110ded0b3fa34ef5b641704bbf508c4691ed2f51eb85c443a15b5"
+    },
+    "prediction": {
+      "count": 25,
+      "sha256": "70041c7a68b4a8b10b44615d2aca760b711faa3abeb63c0248781622200e10db"
+    },
+    "project": {
+      "count": 7,
+      "sha256": "e37949623bbc1a86cf6fb02672747e66f1035aa636f6bdf2d8c0382314ff202c"
+    }
+  },
+  "annotations_and_drafts_unchanged": true,
+  "original_preparation_unchanged": true,
+  "new_predictions": 0,
+  "backup_sha256": "b4fed2cda8266a4d9644d34dbe50387e21b74f5016625684ef0669f7b931f18b",
+  "new_config_sha256": "bff0517bcfe71eac1231694aea216cb139b9d74445d2cd8d7374cb723149815e",
+  "tests_passed": 7,
+  "browser_visual_tested": false
+}

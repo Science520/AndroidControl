@@ -1,0 +1,169 @@
+{
+  "_id": "6a2831f1a3ce11e99ff1cba2",
+  "id": "lgy0404/MemGUI-3K",
+  "author": "lgy0404",
+  "sha": "003822b5aa3d5450232b8e6305d3094f564a1cf1",
+  "lastModified": "2026-06-19T14:21:03.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:image-text-to-text",
+    "task_categories:visual-question-answering",
+    "language:en",
+    "license:apache-2.0",
+    "size_categories:1K<n<10K",
+    "format:json",
+    "modality:tabular",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:polars",
+    "library:mlcroissant",
+    "arxiv:2606.19926",
+    "region:us",
+    "gui-agent",
+    "mobile-gui",
+    "android",
+    "memory",
+    "context-management",
+    "conact",
+    "long-horizon"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tMemGUI-3K\n\t\n\nPaper | Project Page | GitHub\nMemGUI-3K is a memory-intensive mobile GUI agent trajectory dataset for training and analyzing agents that proactively manage long-horizon context. It contains teacher rollouts from MemGUI-Agent using the ConAct Context-as-Action paradigm, where the agent emits both GUI actions and context actions for history folding and UI memory management.\nCode, data processing scripts, model training scripts, and evaluation tools are available in the… See the full description on the dataset page: https://huggingface.co/datasets/lgy0404/MemGUI-3K.",
+  "downloads": 2066,
+  "likes": 2,
+  "cardData": {
+    "language": [
+      "en"
+    ],
+    "license": "apache-2.0",
+    "size_categories": [
+      "1K<n<10K"
+    ],
+    "task_categories": [
+      "image-text-to-text",
+      "visual-question-answering"
+    ],
+    "pretty_name": "MemGUI-3K",
+    "tags": [
+      "gui-agent",
+      "mobile-gui",
+      "android",
+      "memory",
+      "context-management",
+      "conact",
+      "long-horizon"
+    ],
+    "configs": [
+      {
+        "config_name": "task_index",
+        "data_files": [
+          {
+            "split": "all",
+            "path": "split.json"
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "9716b0998c2547a197060da5c826a7e7a734a2cb",
+      "size": 2873
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "ff0d73442dea919d8576167721b39cde709b11cb",
+      "size": 3138
+    },
+    {
+      "rfilename": "image_archives/images.z01",
+      "blobId": "331df71b364f93d9192f629d91efc723b15345da",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "026b9c85f2228c84e60a822942a02d546a50985b85851ec2679bd1732334ba7a",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "image_archives/images.z02",
+      "blobId": "0c5c9527da3fda2ba871b7e83ce9517579bd81d3",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "8abaeb345e4d8912c5c8135e58846e55e62415099c486204f45d6479e0592b70",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "image_archives/images.z03",
+      "blobId": "d5f834c1eb16a5ada3ce3701a655f8fdf1897748",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "27a5d90c29fc0131d592ad52cf18938adf34b1efcadd64f109e51c322d2a2b84",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "image_archives/images.z04",
+      "blobId": "7abe59e83b6e113ff4e5d4647d3c12bb4e569b2c",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "4ae346dc80c5b6afc2a20734bf1d1f6c1c64c84526c957f25e29598d0a215474",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "image_archives/images.zip",
+      "blobId": "770c732b5b72f4deacbcfb8169c8a00d4e58e59e",
+      "size": 5223032870,
+      "lfs": {
+        "sha256": "a4c7322ae5aaf944abd68f75fa5f2bf276bd5891fa2fc9c67493eb3ed83e7561",
+        "size": 5223032870,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "metadata.json",
+      "blobId": "e3b8b5502b89ca39540c1668f0d95e63a66ec582",
+      "size": 3926
+    },
+    {
+      "rfilename": "split.json",
+      "blobId": "54c25908ad68d1c15887f28037ba6033a1b52cdf",
+      "size": 2541631
+    },
+    {
+      "rfilename": "system_prompt.txt",
+      "blobId": "97cbf7abec618c40d0c683e62dd7fd917a87f27f",
+      "size": 7228
+    },
+    {
+      "rfilename": "test_trajectories.jsonl",
+      "blobId": "c8d744a154b18056818a01b0fe9c7cb7964ab983",
+      "size": 53274335,
+      "lfs": {
+        "sha256": "8c6cb21e017b8e0f68327d25e17efd9bffe4c4cfeea2229d03bfae645ce97181",
+        "size": 53274335,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "train_trajectories.jsonl",
+      "blobId": "a2cf071b36920d251c35b78b9ea4a1d943b6f22c",
+      "size": 485544663,
+      "lfs": {
+        "sha256": "7d093184e05508f50bcc6a9584fe5af1686a693bcb8b8d5dd50d55d039095a03",
+        "size": 485544663,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "createdAt": "2026-06-09T15:32:01.000Z",
+  "usedStorage": 48712459148
+}

@@ -1,0 +1,22 @@
+{
+  "task_count": 10,
+  "annotation_count": 0,
+  "prediction_count": 0,
+  "duration": 0.047061920166015625,
+  "file_upload_ids": [],
+  "could_be_tasks_list": false,
+  "found_formats": [],
+  "data_columns": [],
+  "task_ids": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+  ]
+}

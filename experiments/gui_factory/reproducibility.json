@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-11-17T06:57:31.320172+00:00",
+  "pilot_selection": "round-robin source episodes max128; actual41",
+  "source_download_budget_bytes": 134217728,
+  "derived_budget_bytes": 2147483648,
+  "max_concurrent_gpu_jobs": 1,
+  "run_manifests": [
+    "runs/training_readiness_v1/manifest.json",
+    "runs/teacher_v1/manifest.json",
+    "runs/verification_v1/manifest.json",
+    "runs/relations_v1/manifest.json",
+    "runs/representations_v1/manifest.json"
+  ],
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "old_evidence_preserved": true,
+  "split_validation_required_before_training": true,
+  "training_started": false,
+  "sealed_pilot_released": false,
+  "known_failure": "teacher attempt1 entropy logging bug; raw generated batch unavailable; corrected retry separately recorded"
+}

@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-11-17T06:31:39.776307+00:00",
+  "pid": 35862,
+  "cmdline": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13 -u scripts/gpu_utilization_supplement.py ",
+  "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+  "stat": "35862 (python3.13) S 1 35862 35862 0 -1 1077944320 4928 0 0 0 1207 1123 0 0 20 0 1 0 2936448687 51216384 8648 18446744073709551615 4194304 7572534 140726312092576 140726312090784 140065652414346 0 0 19927040 16386 18446744071688727243 0 0 17 13 0 0 0 0 0 9417152 9944848 15839232 140726312100158 140726312100274 140726312100274 140726312112045 0\n",
+  "script_sha256": "38c2c34845255d1b0d529a1d2890bcaba03da53b555028c3b22feab27ed8eb00",
+  "action": "SIGTERM identified artificial-load parent only; no restart under no-dummy-workload rule",
+  "gpu_before": "index, uuid, memory.used [MiB], utilization.gpu [%]\n0, GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b, 545 MiB, 88 %\n1, GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02, 545 MiB, 88 %\n2, GPU-f88cf351-0ffe-8914-8f5b-657c2f162c8c, 545 MiB, 88 %\n3, GPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d, 545 MiB, 88 %\n"
+}

@@ -1,0 +1,98 @@
+{
+  "at": "2026-11-14T02:54:33.786278+00:00",
+  "old_pid": 118656,
+  "new_pid": 8888,
+  "listener": "127.0.0.1:8080",
+  "browser_origin": "http://127.0.0.1:8081",
+  "changed_application_environment_keys": [
+    "LABEL_STUDIO_HOST"
+  ],
+  "token_api_status": {
+    "/api/current-user/whoami": 200,
+    "/api/projects?page_size=10": 200,
+    "/api/projects/6": 200,
+    "/api/tasks?project=6&page_size=100": 200
+  },
+  "cookie_session_status": {
+    "/api/current-user/whoami": 200,
+    "/api/projects?page_size=10": 200,
+    "/projects/6/data/": 200
+  },
+  "csrf_protected_login_http": 302,
+  "frontend_api_base": "http://127.0.0.1:8081/api",
+  "old_port_in_project_html": false,
+  "assets_all_use_8081": true,
+  "screenshot_tasks_verified": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "sqlite_integrity": "ok",
+  "database_inode_preserved": true,
+  "database_permissions_preserved": true,
+  "database_tables_identical_immediately_after_restart": true,
+  "normal_login_changed_user_fields": [
+    "last_login"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "AndroidControl · protocol_pilot",
+      "tasks": 20,
+      "annotations": 20
+    },
+    {
+      "id": 2,
+      "name": "TEST ONLY · synthetic_demo · initial",
+      "tasks": 1,
+      "annotations": 1
+    },
+    {
+      "id": 3,
+      "name": "TEST ONLY · synthetic_demo · legacy review",
+      "tasks": 1,
+      "annotations": 1
+    },
+    {
+      "id": 4,
+      "name": "AndroidControl · 来源浏览（只读参考）",
+      "tasks": 11,
+      "annotations": 0
+    },
+    {
+      "id": 5,
+      "name": "AndroidControl · pilot 草稿人工确认 · c9d94beb9761",
+      "tasks": 4,
+      "annotations": 4
+    },
+    {
+      "id": 6,
+      "name": "AndroidControl · pilot self_review · 672b328bdf52",
+      "tasks": 20,
+      "annotations": 0
+    }
+  ],
+  "all_other_database_tables_unchanged": true,
+  "auth_credentials_and_secret_file_unchanged": true,
+  "actual_Mac_browser_verified": false,
+  "Mac_PID_52214": "No Mac commands executed; remote session cannot inspect this PID on Mac",
+  "VS_Code_forward": "User-reported local 8081 -> remote 8080; forwarding configuration not changed or directly inspected",
+  "validation_transport": "Remote HTTP requests with Host/Origin/Referer matching the forwarded browser origin; real token and session authentication"
+}

@@ -1,0 +1,206 @@
+{
+  "project_id": 8,
+  "tasks": 20,
+  "exact_images_verified": 20,
+  "exact_instructions_verified": 20,
+  "annotations": 0,
+  "drafts": 0,
+  "predictions": 0,
+  "projects_1_to_7_unchanged": true,
+  "server_label_config_exact": true,
+  "server_parsed_config": {
+    "regions": {
+      "type": "RectangleLabels",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [
+        "visual_target_region",
+        "verified_action_region"
+      ],
+      "labels_attrs": {
+        "visual_target_region": {
+          "value": "visual_target_region",
+          "background": "#2563EB"
+        },
+        "verified_action_region": {
+          "value": "verified_action_region",
+          "background": "#16A34A"
+        }
+      }
+    },
+    "interaction_evidence": {
+      "type": "TextArea",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [],
+      "labels_attrs": {}
+    },
+    "region_status": {
+      "type": "Choices",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [
+        "visually_identified",
+        "interaction_verified",
+        "ambiguous",
+        "not_testable"
+      ],
+      "labels_attrs": {
+        "visually_identified": {
+          "value": "visually_identified"
+        },
+        "interaction_verified": {
+          "value": "interaction_verified"
+        },
+        "ambiguous": {
+          "value": "ambiguous"
+        },
+        "not_testable": {
+          "value": "not_testable"
+        }
+      }
+    },
+    "functional_coverage": {
+      "type": "Choices",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [
+        "not_assessed",
+        "partial",
+        "complete"
+      ],
+      "labels_attrs": {
+        "not_assessed": {
+          "value": "not_assessed"
+        },
+        "partial": {
+          "value": "partial"
+        },
+        "complete": {
+          "value": "complete"
+        }
+      }
+    },
+    "decision": {
+      "type": "Choices",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [
+        "approved",
+        "rejected",
+        "needs_context"
+      ],
+      "labels_attrs": {
+        "approved": {
+          "value": "approved"
+        },
+        "rejected": {
+          "value": "rejected"
+        },
+        "needs_context": {
+          "value": "needs_context"
+        }
+      }
+    },
+    "contrast": {
+      "type": "Choices",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [
+        "object",
+        "function",
+        "attribute",
+        "spatial",
+        "condition",
+        "other_or_not_applicable"
+      ],
+      "labels_attrs": {
+        "object": {
+          "value": "object"
+        },
+        "function": {
+          "value": "function"
+        },
+        "attribute": {
+          "value": "attribute"
+        },
+        "spatial": {
+          "value": "spatial"
+        },
+        "condition": {
+          "value": "condition"
+        },
+        "other_or_not_applicable": {
+          "value": "other_or_not_applicable"
+        }
+      }
+    },
+    "notes": {
+      "type": "TextArea",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [],
+      "labels_attrs": {}
+    }
+  },
+  "browser_interaction_tested": false,
+  "conditional_box_evidence_requirements": "Enforced by validate_review.py after full export; UI does not enforce all semantic conditions",
+  "protocol_unchanged_since_preregistration": true,
+  "inference_run": false
+}

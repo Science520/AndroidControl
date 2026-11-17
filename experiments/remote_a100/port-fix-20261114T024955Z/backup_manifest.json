@@ -1,0 +1,35 @@
+{
+  "at": "2026-11-14T02:49:55.189834+00:00",
+  "original_database": {
+    "path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/state/label-studio/label_studio.sqlite3",
+    "bytes": 3686400,
+    "sha256": "1d0c896b446eed315fa2b5d4bb59dc9719fdda8166a1b34b378c62844bbe6f9f",
+    "mode": "0o644",
+    "uid": 19128,
+    "gid": 19128,
+    "inode": 317348717170
+  },
+  "backup": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/port-fix-20261114T024955Z/private/label_studio.sqlite3.backup",
+  "backup_sha256": "d5020ef9c33a1ff2c34e4c243928cbe34ab89323480d026eaacdcbc015b506b4",
+  "backup_bytes": 3686400,
+  "backup_integrity": "ok",
+  "backup_method": "sqlite3.Connection.backup from read-only source",
+  "old_pid": 118656,
+  "old_host": "http://127.0.0.1:8080",
+  "desired_browser_host": "http://127.0.0.1:8081",
+  "listener": "127.0.0.1:8080",
+  "old_command": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/python",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/label-studio",
+    "start",
+    "--no-browser",
+    "--internal-host",
+    "127.0.0.1",
+    "--port",
+    "8080",
+    "--enable-legacy-api-token",
+    "--log-level",
+    "WARNING"
+  ],
+  "private_launch_file": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/port-fix-20261114T024955Z/private/original_launch.json"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "argv": [
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/python",
+      "-c",
+      "import sys,importlib.util,json; print(json.dumps({\"version\":sys.version,\"packages\":{m:bool(importlib.util.find_spec(m)) for m in [\"torch\",\"transformers\",\"numpy\",\"sklearn\",\"pyarrow\",\"requests\",\"PIL\",\"jsonschema\"]}}))"
+    ],
+    "code": 0,
+    "stdout": "{\"version\": \"3.12.12 (main, Oct 28 2025, 12:10:49) [Clang 20.1.4 ]\", \"packages\": {\"torch\": false, \"transformers\": false, \"numpy\": true, \"sklearn\": false, \"pyarrow\": true, \"requests\": true, \"PIL\": true, \"jsonschema\": true}}\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+      "-c",
+      "import sys,importlib.util,json; print(json.dumps({\"version\":sys.version,\"packages\":{m:bool(importlib.util.find_spec(m)) for m in [\"torch\",\"transformers\",\"numpy\",\"sklearn\",\"pyarrow\",\"requests\",\"PIL\",\"jsonschema\"]}}))"
+    ],
+    "code": 0,
+    "stdout": "{\"version\": \"3.12.12 (main, Oct 28 2025, 12:10:49) [Clang 20.1.4 ]\", \"packages\": {\"torch\": true, \"transformers\": true, \"numpy\": true, \"sklearn\": false, \"pyarrow\": false, \"requests\": true, \"PIL\": true, \"jsonschema\": false}}\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python",
+      "-c",
+      "import sys,importlib.util,json; print(json.dumps({\"version\":sys.version,\"packages\":{m:bool(importlib.util.find_spec(m)) for m in [\"torch\",\"transformers\",\"numpy\",\"sklearn\",\"pyarrow\",\"requests\",\"PIL\",\"jsonschema\"]}}))"
+    ],
+    "code": 0,
+    "stdout": "{\"version\": \"3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]\", \"packages\": {\"torch\": true, \"transformers\": false, \"numpy\": true, \"sklearn\": true, \"pyarrow\": true, \"requests\": true, \"PIL\": true, \"jsonschema\": true}}\n",
+    "stderr": ""
+  }
+]

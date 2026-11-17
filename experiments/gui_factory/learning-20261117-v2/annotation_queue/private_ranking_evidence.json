@@ -1,0 +1,427 @@
+[
+  {
+    "source_id": "10118531377991899577:14",
+    "episode_id": "10118531377991899577",
+    "priority_source_action_variants": 4,
+    "reason": "Source action disagreement is a review candidate, not a proven label error; no model output used",
+    "related_source_ids": [
+      "10118531377991899577:14",
+      "10118531377991899577:15",
+      "10118531377991899577:18",
+      "10118531377991899577:19"
+    ],
+    "raw_source_actions": [
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.8350809812545776,
+          0.7273082733154297
+        ],
+        "yx_lift": [
+          0.6908600330352783,
+          0.7671008110046387
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.7388248443603516,
+          0.5928446650505066
+        ],
+        "yx_lift": [
+          0.7388248443603516,
+          0.5928446650505066
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.2821826636791229,
+          0.799266517162323
+        ],
+        "yx_lift": [
+          0.2821826636791229,
+          0.799266517162323
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 10,
+        "yx_touch": [
+          -1.0,
+          -1.0
+        ],
+        "yx_lift": [
+          -1.0,
+          -1.0
+        ],
+        "type_action": ""
+      }
+    ]
+  },
+  {
+    "source_id": "14522499674226493893:11",
+    "episode_id": "14522499674226493893",
+    "priority_source_action_variants": 3,
+    "reason": "Source action disagreement is a review candidate, not a proven label error; no model output used",
+    "related_source_ids": [
+      "14522499674226493893:10",
+      "14522499674226493893:11",
+      "14522499674226493893:12"
+    ],
+    "raw_source_actions": [
+      {
+        "action_type": 3,
+        "yx_touch": [
+          -1.0,
+          -1.0
+        ],
+        "yx_lift": [
+          -1.0,
+          -1.0
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.15152306854724884,
+          0.7892424464225769
+        ],
+        "yx_lift": [
+          0.15152306854724884,
+          0.7892424464225769
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.13116279244422913,
+          0.7576720714569092
+        ],
+        "yx_lift": [
+          0.13116279244422913,
+          0.7576720714569092
+        ],
+        "type_action": ""
+      }
+    ]
+  },
+  {
+    "source_id": "5260214778148711788:10",
+    "episode_id": "5260214778148711788",
+    "priority_source_action_variants": 3,
+    "reason": "Source action disagreement is a review candidate, not a proven label error; no model output used",
+    "related_source_ids": [
+      "5260214778148711788:10",
+      "5260214778148711788:11",
+      "5260214778148711788:12"
+    ],
+    "raw_source_actions": [
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.6710368394851685,
+          0.7830826044082642
+        ],
+        "yx_lift": [
+          0.8527808785438538,
+          0.8288189172744751
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.4184440076351166,
+          0.19354864954948425
+        ],
+        "yx_lift": [
+          0.4184440076351166,
+          0.19354864954948425
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.4209003150463104,
+          0.18665334582328796
+        ],
+        "yx_lift": [
+          0.4209003150463104,
+          0.18665334582328796
+        ],
+        "type_action": ""
+      }
+    ]
+  },
+  {
+    "source_id": "2540855146845842695:17",
+    "episode_id": "2540855146845842695",
+    "priority_source_action_variants": 3,
+    "reason": "Source action disagreement is a review candidate, not a proven label error; no model output used",
+    "related_source_ids": [
+      "2540855146845842695:17",
+      "2540855146845842695:18",
+      "2540855146845842695:19"
+    ],
+    "raw_source_actions": [
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.3993530869483948,
+          0.5902855396270752
+        ],
+        "yx_lift": [
+          0.5532614588737488,
+          0.5902855396270752
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.4074955880641937,
+          0.6027341485023499
+        ],
+        "yx_lift": [
+          0.5732489228248596,
+          0.6265422105789185
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.4059656262397766,
+          0.5976435542106628
+        ],
+        "yx_lift": [
+          0.5989899039268494,
+          0.6164110898971558
+        ],
+        "type_action": ""
+      }
+    ]
+  },
+  {
+    "source_id": "11436629033375679579:3",
+    "episode_id": "11436629033375679579",
+    "priority_source_action_variants": 2,
+    "reason": "Source action disagreement is a review candidate, not a proven label error; no model output used",
+    "related_source_ids": [
+      "11436629033375679579:3",
+      "11436629033375679579:4"
+    ],
+    "raw_source_actions": [
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.13390491902828217,
+          0.38098299503326416
+        ],
+        "yx_lift": [
+          0.13390491902828217,
+          0.38098299503326416
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.13434723019599915,
+          0.4449402093887329
+        ],
+        "yx_lift": [
+          0.13434723019599915,
+          0.4449402093887329
+        ],
+        "type_action": ""
+      }
+    ]
+  },
+  {
+    "source_id": "15853693194092601991:6",
+    "episode_id": "15853693194092601991",
+    "priority_source_action_variants": 2,
+    "reason": "Source action disagreement is a review candidate, not a proven label error; no model output used",
+    "related_source_ids": [
+      "15853693194092601991:5",
+      "15853693194092601991:6"
+    ],
+    "raw_source_actions": [
+      {
+        "action_type": 3,
+        "yx_touch": [
+          -1.0,
+          -1.0
+        ],
+        "yx_lift": [
+          -1.0,
+          -1.0
+        ],
+        "type_action": "Search for flights from Mexico city to Boston"
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.05325157940387726,
+          0.5795420408248901
+        ],
+        "yx_lift": [
+          0.0621645525097847,
+          0.7253947854042053
+        ],
+        "type_action": ""
+      }
+    ]
+  },
+  {
+    "source_id": "12224608131504749719:0",
+    "episode_id": "12224608131504749719",
+    "priority_source_action_variants": 2,
+    "reason": "Source action disagreement is a review candidate, not a proven label error; no model output used",
+    "related_source_ids": [
+      "12224608131504749719:0",
+      "12224608131504749719:2"
+    ],
+    "raw_source_actions": [
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.8242863416671753,
+          0.4077950716018677
+        ],
+        "yx_lift": [
+          0.18989624083042145,
+          0.4477139413356781
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.8796796202659607,
+          0.5352262854576111
+        ],
+        "yx_lift": [
+          0.8796796202659607,
+          0.5352262854576111
+        ],
+        "type_action": ""
+      }
+    ]
+  },
+  {
+    "source_id": "17385741992326180123:1",
+    "episode_id": "17385741992326180123",
+    "priority_source_action_variants": 2,
+    "reason": "Source action disagreement is a review candidate, not a proven label error; no model output used",
+    "related_source_ids": [
+      "17385741992326180123:0",
+      "17385741992326180123:1"
+    ],
+    "raw_source_actions": [
+      {
+        "action_type": 3,
+        "yx_touch": [
+          -1.0,
+          -1.0
+        ],
+        "yx_lift": [
+          -1.0,
+          -1.0
+        ],
+        "type_action": "What's the weather like in New York?"
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.05432763323187828,
+          0.2879689037799835
+        ],
+        "yx_lift": [
+          0.05432763323187828,
+          0.2879689037799835
+        ],
+        "type_action": ""
+      }
+    ]
+  },
+  {
+    "source_id": "13054696194499947365:7",
+    "episode_id": "13054696194499947365",
+    "priority_source_action_variants": 2,
+    "reason": "Source action disagreement is a review candidate, not a proven label error; no model output used",
+    "related_source_ids": [
+      "13054696194499947365:7",
+      "13054696194499947365:8"
+    ],
+    "raw_source_actions": [
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.08762022852897644,
+          0.06595130264759064
+        ],
+        "yx_lift": [
+          0.08762022852897644,
+          0.06595130264759064
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.6476053595542908,
+          0.8242776393890381
+        ],
+        "yx_lift": [
+          0.13482175767421722,
+          0.7256608009338379
+        ],
+        "type_action": ""
+      }
+    ]
+  },
+  {
+    "source_id": "7827133217840436025:6",
+    "episode_id": "7827133217840436025",
+    "priority_source_action_variants": 2,
+    "reason": "Source action disagreement is a review candidate, not a proven label error; no model output used",
+    "related_source_ids": [
+      "7827133217840436025:5",
+      "7827133217840436025:6"
+    ],
+    "raw_source_actions": [
+      {
+        "action_type": 3,
+        "yx_touch": [
+          -1.0,
+          -1.0
+        ],
+        "yx_lift": [
+          -1.0,
+          -1.0
+        ],
+        "type_action": ""
+      },
+      {
+        "action_type": 4,
+        "yx_touch": [
+          0.120888352394104,
+          0.6377007961273193
+        ],
+        "yx_lift": [
+          0.120888352394104,
+          0.6377007961273193
+        ],
+        "type_action": ""
+      }
+    ]
+  }
+]

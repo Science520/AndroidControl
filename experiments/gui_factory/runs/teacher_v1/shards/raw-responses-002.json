@@ -1,0 +1,10 @@
+{
+  "source_ids": [
+    "amex:a33e893f15bb4ad69a903291f954bf64:3",
+    "unigui:split1_1004_ExpenseAddMultipleFromGallery:2"
+  ],
+  "raw_responses": [
+    "```json\n{\n    \"point_2d\": [469, 1395]\n}\n```",
+    "```json\n{\n    \"point_2d\": [259, 934]\n}\n```"
+  ]
+}

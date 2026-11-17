@@ -1,0 +1,31 @@
+{
+  "before": {
+    "project": {
+      "rows": 6,
+      "sha256": "bd84f34f4d8a946733a72ae33222a6f4df6df714fbfb90fb70c0aad3a9a5a331"
+    },
+    "task": {
+      "rows": 57,
+      "sha256": "0b2f0b2cbf0666fcd518bba297cbcab0dc377d110727447a0c1d4250f63b63bc"
+    },
+    "task_completion": {
+      "rows": 46,
+      "sha256": "80bec98e22648f207588b51079303ca7e9c4739578d822a2b14dcbe1bca96d62"
+    }
+  },
+  "after": {
+    "project": {
+      "rows": 6,
+      "sha256": "bd84f34f4d8a946733a72ae33222a6f4df6df714fbfb90fb70c0aad3a9a5a331"
+    },
+    "task": {
+      "rows": 57,
+      "sha256": "0b2f0b2cbf0666fcd518bba297cbcab0dc377d110727447a0c1d4250f63b63bc"
+    },
+    "task_completion": {
+      "rows": 46,
+      "sha256": "80bec98e22648f207588b51079303ca7e9c4739578d822a2b14dcbe1bca96d62"
+    }
+  },
+  "unchanged": true
+}

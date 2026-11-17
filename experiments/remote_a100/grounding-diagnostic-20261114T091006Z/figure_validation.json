@@ -1,0 +1,18 @@
+{
+  "original_failure_overlay.png": {
+    "size": [
+      1620,
+      1368
+    ],
+    "mode": "RGBA",
+    "visually_inspected": true
+  },
+  "protocol_comparison.png": {
+    "size": [
+      1920,
+      1920
+    ],
+    "mode": "RGBA",
+    "visually_inspected": true
+  }
+}

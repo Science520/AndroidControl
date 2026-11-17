@@ -1,0 +1,10 @@
+{
+  "source_ids": [
+    "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:2",
+    "unigui:split1_1007_SystemBrightnessMaxVerify:2"
+  ],
+  "raw_responses": [
+    "```json\n{\n    \"point_2d\": [235, 916]\n}\n```",
+    "```json\n{\n    \"point_2d\": [560, 934]\n}\n```"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "mode": "smoke",
+  "development_grounding_passed": false,
+  "status": "passed",
+  "config": {
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 128,
+    "min_pixels": 200704,
+    "max_pixels": 1003520,
+    "prompt_sha256": "9054d35ef4c271b118fcea454d9958efaca764e858660366d3bfbd3033921538",
+    "coordinate_contract": "x_pixel=x*original_width; y_pixel=y*original_height; no clamp; half-open target boxes",
+    "runtime_sha256": "1f77b80da02198d9fdbde200dc8bf0be11a4ac340470139d1b15fac26721be89",
+    "evaluator_sha256": "fa8e7103401eed9fc9daa1078a4371433af6bbdf15326759fa6fa65a35353306",
+    "dependency_lock_sha256": "b2fc6107220f78c63a6627d01c5d82a629ba44b4b7514769a5dbd56171fc6948"
+  },
+  "adapter_sha256": "e80eb3abb369b8672aeefe22014cc61880d4c6336e2745afd538cd6092a40704",
+  "model_loaded": true,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "gpu_uuid": "GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b",
+  "load_seconds": 8.84397167339921,
+  "peak_allocated_bytes": 8131575808,
+  "peak_reserved_bytes": 8248098816,
+  "predictions": 1
+}

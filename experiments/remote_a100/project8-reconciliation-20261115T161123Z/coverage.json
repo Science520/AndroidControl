@@ -1,0 +1,50 @@
+{
+  "all_tasks": 20,
+  "native_annotations": 21,
+  "native_drafts": 1,
+  "approved": 19,
+  "needs_context": [
+    76
+  ],
+  "episodes": {
+    "155": 3,
+    "537": 3,
+    "517": 3,
+    "437": 3,
+    "95": 3,
+    "758": 1,
+    "336": 1,
+    "457": 1,
+    "396": 1
+  },
+  "applications": {
+    "com.makemytrip": 3,
+    "com.conceptivapps.blossom": 3,
+    "com.splendapps.voicerec": 3,
+    "com.hm.goe": 3,
+    "com.google.android.calendar": 3,
+    "com.jumia.android": 1,
+    "com.mmi.maps": 1,
+    "com.ril.ajio": 1,
+    "com.google.android.apps.maps": 1
+  },
+  "contrasts": {
+    "object": 16,
+    "attribute": 3
+  },
+  "exact_duplicate_images": 0,
+  "repeated_episodes": {
+    "155": 3,
+    "537": 3,
+    "517": 3,
+    "437": 3,
+    "95": 3
+  },
+  "functional_coverage": {
+    "not_assessed": 20
+  },
+  "verified_functional_regions": 0,
+  "interaction_evidence_records": 0,
+  "coverage_gate_passed": true,
+  "inference_authorized": false
+}

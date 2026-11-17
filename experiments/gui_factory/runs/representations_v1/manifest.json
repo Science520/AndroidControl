@@ -1,0 +1,217 @@
+{
+  "kind": "representation-pilot-v1",
+  "config": {
+    "input_sha256": "8a4557f216e6d47fbfd012d29e9841ec6d21cc86f6e3b3bf6891f90afc346d3d",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "registry_sha256": "488a49798df8397d2470bafa6208e0fe3bee642605ab8b43affc210b44f4f5ef",
+    "code_sha256": "8b3be63c9026faf780fea70acbdf588ddc05c3f96edeb5665136272be908b7a4",
+    "batch_size": 4,
+    "dtype": "bfloat16",
+    "attention": "sdpa",
+    "global_pixels": [
+      50176,
+      200704
+    ],
+    "region_pixels": [
+      50176,
+      100352
+    ],
+    "text_max_tokens": 256,
+    "vision_pool": "mean native visual merger tokens, L2 normalized",
+    "text_pool": "masked mean last text decoder states, L2 normalized; uncalibrated semantic similarity",
+    "source_label_input": false
+  },
+  "metrics": {
+    "seconds": 24.661069061607122,
+    "unique_images": 41,
+    "instructions": 41,
+    "regions": 92,
+    "temporal_pairs": 35,
+    "peak_gpu_allocated_bytes": 7696273408,
+    "peak_gpu_reserved_bytes": 8222932992,
+    "invalid_outputs": 0,
+    "feature_failures": 0,
+    "encoder": "frozen Qwen native features; no learned semantic calibration",
+    "entities_and_attributes": "not extracted; no unsupported entity labels synthesized",
+    "gpu_name": "NVIDIA A100-SXM4-80GB",
+    "images_per_second_end_to_end": 1.6625394421294442
+  },
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 711,
+      "sha256": "a14935ae3ace5899d4a83592ade87c3d6e5291d7266e4e27b3e2f2fc7c6a2f5e"
+    },
+    {
+      "path": "episode_embeddings.npy",
+      "bytes": 41088,
+      "sha256": "9482836feebb25aa6a2c87f73d88516f12dfed144cff0a53f840226928f0e966"
+    },
+    {
+      "path": "episode_index.json",
+      "bytes": 305,
+      "sha256": "c529b70ef4a3c6a8b5a9f565a3e4d91b83dabef48276ecce406263f1dcc4326a"
+    },
+    {
+      "path": "instruction_embeddings.npy",
+      "bytes": 336000,
+      "sha256": "492019178542c78d14a67faa0b12324c1ac94380e2779a3b79b98843080aabc7"
+    },
+    {
+      "path": "instruction_index.json",
+      "bytes": 8949,
+      "sha256": "8a3a73eae1b55d87487414bfa88dbf6ce9992b032772a0bdbf5f5beb13b26433"
+    },
+    {
+      "path": "layout_representations.json",
+      "bytes": 23161,
+      "sha256": "adb635b2c31bf07930d6693d01d48f7b5c1cbe5898f03c8558eb69c73a268031"
+    },
+    {
+      "path": "metrics.json",
+      "bytes": 512,
+      "sha256": "dc9dc0d5b7108671e7e62432e934ea70c4408a112db532e6317f84dbe7a8c121"
+    },
+    {
+      "path": "region_embeddings.npy",
+      "bytes": 753792,
+      "sha256": "3725680aebcb00ba2e62284bc1332cf6449a787afca30a85d8d390000698555e"
+    },
+    {
+      "path": "region_index.json",
+      "bytes": 33764,
+      "sha256": "482996c252db7146130b4ce6c822f71159fa83c0b03b8166f0f9ab4a080bb41c"
+    },
+    {
+      "path": "screenshot_embeddings.npy",
+      "bytes": 336000,
+      "sha256": "995762561a3ba15a864d73923703228f588c6e2c97f913e7dc90743623b70549"
+    },
+    {
+      "path": "screenshot_index.json",
+      "bytes": 22041,
+      "sha256": "b13d41e8a8e70bcd2968f6ef85364d0ad2f0b33ea605f72ee644f126741442eb"
+    },
+    {
+      "path": "shards/images-00000.json",
+      "bytes": 568,
+      "sha256": "9c1127098670355784394bd1d264c316ec708f6d13a8c3eb6c02dc1b475c5f94"
+    },
+    {
+      "path": "shards/images-00000.npz",
+      "bytes": 33036,
+      "sha256": "7678ab9992e340d333752c74642cac36a759861947c0ce1abc670220150f4875"
+    },
+    {
+      "path": "shards/images-00004.json",
+      "bytes": 568,
+      "sha256": "d264c3765c4a6d677f65e7ee712f90a168e81cc540f8357b1a588c3dcfa14de3"
+    },
+    {
+      "path": "shards/images-00004.npz",
+      "bytes": 33036,
+      "sha256": "0304b5f0111bf6d92bc0af6c64b30ebf151a62e2fa2d8c47a9450fd6d6191e7b"
+    },
+    {
+      "path": "shards/images-00008.json",
+      "bytes": 568,
+      "sha256": "5275799681d39b25b09781c08766e038a5dd013c5ff4407d3f969fdb89ec3c48"
+    },
+    {
+      "path": "shards/images-00008.npz",
+      "bytes": 33036,
+      "sha256": "7b9d173a49bf8b1821e768515da55f221f764e9df148f76a011ff418d5838602"
+    },
+    {
+      "path": "shards/images-00012.json",
+      "bytes": 568,
+      "sha256": "b756174c1d17e5eb8a8650e02a5f63280dc7bfbf1f11242b89edf3ce8f150b6f"
+    },
+    {
+      "path": "shards/images-00012.npz",
+      "bytes": 33036,
+      "sha256": "7c9a5dd8fd9abb38a0fd71c3c3fd9bdbf0184fe06168a7f77206810eb69eb3fa"
+    },
+    {
+      "path": "shards/images-00016.json",
+      "bytes": 568,
+      "sha256": "47f15e2eb2deafab5a3665d50f3cd9accf068a1456fa94c246d32b0f3130f7c9"
+    },
+    {
+      "path": "shards/images-00016.npz",
+      "bytes": 33036,
+      "sha256": "12e0d138bbc54bad10d0db2a9f34a81909ec7e0a47a0bd1eb457b9e70e090056"
+    },
+    {
+      "path": "shards/images-00020.json",
+      "bytes": 568,
+      "sha256": "41162959385f351b41a68014e999bc6434463fdb6dcbfe9722698b95a7d839f7"
+    },
+    {
+      "path": "shards/images-00020.npz",
+      "bytes": 33036,
+      "sha256": "0f677efef5e0684c78c4bf9cab95c7576e128fdea6288183a14033b94f64b292"
+    },
+    {
+      "path": "shards/images-00024.json",
+      "bytes": 568,
+      "sha256": "c010c1fd45fc00ae9e009650c95e0197404121b0247f39aec3df6a9be07cc200"
+    },
+    {
+      "path": "shards/images-00024.npz",
+      "bytes": 33036,
+      "sha256": "ddfeff181b713d87957d0195b2ead37ae71f821519c675e3261b1aa6fc29a0b9"
+    },
+    {
+      "path": "shards/images-00028.json",
+      "bytes": 568,
+      "sha256": "b1aefea051140c738ce805bca5da13084518fcd0faffe471a0083918eb6daeaa"
+    },
+    {
+      "path": "shards/images-00028.npz",
+      "bytes": 33036,
+      "sha256": "9451e7751424cab464968241cc3f9cf1e4cd59488908ab653b56c20683d09fc2"
+    },
+    {
+      "path": "shards/images-00032.json",
+      "bytes": 568,
+      "sha256": "6c973649549d21f912fb062510f8ce5715792cc51eb1710cdf47f2ac355a657c"
+    },
+    {
+      "path": "shards/images-00032.npz",
+      "bytes": 33036,
+      "sha256": "8f034b84e721613a9774470526c432e9dc5ab85751db8497c3b0cf8b0eb77d3f"
+    },
+    {
+      "path": "shards/images-00036.json",
+      "bytes": 568,
+      "sha256": "0403ab6bc5cd7e813f7e8290ae739139e629561b59fda5183fd94e0e7aff0db9"
+    },
+    {
+      "path": "shards/images-00036.npz",
+      "bytes": 33036,
+      "sha256": "bb9abf13d513f305f81dc848cd407f08cd6ea6a3f020bcc5cd6d53de915bad32"
+    },
+    {
+      "path": "shards/images-00040.json",
+      "bytes": 229,
+      "sha256": "ae577794838e1b7f41178e4deacdb14f53a242713848ae5b88691c1349571d64"
+    },
+    {
+      "path": "shards/images-00040.npz",
+      "bytes": 8460,
+      "sha256": "d48ced3e89f74928f2346b76ff32de390f40582ecf7e52ed3805bd6b55ca029e"
+    },
+    {
+      "path": "temporal_embeddings.npy",
+      "bytes": 286848,
+      "sha256": "4bbd942ef2d34f172f0c606b57bb27ae4715f43ad5667fa8e3c2a853cdfb35de"
+    },
+    {
+      "path": "temporal_index.json",
+      "bytes": 19224,
+      "sha256": "bbef8379ff55d0b17b54aba0fd266042c676e0bf81aaf8eb6106db9c3635168b"
+    }
+  ],
+  "manifest_id": "d8fa81ed4a065a1b4bae1c2a75b1a15c2d543a12ec232f2f3d5b1224128a7fac"
+}

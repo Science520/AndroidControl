@@ -1,0 +1,10 @@
+{
+  "gpu_uuid": "GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b",
+  "authorized_by": "user: exclusively allocated research resources; request native diagnostic on GPU0",
+  "scope": "this development inference only",
+  "scheduler_tools_available": false,
+  "compute_apps_before": "GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02, 12958\nGPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d, 12959\n",
+  "holder_changes": false,
+  "pid": 54140,
+  "timestamp": "2026-11-14T11:24:31.516877+00:00"
+}

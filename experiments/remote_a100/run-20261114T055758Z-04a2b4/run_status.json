@@ -1,0 +1,15 @@
+{
+  "status": "blocked_before_model_load",
+  "data_gate": "passed",
+  "model_integrity_gate": "passed",
+  "gpu_gate": "no_idle_allocated_gpu; all four assigned to genuine pancancer training",
+  "environment_gate": "no separate validated inference environment yet",
+  "model_loading": "not_run",
+  "smoke_test": "not_run",
+  "full_evaluation": "not_run",
+  "metrics": "not_computed",
+  "other_model_downloads": "not_started",
+  "training": "not_started",
+  "signals_sent": false,
+  "holder_restoration": "no holders altered; existing genuine-controller suspension ownership preserved"
+}

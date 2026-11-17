@@ -1,0 +1,16 @@
+{
+  "format": "pilot-approved-self-review-v1",
+  "approved_groups": 0,
+  "examples": 0,
+  "checkpoint_path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/checkpoints/checkpoint-20261113T160743.949317Z-2b6496",
+  "checkpoint_id": "672b328bdf522fcdf978046c1dca09c6f97ed6a89b84f1169bcf15265c326c7a",
+  "input_keys": [
+    "raw_screenshot",
+    "current_instruction"
+  ],
+  "labels_are_evaluator_only": true,
+  "audit_manifest_id": "c23b88321bba34998596a102b41d25aac5c21835ef51e198cdc14f63905d4a98",
+  "group_ids": [],
+  "excluded_groups": 20,
+  "dataset_id": "312993ffb699d40332af6fd4edd75f016280ba35076013d8c4cf0c2dc70999b3"
+}

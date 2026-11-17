@@ -1,0 +1,19 @@
+# Relational utility research design v1
+
+No selection-performance result is claimed by this infrastructure pilot. Source sequences, embedding proximity and teacher disagreement are distinct evidence channels. Temporal adjacency is observable; complementarity, equivalent paraphrases and the effect of one example on another's validation utility require independent tests. Coordinate differences alone establish none of those claims.
+
+Define a candidate hypothesis, not a validated algorithm: U(S) = sum_i in S [alpha*q_i + beta*d_i] + lambda*coverage(S) + gamma*sum_verified_pairs c_ij*1[i,j in S] - rho*redundancy(S). q is independently audited quality; d is held-out difficulty measured before selection; coverage includes intents/apps/control categories; c is a preregistered relation label or measured marginal validation benefit; redundancy is measured representation overlap. Missing c stays missing, never imputed from different coordinates. Pilot graph has no confirmed c values, so the complementarity term cannot yet be evaluated.
+
+Independently test quality, difficulty, embedding novelty, intent coverage, redundancy, source sequence coverage, per-example gradient cosine, and held-out marginal utility. Gradient similarity measures alignment, not complementarity; report both beneficial and harmful interactions. Compute per-example gradients of a small frozen-feature head with torch.func.grad/vmap before attempting full-VLM influence estimates. Preserve checkpoint, RNG, loss reduction, token masks and parameter subset hashes. Compare finite-difference pairwise loss changes with gradient approximations on development episodes only. Do not reuse those validation outcomes as final test evidence.
+
+## Matched comparisons
+
+Pre-register random, quality, difficulty, embedding diversity, pair-preserving, exact Weasel and proposed relation utility. The likely intended Weasel is [Zadeh et al., ICML2026](https://proceedings.mlr.press/v306/zadeh26a.html), with [author code](https://github.com/fatemehpesaran310/weasel). Its identity is now documented, but its exact implementation has not been vendored or reproduced. Do not label a custom greedy diversity score as Weasel. Pin its code revision/license and reproduce supplied tests before using it.
+
+All conditions must share one candidate pool, original episode-safe/duplicate-safe split, model initialization per seed, optimizer/schedule, exact update counts, tokens, and screenshot exposure. A quartet-vs-single comparison generally cannot match all exposures by counting samples alone. Redesign the pool as fixed screenshot-exposure bundles with matched token-length bins, selecting alternative instruction/relationship assignments within each bundle; record residual token mismatches and reject infeasible configurations. No silent relaxation or duplicated screenshots to manufacture a fair budget.
+
+Initially build200–400 valid relational groups if availability permits, then estimate sample size from development effect sizes, episode intraclass correlation and desired detectable difference. Report a pilot power curve rather than assert that200 groups suffice. Bootstrap entire episodes and preserve all quartet members within every split/resample. Multiple seeds (13,37,73 initially), paired episode-level metrics, and preregistered confidence intervals are required for learning-efficiency claims.
+
+## Current empirical boundary
+
+The41-step sample has no validated training/validation assignment, no human-reviewed new relation labels, one Qwen teacher and no calibrated uncertainty model. Consequently, comparative training, gradient utility and marginal validation benefit are not run. Small relation/selection bookkeeping tests are infrastructure checks, not evidence for the scientific hypothesis. The next acquisition should add official training episodes and an independent validation set before running those experiments.

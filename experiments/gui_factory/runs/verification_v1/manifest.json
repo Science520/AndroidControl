@@ -1,0 +1,114 @@
+{
+  "kind": "infrastructure-verification-v1",
+  "result": {
+    "created_at": "2026-11-17T06:52:49.257978+00:00",
+    "verified_manifests": [
+      {
+        "path": "datasets/amex_sample/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/manifest.json",
+        "files": 14,
+        "manifest_id": "afc1a795cb7d2562faf04ea91e74631c49751d2c96602a6a3d41ae05b39c0663"
+      },
+      {
+        "path": "datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/manifest.json",
+        "files": 46,
+        "manifest_id": "6d3b03e8cf5576c635fd5f74aea5f02c16ec11d87440f4ba908748ef0369a977"
+      },
+      {
+        "path": "datasets/unified_v1/manifest.json",
+        "files": 5,
+        "manifest_id": "0efb63d9c8bfe887bcaf5a235c210b9ed88dbfefda4aa28fbfa7e2dcc3cfc211"
+      },
+      {
+        "path": "datasets/unified_v2/manifest.json",
+        "files": 5,
+        "manifest_id": "c97fd9cdf29dc8dab650fb9168dd056743800f407542a355688f41d3dd3ca075"
+      },
+      {
+        "path": "runs/representations_v1/manifest.json",
+        "files": 35,
+        "manifest_id": "d8fa81ed4a065a1b4bae1c2a75b1a15c2d543a12ec232f2f3d5b1224128a7fac"
+      },
+      {
+        "path": "runs/teacher_v1/manifest.json",
+        "files": 17,
+        "manifest_id": "31d809a210fc0657bbcb16be806c026df9c05c8b3157293591fdb062a560700f"
+      },
+      {
+        "path": "runs/relations_v1/manifest.json",
+        "files": 20,
+        "manifest_id": "4a06b1222f22a1765f528324578c09741f9a2484ee744d957872e337671dcaef"
+      },
+      {
+        "path": "runs/training_readiness_v1/manifest.json",
+        "files": 2,
+        "manifest_id": "e1546d32edb686f39f00bc2924e268a2c0e40e3bcb0a8fa5bc5f3ebffcea982f"
+      }
+    ],
+    "array_shapes": {
+      "screenshot_embeddings": [
+        41,
+        2048
+      ],
+      "instruction_embeddings": [
+        41,
+        2048
+      ],
+      "region_embeddings": [
+        92,
+        2048
+      ],
+      "temporal_embeddings": [
+        35,
+        2048
+      ],
+      "episode_embeddings": [
+        5,
+        2048
+      ]
+    },
+    "protected_files_unchanged": 1438,
+    "label_studio_readonly_comparison": {
+      "task": {
+        "rows": 87,
+        "same_as_prior_reconciliation_backup": true,
+        "current_sha256": "304bce0f2b90f91067d52cb97faa29540275db700bd5c525c37d39a6a97fcdf8"
+      },
+      "task_completion": {
+        "rows": 77,
+        "same_as_prior_reconciliation_backup": true,
+        "current_sha256": "86020772c0619d308ba3c19f08cbde30ad8bf1820fbc568b4a8ec7e940baaa6c"
+      },
+      "tasks_annotationdraft": {
+        "rows": 1,
+        "same_as_prior_reconciliation_backup": true,
+        "current_sha256": "1138109f9e0573acd072d76cecf62e10bbf2abe58941fedc3113513674813619"
+      },
+      "prediction": {
+        "rows": 25,
+        "same_as_prior_reconciliation_backup": true,
+        "current_sha256": "86523f5c1a221666f1af32044652bb6d11ca72754c52cc675b25bd6c22202604"
+      }
+    },
+    "annotation_api_writes": 0,
+    "source_and_machine_authorities_separate": true,
+    "official_test_excluded": true,
+    "training_executed": false,
+    "sealed_pilot_evaluated": false,
+    "known_limitations": [
+      "no semantic accuracy labels for machine candidates",
+      "no source training/validation pool",
+      "near-duplicate matching heuristic, not exhaustive",
+      "only four GPUs visible",
+      "personal quota unavailable",
+      "teacher attempt1 lost unpersisted outputs before logging fix; failure preserved"
+    ]
+  },
+  "files": [
+    {
+      "path": "verification.json",
+      "bytes": 3206,
+      "sha256": "6bab30bbc9213a69f0469e223003995149b858a4e39a805cd817c311c5b9da43"
+    }
+  ],
+  "manifest_id": "0ee9524f58f167d493bdbcd5aa09b5baa63d28e5c6779de234a66b6ea3b0d977"
+}

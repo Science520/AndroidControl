@@ -1,0 +1,10 @@
+{
+  "source_ids": [
+    "amex:a33e893f15bb4ad69a903291f954bf64:2",
+    "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:1"
+  ],
+  "raw_responses": [
+    "```json\n{\n    \"point_2d\": [330, 205]\n}\n```",
+    "```json\n{\n    \"point_2d\": [559, 478]\n}\n```"
+  ]
+}

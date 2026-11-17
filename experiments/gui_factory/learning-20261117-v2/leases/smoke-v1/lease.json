@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "at": "2026-11-17T08:18:14.613200+00:00",
+  "lease_id": "aff7e180165d4c829c7ce25bee9dd25f",
+  "gpu_uuid": "GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b",
+  "owner": {
+    "pid": 104390,
+    "start_ticks": 2962262300,
+    "boot_id": "291165c3-2d4c-45ee-802b-7e5d2359be7e"
+  },
+  "original_workloads": [],
+  "original_state_sha256": "1d1a4a7c8de36ac4ac6adbdb3492d1618fd85c69b97c166538223f76a6a3787e",
+  "argv": [
+    "experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/gui_factory/learning-20261117-v2/scripts/train_bc.py",
+    "--mode",
+    "smoke"
+  ],
+  "resource_estimate": {
+    "peak_memory_gib": 24.0,
+    "runtime_seconds": 3600
+  },
+  "mode": "idle_only_fail_closed_on_busy"
+}

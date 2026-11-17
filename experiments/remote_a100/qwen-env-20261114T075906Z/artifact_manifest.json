@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-11-14T08:15:19.709191+00:00",
+  "files": {
+    "gpu_allocation_instructions.md": "7ad7d4f085ca0d78eb0acec5166b1ecb27d81484ddb7f47300dba73ae59f7278",
+    "finish_report.py": "5aa5591dca98f7d60ffdb47729f10d07654dcf7e26335620f6f05534cb3638a1",
+    "dependency_lock.txt": "b2fc6107220f78c63a6627d01c5d82a629ba44b4b7514769a5dbd56171fc6948",
+    "inference_environment_report.md": "5a98dfe6ce5ba5c18564acdc567053b5e498f129e3016393ce67c293bd282e16",
+    "model_config.yaml": "66da95e33cecf22003705356ffc8151d67b47277626843525e213fa0f41cc0aa",
+    "cpu_validation.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "cpu_validation.json": "6ab4c59f3b0d57abc8999f2a110471c5ff49e2f6e78dc2f5aee073326143b61a",
+    "test_qwen_adapter.py": "1b38c83d74282352b150bbe64bf648c4653e6eb8a759e82bfbce929d18b6b1a2",
+    "fixed_prompt.txt": "9054d35ef4c271b118fcea454d9958efaca764e858660366d3bfbd3033921538",
+    "allocation_inspection.json": "96d1528702dc5ff706329e46b5a0bd77b7e0942069a3cbbabedf571c602bcef6",
+    "install.pid": "bc6dd73809195cd1cb1625288dcf11c5418b3f0ed6a2b47f9c843a35a61f42ec",
+    "evaluation_commands.md": "e9c27970b94b6c25997c3967645615ce469fa085a30b42617f195cc0a4bd3d67",
+    "qwen3b_smoke_test.py": "e80eb3abb369b8672aeefe22014cc61880d4c6336e2745afd538cd6092a40704",
+    "REPORT.md": "5a98dfe6ce5ba5c18564acdc567053b5e498f129e3016393ce67c293bd282e16",
+    "run_cpu_checks.sh": "fa2fab6f7442a19837c21e64d7e288fc54dc1bfbddf3c9c7139509a66d7e3acf",
+    "install.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "run_gpu.sh": "a470d192d4ddd639549ab5105d07aa455c84236ef1f66f79613727995acde9ec",
+    "cpu_validate.py": "7f864f9c500425c3817a986e90e0b07c6bb086dd10f5caadc8900bd40b5d2980",
+    "install.sh": "3f0e98ccfd3c2c7e28c4bdbf4c661d72f01c952b446c52b6f07adb131519de6d",
+    "logs/install.log": "5e2319b0d3d7103617f90cbb98fb22526a4dc6e04cfd8880bd22715e15b653b3",
+    "logs/cpu_validation.log": "9f575900dd97688d6fd276d5984e15af53cdf9146ab3e344ab02c7110eace8c4",
+    "development/model_inputs.jsonl": "93fd3b44c9ea2dc3d8c89ea32e2a5e78c0531255da6327802cdfc971d783d4d9",
+    "development/grounding.evaluator_only.json": "79ebd8b4c89fb4318c85c3336d824b617626ef5b0a78a65e8eb7fd82b3f1a85b",
+    "development/8bb5eb76be84308838c489dc94bf93ad31a07c6b1717de329e1ae177ecb89b45.png": "8bb5eb76be84308838c489dc94bf93ad31a07c6b1717de329e1ae177ecb89b45"
+  },
+  "scope": "preparation scripts, reports, logs, lock and CPU evidence; environment binaries/test scratch excluded"
+}

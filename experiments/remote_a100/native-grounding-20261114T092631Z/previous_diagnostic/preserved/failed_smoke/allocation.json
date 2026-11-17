@@ -1,0 +1,7 @@
+{
+  "gpu_uuid": "GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b",
+  "authorized_by": "explicit user authorization in this conversation",
+  "allocation_id": "pancancer-20261114T083128Z-e6d4b1",
+  "expires_at": "2026-11-14T12:35:25.727119+00:00",
+  "exclusive": true
+}

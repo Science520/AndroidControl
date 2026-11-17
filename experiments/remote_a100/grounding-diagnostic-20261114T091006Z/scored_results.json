@@ -1,0 +1,166 @@
+[
+  {
+    "condition": "A",
+    "example_id": "synthetic-development:open",
+    "review_scope": "user-confirmed existing OPEN box",
+    "valid": true,
+    "kind": "point",
+    "hit": false,
+    "point_pixels": [
+      279.3,
+      274.16592
+    ],
+    "box_pixels": null,
+    "point_to_target_distance_pixels": 29.30000000000001,
+    "box_iou": null,
+    "box_iou_ge_0_5": null,
+    "raw_response": "{\"state\":\"click\",\"x\":0.49875,\"y\":0.326388}",
+    "target_box": [
+      30,
+      150,
+      250,
+      300
+    ],
+    "processed_wh": [
+      560,
+      840
+    ],
+    "generation_seconds": 4.798982251435518
+  },
+  {
+    "condition": "A",
+    "example_id": "synthetic-development:save",
+    "review_scope": "synthetic SAVE fixture; no independent human-review receipt",
+    "valid": true,
+    "kind": "point",
+    "hit": false,
+    "point_pixels": [
+      280.0,
+      700.0
+    ],
+    "box_pixels": null,
+    "point_to_target_distance_pixels": 50.0,
+    "box_iou": null,
+    "box_iou_ge_0_5": null,
+    "raw_response": "{\"state\":\"click\",\"x\":0.5,\"y\":0.8333333333333334}",
+    "target_box": [
+      310,
+      510,
+      530,
+      660
+    ],
+    "processed_wh": [
+      560,
+      840
+    ],
+    "generation_seconds": 0.9761728458106518
+  },
+  {
+    "condition": "B",
+    "example_id": "synthetic-development:open",
+    "review_scope": "user-confirmed existing OPEN box",
+    "valid": false,
+    "kind": "invalid",
+    "hit": false,
+    "point_pixels": null,
+    "box_pixels": null,
+    "point_to_target_distance_pixels": null,
+    "box_iou": null,
+    "box_iou_ge_0_5": null,
+    "raw_response": "{\"state\":\"target\",\"box\":[0.13,0.26,0.43,0.47]}.",
+    "target_box": [
+      30,
+      150,
+      250,
+      300
+    ],
+    "processed_wh": [
+      560,
+      840
+    ],
+    "generation_seconds": 0.8661665208637714
+  },
+  {
+    "condition": "B",
+    "example_id": "synthetic-development:save",
+    "review_scope": "synthetic SAVE fixture; no independent human-review receipt",
+    "valid": true,
+    "kind": "box",
+    "hit": true,
+    "point_pixels": [
+      436.80000000000007,
+      592.2
+    ],
+    "box_pixels": [
+      375.20000000000005,
+      529.2,
+      498.40000000000003,
+      655.2
+    ],
+    "point_to_target_distance_pixels": 0.0,
+    "box_iou": 0.4704,
+    "box_iou_ge_0_5": false,
+    "raw_response": "{\"state\":\"target\",\"box\":[0.67, 0.63, 0.89, 0.78]}",
+    "target_box": [
+      310,
+      510,
+      530,
+      660
+    ],
+    "processed_wh": [
+      560,
+      840
+    ],
+    "generation_seconds": 0.9383881688117981
+  },
+  {
+    "condition": "C",
+    "example_id": "synthetic-development:open",
+    "review_scope": "user-confirmed existing OPEN box",
+    "valid": false,
+    "kind": "invalid",
+    "hit": false,
+    "point_pixels": null,
+    "box_pixels": null,
+    "point_to_target_distance_pixels": null,
+    "box_iou": null,
+    "box_iou_ge_0_5": null,
+    "raw_response": "{\"target_description\":\"the blue button labeled \\\"OPEN\\\"\",\"state\":\"click\",\"x\":0.5,\"y\":0.36}.",
+    "target_box": [
+      30,
+      150,
+      250,
+      300
+    ],
+    "processed_wh": [
+      560,
+      840
+    ],
+    "generation_seconds": 0.8755360096693039
+  },
+  {
+    "condition": "C",
+    "example_id": "synthetic-development:save",
+    "review_scope": "synthetic SAVE fixture; no independent human-review receipt",
+    "valid": false,
+    "kind": "invalid",
+    "hit": false,
+    "point_pixels": null,
+    "box_pixels": null,
+    "point_to_target_distance_pixels": null,
+    "box_iou": null,
+    "box_iou_ge_0_5": null,
+    "raw_response": "{\"target_description\":\"the green button labeled \\\"SAVE\\\"\",\"state\":\"click\",\"x\":0.5,\"y\":0.5}.",
+    "target_box": [
+      310,
+      510,
+      530,
+      660
+    ],
+    "processed_wh": [
+      560,
+      840
+    ],
+    "generation_seconds": 0.8518870733678341
+  }
+]

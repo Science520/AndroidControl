@@ -1,0 +1,294 @@
+[
+  {
+    "unique_id": 58,
+    "bounds_in_screen": {
+      "left": 42,
+      "top": 899,
+      "right": 1038,
+      "bottom": 1026
+    },
+    "class_name": "android.view.ViewGroup",
+    "package_name": "com.alltrails.alltrails",
+    "text_selection_start": "-1",
+    "text_selection_end": "-1",
+    "window_id": 600,
+    "is_clickable": true,
+    "is_enabled": true,
+    "is_focusable": true,
+    "is_visible_to_user": true,
+    "actions": [
+      {
+        "id": 1,
+        "label": ""
+      },
+      {
+        "id": 4,
+        "label": ""
+      },
+      {
+        "id": 8,
+        "label": ""
+      },
+      {
+        "id": 16,
+        "label": ""
+      },
+      {
+        "id": 64,
+        "label": ""
+      },
+      {
+        "id": 16908342,
+        "label": ""
+      }
+    ],
+    "child_ids": [
+      71,
+      72,
+      73
+    ],
+    "depth": 15,
+    "drawing_order": 1,
+    "content_description": "",
+    "hint_text": "",
+    "text": "",
+    "view_id_resource_name": "",
+    "is_checkable": false,
+    "is_checked": false,
+    "is_editable": false,
+    "is_focused": false,
+    "is_long_clickable": false,
+    "is_password": false,
+    "is_scrollable": false,
+    "is_selected": false,
+    "clickable_spans": [],
+    "labeled_by_id": 0,
+    "label_for_id": 0,
+    "tooltip_text": "",
+    "node_ref": {
+      "episode_id": "276",
+      "observation": 8,
+      "window": 1,
+      "node": 58,
+      "window_id": 600,
+      "node_id": 58
+    }
+  },
+  {
+    "unique_id": 71,
+    "bounds_in_screen": {
+      "left": 42,
+      "top": 950,
+      "right": 135,
+      "bottom": 1008
+    },
+    "class_name": "android.widget.TextView",
+    "package_name": "com.alltrails.alltrails",
+    "text": "Easy",
+    "text_selection_start": "-1",
+    "text_selection_end": "-1",
+    "view_id_resource_name": "com.alltrails.alltrails:id/txtName",
+    "window_id": 600,
+    "is_enabled": true,
+    "is_visible_to_user": true,
+    "actions": [
+      {
+        "id": 4,
+        "label": ""
+      },
+      {
+        "id": 8,
+        "label": ""
+      },
+      {
+        "id": 64,
+        "label": ""
+      },
+      {
+        "id": 256,
+        "label": ""
+      },
+      {
+        "id": 512,
+        "label": ""
+      },
+      {
+        "id": 131072,
+        "label": ""
+      },
+      {
+        "id": 16908342,
+        "label": ""
+      }
+    ],
+    "depth": 16,
+    "drawing_order": 1,
+    "content_description": "",
+    "hint_text": "",
+    "is_checkable": false,
+    "is_checked": false,
+    "is_clickable": false,
+    "is_editable": false,
+    "is_focusable": false,
+    "is_focused": false,
+    "is_long_clickable": false,
+    "is_password": false,
+    "is_scrollable": false,
+    "is_selected": false,
+    "child_ids": [],
+    "clickable_spans": [],
+    "labeled_by_id": 0,
+    "label_for_id": 0,
+    "tooltip_text": "",
+    "node_ref": {
+      "episode_id": "276",
+      "observation": 8,
+      "window": 1,
+      "node": 71,
+      "window_id": 600,
+      "node_id": 71
+    }
+  },
+  {
+    "unique_id": 72,
+    "bounds_in_screen": {
+      "left": 167,
+      "top": 937,
+      "right": 251,
+      "bottom": 1021
+    },
+    "class_name": "android.widget.ImageView",
+    "package_name": "com.alltrails.alltrails",
+    "text_selection_start": "-1",
+    "text_selection_end": "-1",
+    "view_id_resource_name": "com.alltrails.alltrails:id/imgMoreInfo",
+    "window_id": 600,
+    "is_clickable": true,
+    "is_enabled": true,
+    "is_focusable": true,
+    "is_visible_to_user": true,
+    "actions": [
+      {
+        "id": 1,
+        "label": ""
+      },
+      {
+        "id": 4,
+        "label": ""
+      },
+      {
+        "id": 8,
+        "label": ""
+      },
+      {
+        "id": 16,
+        "label": ""
+      },
+      {
+        "id": 64,
+        "label": ""
+      },
+      {
+        "id": 16908342,
+        "label": ""
+      }
+    ],
+    "depth": 16,
+    "drawing_order": 2,
+    "content_description": "",
+    "hint_text": "",
+    "text": "",
+    "is_checkable": false,
+    "is_checked": false,
+    "is_editable": false,
+    "is_focused": false,
+    "is_long_clickable": false,
+    "is_password": false,
+    "is_scrollable": false,
+    "is_selected": false,
+    "child_ids": [],
+    "clickable_spans": [],
+    "labeled_by_id": 0,
+    "label_for_id": 0,
+    "tooltip_text": "",
+    "node_ref": {
+      "episode_id": "276",
+      "observation": 8,
+      "window": 1,
+      "node": 72,
+      "window_id": 600,
+      "node_id": 72
+    }
+  },
+  {
+    "unique_id": 73,
+    "bounds_in_screen": {
+      "left": 922,
+      "top": 931,
+      "right": 1038,
+      "bottom": 1026
+    },
+    "class_name": "android.widget.CheckBox",
+    "package_name": "com.alltrails.alltrails",
+    "text_selection_start": "-1",
+    "text_selection_end": "-1",
+    "view_id_resource_name": "com.alltrails.alltrails:id/cbxInput",
+    "window_id": 600,
+    "is_checkable": true,
+    "is_clickable": true,
+    "is_enabled": true,
+    "is_focusable": true,
+    "is_visible_to_user": true,
+    "actions": [
+      {
+        "id": 1,
+        "label": ""
+      },
+      {
+        "id": 4,
+        "label": ""
+      },
+      {
+        "id": 8,
+        "label": ""
+      },
+      {
+        "id": 16,
+        "label": ""
+      },
+      {
+        "id": 64,
+        "label": ""
+      },
+      {
+        "id": 16908342,
+        "label": ""
+      }
+    ],
+    "depth": 16,
+    "drawing_order": 3,
+    "content_description": "",
+    "hint_text": "",
+    "text": "",
+    "is_checked": false,
+    "is_editable": false,
+    "is_focused": false,
+    "is_long_clickable": false,
+    "is_password": false,
+    "is_scrollable": false,
+    "is_selected": false,
+    "child_ids": [],
+    "clickable_spans": [],
+    "labeled_by_id": 0,
+    "label_for_id": 0,
+    "tooltip_text": "",
+    "node_ref": {
+      "episode_id": "276",
+      "observation": 8,
+      "window": 1,
+      "node": 73,
+      "window_id": 600,
+      "node_id": 73
+    }
+  }
+]

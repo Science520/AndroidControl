@@ -1,0 +1,14 @@
+attention: sdpa
+coordinate_contract: x_pixel=x*original_width; y_pixel=y*original_height; no clamp;
+  half-open target boxes
+dependency_lock_sha256: b2fc6107220f78c63a6627d01c5d82a629ba44b4b7514769a5dbd56171fc6948
+do_sample: false
+dtype: bfloat16
+evaluator_sha256: fa8e7103401eed9fc9daa1078a4371433af6bbdf15326759fa6fa65a35353306
+max_new_tokens: 128
+max_pixels: 1003520
+min_pixels: 200704
+num_beams: 1
+prompt_sha256: 9054d35ef4c271b118fcea454d9958efaca764e858660366d3bfbd3033921538
+revision: 66285546d2b821cf421d4f5eb2576359d3770cd3
+runtime_sha256: 1f77b80da02198d9fdbde200dc8bf0be11a4ac340470139d1b15fac26721be89

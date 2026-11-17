@@ -1,0 +1,2 @@
+{"example_id": "synthetic-development:open", "input": {"raw_screenshot": "8bb5eb76be84308838c489dc94bf93ad31a07c6b1717de329e1ae177ecb89b45.png", "current_instruction": "Click the OPEN button."}}
+{"example_id": "synthetic-development:save", "input": {"raw_screenshot": "8bb5eb76be84308838c489dc94bf93ad31a07c6b1717de329e1ae177ecb89b45.png", "current_instruction": "Click the SAVE button."}}

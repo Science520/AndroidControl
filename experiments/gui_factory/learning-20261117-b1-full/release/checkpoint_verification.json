@@ -1,0 +1,29 @@
+[
+  {
+    "checkpoint": "runs/b1/checkpoint-0120",
+    "hashes_verified": true,
+    "step": 120,
+    "scheduler_step": 120,
+    "optimizer_states": 144,
+    "cuda_rng_states": 1,
+    "python_numpy_torch_rng_present": true
+  },
+  {
+    "checkpoint": "runs/b1/checkpoint-0240",
+    "hashes_verified": true,
+    "step": 240,
+    "scheduler_step": 240,
+    "optimizer_states": 144,
+    "cuda_rng_states": 1,
+    "python_numpy_torch_rng_present": true
+  },
+  {
+    "checkpoint": "runs/b1/checkpoint-0359",
+    "hashes_verified": true,
+    "step": 359,
+    "scheduler_step": 359,
+    "optimizer_states": 144,
+    "cuda_rng_states": 1,
+    "python_numpy_torch_rng_present": true
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "format": "pilot-artifact-v2",
+  "created_at": "2026-11-14T04:50:57.572766+00:00",
+  "files": {
+    "checkpoint_inventory.json": "587d19519ee0aa9af7e1373bebc03faa92f32c1e6f270e043c5269599ae8ddfb",
+    "collector_qa.json": "2b27c7501ef7bedb08cce5f7fbbd0c4550dce9d5da685367fd25d7749e2c949a",
+    "draft_resolutions.json": "7605503654ddca8aa3ab0fa3f7681bf796a79551b288750ed65d4f09635697f2",
+    "exclusions.jsonl": "673afa5e196efc743caee65074c52c3400625923bfbea857b563263415090a55",
+    "latest_canonical_checkpoint/candidates.json": "f0fbd21c84729663edff7b290bd04661f223f497ef7d95ae07d2c9a82f192377",
+    "latest_canonical_checkpoint/checkpoint_manifest.json": "4be2d3697f97a4b561c3f9025b5f8f799512f968071f03e8e4623a39ceb277e3",
+    "latest_canonical_checkpoint/config_snapshot.json": "039544b8bf90d9182fe62f6c7b4f49ae9e2c7e532f986cb8b32ddca1ddab9b56",
+    "latest_canonical_checkpoint/ls_initial.json": "2a6548e21a70aa90d9ed41cda0f0242df8db82c4a71ba07dc96fb968cd288c9b",
+    "latest_canonical_checkpoint/ls_reconciliations.json": "9b4820a951550e5fba0eb10003feb063a74f40b02c8429da5844f48008318022",
+    "latest_canonical_checkpoint/ls_reviews.json": "708253e2be33862ffe3147b2be41eb2182384eaa1d0d18c0a9a6795e339cf231",
+    "latest_canonical_checkpoint/pilot_resolution.json": "afd8d3207eda38b611b4b432365591d27ce5c51017f29b099eab32d55bce75cb",
+    "latest_canonical_checkpoint/projects_state.json": "50ab56dd0b918d36f3e829d7ec9f2721deae4a8c5826692b30b7dd7f69a079f8",
+    "latest_canonical_checkpoint/revisions.json": "2b6e5ebfd0df81c10e4bd349e056c204a7c8e5001e94c7bd89a1eab135b11ac3",
+    "latest_canonical_checkpoint/source_manifest.json": "e69d355de3727ed5d99d46d0178237d60e524c4943ab8096ab085fd2a41ee10d",
+    "latest_canonical_checkpoint/split_grouping_manifest.json": "6f2e8174c61b4e4955fe20fdb2b9da622df9e6ecd896da49434c8741dd1bb956",
+    "live_projects.json": "bf4a6e8bceea2eb742224a974a3da480c30c4a11055e543bc2cda3a7b938ba7f",
+    "project_registry.json": "50ab56dd0b918d36f3e829d7ec9f2721deae4a8c5826692b30b7dd7f69a079f8",
+    "session-c9d94beb9761.json": "3717685e4c3d4f683953dabf169ef8b9b9d880030f2ae7a62bb58dbbea454964",
+    "source_drift.json": "70f26cb913a7941f20a26e7b2a496c6add3cb9b50418f58783376c6d327d7b5f",
+    "status_by_group.csv": "c86b20682aa6ea7f74bf9c747e1ced036c0450607d7e196b1c5a008b4fcbb299",
+    "summary.json": "c1e68e61d092eaa1ff3ac0dc0f8c3a64415a8f301b0c7ebe3c4a756c08a6d8a5"
+  },
+  "artifact_id": "5aac9680e870464ef108a8fa934da33b8a17acfe9251b1ec9c40953fb21afb38"
+}

@@ -1,0 +1,38 @@
+{
+  "at": "2026-11-17T08:19:50.024047+00:00",
+  "verified": true,
+  "state": {
+    "at": "2026-11-17T08:19:50.024001+00:00",
+    "gpus": [
+      {
+        "index": 0,
+        "uuid": "GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b",
+        "memory_mib": 0,
+        "utilization": 0
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02",
+        "memory_mib": 0,
+        "utilization": 0
+      },
+      {
+        "index": 2,
+        "uuid": "GPU-f88cf351-0ffe-8914-8f5b-657c2f162c8c",
+        "memory_mib": 0,
+        "utilization": 0
+      },
+      {
+        "index": 3,
+        "uuid": "GPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d",
+        "memory_mib": 0,
+        "utilization": 0
+      }
+    ],
+    "gpu_processes": []
+  },
+  "original_workloads": [],
+  "restored_count": 0,
+  "reason": "idle original allocation, no original workload was displaced",
+  "duplicate_original_processes": false
+}

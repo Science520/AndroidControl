@@ -1,0 +1,135 @@
+{
+  "group_id": "ac-199a63e49dc33d80cf4e2876",
+  "source": {
+    "dataset": "AndroidControl",
+    "source_shard": "gs://gresearch/android_control/android_control-00015-of-00020",
+    "source_record_index": 23,
+    "episode_id": "557",
+    "step_index": 1,
+    "source_checksum": {
+      "record_sha256": "6172eae96acecf59583c3fd80230f1bd15f17de60d679bd8e4f4b2212e1a9913",
+      "upstream_object": {
+        "kind": "storage#object",
+        "id": "gresearch/android_control/android_control-00015-of-00020/1717542237746755",
+        "selfLink": "https://www.googleapis.com/storage/v1/b/gresearch/o/android_control%2Fandroid_control-00015-of-00020",
+        "mediaLink": "https://storage.googleapis.com/download/storage/v1/b/gresearch/o/android_control%2Fandroid_control-00015-of-00020?generation=1717542237746755&alt=media",
+        "name": "android_control/android_control-00015-of-00020",
+        "bucket": "gresearch",
+        "generation": "1717542237746755",
+        "metageneration": "1",
+        "contentType": "application/octet-stream",
+        "storageClass": "MULTI_REGIONAL",
+        "size": "2345501105",
+        "md5Hash": "fpY5ZABCLM6bNS6m3Yi3uA==",
+        "crc32c": "CNt3Xw==",
+        "etag": "CMPs3reHw4YDEAE=",
+        "timeCreated": "2024-06-04T23:03:57.814Z",
+        "updated": "2024-06-04T23:03:57.814Z",
+        "timeStorageClassUpdated": "2024-06-04T23:03:57.814Z",
+        "timeFinalized": "2024-06-04T23:03:57.814Z"
+      },
+      "full_object_verified": false
+    },
+    "source_memberships": [
+      "splits.json:train"
+    ],
+    "source_split_raw": {
+      "splits.json": {
+        "sha256": "aa0943b0b4eb354796f3daf4a6e36836918c71254db2d4060b45ae98213ad2b6",
+        "structure": {
+          "test": 1543,
+          "validation": 137,
+          "train": 13603
+        }
+      },
+      "test_subsplits.json": {
+        "sha256": "a20313f0be8ea3dc294e0d3755887564f390210f41ca418a350e179db474cd4e",
+        "structure": {
+          "IDD": 721,
+          "category_unseen": 700,
+          "app_unseen": 631,
+          "task_unseen": 803
+        }
+      }
+    },
+    "image_relpath": "media/images/c287baf5c4fedd0001f74d5ac75a6ec95df6cec85404b777dfa7810f893c0a96.png",
+    "image_sha256": "c287baf5c4fedd0001f74d5ac75a6ec95df6cec85404b777dfa7810f893c0a96",
+    "width": 1080,
+    "height": 2400,
+    "app_or_package": "unknown",
+    "app_identity_provenance": "unknown",
+    "source_manifest_id": "889d68be9806c453dfed0bd8693c21c305a5bd43587d4f9dc5903b7da06da645",
+    "importer_version": "0.1.0"
+  },
+  "is_final_observation": false,
+  "source_reference": {
+    "goal_original": "In the Any.do app, delete the morning yoga session reminder.",
+    "step_instruction_original": "Click on the more icon at the top left corner of the screen.",
+    "action_original": {
+      "action_type": "click",
+      "x": 71,
+      "y": 372
+    },
+    "accessibility_reference": {
+      "raw_path": "canonical/trees/e7885a888c1a372b2bb02620-1.pb",
+      "parsed_path": "canonical/trees/e7885a888c1a372b2bb02620-1.pb.json",
+      "status": "parsed",
+      "parser_version": "android_env:f1f51b4897e8a000bb352784e5350521666140db;protobuf-v1"
+    },
+    "context_reference": {
+      "policy": "reference_only",
+      "episode_manifest": "canonical/episodes/e7885a888c1a372b2bb02620.json",
+      "observation_index": 1
+    }
+  },
+  "normalized_action": {
+    "action_type": "click",
+    "raw": {
+      "action_type": "click",
+      "x": 71,
+      "y": 372
+    },
+    "coordinate_unit": "original_png_pixels",
+    "x": 71,
+    "y": 372,
+    "conversion_version": "identity-v1"
+  },
+  "nominations": [
+    {
+      "node_ref": {
+        "episode_id": "557",
+        "observation": 1,
+        "window": 1,
+        "node": 17,
+        "window_id": 771,
+        "node_id": 17
+      },
+      "text": "Save",
+      "content_description": "",
+      "bbox": [
+        883,
+        325,
+        1080,
+        404
+      ]
+    },
+    {
+      "node_ref": {
+        "episode_id": "557",
+        "observation": 1,
+        "window": 1,
+        "node": 26,
+        "window_id": 771,
+        "node_id": 26
+      },
+      "text": "Morning Yoga session",
+      "content_description": "",
+      "bbox": [
+        47,
+        511,
+        1033,
+        630
+      ]
+    }
+  ]
+}

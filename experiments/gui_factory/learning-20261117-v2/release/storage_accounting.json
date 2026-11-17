@@ -1,0 +1,9 @@
+{
+  "unique_inode_apparent_bytes_two_rounds": 4048604837,
+  "unique_inode_allocated_bytes_two_rounds": 4103896064,
+  "shared_free_bytes": 86378675175424,
+  "personal_quota": "unavailable",
+  "source_payload_bytes": 2146460533,
+  "source_payload_cap_bytes": 2147483648,
+  "snapshot_at": "2026-11-17T08:48:42.091246+00:00"
+}

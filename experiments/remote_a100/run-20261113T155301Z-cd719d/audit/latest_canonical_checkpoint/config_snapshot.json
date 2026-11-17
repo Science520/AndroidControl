@@ -1,0 +1,14 @@
+{
+  "annotator_id": "local_annotator",
+  "backups_root": "backups",
+  "candidate_seed": 20261108,
+  "checkpoints_root": "checkpoints",
+  "data_root": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/data",
+  "download_budget_mib": 256,
+  "exports_root": "exports",
+  "label_studio_url": "http://127.0.0.1:8080",
+  "max_states_per_episode": 3,
+  "pilot_size": 20,
+  "state_root": "state",
+  "target_groups": 100
+}

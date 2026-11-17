@@ -1,0 +1,1702 @@
+[
+  {
+    "data": {
+      "source_id": "12683914528459570978:18",
+      "episode_id": "12683914528459570978",
+      "step_id": 18,
+      "app_id": "bbc.mobile.news.ww",
+      "instruction": "Install the News app",
+      "instruction_sha256": "f6836a0670d0735d79c1a21e83ca77dbbb630f280e60b2d36e737fadcc0a5c64",
+      "source_object": "android-in-the-wild/general/general-00035-of-00321",
+      "source_record_sha256": "94e437314c03910d746956c2606ce713c5d55559e394f58649e31580cdacdcf9",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/0038f68ab965307b5bf1e85671a8151479c1c3a17cb872c58e1161a2b5de1765.png",
+      "image_sha256": "0038f68ab965307b5bf1e85671a8151479c1c3a17cb872c58e1161a2b5de1765",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7827133217840436025:3",
+      "episode_id": "7827133217840436025",
+      "step_id": 3,
+      "app_id": "com.android.chrome",
+      "instruction": "Where can I buy a nice beach blanket?",
+      "instruction_sha256": "10feef2f84665c591ceb234d2d2d13a7dd1a34075498a7c008fa9fa92f0eaaa9",
+      "source_object": "android-in-the-wild/general/general-00017-of-00321",
+      "source_record_sha256": "e82d188c9e479f7125c452ff5987c628b616dec50ec6ded2a40ec41c45c82491",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/0162eb39210e71f912cbc00e2711a5609413c68183c4c88131627dcda1bdf3f4.png",
+      "image_sha256": "0162eb39210e71f912cbc00e2711a5609413c68183c4c88131627dcda1bdf3f4",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "14522499674226493893:50",
+      "episode_id": "14522499674226493893",
+      "step_id": 50,
+      "app_id": "com.google.android.youtube",
+      "instruction": "What's the latest video from GameSpot eSports?",
+      "instruction_sha256": "5b36d7e843103b6c9f04462a267a16ba5cc0cf05185dc4eea0374ad3931d02d8",
+      "source_object": "android-in-the-wild/general/general-00026-of-00321",
+      "source_record_sha256": "93cf3b19d1820efbc9fca4975dfd2965deae4b9e42a857fa5a49fd131e9a16c6",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/020c93b25b98a316e380b0a60af4e28e1d215af0209e1d5f04f77e0ed4454692.png",
+      "image_sha256": "020c93b25b98a316e380b0a60af4e28e1d215af0209e1d5f04f77e0ed4454692",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1024619914511139978:2",
+      "episode_id": "1024619914511139978",
+      "step_id": 2,
+      "app_id": "com.google.android.apps.maps",
+      "instruction": "Search for vegetarian restaurants on Maps",
+      "instruction_sha256": "2d544d29bbb8039cc03f37057d31aab7edcae99b72433c0e5911016da60093ec",
+      "source_object": "android-in-the-wild/general/general-00021-of-00321",
+      "source_record_sha256": "775462296aedcf748837cda56569d058bae395876b12cd153f5aecdb564a7ea0",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/048dd531e3d18fd12cc511cf9f9734b5660ea23b0871070c657071528d22217f.png",
+      "image_sha256": "048dd531e3d18fd12cc511cf9f9734b5660ea23b0871070c657071528d22217f",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "13054696194499947365:6",
+      "episode_id": "13054696194499947365",
+      "step_id": 6,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "Search for flights from Mexico city to Boston",
+      "instruction_sha256": "21991fb4b0d3ab7bf66b8886d6ea1eea783dd2e3b3a5f47dbfb6f1fad35e9837",
+      "source_object": "android-in-the-wild/general/general-00035-of-00321",
+      "source_record_sha256": "0a80eaf1254b37fe31c32ea028d0b845d275e9d2833ee6b0e60968c0b8f0f173",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/057b8bd5fd0c752316a4d17dc458b0a72205d72a4cc6e6159466bbb70caf5a8b.png",
+      "image_sha256": "057b8bd5fd0c752316a4d17dc458b0a72205d72a4cc6e6159466bbb70caf5a8b",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "2540855146845842695:1",
+      "episode_id": "2540855146845842695",
+      "step_id": 1,
+      "app_id": "com.google.android.deskclock",
+      "instruction": "Set an alarmfor 5pm",
+      "instruction_sha256": "2352233ee90f5e6a7b4bd4f8a4527b9ed17dd38d4a70140399ea482f3aec4f79",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "4655cc267a237e74cda74a029fac6aa5721e37cec852094154a2325b3ae15959",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/05b59c5c6f680d6a53670b77ada50715beaa823bd149644701bbb2ad03e4f0c7.png",
+      "image_sha256": "05b59c5c6f680d6a53670b77ada50715beaa823bd149644701bbb2ad03e4f0c7",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "9875995740705054549:0",
+      "episode_id": "9875995740705054549",
+      "step_id": 0,
+      "app_id": "com.google.android.gms",
+      "instruction": "Install the CNN app",
+      "instruction_sha256": "a616b4bb5a5ad0bc47ddddb79b74a1450ab1b699186963849d19b5b6bb16b075",
+      "source_object": "android-in-the-wild/general/general-00008-of-00321",
+      "source_record_sha256": "fbde952d6c4f13f15d735c97d20cd23681716598c18712297b3560bd6df67dc9",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/11f76b3c0e2c1ac1d57540cea4981cd59e2235b5efdbc0192e483b4a4179deec.png",
+      "image_sha256": "11f76b3c0e2c1ac1d57540cea4981cd59e2235b5efdbc0192e483b4a4179deec",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "13861928153846636239:1",
+      "episode_id": "13861928153846636239",
+      "step_id": 1,
+      "app_id": "com.android.vending",
+      "instruction": "Open the Google play store app",
+      "instruction_sha256": "ca139c609c7e0e8c3570b4bb5128a579fecc273695705710cfab0ab9dfda7010",
+      "source_object": "android-in-the-wild/general/general-00014-of-00321",
+      "source_record_sha256": "1b69ff753fbd721c8b6482a88c7f6b9cc32b8a7846a11d438798b9ec682309e1",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/1292db865e86884a5917c84a43cbdda3b68c795bf1594db39b870cde185de7af.png",
+      "image_sha256": "1292db865e86884a5917c84a43cbdda3b68c795bf1594db39b870cde185de7af",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "8439895753058941595:0",
+      "episode_id": "8439895753058941595",
+      "step_id": 0,
+      "app_id": "com.android.settings",
+      "instruction": "Open the settings",
+      "instruction_sha256": "e709319406dfd0baef21c92228f208d18e5a7c8b3d0263d58de4143e8a872bc9",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "75cb7e7984f2c42d0574b5a684680429caefa7a95e584cae7e98bc1f02d03eab",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/1641373d10fd8ba69df4ffb2ff1cb9db7189a37d4e1bece41afb5f80638c5398.png",
+      "image_sha256": "1641373d10fd8ba69df4ffb2ff1cb9db7189a37d4e1bece41afb5f80638c5398",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "16085273296455767348:1",
+      "episode_id": "16085273296455767348",
+      "step_id": 1,
+      "app_id": "com.amazon.dee.app",
+      "instruction": "Check the settings for the Amazon Alexa app",
+      "instruction_sha256": "af63e9c1a5720b0bfd89bd48d1f7d8ddc5421984cdd3b9352ab310a164e18802",
+      "source_object": "android-in-the-wild/general/general-00009-of-00321",
+      "source_record_sha256": "a214359563927d5cc6e3281483d376cf836883ca3dfa1c6b67b7ea77c57eee8e",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/224a74b35a158ec66c924604e3c0ed17cd2e18c0fbc8c0f5a75f1625bb4c57f1.png",
+      "image_sha256": "224a74b35a158ec66c924604e3c0ed17cd2e18c0fbc8c0f5a75f1625bb4c57f1",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "10118531377991899577:1",
+      "episode_id": "10118531377991899577",
+      "step_id": 1,
+      "app_id": "com.facebook.katana",
+      "instruction": "Check the settings for the Facebook app",
+      "instruction_sha256": "19291c30d990d4b3b717bac3d919ae64d1fe6b59089fd7fe7f180c2a2c2ba420",
+      "source_object": "android-in-the-wild/general/general-00046-of-00321",
+      "source_record_sha256": "b81e1deeff9f619b91b3c569baf6ca922e6de44be972d4b65d5b1ac1e88120a5",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/2b956ae9692ea3b712b9612ce1a11ff9ee63dd47cbf4ffb9d1443dce9200b0ec.png",
+      "image_sha256": "2b956ae9692ea3b712b9612ce1a11ff9ee63dd47cbf4ffb9d1443dce9200b0ec",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "2247237893045084693:2",
+      "episode_id": "2247237893045084693",
+      "step_id": 2,
+      "app_id": "com.google.android.calendar",
+      "instruction": "Open the calendar and show me this week's events?",
+      "instruction_sha256": "60de375b3cfaef089df06f74b010fa4027baac54950f4ef5f8d572bef2a23b4e",
+      "source_object": "android-in-the-wild/general/general-00001-of-00321",
+      "source_record_sha256": "e149b507eb36e5e7b39b2e141c07ee1644b65531e1ae7c345d1c8c7faab4996b",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/5c3f526b54d4ccb038ae383714829ecbf0da3cdf9d866af47c0b43a106df5ce2.png",
+      "image_sha256": "5c3f526b54d4ccb038ae383714829ecbf0da3cdf9d866af47c0b43a106df5ce2",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "12172380859428428757:1",
+      "episode_id": "12172380859428428757",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "Open a new Chrome private window",
+      "instruction_sha256": "c5eff761dbe6d758f60526ae8c1980d016ea2b4503392b892e2a1cd50ad4a026",
+      "source_object": "android-in-the-wild/general/general-00001-of-00321",
+      "source_record_sha256": "5b29d11effc8523543de0224cb0f8380b28a55f330a5fc4e850043bfd3a1a810",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/044a9275d152f7fc9062b4905e2b92763a561473f86281e4dd581dfabe841168.png",
+      "image_sha256": "044a9275d152f7fc9062b4905e2b92763a561473f86281e4dd581dfabe841168",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "4378933048644362212:3",
+      "episode_id": "4378933048644362212",
+      "step_id": 3,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "Google the capital of Colombia",
+      "instruction_sha256": "315e190950abe8a8a6388738384b787f65ce2502c679b912c412366f7d7f43b3",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "e2667021be10c54d17874a0087dc807e2a26f108899dd2435b9347c32ca31ee1",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/0a1de697bcfd42c7bb0de275e9605f6ebda1a2946d216e8160625bb31d750fe8.png",
+      "image_sha256": "0a1de697bcfd42c7bb0de275e9605f6ebda1a2946d216e8160625bb31d750fe8",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "18413534971886118798:9",
+      "episode_id": "18413534971886118798",
+      "step_id": 9,
+      "app_id": "com.google.android.youtube",
+      "instruction": "Play the latest video from the Washington Post",
+      "instruction_sha256": "e2b0aa20ddd8e580a85620f0017dbd13f7078945478a816f8ceae37b54b753eb",
+      "source_object": "android-in-the-wild/general/general-00008-of-00321",
+      "source_record_sha256": "7d25d60a988ebeb20ad04870589130ba295a8292a1de0256c05b8804c5a77aa6",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/0aa526871ca553678ee3c7b350626fced06195c7a4a2956268e466cfe1be4a52.png",
+      "image_sha256": "0aa526871ca553678ee3c7b350626fced06195c7a4a2956268e466cfe1be4a52",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "6664764132087381313:1",
+      "episode_id": "6664764132087381313",
+      "step_id": 1,
+      "app_id": "com.google.android.apps.maps",
+      "instruction": "Search for good Italian restaurants on Maps",
+      "instruction_sha256": "03309994f61d8526ee1436c31f50f960111885a2c0d6c91ee2307b82c8f1cb08",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "39c914e3193bfd8f72a42ae5507ae24055832ade459750091a3e76f201f4f556",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/16fa6ca0a9713661d0497b5ae8e52a661100d8d0bf3c6635f3e0ed239e87e4ab.png",
+      "image_sha256": "16fa6ca0a9713661d0497b5ae8e52a661100d8d0bf3c6635f3e0ed239e87e4ab",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "14490094236211629839:5",
+      "episode_id": "14490094236211629839",
+      "step_id": 5,
+      "app_id": "com.google.android.deskclock",
+      "instruction": "Set an alarm for 10am",
+      "instruction_sha256": "4821c76c3e4e7db6a7dacacf73397a2c03194abc3f1a5cd6f3dc3b3c188ae4a5",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "58ad9438a51db1e0db579e8aef084c43e853ebb516508133c57122f8f0631757",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/1de2a67d3578c2afde59c73c409970944077953a011be4f7bcbda98674af261b.png",
+      "image_sha256": "1de2a67d3578c2afde59c73c409970944077953a011be4f7bcbda98674af261b",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1020112239870903963:1",
+      "episode_id": "1020112239870903963",
+      "step_id": 1,
+      "app_id": "com.android.settings",
+      "instruction": "Open the settings",
+      "instruction_sha256": "e709319406dfd0baef21c92228f208d18e5a7c8b3d0263d58de4143e8a872bc9",
+      "source_object": "android-in-the-wild/general/general-00039-of-00321",
+      "source_record_sha256": "20a488144726876368430812b1133a775098940746f2b2a1228307848f09f490",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/41aa4aa5c28915af473672a788c765d4ac1e80b762edc573dd4295824956d227.png",
+      "image_sha256": "41aa4aa5c28915af473672a788c765d4ac1e80b762edc573dd4295824956d227",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7768242821813260862:8",
+      "episode_id": "7768242821813260862",
+      "step_id": 8,
+      "app_id": "com.android.vending",
+      "instruction": "Install the Starbucks app",
+      "instruction_sha256": "6250cf409f2effc8a5ad4f911e1dae215897c8a74af1be0f30e0b7d41b88109b",
+      "source_object": "android-in-the-wild/general/general-00038-of-00321",
+      "source_record_sha256": "81eff96a6271ca309a089e19f52cf8c63b061de2b6583ba36e0f8d2d970bcd2e",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/4c2e4ed29547144b0318c0b10c3f4a8ffbf5f0d509711cdde797304029fb41a2.png",
+      "image_sha256": "4c2e4ed29547144b0318c0b10c3f4a8ffbf5f0d509711cdde797304029fb41a2",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "8403442680305543452:3",
+      "episode_id": "8403442680305543452",
+      "step_id": 3,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the weather like in Hong Kong?",
+      "instruction_sha256": "c59246e0f566d93e9481e41586d3445011df0991c8c1fd6527bdadf555877084",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "97414ee10cbdaf2fc365e7b6c9f36358621b5a842c88b508662b5a7ae46eac26",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/07b6aa5a3a7e5e45410e14d15f2ab0890b1979655e4b96a1f0cd09aba3d36d70.png",
+      "image_sha256": "07b6aa5a3a7e5e45410e14d15f2ab0890b1979655e4b96a1f0cd09aba3d36d70",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "16776413361916146026:1",
+      "episode_id": "16776413361916146026",
+      "step_id": 1,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "What's the news in Argentina?",
+      "instruction_sha256": "29be87a905e29cfc8550082d40504c01184171148f1a6fcb668c34ede8ae9e47",
+      "source_object": "android-in-the-wild/general/general-00043-of-00321",
+      "source_record_sha256": "9d5f7ba5944075bd253b63d24233c4fa9ef89c3192ea050ede3481e3407c1f21",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/25694dd0049e0170732d394b0b4fa110639ca58f59645ca942a9b73a7bb57475.png",
+      "image_sha256": "25694dd0049e0170732d394b0b4fa110639ca58f59645ca942a9b73a7bb57475",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "15259827073471296008:4",
+      "episode_id": "15259827073471296008",
+      "step_id": 4,
+      "app_id": "com.google.android.youtube",
+      "instruction": "What's the latest video from Gameranx?",
+      "instruction_sha256": "f27fd56c994d9213be79cbe0b923e3a2389c8e163aa9b8e575ff24a791a5f510",
+      "source_object": "android-in-the-wild/general/general-00020-of-00321",
+      "source_record_sha256": "f5bec195d3d5d4dae45a3786d6766750a7ac478d1242fe31a68d602296fa6712",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/3880af09f2397479b0fdea64c6f6d7998f408a6f05c15bb7253654aec75952d5.png",
+      "image_sha256": "3880af09f2397479b0fdea64c6f6d7998f408a6f05c15bb7253654aec75952d5",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "17903590750002832987:1",
+      "episode_id": "17903590750002832987",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "How much does a 2 bedroom apartment rent for in New York?",
+      "instruction_sha256": "3514a1b267831463571a6e74eb448b517f1e261b8c8902f01806f1fdd048e9b9",
+      "source_object": "android-in-the-wild/general/general-00023-of-00321",
+      "source_record_sha256": "6adece75f931615ba8e9433db7c90da9d21b8c843a4487810bb8de1cb11553a1",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/0aca15287d36dfa7754d93b897ee9dfebe0389f61e08d439630ada40771fc21c.png",
+      "image_sha256": "0aca15287d36dfa7754d93b897ee9dfebe0389f61e08d439630ada40771fc21c",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1307957808436696980:5",
+      "episode_id": "1307957808436696980",
+      "step_id": 5,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "Google the capital of Mexico",
+      "instruction_sha256": "06c5b6974b8ddd6e8bf8fa4c3cfa035dac464b1cad3f1d84b635d79b8111ed28",
+      "source_object": "android-in-the-wild/general/general-00001-of-00321",
+      "source_record_sha256": "b1ef2640517dc5b532c794a9506575da7b168a708738b042ba0edae703477702",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/32df856a5783bedfe649fd4a8d063b59fbf2e82930d6ec6b189d30dd2225df4e.png",
+      "image_sha256": "32df856a5783bedfe649fd4a8d063b59fbf2e82930d6ec6b189d30dd2225df4e",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "8950205092424420117:2",
+      "episode_id": "8950205092424420117",
+      "step_id": 2,
+      "app_id": "com.android.chrome",
+      "instruction": "Where can I buy a nice beach blanket?",
+      "instruction_sha256": "10feef2f84665c591ceb234d2d2d13a7dd1a34075498a7c008fa9fa92f0eaaa9",
+      "source_object": "android-in-the-wild/general/general-00009-of-00321",
+      "source_record_sha256": "3714ba001ce99bf6c78a4200a62fd6dcd9288ff83080cd928002ec388a5a7b1a",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/0c5e3ef2e732ccc27e18a0e76f8762cab5e1e9749512fba325331c8197f6e445.png",
+      "image_sha256": "0c5e3ef2e732ccc27e18a0e76f8762cab5e1e9749512fba325331c8197f6e445",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1877527179596807623:3",
+      "episode_id": "1877527179596807623",
+      "step_id": 3,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "What's on the menu at Burger King?",
+      "instruction_sha256": "4ff7ef53bd4209a2f3bcf248889d8239fc79ec74212811af945141b6ef81a94d",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "4e6122f75ab8400156b1f5c2ed83f49b60bfd6869279ef3f9cc84f5d25ae7fc7",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/35bd599ccbbfcdd6b640859639a5cc66a3f4692f493149a60b92cc19821a5b57.png",
+      "image_sha256": "35bd599ccbbfcdd6b640859639a5cc66a3f4692f493149a60b92cc19821a5b57",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "5260214778148711788:5",
+      "episode_id": "5260214778148711788",
+      "step_id": 5,
+      "app_id": "com.android.chrome",
+      "instruction": "What's on the menu at Domino's?",
+      "instruction_sha256": "98851067175f1c81f3e5f9bf0aec20b3e09d5a5faee8e2c61c05358aa781e4fa",
+      "source_object": "android-in-the-wild/general/general-00008-of-00321",
+      "source_record_sha256": "d2bde1fb9a28ededfb1c40202983a511f477f816d556f4a64572f44fae1b1f04",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/0f1a81ea25bdbdb4a1145a7d0fd888d033afa9f2759c3767845947171f9fda46.png",
+      "image_sha256": "0f1a81ea25bdbdb4a1145a7d0fd888d033afa9f2759c3767845947171f9fda46",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "15136601239014364278:3",
+      "episode_id": "15136601239014364278",
+      "step_id": 3,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "What is the speed of light?",
+      "instruction_sha256": "76937d6f5a1349df5408499efe6cbc5d81db07d994f9731a4758b34816b716d9",
+      "source_object": "android-in-the-wild/general/general-00025-of-00321",
+      "source_record_sha256": "a67669d067ed3c37a17d42c5d7101d8c0c3312c368846fed9bad90359ac724d3",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/407b92db12ecc353ac7f2b26558a4200c8ade7c14dbd0862717627daa49ba6ff.png",
+      "image_sha256": "407b92db12ecc353ac7f2b26558a4200c8ade7c14dbd0862717627daa49ba6ff",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "13108184857627228491:1",
+      "episode_id": "13108184857627228491",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the news in Uruguay?",
+      "instruction_sha256": "2a26a64ad212a42eff42c19fd21ca0531d33ad95b5e555bc7f61f712abf2ebe8",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "aa6dcd8df450e5f5d921642dd3267a47fa8f5a497df1575a9d7c2d2bee3bdb19",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/118b6bdc2e21b87d03c8f4040accb58da398531d01625d006821b5ba3313701b.png",
+      "image_sha256": "118b6bdc2e21b87d03c8f4040accb58da398531d01625d006821b5ba3313701b",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "2845297965090392166:1",
+      "episode_id": "2845297965090392166",
+      "step_id": 1,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "What's the weather like in Los Angeles?",
+      "instruction_sha256": "1594d9b7e99e6ab834ca190d6c0a2e940301e3e98988efaeb7884c116069575d",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "5d824badd537014005a2933b8b6ea61f7def4b578d9454eaa295ad5ce2927ec2",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/4e74f938ee78e1b8d4fcb01589594afd340bf9e891851b7c0bf35f47112ec0b4.png",
+      "image_sha256": "4e74f938ee78e1b8d4fcb01589594afd340bf9e891851b7c0bf35f47112ec0b4",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "6060869425481106805:7",
+      "episode_id": "6060869425481106805",
+      "step_id": 7,
+      "app_id": "com.android.chrome",
+      "instruction": "Who is the president of France?",
+      "instruction_sha256": "a04eb84f28444641b7be2663d9b0bc8734291dfe6dae7c0cf2abff617beb7031",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "5a97c154a65cbb7671687667def61d1b318d333437f6ac2b9b69eadb82897ec6",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/1a026c4302d9d1632530d300e796e8da79b51c80eccb89cd1648f5fd4aea168a.png",
+      "image_sha256": "1a026c4302d9d1632530d300e796e8da79b51c80eccb89cd1648f5fd4aea168a",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "12224608131504749719:4",
+      "episode_id": "12224608131504749719",
+      "step_id": 4,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "How much does a 2x4x8 board cost at Lowes?",
+      "instruction_sha256": "e5a360a7790e1e0b15f2e25f1f36631b6761259e3ccf6f91e437e66f15d25666",
+      "source_object": "android-in-the-wild/general/general-00001-of-00321",
+      "source_record_sha256": "1aad0ab2b1d9d6b3716a4394bcc591b7b23239f6b2577292d0d5e80eb92d2e1a",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/69a6c1ca55a3fd0569630ce25214c81718df2602ffe4163ad227a026da6fb0c2.png",
+      "image_sha256": "69a6c1ca55a3fd0569630ce25214c81718df2602ffe4163ad227a026da6fb0c2",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "12331059632035234677:2",
+      "episode_id": "12331059632035234677",
+      "step_id": 2,
+      "app_id": "com.android.chrome",
+      "instruction": "What is the capital of Brazil?",
+      "instruction_sha256": "1bb2f7bfcea048cbc97b5639ccaf367ca354e33319f39e0b72fa8256df73a59e",
+      "source_object": "android-in-the-wild/general/general-00017-of-00321",
+      "source_record_sha256": "1b43e1f80ecf9c552be3901fb393f1250281d9c0590b48fcfb341a27e1c61f86",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/1a32ee508fd4b494b0f531902e1f2672681812bc7aa556cd9da94ac1dd605c38.png",
+      "image_sha256": "1a32ee508fd4b494b0f531902e1f2672681812bc7aa556cd9da94ac1dd605c38",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "17692387067677554356:2",
+      "episode_id": "17692387067677554356",
+      "step_id": 2,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "Search for vegetarian restaurants on Maps",
+      "instruction_sha256": "2d544d29bbb8039cc03f37057d31aab7edcae99b72433c0e5911016da60093ec",
+      "source_object": "android-in-the-wild/general/general-00043-of-00321",
+      "source_record_sha256": "06d7e9bd0599df141d2e96495187b4c7d83e8adbd18674cb8bdbee42ededfc29",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/b001a18583efa62cce9dbc6f03eb7d68c5d0d7020a040c0883403ea05659973a.png",
+      "image_sha256": "b001a18583efa62cce9dbc6f03eb7d68c5d0d7020a040c0883403ea05659973a",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7482163136779498730:8",
+      "episode_id": "7482163136779498730",
+      "step_id": 8,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the news in Vietnam?",
+      "instruction_sha256": "34b82020f4ddbbb9b27e00197b48d972d341008d1c825dac2b2e62b7f74d50db",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "a6de07a4255b7320849ca24fd6a78fbee9bf71a7b170d9c6cfadc17c869926c3",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/1df1fd9d8fe56ef8bd7a9445003f64ddc85adf0dd1e2cc82fe505033164c09d2.png",
+      "image_sha256": "1df1fd9d8fe56ef8bd7a9445003f64ddc85adf0dd1e2cc82fe505033164c09d2",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "208594604759951687:2",
+      "episode_id": "208594604759951687",
+      "step_id": 2,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "Where can I buy a nice beach hat?",
+      "instruction_sha256": "8025c86286fc3869975a9fdc42ef7e2853373da53715ca3e8f9fdaeee41f3485",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "12e7f7eabd800191882eefc2abd4a44aad66b4d01dcbe015a95bdb5531456abc",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/c67dd0bd3530401f1c1c7549b5f1ae4662a476673bcd75ca7d90b9c353b5b0ec.png",
+      "image_sha256": "c67dd0bd3530401f1c1c7549b5f1ae4662a476673bcd75ca7d90b9c353b5b0ec",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "11436629033375679579:1",
+      "episode_id": "11436629033375679579",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the news in Jamaica?",
+      "instruction_sha256": "1543a328f0df6dd1fd2dd78dbbbd25122425f9f40a8ba3330dfacfd508815837",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "3e1f03b926776627fd2457a6b89918cbd68162a962c6a31bb54a1b5f3478b3b4",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/20e3ed208260e664f6fd49bf2e358f14fb07a812f3a27a1a0d12513b037748eb.png",
+      "image_sha256": "20e3ed208260e664f6fd49bf2e358f14fb07a812f3a27a1a0d12513b037748eb",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "17765723289915999826:2",
+      "episode_id": "17765723289915999826",
+      "step_id": 2,
+      "app_id": "com.android.chrome",
+      "instruction": "What time is it in San Francisco?",
+      "instruction_sha256": "5ed180df5c43cfb064249ae94f8084344327c1f5f3f61ab1174f351ab56c4f80",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "079558371ff8d703d981e751c1872c63f8917d3fc3e12c3c6a864e575d7f5a31",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/221d658cee60399ae1070b5a0bdd5f1d413aec1b1d285d26a4b3df7829968bf0.png",
+      "image_sha256": "221d658cee60399ae1070b5a0bdd5f1d413aec1b1d285d26a4b3df7829968bf0",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "5834574860105958690:1",
+      "episode_id": "5834574860105958690",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "What's a good restaurant in Portland?",
+      "instruction_sha256": "249c6af0949956b7813f777bfda216b1bde79a21160fe5f204ef9e303393becc",
+      "source_object": "android-in-the-wild/general/general-00044-of-00321",
+      "source_record_sha256": "8b2d1a771d4b4e5b7cfef7864229bb74f0674a01aec66b9cfbf75fe4ab6f16cd",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/223e2c2591ce34c82fcc473735adc0eb68194290ea040850e1f778dfbd67c80d.png",
+      "image_sha256": "223e2c2591ce34c82fcc473735adc0eb68194290ea040850e1f778dfbd67c80d",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1641909565665653525:3",
+      "episode_id": "1641909565665653525",
+      "step_id": 3,
+      "app_id": "com.android.chrome",
+      "instruction": "Search for flights from Zurich to Helsinki",
+      "instruction_sha256": "1517370b0805c74d3c2543338939146818b6212ae90cc364545e878f4f84948e",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "7681dd5073ecb74116e92a1dc8fbddddcfa488c88d39719b46f9a6bb08ccd9ee",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/24f066380254712e07c091333cd54b3c74b68f1cb79f9e449a810abe77b44ad8.png",
+      "image_sha256": "24f066380254712e07c091333cd54b3c74b68f1cb79f9e449a810abe77b44ad8",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7971212456355434368:3",
+      "episode_id": "7971212456355434368",
+      "step_id": 3,
+      "app_id": "com.android.chrome",
+      "instruction": "What time is it?",
+      "instruction_sha256": "cd61bf0cc67fc2233111c91167e2abb3c652200bfe22059a166475d37366b7a8",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "6d9bfa28e54964976576922c296b6c7a0c064709782c1a7d69196de5882a9bba",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/2a3090193c4ddae3932169ebf037bb4656783fb3944c93686b0044f5b7d28220.png",
+      "image_sha256": "2a3090193c4ddae3932169ebf037bb4656783fb3944c93686b0044f5b7d28220",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1990822375853345675:5",
+      "episode_id": "1990822375853345675",
+      "step_id": 5,
+      "app_id": "com.android.chrome",
+      "instruction": "Search for hotels in Paris",
+      "instruction_sha256": "88c710d46a5ba0218d6ffd8a935b1c181b304a288618be56791f7925d67d0502",
+      "source_object": "android-in-the-wild/general/general-00009-of-00321",
+      "source_record_sha256": "3b9980acf06799218dad7b5c497c2c393eda2879dadbf33e0fd764b17d9a83b0",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/38e6959de2d5419f23006c57f1cb83251e189f8b2c5e0b08ceb8626537cbbb76.png",
+      "image_sha256": "38e6959de2d5419f23006c57f1cb83251e189f8b2c5e0b08ceb8626537cbbb76",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "2751152507731574531:0",
+      "episode_id": "2751152507731574531",
+      "step_id": 0,
+      "app_id": "com.android.chrome",
+      "instruction": "How do I get to the nearest Best Buy?",
+      "instruction_sha256": "e15ba55a1e1b30d3e7f51f06e3a67b16d1719fdcd3d707fdc3a9b6fd49c2f909",
+      "source_object": "android-in-the-wild/general/general-00017-of-00321",
+      "source_record_sha256": "5864231af7130bb36b64bf5dac70f9fea986e9e4cfea328a69ecb5ecced02c69",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/470360f24d9ba69578153629ebf2d9619592fc939c5d17bd244a51ef6e6f14d4.png",
+      "image_sha256": "470360f24d9ba69578153629ebf2d9619592fc939c5d17bd244a51ef6e6f14d4",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "15853693194092601991:1",
+      "episode_id": "15853693194092601991",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "Search for flights from Mexico city to Boston",
+      "instruction_sha256": "21991fb4b0d3ab7bf66b8886d6ea1eea783dd2e3b3a5f47dbfb6f1fad35e9837",
+      "source_object": "android-in-the-wild/general/general-00023-of-00321",
+      "source_record_sha256": "55228d8e99898e2535436abec73cf64ed4dbc66bb617fc3821131a7a7e16de36",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/4cc58196ec414b93def646d598ab20206ab4a6fa09ffa3828059632d5ae2cb01.png",
+      "image_sha256": "4cc58196ec414b93def646d598ab20206ab4a6fa09ffa3828059632d5ae2cb01",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7448280192220116232:1",
+      "episode_id": "7448280192220116232",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the weather like in Johannesburg?",
+      "instruction_sha256": "b308b1f7b215f92de05125fe9d1146bb9862698a6e8533cf43fbde37691b1df8",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "d561701c13875ad729ab543662a1c1d1c0f1922201728c61d641c428e95efc68",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/7978ded32a60f8dea76a4fe6d26148ba70e523e5ed4444457c796e37d56e43ee.png",
+      "image_sha256": "7978ded32a60f8dea76a4fe6d26148ba70e523e5ed4444457c796e37d56e43ee",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "17385741992326180123:3",
+      "episode_id": "17385741992326180123",
+      "step_id": 3,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the weather like in New York?",
+      "instruction_sha256": "f051b02ec9343f68f77090e79b64758fd0b294a5d90c2147e04be735696ebef4",
+      "source_object": "android-in-the-wild/general/general-00025-of-00321",
+      "source_record_sha256": "e9909552533e716ccf241aea4b2c104f834a2ed96e5da13d52250bbc155ee70e",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/81f5bbbac1b63deb8c4eb4a7b63578fed84937abab7cc898149026d2aaa5cfd3.png",
+      "image_sha256": "81f5bbbac1b63deb8c4eb4a7b63578fed84937abab7cc898149026d2aaa5cfd3",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "11559383729981099446:2",
+      "episode_id": "11559383729981099446",
+      "step_id": 2,
+      "app_id": "com.android.chrome",
+      "instruction": "How do I get to the nearest Target?",
+      "instruction_sha256": "f89e07385a004fa785b02f0246a8c302da593a16812eba6f017dd5dc4e868f94",
+      "source_object": "android-in-the-wild/general/general-00025-of-00321",
+      "source_record_sha256": "7f63e1269f4776c23a5eacbaad065663ad15edb669c251c5509722cd618c8b96",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/984925a8681116a3bd4022d525041f429701e429f7b2a125b920473ffe21d68c.png",
+      "image_sha256": "984925a8681116a3bd4022d525041f429701e429f7b2a125b920473ffe21d68c",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "13737182162585227244:2",
+      "episode_id": "13737182162585227244",
+      "step_id": 2,
+      "app_id": "com.android.chrome",
+      "instruction": "Search for flights from NYC to Tokyo",
+      "instruction_sha256": "68d4e77b037ffa6659945ae03a354091723fa268debdf45cd2d01ae8d99503aa",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "b0334fe2fab254934c45faa515300fee68ec20d97c4adc65cf824839b8ccb93b",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/99c023614ff551b907ab637a1834adbdf04d7ae845372955c96c294e264946f2.png",
+      "image_sha256": "99c023614ff551b907ab637a1834adbdf04d7ae845372955c96c294e264946f2",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "18146040731568178169:0",
+      "episode_id": "18146040731568178169",
+      "step_id": 0,
+      "app_id": "com.android.chrome",
+      "instruction": "Search for a new highlighter",
+      "instruction_sha256": "a006b5ce423ec765f85289e4bee66fad35a6b1103b7248bfa5a174ca5d413bf6",
+      "source_object": "android-in-the-wild/general/general-00016-of-00321",
+      "source_record_sha256": "0834e58867bdf636e9ed8ae7d478248bd225feb23b6d77baf2ee01a59f85eb83",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/9c4f832c343603aff4e79fcb94a11e2c909568294164f62436305da9b621f836.png",
+      "image_sha256": "9c4f832c343603aff4e79fcb94a11e2c909568294164f62436305da9b621f836",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "12683914528459570978:3",
+      "episode_id": "12683914528459570978",
+      "step_id": 3,
+      "app_id": "bbc.mobile.news.ww",
+      "instruction": "Install the News app",
+      "instruction_sha256": "f6836a0670d0735d79c1a21e83ca77dbbb630f280e60b2d36e737fadcc0a5c64",
+      "source_object": "android-in-the-wild/general/general-00035-of-00321",
+      "source_record_sha256": "d45771b4a2fe682eeb5806e7e03ff97f22c4761597d31744888ed2eec7963610",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/0edb51e42fe371fa2a1f348f650047af56a2c00633eeeda81f61b3efd0f90e15.png",
+      "image_sha256": "0edb51e42fe371fa2a1f348f650047af56a2c00633eeeda81f61b3efd0f90e15",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "10118531377991899577:13",
+      "episode_id": "10118531377991899577",
+      "step_id": 13,
+      "app_id": "com.facebook.katana",
+      "instruction": "Check the settings for the Facebook app",
+      "instruction_sha256": "19291c30d990d4b3b717bac3d919ae64d1fe6b59089fd7fe7f180c2a2c2ba420",
+      "source_object": "android-in-the-wild/general/general-00046-of-00321",
+      "source_record_sha256": "c988a7b9d60015061fb7b4e5f5ddcb780124b4fa3b1e258a183d9f175841e7d7",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/31f322a69e96db6bd4e56114f5922ec76e258ea583061eda871ddfc964f43ff2.png",
+      "image_sha256": "31f322a69e96db6bd4e56114f5922ec76e258ea583061eda871ddfc964f43ff2",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "16085273296455767348:0",
+      "episode_id": "16085273296455767348",
+      "step_id": 0,
+      "app_id": "com.amazon.dee.app",
+      "instruction": "Check the settings for the Amazon Alexa app",
+      "instruction_sha256": "af63e9c1a5720b0bfd89bd48d1f7d8ddc5421984cdd3b9352ab310a164e18802",
+      "source_object": "android-in-the-wild/general/general-00009-of-00321",
+      "source_record_sha256": "c951d8b8d33b4c7eac2eb495f5896c599d386567074e10dba2e3aae4f9cc2094",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/3e59bea037476ab6cd9af79846c53b035f0ac94731e00f8442b2237a88a1316b.png",
+      "image_sha256": "3e59bea037476ab6cd9af79846c53b035f0ac94731e00f8442b2237a88a1316b",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "9875995740705054549:1",
+      "episode_id": "9875995740705054549",
+      "step_id": 1,
+      "app_id": "com.google.android.gms",
+      "instruction": "Install the CNN app",
+      "instruction_sha256": "a616b4bb5a5ad0bc47ddddb79b74a1450ab1b699186963849d19b5b6bb16b075",
+      "source_object": "android-in-the-wild/general/general-00008-of-00321",
+      "source_record_sha256": "f8f794073fff4297cfdf4cb6510c2a232385cabce02da412ed42c7a70511aede",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/5cff2882b0f71e2e22faf8f17faa1e20c1618e6dc3d3c9ccb9df9ff1623fb8cc.png",
+      "image_sha256": "5cff2882b0f71e2e22faf8f17faa1e20c1618e6dc3d3c9ccb9df9ff1623fb8cc",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "2247237893045084693:1",
+      "episode_id": "2247237893045084693",
+      "step_id": 1,
+      "app_id": "com.google.android.calendar",
+      "instruction": "Open the calendar and show me this week's events?",
+      "instruction_sha256": "60de375b3cfaef089df06f74b010fa4027baac54950f4ef5f8d572bef2a23b4e",
+      "source_object": "android-in-the-wild/general/general-00001-of-00321",
+      "source_record_sha256": "e35a5fcd410246d563204b5b1f46a5fb8120cd82d01d8dfe33716da2849ae695",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/9305a62c7363053c0ec9b3ffd5abd7ea52bff6725afaa8b90e183adac11a7f08.png",
+      "image_sha256": "9305a62c7363053c0ec9b3ffd5abd7ea52bff6725afaa8b90e183adac11a7f08",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "13861928153846636239:0",
+      "episode_id": "13861928153846636239",
+      "step_id": 0,
+      "app_id": "com.android.vending",
+      "instruction": "Open the Google play store app",
+      "instruction_sha256": "ca139c609c7e0e8c3570b4bb5128a579fecc273695705710cfab0ab9dfda7010",
+      "source_object": "android-in-the-wild/general/general-00014-of-00321",
+      "source_record_sha256": "9ae72fb40c2290a2a5c5ba87873506bc9d39905d69bf8decd500d0e4e437969d",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/1d9fdfb0903de775605c53a94344e6f23c63201fdde1708ccaebd31eda8ed7db.png",
+      "image_sha256": "1d9fdfb0903de775605c53a94344e6f23c63201fdde1708ccaebd31eda8ed7db",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "14490094236211629839:0",
+      "episode_id": "14490094236211629839",
+      "step_id": 0,
+      "app_id": "com.google.android.deskclock",
+      "instruction": "Set an alarm for 10am",
+      "instruction_sha256": "4821c76c3e4e7db6a7dacacf73397a2c03194abc3f1a5cd6f3dc3b3c188ae4a5",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "21d5bdbb312b4064a6ee77278dcadb3c653df945b0352057c6cefc4acc328ce0",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/48b7f65bde15b750eee64336b7f29e8ea09114849fe17d1c51269692d3454b0b.png",
+      "image_sha256": "48b7f65bde15b750eee64336b7f29e8ea09114849fe17d1c51269692d3454b0b",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "6664764132087381313:3",
+      "episode_id": "6664764132087381313",
+      "step_id": 3,
+      "app_id": "com.google.android.apps.maps",
+      "instruction": "Search for good Italian restaurants on Maps",
+      "instruction_sha256": "03309994f61d8526ee1436c31f50f960111885a2c0d6c91ee2307b82c8f1cb08",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "79110206480cb769d0c46cb43825b29c1645a394f8f9751758de6d9c4f091cbb",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/50adde660d2d22738a6bf4e5a930be6dbfc400b91cd025c0a7a3b34e2e7fa824.png",
+      "image_sha256": "50adde660d2d22738a6bf4e5a930be6dbfc400b91cd025c0a7a3b34e2e7fa824",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "8439895753058941595:1",
+      "episode_id": "8439895753058941595",
+      "step_id": 1,
+      "app_id": "com.android.settings",
+      "instruction": "Open the settings",
+      "instruction_sha256": "e709319406dfd0baef21c92228f208d18e5a7c8b3d0263d58de4143e8a872bc9",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "aa2a7f2de84629137067d8d9008a75cfd5e360707f959f0496ff9590ac0771a5",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/6f9258ce183000977968e183322c75767dd98d4bed928e8e9cfcee0a216edd8a.png",
+      "image_sha256": "6f9258ce183000977968e183322c75767dd98d4bed928e8e9cfcee0a216edd8a",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "14522499674226493893:8",
+      "episode_id": "14522499674226493893",
+      "step_id": 8,
+      "app_id": "com.google.android.youtube",
+      "instruction": "What's the latest video from GameSpot eSports?",
+      "instruction_sha256": "5b36d7e843103b6c9f04462a267a16ba5cc0cf05185dc4eea0374ad3931d02d8",
+      "source_object": "android-in-the-wild/general/general-00026-of-00321",
+      "source_record_sha256": "58348377b7c3aac75dff38097947d605f81290667708083db1acf0c6a588a8d9",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/02aa09f97bf920d3512fccc321b91b15635a52d4fc1502850aac190f61249978.png",
+      "image_sha256": "02aa09f97bf920d3512fccc321b91b15635a52d4fc1502850aac190f61249978",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7768242821813260862:1",
+      "episode_id": "7768242821813260862",
+      "step_id": 1,
+      "app_id": "com.android.vending",
+      "instruction": "Install the Starbucks app",
+      "instruction_sha256": "6250cf409f2effc8a5ad4f911e1dae215897c8a74af1be0f30e0b7d41b88109b",
+      "source_object": "android-in-the-wild/general/general-00038-of-00321",
+      "source_record_sha256": "581c7c70fd05636eb84866ee2c2a5b5d935a0ffbac7e2ca642fc0cdd46d1e23e",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/6bca5475e8ca9a92126efb16cdbe1910ac77f6226964b16573ab1273f429e165.png",
+      "image_sha256": "6bca5475e8ca9a92126efb16cdbe1910ac77f6226964b16573ab1273f429e165",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "2540855146845842695:0",
+      "episode_id": "2540855146845842695",
+      "step_id": 0,
+      "app_id": "com.google.android.deskclock",
+      "instruction": "Set an alarmfor 5pm",
+      "instruction_sha256": "2352233ee90f5e6a7b4bd4f8a4527b9ed17dd38d4a70140399ea482f3aec4f79",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "5460179e3529043a94a9f5b879a9cb567daf404214d544a5996762df06581700",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/8125be38086478ac716c5a2a66c460770021c09a55dd9ac485924ea062bfb4db.png",
+      "image_sha256": "8125be38086478ac716c5a2a66c460770021c09a55dd9ac485924ea062bfb4db",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1020112239870903963:2",
+      "episode_id": "1020112239870903963",
+      "step_id": 2,
+      "app_id": "com.android.settings",
+      "instruction": "Open the settings",
+      "instruction_sha256": "e709319406dfd0baef21c92228f208d18e5a7c8b3d0263d58de4143e8a872bc9",
+      "source_object": "android-in-the-wild/general/general-00039-of-00321",
+      "source_record_sha256": "5a177d4be082189e8182209cb656cf6a9e74ca83c636be3c66332f33109e3485",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/ecd0a301483bcc98dc5e47d712341bd634b86d67b63fae29ad004bebfe0d27f8.png",
+      "image_sha256": "ecd0a301483bcc98dc5e47d712341bd634b86d67b63fae29ad004bebfe0d27f8",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1024619914511139978:0",
+      "episode_id": "1024619914511139978",
+      "step_id": 0,
+      "app_id": "com.google.android.apps.maps",
+      "instruction": "Search for vegetarian restaurants on Maps",
+      "instruction_sha256": "2d544d29bbb8039cc03f37057d31aab7edcae99b72433c0e5911016da60093ec",
+      "source_object": "android-in-the-wild/general/general-00021-of-00321",
+      "source_record_sha256": "8aa708706a1218cacfe5f76150bbd8af1565b4e9b401989e5b70bdd13ae54063",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/f6925d97adcb48fae27e98bc3a0be121f35e7c54cccb0f8d196fba8e33d18e08.png",
+      "image_sha256": "f6925d97adcb48fae27e98bc3a0be121f35e7c54cccb0f8d196fba8e33d18e08",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "18413534971886118798:2",
+      "episode_id": "18413534971886118798",
+      "step_id": 2,
+      "app_id": "com.google.android.youtube",
+      "instruction": "Play the latest video from the Washington Post",
+      "instruction_sha256": "e2b0aa20ddd8e580a85620f0017dbd13f7078945478a816f8ceae37b54b753eb",
+      "source_object": "android-in-the-wild/general/general-00008-of-00321",
+      "source_record_sha256": "9bacaa5310b7f06500614237269a4035181e0bb6c424a6f49aaa46582213da5c",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/1b8762fedf653293c1d2e72e010b8790b89c263a6f3b1bdd22a135c803b4e3be.png",
+      "image_sha256": "1b8762fedf653293c1d2e72e010b8790b89c263a6f3b1bdd22a135c803b4e3be",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "15259827073471296008:3",
+      "episode_id": "15259827073471296008",
+      "step_id": 3,
+      "app_id": "com.google.android.youtube",
+      "instruction": "What's the latest video from Gameranx?",
+      "instruction_sha256": "f27fd56c994d9213be79cbe0b923e3a2389c8e163aa9b8e575ff24a791a5f510",
+      "source_object": "android-in-the-wild/general/general-00020-of-00321",
+      "source_record_sha256": "abefd6c3b35505366da6c9b947f27ec646bda848c5233f0a0f0c2f0b8fad45c2",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/47579fd4631cae30630646a058b3e12ff6e0fd27d34c50c321fdae0a28af9c35.png",
+      "image_sha256": "47579fd4631cae30630646a058b3e12ff6e0fd27d34c50c321fdae0a28af9c35",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "13054696194499947365:4",
+      "episode_id": "13054696194499947365",
+      "step_id": 4,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "Search for flights from Mexico city to Boston",
+      "instruction_sha256": "21991fb4b0d3ab7bf66b8886d6ea1eea783dd2e3b3a5f47dbfb6f1fad35e9837",
+      "source_object": "android-in-the-wild/general/general-00035-of-00321",
+      "source_record_sha256": "367444e545216b06362a7247ac93cc1ec861b173dd0ecde7cf60d282b3e05c7b",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/12467ae2e23cea42099c2acecbe6994f66c8926784684b6521cc56608be3003a.png",
+      "image_sha256": "12467ae2e23cea42099c2acecbe6994f66c8926784684b6521cc56608be3003a",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "16776413361916146026:2",
+      "episode_id": "16776413361916146026",
+      "step_id": 2,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "What's the news in Argentina?",
+      "instruction_sha256": "29be87a905e29cfc8550082d40504c01184171148f1a6fcb668c34ede8ae9e47",
+      "source_object": "android-in-the-wild/general/general-00043-of-00321",
+      "source_record_sha256": "5e5b1bb660aaf8df4926df80feeed447286e7fd897a616b2af500b6f38a1a217",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/696ce33a7922aec99925f80c0a658a1a3e569319b9943cf941ffdf287ab40686.png",
+      "image_sha256": "696ce33a7922aec99925f80c0a658a1a3e569319b9943cf941ffdf287ab40686",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "2845297965090392166:3",
+      "episode_id": "2845297965090392166",
+      "step_id": 3,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "What's the weather like in Los Angeles?",
+      "instruction_sha256": "1594d9b7e99e6ab834ca190d6c0a2e940301e3e98988efaeb7884c116069575d",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "6fd5a5d4a5a00d1ea0d65e717b770b7e39defa9fd3704167245349d31d9a885e",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/83c132250dd0bbce56d553b7393b8b5e0211f4a393734890e0bd16fc755e888b.png",
+      "image_sha256": "83c132250dd0bbce56d553b7393b8b5e0211f4a393734890e0bd16fc755e888b",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1877527179596807623:2",
+      "episode_id": "1877527179596807623",
+      "step_id": 2,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "What's on the menu at Burger King?",
+      "instruction_sha256": "4ff7ef53bd4209a2f3bcf248889d8239fc79ec74212811af945141b6ef81a94d",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "aa5d19cb6743a2ea1e2517f8b438b86a4b04279fbcb2df6c607759637f1fb2c0",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/d861ee5f3db7246824f0ed3d90d563ed949df55694d2aa2d3b2053c2d6629e6e.png",
+      "image_sha256": "d861ee5f3db7246824f0ed3d90d563ed949df55694d2aa2d3b2053c2d6629e6e",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "15136601239014364278:1",
+      "episode_id": "15136601239014364278",
+      "step_id": 1,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "What is the speed of light?",
+      "instruction_sha256": "76937d6f5a1349df5408499efe6cbc5d81db07d994f9731a4758b34816b716d9",
+      "source_object": "android-in-the-wild/general/general-00025-of-00321",
+      "source_record_sha256": "b65a091276de6a4213451cfb293967885f3d0c65c9ad95282eabf256da255331",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/dd03bcc26aa1818e9e26b6020c89632df863b07e8af704f6fda736a48661b04d.png",
+      "image_sha256": "dd03bcc26aa1818e9e26b6020c89632df863b07e8af704f6fda736a48661b04d",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "208594604759951687:0",
+      "episode_id": "208594604759951687",
+      "step_id": 0,
+      "app_id": "com.google.android.googlequicksearchbox",
+      "instruction": "Where can I buy a nice beach hat?",
+      "instruction_sha256": "8025c86286fc3869975a9fdc42ef7e2853373da53715ca3e8f9fdaeee41f3485",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "73f04cc23a18a3650d05091e5a96b9556cd237022586272cbac53ac786c7c536",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/e808f20ab43213387426fe6927b80c289c00fa0a10c38b194c4d2adfd2d0b5fd.png",
+      "image_sha256": "e808f20ab43213387426fe6927b80c289c00fa0a10c38b194c4d2adfd2d0b5fd",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "8403442680305543452:0",
+      "episode_id": "8403442680305543452",
+      "step_id": 0,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the weather like in Hong Kong?",
+      "instruction_sha256": "c59246e0f566d93e9481e41586d3445011df0991c8c1fd6527bdadf555877084",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "823d62e606ab1251c06e605f26a8ea1127759cbb2b8bcc3cd97d8b2550e6e250",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/07ccf18f2c2e8f58469c2f22de0ea293b2b5e1b763cdd89d9a0998ee98c83b0e.png",
+      "image_sha256": "07ccf18f2c2e8f58469c2f22de0ea293b2b5e1b763cdd89d9a0998ee98c83b0e",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "5260214778148711788:1",
+      "episode_id": "5260214778148711788",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "What's on the menu at Domino's?",
+      "instruction_sha256": "98851067175f1c81f3e5f9bf0aec20b3e09d5a5faee8e2c61c05358aa781e4fa",
+      "source_object": "android-in-the-wild/general/general-00008-of-00321",
+      "source_record_sha256": "b89d4e371abed43f37c4e26367bbf9806b95eaeb719255ad2b8ad78660800c73",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/122ca6deef2a780b4ddf68398187572da88651dded9d05ab173ebf46138b5ee6.png",
+      "image_sha256": "122ca6deef2a780b4ddf68398187572da88651dded9d05ab173ebf46138b5ee6",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "12172380859428428757:0",
+      "episode_id": "12172380859428428757",
+      "step_id": 0,
+      "app_id": "com.android.chrome",
+      "instruction": "Open a new Chrome private window",
+      "instruction_sha256": "c5eff761dbe6d758f60526ae8c1980d016ea2b4503392b892e2a1cd50ad4a026",
+      "source_object": "android-in-the-wild/general/general-00001-of-00321",
+      "source_record_sha256": "ad600c12c01a5dc761fe9d92d28daeb938dfebfb5e401f06bc21107fe51a6e1d",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/1be1919ad90ad03a6322cd1f238e9623792c26fc223a098715b38068cf974909.png",
+      "image_sha256": "1be1919ad90ad03a6322cd1f238e9623792c26fc223a098715b38068cf974909",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "17765723289915999826:3",
+      "episode_id": "17765723289915999826",
+      "step_id": 3,
+      "app_id": "com.android.chrome",
+      "instruction": "What time is it in San Francisco?",
+      "instruction_sha256": "5ed180df5c43cfb064249ae94f8084344327c1f5f3f61ab1174f351ab56c4f80",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "55ce5df79221f56da9ee817413ea338544f177cf7dba911bac45bdef79a54cc5",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/250a61c964dcb801b6e413b06a7bf475580f7c6fecd99e73f0570e71c4136a61.png",
+      "image_sha256": "250a61c964dcb801b6e413b06a7bf475580f7c6fecd99e73f0570e71c4136a61",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1641909565665653525:2",
+      "episode_id": "1641909565665653525",
+      "step_id": 2,
+      "app_id": "com.android.chrome",
+      "instruction": "Search for flights from Zurich to Helsinki",
+      "instruction_sha256": "1517370b0805c74d3c2543338939146818b6212ae90cc364545e878f4f84948e",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "e662b8515cdad91cc089619879918e2e30ba46e440231a30a8a82b9d7f7e6536",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/39ac1d5f080d3bd17827466fd933ab6ab4006e1b786fe81f4b78224a9437d5c0.png",
+      "image_sha256": "39ac1d5f080d3bd17827466fd933ab6ab4006e1b786fe81f4b78224a9437d5c0",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "5834574860105958690:7",
+      "episode_id": "5834574860105958690",
+      "step_id": 7,
+      "app_id": "com.android.chrome",
+      "instruction": "What's a good restaurant in Portland?",
+      "instruction_sha256": "249c6af0949956b7813f777bfda216b1bde79a21160fe5f204ef9e303393becc",
+      "source_object": "android-in-the-wild/general/general-00044-of-00321",
+      "source_record_sha256": "7323fbc661ebd98399b3af55f9b25c46042ba838142a74c599df7217f396834e",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/4f35f811821580bdc17a07f1ad82ed913b4720e31b1ad95cb5d6553e91eb6c9e.png",
+      "image_sha256": "4f35f811821580bdc17a07f1ad82ed913b4720e31b1ad95cb5d6553e91eb6c9e",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "6060869425481106805:15",
+      "episode_id": "6060869425481106805",
+      "step_id": 15,
+      "app_id": "com.android.chrome",
+      "instruction": "Who is the president of France?",
+      "instruction_sha256": "a04eb84f28444641b7be2663d9b0bc8734291dfe6dae7c0cf2abff617beb7031",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "97a829ba0c42c1fcfb611758d4cfbe59fa0379ae84e8f0bca174d972ae41bce6",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/5143aa25a283c0baf26ca5a98c2faf563ead8959a089d7d1967f07027366fdb2.png",
+      "image_sha256": "5143aa25a283c0baf26ca5a98c2faf563ead8959a089d7d1967f07027366fdb2",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7971212456355434368:1",
+      "episode_id": "7971212456355434368",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "What time is it?",
+      "instruction_sha256": "cd61bf0cc67fc2233111c91167e2abb3c652200bfe22059a166475d37366b7a8",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "9a3117b6cb10854c37ad6171d6ae7c80af9680c0c923dbe3e76518509e2771aa",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/543d9c9bb1681d9a966e596144d4987b93e6383146b6d30699e23d17da779080.png",
+      "image_sha256": "543d9c9bb1681d9a966e596144d4987b93e6383146b6d30699e23d17da779080",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "11436629033375679579:10",
+      "episode_id": "11436629033375679579",
+      "step_id": 10,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the news in Jamaica?",
+      "instruction_sha256": "1543a328f0df6dd1fd2dd78dbbbd25122425f9f40a8ba3330dfacfd508815837",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "f10db9040e8490c9928937096971b31200fc1ccb63ef72be885ae7cffa482b01",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/5619cf9fff396d48dfb289709926fbdd405a6551f001b677bca7e2a66bc8ba34.png",
+      "image_sha256": "5619cf9fff396d48dfb289709926fbdd405a6551f001b677bca7e2a66bc8ba34",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "15853693194092601991:4",
+      "episode_id": "15853693194092601991",
+      "step_id": 4,
+      "app_id": "com.android.chrome",
+      "instruction": "Search for flights from Mexico city to Boston",
+      "instruction_sha256": "21991fb4b0d3ab7bf66b8886d6ea1eea783dd2e3b3a5f47dbfb6f1fad35e9837",
+      "source_object": "android-in-the-wild/general/general-00023-of-00321",
+      "source_record_sha256": "14e15d863b3308dd997a6e2c6a8fef67d4435d53c9eefa719e9c68ed9bed44e7",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/5cddba293f35a701c108e1bb008907c3e100c19affd734eff386245a9ba1a116.png",
+      "image_sha256": "5cddba293f35a701c108e1bb008907c3e100c19affd734eff386245a9ba1a116",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7482163136779498730:4",
+      "episode_id": "7482163136779498730",
+      "step_id": 4,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the news in Vietnam?",
+      "instruction_sha256": "34b82020f4ddbbb9b27e00197b48d972d341008d1c825dac2b2e62b7f74d50db",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "02c2f4d3914ab67ddb6ddfd6919d7dce15ff983c5375f7666c63c39c61ffce22",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/5e3083d0223fa63eedac2d02ea97df25abe10507efc438d1137275a748c92af8.png",
+      "image_sha256": "5e3083d0223fa63eedac2d02ea97df25abe10507efc438d1137275a748c92af8",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "13108184857627228491:3",
+      "episode_id": "13108184857627228491",
+      "step_id": 3,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the news in Uruguay?",
+      "instruction_sha256": "2a26a64ad212a42eff42c19fd21ca0531d33ad95b5e555bc7f61f712abf2ebe8",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "123b4ba24c48b859d9ac9325301ac1b1ca6b0b1cb8283ddbad84e07fb3a7a65f",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/61fa47dd7af9756e52525cacf9975e420f8bbcf766c5a35d4a14bd817958adf6.png",
+      "image_sha256": "61fa47dd7af9756e52525cacf9975e420f8bbcf766c5a35d4a14bd817958adf6",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "12331059632035234677:5",
+      "episode_id": "12331059632035234677",
+      "step_id": 5,
+      "app_id": "com.android.chrome",
+      "instruction": "What is the capital of Brazil?",
+      "instruction_sha256": "1bb2f7bfcea048cbc97b5639ccaf367ca354e33319f39e0b72fa8256df73a59e",
+      "source_object": "android-in-the-wild/general/general-00017-of-00321",
+      "source_record_sha256": "4e3f56f239c63c8fdb8211501804e76e2af60e4579bbad17e57944783eabdbe6",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/79d202f7e99dc34ad9b38198998a7084c3b6369d92c49ebd42a2dee87417be8b.png",
+      "image_sha256": "79d202f7e99dc34ad9b38198998a7084c3b6369d92c49ebd42a2dee87417be8b",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7827133217840436025:7",
+      "episode_id": "7827133217840436025",
+      "step_id": 7,
+      "app_id": "com.android.chrome",
+      "instruction": "Where can I buy a nice beach blanket?",
+      "instruction_sha256": "10feef2f84665c591ceb234d2d2d13a7dd1a34075498a7c008fa9fa92f0eaaa9",
+      "source_object": "android-in-the-wild/general/general-00017-of-00321",
+      "source_record_sha256": "466b27f5720b4077a4a801830e0658723a02f6d8f418590379449990f7735af8",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/79e3cfae8149dca963a874f79f2f2eed2e0044704af61e31110ac8743be15cd2.png",
+      "image_sha256": "79e3cfae8149dca963a874f79f2f2eed2e0044704af61e31110ac8743be15cd2",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "1990822375853345675:1",
+      "episode_id": "1990822375853345675",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "Search for hotels in Paris",
+      "instruction_sha256": "88c710d46a5ba0218d6ffd8a935b1c181b304a288618be56791f7925d67d0502",
+      "source_object": "android-in-the-wild/general/general-00009-of-00321",
+      "source_record_sha256": "a0095cbc184c40cd2598f2c755608974066c2c0bb844353a8577ca23aa3791e4",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/97d9768f3765eb87c5bb02b964c7798809b655a69778865e72750407284741b8.png",
+      "image_sha256": "97d9768f3765eb87c5bb02b964c7798809b655a69778865e72750407284741b8",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "18146040731568178169:3",
+      "episode_id": "18146040731568178169",
+      "step_id": 3,
+      "app_id": "com.android.chrome",
+      "instruction": "Search for a new highlighter",
+      "instruction_sha256": "a006b5ce423ec765f85289e4bee66fad35a6b1103b7248bfa5a174ca5d413bf6",
+      "source_object": "android-in-the-wild/general/general-00016-of-00321",
+      "source_record_sha256": "3c29890420a3bcbe57dd4521376351051cf5a5ddc0d015eb88ae4afec3595fa0",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/9ca23b455af49bcc767d70ddc5cbd9db673b7b90720cfb1d18fe6f62f87a126f.png",
+      "image_sha256": "9ca23b455af49bcc767d70ddc5cbd9db673b7b90720cfb1d18fe6f62f87a126f",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "2751152507731574531:6",
+      "episode_id": "2751152507731574531",
+      "step_id": 6,
+      "app_id": "com.android.chrome",
+      "instruction": "How do I get to the nearest Best Buy?",
+      "instruction_sha256": "e15ba55a1e1b30d3e7f51f06e3a67b16d1719fdcd3d707fdc3a9b6fd49c2f909",
+      "source_object": "android-in-the-wild/general/general-00017-of-00321",
+      "source_record_sha256": "3e86e91a81377f3a77a679e862acb6d47a0d205581aa8d3ac6abd6958462b352",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/9f8a57601e7a082bd5a6f4eb7b408d931f84e5d8b717e94e20f62d5f50bde402.png",
+      "image_sha256": "9f8a57601e7a082bd5a6f4eb7b408d931f84e5d8b717e94e20f62d5f50bde402",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7448280192220116232:2",
+      "episode_id": "7448280192220116232",
+      "step_id": 2,
+      "app_id": "com.android.chrome",
+      "instruction": "What's the weather like in Johannesburg?",
+      "instruction_sha256": "b308b1f7b215f92de05125fe9d1146bb9862698a6e8533cf43fbde37691b1df8",
+      "source_object": "android-in-the-wild/general/general-00028-of-00321",
+      "source_record_sha256": "beb55dfb879abf883a711bd06abe17321a0441af72b8c4a57aad974790ff9bc2",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/a0cfb44d9cda57dc343cf3143e8ad5eb857cd9ccf0115a8d83119dba00de9e7d.png",
+      "image_sha256": "a0cfb44d9cda57dc343cf3143e8ad5eb857cd9ccf0115a8d83119dba00de9e7d",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "11559383729981099446:0",
+      "episode_id": "11559383729981099446",
+      "step_id": 0,
+      "app_id": "com.android.chrome",
+      "instruction": "How do I get to the nearest Target?",
+      "instruction_sha256": "f89e07385a004fa785b02f0246a8c302da593a16812eba6f017dd5dc4e868f94",
+      "source_object": "android-in-the-wild/general/general-00025-of-00321",
+      "source_record_sha256": "489cbbe838b3a5cf8554c2221356fd959eb5e8da16d19eed4edffc37358a1b68",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/b6bda0662787754a8978118208977f13b7b257ad43e951115c7d3077274a4178.png",
+      "image_sha256": "b6bda0662787754a8978118208977f13b7b257ad43e951115c7d3077274a4178",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "17903590750002832987:2",
+      "episode_id": "17903590750002832987",
+      "step_id": 2,
+      "app_id": "com.android.chrome",
+      "instruction": "How much does a 2 bedroom apartment rent for in New York?",
+      "instruction_sha256": "3514a1b267831463571a6e74eb448b517f1e261b8c8902f01806f1fdd048e9b9",
+      "source_object": "android-in-the-wild/general/general-00023-of-00321",
+      "source_record_sha256": "28781834e4185f0d19402d47f0007cadf444b57196e44efa55d169b20405b232",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/c763cf5b2effa3860a536e7d31adb552e2c30c498214dc51aa69fccb1b3fad0d.png",
+      "image_sha256": "c763cf5b2effa3860a536e7d31adb552e2c30c498214dc51aa69fccb1b3fad0d",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "13737182162585227244:1",
+      "episode_id": "13737182162585227244",
+      "step_id": 1,
+      "app_id": "com.android.chrome",
+      "instruction": "Search for flights from NYC to Tokyo",
+      "instruction_sha256": "68d4e77b037ffa6659945ae03a354091723fa268debdf45cd2d01ae8d99503aa",
+      "source_object": "android-in-the-wild/general/general-00013-of-00321",
+      "source_record_sha256": "fba484c4b5eab3e9d85ebd140284bd2b89c9d4b1a932eeaa40bddb22e82e4024",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/e207e9d456075773b37cfae96a56ddf1cb78b52e9dd97037882c71c9701ba0ad.png",
+      "image_sha256": "e207e9d456075773b37cfae96a56ddf1cb78b52e9dd97037882c71c9701ba0ad",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "8950205092424420117:0",
+      "episode_id": "8950205092424420117",
+      "step_id": 0,
+      "app_id": "com.android.chrome",
+      "instruction": "Where can I buy a nice beach blanket?",
+      "instruction_sha256": "10feef2f84665c591ceb234d2d2d13a7dd1a34075498a7c008fa9fa92f0eaaa9",
+      "source_object": "android-in-the-wild/general/general-00009-of-00321",
+      "source_record_sha256": "36c8a9ce0c2040259d707127e693b4df7108c351e1d4c17dd866cd6949f3b1a1",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/e2609e8ff3fb0c393256a2ec60d68ed06e3e29b6d48a06087c543b8393684ec5.png",
+      "image_sha256": "e2609e8ff3fb0c393256a2ec60d68ed06e3e29b6d48a06087c543b8393684ec5",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "12683914528459570978:10",
+      "episode_id": "12683914528459570978",
+      "step_id": 10,
+      "app_id": "bbc.mobile.news.ww",
+      "instruction": "Install the News app",
+      "instruction_sha256": "f6836a0670d0735d79c1a21e83ca77dbbb630f280e60b2d36e737fadcc0a5c64",
+      "source_object": "android-in-the-wild/general/general-00035-of-00321",
+      "source_record_sha256": "8927888a5d46939bece9fd7470b514c2807157c5777b82b8449670082ffc4b47",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/1dd2e0248fbb776c8a14dd76d314cafcb82055d03f0225863b6f6c067940a60e.png",
+      "image_sha256": "1dd2e0248fbb776c8a14dd76d314cafcb82055d03f0225863b6f6c067940a60e",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "10118531377991899577:12",
+      "episode_id": "10118531377991899577",
+      "step_id": 12,
+      "app_id": "com.facebook.katana",
+      "instruction": "Check the settings for the Facebook app",
+      "instruction_sha256": "19291c30d990d4b3b717bac3d919ae64d1fe6b59089fd7fe7f180c2a2c2ba420",
+      "source_object": "android-in-the-wild/general/general-00046-of-00321",
+      "source_record_sha256": "b8d1dd17d8eed627044d3ff3b0ed1238eef9bc53c1d0b3c934a7795143d1d337",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/373927104eb8b6caf3acbad0b2f49638067d3784f03d3ef3c224090fb5749281.png",
+      "image_sha256": "373927104eb8b6caf3acbad0b2f49638067d3784f03d3ef3c224090fb5749281",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "16085273296455767348:9",
+      "episode_id": "16085273296455767348",
+      "step_id": 9,
+      "app_id": "com.amazon.dee.app",
+      "instruction": "Check the settings for the Amazon Alexa app",
+      "instruction_sha256": "af63e9c1a5720b0bfd89bd48d1f7d8ddc5421984cdd3b9352ab310a164e18802",
+      "source_object": "android-in-the-wild/general/general-00009-of-00321",
+      "source_record_sha256": "4b2a77068a49052c14768820e589e877027873fb40a4323b2409c54cac92f46e",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/50073a740e186ea6611d4c41f2977c3830ed12456de22edfc192eac5636163af.png",
+      "image_sha256": "50073a740e186ea6611d4c41f2977c3830ed12456de22edfc192eac5636163af",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "9875995740705054549:2",
+      "episode_id": "9875995740705054549",
+      "step_id": 2,
+      "app_id": "com.google.android.gms",
+      "instruction": "Install the CNN app",
+      "instruction_sha256": "a616b4bb5a5ad0bc47ddddb79b74a1450ab1b699186963849d19b5b6bb16b075",
+      "source_object": "android-in-the-wild/general/general-00008-of-00321",
+      "source_record_sha256": "308c2711cbb47ccba43654cd8f36be8cbde96f27e1c68a146f4adc89bc6c72e6",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/ac2553015ca379998b641899874007e6d040b8f15e9fd1db9991dc2482abdf24.png",
+      "image_sha256": "ac2553015ca379998b641899874007e6d040b8f15e9fd1db9991dc2482abdf24",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "2247237893045084693:3",
+      "episode_id": "2247237893045084693",
+      "step_id": 3,
+      "app_id": "com.google.android.calendar",
+      "instruction": "Open the calendar and show me this week's events?",
+      "instruction_sha256": "60de375b3cfaef089df06f74b010fa4027baac54950f4ef5f8d572bef2a23b4e",
+      "source_object": "android-in-the-wild/general/general-00001-of-00321",
+      "source_record_sha256": "c9156b05383bf66225571092cceada25d4173993c89a92f5f4a0d1026bb7ba1f",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/ac70370f7934ebd12216734c298694d0ce725362d4d6392fcdfa1427292f6534.png",
+      "image_sha256": "ac70370f7934ebd12216734c298694d0ce725362d4d6392fcdfa1427292f6534",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "14490094236211629839:2",
+      "episode_id": "14490094236211629839",
+      "step_id": 2,
+      "app_id": "com.google.android.deskclock",
+      "instruction": "Set an alarm for 10am",
+      "instruction_sha256": "4821c76c3e4e7db6a7dacacf73397a2c03194abc3f1a5cd6f3dc3b3c188ae4a5",
+      "source_object": "android-in-the-wild/general/general-00041-of-00321",
+      "source_record_sha256": "88cf4d40bf27d698c67259bfb76fc4d44a4313649c04e8c5a4208b53625b90ad",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/5c0556f530bcb9a5faea137060b99da5b9c1632b52c48c0d3cc752f23682cba3.png",
+      "image_sha256": "5c0556f530bcb9a5faea137060b99da5b9c1632b52c48c0d3cc752f23682cba3",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  },
+  {
+    "data": {
+      "source_id": "7768242821813260862:3",
+      "episode_id": "7768242821813260862",
+      "step_id": 3,
+      "app_id": "com.android.vending",
+      "instruction": "Install the Starbucks app",
+      "instruction_sha256": "6250cf409f2effc8a5ad4f911e1dae215897c8a74af1be0f30e0b7d41b88109b",
+      "source_object": "android-in-the-wild/general/general-00038-of-00321",
+      "source_record_sha256": "44dd4f603e060f0dd2cb5a3d2f9a3ca06a13090864087a74d3d0255250092ea2",
+      "license": "CC-BY-4.0",
+      "image": "/data/local-files/?d=images/9fdd6f461178a6e86f8cd738a134ffc9872ae044b5d73ed51bc628e28d213b71.png",
+      "image_sha256": "9fdd6f461178a6e86f8cd738a134ffc9872ae044b5d73ed51bc628e28d213b71",
+      "split": "train",
+      "instruction_origin": "AITW original source goal"
+    }
+  }
+]

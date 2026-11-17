@@ -1,0 +1,27 @@
+{
+  "migration_plan_count": 0,
+  "database_opened_read_only": true,
+  "existing_account_verified": true,
+  "effective_settings": {
+    "HOSTNAME": "http://127.0.0.1:8080",
+    "FRONTEND_HOSTNAME": "http://127.0.0.1:8080",
+    "DOMAIN_FROM_REQUEST": false,
+    "ALLOWED_HOSTS": [
+      "*"
+    ],
+    "CSRF_TRUSTED_ORIGINS": [],
+    "CORS_ALLOW_ALL_ORIGINS": true,
+    "SESSION_COOKIE_NAME": "sessionid",
+    "SESSION_COOKIE_DOMAIN": null,
+    "SESSION_COOKIE_SECURE": false,
+    "SESSION_COOKIE_SAMESITE": "Lax",
+    "CSRF_COOKIE_NAME": "csrftoken",
+    "CSRF_COOKIE_DOMAIN": null,
+    "CSRF_COOKIE_SECURE": false,
+    "CSRF_COOKIE_SAMESITE": "Lax",
+    "USE_X_FORWARDED_HOST": false,
+    "USE_X_FORWARDED_PORT": false,
+    "SECURE_PROXY_SSL_HEADER": null,
+    "SESSION_ENGINE": "django.contrib.sessions.backends.signed_cookies"
+  }
+}

@@ -1,0 +1,124 @@
+[
+  {
+    "pid": 537,
+    "uid": 19128,
+    "argv": [
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+      "-u",
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+      "--cohort",
+      "surgen",
+      "--model",
+      "UNI2",
+      "--seed",
+      "20261022",
+      "--mode",
+      "train"
+    ],
+    "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+    "state": "R",
+    "parent": 26041,
+    "start_ticks": "2933320490",
+    "gpu_assignment": "1",
+    "classification": "genuine_training_job"
+  },
+  {
+    "pid": 1471,
+    "uid": 19128,
+    "argv": [
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+      "-u",
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+      "--cohort",
+      "mbc",
+      "--model",
+      "UNI2",
+      "--seed",
+      "20261022",
+      "--mode",
+      "train"
+    ],
+    "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+    "state": "R",
+    "parent": 26041,
+    "start_ticks": "2933826595",
+    "gpu_assignment": "3",
+    "classification": "genuine_training_job"
+  },
+  {
+    "pid": 1917,
+    "uid": 19128,
+    "argv": [
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+      "-u",
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+      "--cohort",
+      "surgen",
+      "--model",
+      "UNI2",
+      "--seed",
+      "20261023",
+      "--mode",
+      "train"
+    ],
+    "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+    "state": "R",
+    "parent": 26041,
+    "start_ticks": "2933988628",
+    "gpu_assignment": "0",
+    "classification": "genuine_training_job"
+  },
+  {
+    "pid": 3295,
+    "uid": 19128,
+    "argv": [
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+      "-u",
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+      "--cohort",
+      "mbc",
+      "--model",
+      "UNI2",
+      "--seed",
+      "20261023",
+      "--mode",
+      "train"
+    ],
+    "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+    "state": "R",
+    "parent": 26041,
+    "start_ticks": "2934050644",
+    "gpu_assignment": "2",
+    "classification": "genuine_training_job"
+  },
+  {
+    "pid": 26041,
+    "uid": 19128,
+    "argv": [
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+      "-u",
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/controller.py"
+    ],
+    "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+    "state": "S",
+    "parent": 1,
+    "start_ticks": "2912061385",
+    "gpu_assignment": "",
+    "classification": "genuine_training_job"
+  },
+  {
+    "pid": 39703,
+    "uid": 19128,
+    "argv": [
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+      "-u",
+      "scripts/gpu_utilization_supplement.py"
+    ],
+    "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+    "state": "T",
+    "parent": 1,
+    "start_ticks": "2754188734",
+    "gpu_assignment": "",
+    "classification": "gpu_holder_keepalive"
+  }
+]

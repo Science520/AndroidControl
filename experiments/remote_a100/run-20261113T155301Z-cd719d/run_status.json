@@ -1,0 +1,22 @@
+{
+  "run_id": "run-20261113T155301Z-cd719d",
+  "state": "awaiting_human_review_and_resource_clarification",
+  "human_approved_groups": 0,
+  "evaluated_groups": 0,
+  "models_downloaded": [],
+  "models_completed_inference": [],
+  "training_executed": false,
+  "phases": {
+    "0": "environment_verified_GPU_allocation_blocked_no_holders_changed",
+    "1": "remote_repository_preserved_Linux_review_runtime_ready_tests_passed",
+    "2": "explicit_reconciliation_workflow_ready_20_personal_reviews_pending",
+    "3": "empty_approved_only_snapshot_verified",
+    "4": "pinned_metadata_verified_downloads_blocked_quota_unconfirmed",
+    "5": "not_ready_inference_environment_and_native_adapters_not_validated",
+    "6": "blocked_no_approved_data_weights_GPU_allocation_or_smoke_tests",
+    "7": "not_applicable_no_predictions",
+    "8": "blocked_Experiment_1_not_completed_and_reviewed",
+    "9": "preparation_and_blocker_reports_written_no_experimental_claim"
+  },
+  "hypothesis": "untested"
+}

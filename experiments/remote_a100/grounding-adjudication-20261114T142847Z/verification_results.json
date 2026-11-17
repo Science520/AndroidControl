@@ -1,0 +1,22 @@
+{
+  "prior_manifests": [
+    {
+      "run": "native-eval-20261114T112308Z",
+      "sealed_files_verified": 73
+    },
+    {
+      "run": "native-parser-audit-20261114T113243Z",
+      "sealed_files_verified": 115
+    }
+  ],
+  "examples": 10,
+  "valid_outputs": 10,
+  "exact_box_hits": 7,
+  "source_records_verified": 10,
+  "human_annotations_verified": 10,
+  "inference_run": false,
+  "gpu_used": false,
+  "coordinate_repairs": 0,
+  "clamped_points": 0,
+  "replay_performed": false
+}

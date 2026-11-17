@@ -1,0 +1,22 @@
+{
+  "source_schedule_sha256": "28b4b4009a81f98d1113c4ad7cc08ec7801ef2d384e5542994adc87b433c0c6c",
+  "approved_new_variants": 0,
+  "eligible_screens": 456,
+  "reference_examples": 1434,
+  "tokens": 574371,
+  "updates": 359,
+  "reference_status": 0,
+  "distinct_status": 2,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+  "formal_conflict": "For each slot j all eligible alternatives on that screenshot have the same instruction h_j. Therefore sum_jc x_jc * 1[h_c != h_j] = 0, contradicting the required >=1. This holds before token constraints.",
+  "methods": {
+    "random": "no identifiable comparison",
+    "quality": "no identifiable comparison",
+    "difficulty": "no identifiable comparison",
+    "embedding_diversity": "no identifiable comparison",
+    "pair_preserving": "no identifiable comparison",
+    "exact_weasel": "no identifiable comparison",
+    "relational_utility": "no identifiable comparison"
+  },
+  "decision": "no training; await independent review and re-solve with measured tokens and genuinely different selected instruction multisets"
+}

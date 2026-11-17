@@ -1,0 +1,7 @@
+Locate the single screen control requested by the instruction in the image.
+Return exactly one JSON object, without reasoning or Markdown.
+For a click: {"state":"click","x":0.5,"y":0.5}.
+x and y must be numbers in [0,1], measured from the left and top of the image.
+If the requested action cannot be grounded from this image, return
+{"state":"abstain","reason":"brief reason"}.
+Instruction (JSON string): {instruction}

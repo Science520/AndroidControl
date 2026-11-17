@@ -1,0 +1,13 @@
+{
+  "runtime": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review",
+  "relocations": [
+    {
+      "old": "/Users/audrey/Desktop/AndroidControl/state/pilot_reviews/session-20261112T083006.558954Z-b93865",
+      "new": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/state/pilot_reviews/session-20261112T083006.558954Z-b93865",
+      "immutable_session_bytes_changed": false
+    }
+  ],
+  "database_method": "SQLite online backup",
+  "original_db_sha256": "a2493914a24f09b4dc631e00759f8eb68bef118b1ae1f3da70607aac0ebce41d",
+  "copied_db_sha256": "40af005e90134d55562c17ad13e2e0a8c0e60da45bad70f61152f8b2808e542f"
+}

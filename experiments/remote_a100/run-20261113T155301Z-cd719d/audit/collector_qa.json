@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "submitted": 19,
+    "rejected": 1,
+    "candidates": 88,
+    "valid_groups": 0,
+    "approved": 0,
+    "expanded_instructions": 0,
+    "different_screenshots": 0,
+    "episodes": 0,
+    "known_apps": 0,
+    "pilot": 0,
+    "candidate_pilot": 20,
+    "conflict_candidates": 0,
+    "needs_context": 0,
+    "needs_review": 0,
+    "draft": 0,
+    "duplicate_observations": 0
+  },
+  "issues": {
+    "not_reviewed": 20,
+    "not_imported": 68
+  },
+  "contrast_types": {},
+  "languages": {},
+  "text_origins": {},
+  "review_types": {},
+  "source_audit": {
+    "artifacts_verified": 1129,
+    "imported_episodes": 40,
+    "full_upstream_objects_verified": 0,
+    "stream_prefixes": 1,
+    "duplicate_check_scope": "Duplicate/leakage checks cover imported observations only, not unread episodes or the full upstream corpus."
+  },
+  "scientific_limit": "结构校验与复核记录不证明同义性、语义互斥或 B 分支执行成功；由人判断。",
+  "selection": {
+    "language": "en",
+    "exclude_pilot": false,
+    "annotation_policy": "newest updated_at then ID; pending draft/cancel blocks; newest review project; exact source revision binding"
+  }
+}

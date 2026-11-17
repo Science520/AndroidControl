@@ -1,0 +1,447 @@
+[
+  {
+    "repo": "Yuxiang007/AMEX",
+    "revision": "17196b29c88dd48a7fb90ef9131bc5c7bf39f26e",
+    "license": "cc-by-4.0",
+    "file_count": 26,
+    "total_bytes": 93606581850,
+    "files": [
+      {
+        "rfilename": "AMEX/element_anno.zip",
+        "blobId": "a43ddb505d3b562aabadd54e3b29566f32ab0026",
+        "size": 115510591,
+        "lfs": {
+          "sha256": "af89e503d114ea14c1e362b32e5503ff566acdf1c0e9ff2021745b3dba72d939",
+          "size": 115510591,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "AMEX/instruction_anno.zip",
+        "blobId": "7e3e21ba3c1911802b76f2be44c06383bb029f63",
+        "size": 3105724,
+        "lfs": {
+          "sha256": "673d89f1fee1b3be6ec8c3c380e24768265c04f0ece87d852ff185b05daa585a",
+          "size": 3105724,
+          "pointerSize": 132
+        }
+      },
+      {
+        "rfilename": "AMEX/screenshot.zip",
+        "blobId": "831551665b45602d842d3b46cacbf3bacbf1b6cd",
+        "size": 7581961664,
+        "lfs": {
+          "sha256": "713db91427bbdbe3e21ec82e65c08f82beb475dd1824dea0684c1e444fe61d57",
+          "size": 7581961664,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-1.json",
+        "blobId": "4647477cf7f5974858b0c40393bcc186ce8b5799",
+        "size": 2870
+      },
+      {
+        "rfilename": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-2.json",
+        "blobId": "a3d1a8deb83cf16b3c903bbe9db02da544c6b31a",
+        "size": 12284
+      },
+      {
+        "rfilename": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-3.json",
+        "blobId": "5c72336ec1430c1929c86ec6e610ad00835d2da5",
+        "size": 15663
+      },
+      {
+        "rfilename": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-4.json",
+        "blobId": "58c6896290baa5f3628c5d5390c8606a9e2fa7c9",
+        "size": 14315
+      },
+      {
+        "rfilename": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-5.json",
+        "blobId": "edcdf562f047f9e1dcab3d42203a8b779f2cd1c6",
+        "size": 15104
+      },
+      {
+        "rfilename": "sample/instruction_anno/instruction_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64.json",
+        "blobId": "cca500e0f7e0ac61514ec0142b325f43a7c7bf15",
+        "size": 4006
+      }
+    ]
+  },
+  {
+    "repo": "mllmTeam/MobileViews",
+    "revision": "c734715eb90a8f3ac0c80973f93ee63950e5a8c8",
+    "license": "mit",
+    "file_count": 124,
+    "total_bytes": 475471584279,
+    "files": [
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Index_CSV.zip",
+        "blobId": "2a806ba870e207aa0250a88342a67ea820f85e16",
+        "size": 304504
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/OneExample.zip",
+        "blobId": "0dc92e6bee887f6f827483a63794a033993fbf5f",
+        "size": 45330097,
+        "lfs": {
+          "sha256": "aeb8ce6d468316dbfb8662cc7d8928438c89535105ac5faa8d58c78d67af43a0",
+          "size": 45330097,
+          "pointerSize": 133
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/001_8348.zip",
+        "blobId": "26544b8511a5458d327346cffdae79ec41c29c4b",
+        "size": 2698927677,
+        "lfs": {
+          "sha256": "82334f488b7309b17832a53b3e2ad0fb4365d41b408a8dd7af92344d84d0a808",
+          "size": 2698927677,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/002_5990.zip",
+        "blobId": "b8ad2826041bade94673053acf88a5ee0312a6ca",
+        "size": 1976333015,
+        "lfs": {
+          "sha256": "0bac80e227099767d7b61723543d0af37790d58f3103cd648271eca31a6177b5",
+          "size": 1976333015,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/003_11909.zip",
+        "blobId": "c9ac7210ef4a155ad6d7abe97ab0944e395afbab",
+        "size": 4143262054,
+        "lfs": {
+          "sha256": "584bf3204aae99363de281b5a0a00d646406d4bc19d9b9de2a200e8813225ad7",
+          "size": 4143262054,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/004_5072.zip",
+        "blobId": "f7662066d8454a914574a392c8476f99ad63612d",
+        "size": 1945728982,
+        "lfs": {
+          "sha256": "5d16968a26244c75cc39815c7aba96c7f4c1443d622a9b6b8773f8dd82cb85f7",
+          "size": 1945728982,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/005_6716.zip",
+        "blobId": "ee9d551cb4bdfcbc11e5cc312c252f9a5d80c5f4",
+        "size": 2602459314,
+        "lfs": {
+          "sha256": "aa7b8d6af1372fce3b83066204482b5554c43da51eb1ac3b7b004fa001ad3852",
+          "size": 2602459314,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/006_7714.zip",
+        "blobId": "c90fbf0f5e755583f69c286bc58593764414dde0",
+        "size": 3272740687,
+        "lfs": {
+          "sha256": "6234acd39cf5d9ce6d8956c7364df17966ca07fee76249fcca9e0244f7ec8a8e",
+          "size": 3272740687,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/007_5969.zip",
+        "blobId": "7ebd4f812cfaa9b871cc9d67422f9aa711d47421",
+        "size": 2142009532,
+        "lfs": {
+          "sha256": "161ba37cbef9870e3011754604415887f8901e5cde0a01974c27acdba678e380",
+          "size": 2142009532,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/008_8541.zip",
+        "blobId": "0b71e807a757de8be6b9bf89ef26de3e4016beb2",
+        "size": 3378980386,
+        "lfs": {
+          "sha256": "a4db0a41b6f55d52952195da033084b31f26d40778285873123dba059e3b6613",
+          "size": 3378980386,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/009_1666.zip",
+        "blobId": "f06d9f192c6b9f75f7b1153b1410f39fdc0ac3cd",
+        "size": 530051222,
+        "lfs": {
+          "sha256": "ca8abf078475216a5f2826e78440803773de700a68fef8b9760ab7f08a9850d5",
+          "size": 530051222,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/010_748.zip",
+        "blobId": "dc7205651a592e9206b4e801e247bfc693a95af4",
+        "size": 330156917,
+        "lfs": {
+          "sha256": "66284e3d4ccdbed6b675800b94a736d26fee647145523a34a926e80cf9f192ab",
+          "size": 330156917,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/011_1152.zip",
+        "blobId": "8a297554ab98352e6726e795610981dfe4b1bda6",
+        "size": 397259655,
+        "lfs": {
+          "sha256": "cb6773dc2f8e1461f2e840c64ff93b7425cda19caaefd7ed77ac053f9ce8ca99",
+          "size": 397259655,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/012_1138.zip",
+        "blobId": "a98d01efd3a2384cd531483c3a91f0d991f2b7a1",
+        "size": 433642763,
+        "lfs": {
+          "sha256": "cb93141ad7d844884d6b5ec2ca07f531f6d4b8ac1d8e8cbd0a249743f9190933",
+          "size": 433642763,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/013_1460.zip",
+        "blobId": "d983d4db2cb51c1160716d75ff17ebd7947297ba",
+        "size": 506674152,
+        "lfs": {
+          "sha256": "efce48530e5807251e5cdf96b2a53418ef551b68851988a66449e16d57e905b1",
+          "size": 506674152,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/014_822.zip",
+        "blobId": "337226b78d9d8b73991cab7249cf55ac1a6f99c1",
+        "size": 352563104,
+        "lfs": {
+          "sha256": "65b9b86a5640d4a8fb731633c2ff6684148f0d0f05e34e8171a20b3ff7ae56e1",
+          "size": 352563104,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/015_2286.zip",
+        "blobId": "6cfe449d609a109a915bd5de363a642c81646a9c",
+        "size": 798680416,
+        "lfs": {
+          "sha256": "9ad43b1e69544f885e03d51a7c888f005763db800294108590e5907c6585cba7",
+          "size": 798680416,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/016_870.zip",
+        "blobId": "3498ff8d094bf00b56e0faa14805ee11b082b580",
+        "size": 375319609,
+        "lfs": {
+          "sha256": "4f46075f3a2efe7ea355ed768aa70b2c00ce1dbf098b4095890fd8b4b3432ba6",
+          "size": 375319609,
+          "pointerSize": 134
+        }
+      }
+    ]
+  },
+  {
+    "repo": "alibabagroup/CMGUI",
+    "revision": "bd62dc5652ba565341a8217398aa251cc5aca6d5",
+    "license": "cc-by-4.0",
+    "file_count": 40,
+    "total_bytes": 175267654043,
+    "files": [
+      {
+        "rfilename": "episode_annotation_test.jsonl",
+        "blobId": "d7e23242f03e858d8c9acac0cc39add87ef8e053",
+        "size": 708768
+      },
+      {
+        "rfilename": "episode_annotation_train.jsonl",
+        "blobId": "ef203afce4404cbe8d7d148d4a6ca433510e8f00",
+        "size": 27640096,
+        "lfs": {
+          "sha256": "20ae9cdab52e8e5bd66f18c076ab9690bd720687162c4ad697cab257b5d1ba0a",
+          "size": 27640096,
+          "pointerSize": 133
+        }
+      },
+      {
+        "rfilename": "screenshot_zip/screenshot_test.zip",
+        "blobId": "f922f6a6c314116e3ea9f05b4bcd354862143a81",
+        "size": 4499514184,
+        "lfs": {
+          "sha256": "bdaf0a35018599e9b6ac83f89915612735479b9e45fdacd924c46082005afb55",
+          "size": 4499514184,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "screenshot_zip/screenshot_train.zip",
+        "blobId": "66d47a4340bb01e13f96fc03ecdae7bab086ac02",
+        "size": 1185035928,
+        "lfs": {
+          "sha256": "8a63d81d0238533062c69368ccacc5a76b58f6112bb6b9fbdacf86cf344e7156",
+          "size": 1185035928,
+          "pointerSize": 135
+        }
+      }
+    ]
+  },
+  {
+    "repo": "lgy0404/MemGUI-3K",
+    "revision": "003822b5aa3d5450232b8e6305d3094f564a1cf1",
+    "license": "apache-2.0",
+    "file_count": 12,
+    "total_bytes": 48714083624,
+    "files": [
+      {
+        "rfilename": "image_archives/images.zip",
+        "blobId": "770c732b5b72f4deacbcfb8169c8a00d4e58e59e",
+        "size": 5223032870,
+        "lfs": {
+          "sha256": "a4c7322ae5aaf944abd68f75fa5f2bf276bd5891fa2fc9c67493eb3ed83e7561",
+          "size": 5223032870,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "metadata.json",
+        "blobId": "e3b8b5502b89ca39540c1668f0d95e63a66ec582",
+        "size": 3926
+      },
+      {
+        "rfilename": "split.json",
+        "blobId": "54c25908ad68d1c15887f28037ba6033a1b52cdf",
+        "size": 2541631
+      },
+      {
+        "rfilename": "test_trajectories.jsonl",
+        "blobId": "c8d744a154b18056818a01b0fe9c7cb7964ab983",
+        "size": 53274335,
+        "lfs": {
+          "sha256": "8c6cb21e017b8e0f68327d25e17efd9bffe4c4cfeea2229d03bfae645ce97181",
+          "size": 53274335,
+          "pointerSize": 133
+        }
+      },
+      {
+        "rfilename": "train_trajectories.jsonl",
+        "blobId": "a2cf071b36920d251c35b78b9ea4a1d943b6f22c",
+        "size": 485544663,
+        "lfs": {
+          "sha256": "7d093184e05508f50bcc6a9584fe5af1686a693bcb8b8d5dd50d55d039095a03",
+          "size": 485544663,
+          "pointerSize": 134
+        }
+      }
+    ]
+  },
+  {
+    "repo": "UI-MOPD/Uni-GUI-OpenMobile",
+    "revision": "774eb20f97724bf64faa9e66b1572f05b1688e38",
+    "license": "apache-2.0",
+    "file_count": 41539,
+    "total_bytes": 9384688170,
+    "files": [
+      {
+        "rfilename": "split1_1004_ExpenseAddMultipleFromGallery/result.json",
+        "blobId": "cd1d571ea59b5cc722651558591f302a1080700e",
+        "size": 57135
+      },
+      {
+        "rfilename": "split1_1004_ExpenseAddMultipleFromGallery/task.json",
+        "blobId": "df600646ce098d050bf50389ab44d09a21cf61f1",
+        "size": 36347
+      },
+      {
+        "rfilename": "split1_1005_SimpleCalendarNextMeetingWithPerson/result.json",
+        "blobId": "7b62305ba15cbbc02be6e6d3d6f4edff2ba213c9",
+        "size": 4066
+      },
+      {
+        "rfilename": "split1_1005_SimpleCalendarNextMeetingWithPerson/task.json",
+        "blobId": "0ca0b0defe9cffa913f4f29b98d777e432b2219d",
+        "size": 8540
+      },
+      {
+        "rfilename": "split1_1006_ExpenseAddSingle/result.json",
+        "blobId": "7d5e0c4ab83d4a42fea74df8f52800f5b221ffb9",
+        "size": 46667
+      },
+      {
+        "rfilename": "split1_1006_ExpenseAddSingle/task.json",
+        "blobId": "1dbd4284800c7c1879be9191076ba3e1e84e1d17",
+        "size": 29868
+      },
+      {
+        "rfilename": "split1_1007_SystemBrightnessMaxVerify/result.json",
+        "blobId": "f5afdab0f8ee279c1e9e10d68aee351cbf3fc12a",
+        "size": 13964
+      },
+      {
+        "rfilename": "split1_1007_SystemBrightnessMaxVerify/task.json",
+        "blobId": "6f7c8ee5d94efc6e94ddf49a45a5ece6cd250ce5",
+        "size": 18875
+      },
+      {
+        "rfilename": "split1_1008_SimpleCalendarAddRepeatingEvent/result.json",
+        "blobId": "c3ba2150eeab87e036f96b066a430e353a84afa4",
+        "size": 24437
+      },
+      {
+        "rfilename": "split1_1008_SimpleCalendarAddRepeatingEvent/task.json",
+        "blobId": "c2b6abea125df931538b04c0a253e0091d287151",
+        "size": 24026
+      },
+      {
+        "rfilename": "split1_1009_TasksCompletedTasksForDate/result.json",
+        "blobId": "fd08db39ec752e37720f1566f58f9724c21e8483",
+        "size": 6154
+      },
+      {
+        "rfilename": "split1_1009_TasksCompletedTasksForDate/task.json",
+        "blobId": "7d0f3014159939455e4f7072dabf08b23302c2eb",
+        "size": 11731
+      },
+      {
+        "rfilename": "split1_100_ClockTimerEntry/result.json",
+        "blobId": "fb09262454ba54a03e04fca2a73db7d1cf24a1be",
+        "size": 32188
+      },
+      {
+        "rfilename": "split1_100_ClockTimerEntry/task.json",
+        "blobId": "a24dcb253670303257b6cf1319b53387898cfbdc",
+        "size": 28646
+      },
+      {
+        "rfilename": "split1_1010_SystemBluetoothTurnOnVerify/result.json",
+        "blobId": "9daba155422f375f46d104c3ceec1ad4a61f7fe0",
+        "size": 25715
+      },
+      {
+        "rfilename": "split1_1010_SystemBluetoothTurnOnVerify/task.json",
+        "blobId": "1f2ef99b07b16fced9e36927cab18c67c1ea3a70",
+        "size": 19389
+      },
+      {
+        "rfilename": "split1_1013_BrowserMaze/result.json",
+        "blobId": "43acc2435910e85a5540643be0e94641139a5327",
+        "size": 9061
+      },
+      {
+        "rfilename": "split1_1013_BrowserMaze/task.json",
+        "blobId": "bb9ee30a6c4c8c83fc7dc25a3bf8ca79feb0047d",
+        "size": 12110
+      }
+    ]
+  }
+]

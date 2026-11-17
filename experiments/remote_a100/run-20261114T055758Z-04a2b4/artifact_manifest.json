@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-14T05:59:08.915711+00:00",
+  "files": {
+    "gpu_inventory.json": "c2597f44aa3c602573ab060a95b5eaff2d35f3d7b058c294a7329842c8b46a7b",
+    "scheduler_inventory.json": "8344397e581ac251f0cbc7af71de8edd787aa2255efa1172a99557b122eb3401",
+    "qwen3b_smoke_test.json": "2093a63ff6494c5ffb37ea2811ecde07d8c2d30c11e37cc404d96922c5dcf961",
+    "gpu_processes.json": "d240a682db673ced701ce1b208cc791910cc47dddff8a9bfe910eeb2aa06b8fc",
+    "run_status.json": "45aeeb1d088bf2ddf1bcaba882766a4650bee073f24e8345f1bf1731df02999d",
+    "preflight.py": "d51fc266a0bc73781576485f9ec7b37b76da2c14ab07e1ff9a5971d3681d051d",
+    "model_comparison.md": "0bfed17bbb29009ff135028c39e46e0d7d36b91914cb48c2463e473133460585",
+    "model_verification.json": "0a94856dbf49e9e52202e0f51dd7153f65683a26781e6f9770c172188ff0c9b1",
+    "runner.pid": "14200b1f67f3a7fe21be52ae9f46c1fa87b339e42d45c8bf478c5a86a41b7ed8",
+    "REPORT.md": "85a49d6ab56ae2cf1cc43a7991a054aa9f9dcfb01ba046853168d86fe6cd0784",
+    "dataset_prerequisites.json": "872e518363837f572045b94ec85c669d65e2e1fab700fe7b3b86ca56580e71fe",
+    "environment_inventory.json": "b174c2a588e37be31f5b797c406039690b04a9ff2b6a2162be5c2e5c20aa4ddb",
+    "run_preflight.sh": "b33aaae3b86d4a71076cfdcf54f2ecf1ac3847ad451fb167f0a19d95cdd70478",
+    "collector_validation_state/revisions.json": "a839c09fae1b2650314091cd3e751b6ae6a011dc7a1525f3d4174624fb826210"
+  },
+  "scope": "static prerequisite artifacts; live logs and exit receipt retained separately"
+}

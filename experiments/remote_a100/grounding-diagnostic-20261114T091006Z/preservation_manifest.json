@@ -1,0 +1,16 @@
+{
+  "preserved/dependency_lock.txt": "b2fc6107220f78c63a6627d01c5d82a629ba44b4b7514769a5dbd56171fc6948",
+  "preserved/model_config.yaml": "66da95e33cecf22003705356ffc8151d67b47277626843525e213fa0f41cc0aa",
+  "preserved/cpu_validation.json": "6ab4c59f3b0d57abc8999f2a110471c5ff49e2f6e78dc2f5aee073326143b61a",
+  "preserved/fixed_prompt.txt": "9054d35ef4c271b118fcea454d9958efaca764e858660366d3bfbd3033921538",
+  "preserved/smoke.log": "a7813d23ec550106a4e248ff8306dd77d976a51b29686666c1c638635a26062e",
+  "preserved/qwen3b_smoke_test.py": "e80eb3abb369b8672aeefe22014cc61880d4c6336e2745afd538cd6092a40704",
+  "preserved/artifact_manifest.json": "16a2e71005537a90f14689d7b00647446a1bea5793ecdb79a493154300a5e8a8",
+  "preserved/failed_smoke/qwen3b_smoke_test.json": "9297a88b31a03e1c6404fd86a73929141f65684db5d782302c1b54bc836035a4",
+  "preserved/failed_smoke/execution_receipt.json": "9297a88b31a03e1c6404fd86a73929141f65684db5d782302c1b54bc836035a4",
+  "preserved/failed_smoke/allocation.json": "670ae9a48a4d3bc0bc0e4e304fa3d06e12352af9a19e7d2c6c5756c01c2b236d",
+  "preserved/failed_smoke/predictions.jsonl": "315f6c5d734a7f56e55116347418fa04bbe699b06adeb37399a9319531c39e51",
+  "preserved/development/model_inputs.jsonl": "93fd3b44c9ea2dc3d8c89ea32e2a5e78c0531255da6327802cdfc971d783d4d9",
+  "preserved/development/grounding.evaluator_only.json": "79ebd8b4c89fb4318c85c3336d824b617626ef5b0a78a65e8eb7fd82b3f1a85b",
+  "preserved/development/8bb5eb76be84308838c489dc94bf93ad31a07c6b1717de329e1ae177ecb89b45.png": "8bb5eb76be84308838c489dc94bf93ad31a07c6b1717de329e1ae177ecb89b45"
+}

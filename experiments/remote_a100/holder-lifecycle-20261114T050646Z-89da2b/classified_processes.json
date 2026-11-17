@@ -1,0 +1,451 @@
+{
+  "created_at": "2026-11-14T05:09:15.503200+00:00",
+  "processes": [
+    {
+      "pid": 537,
+      "ppid": 26041,
+      "state": "R",
+      "start_ticks": 2933320490,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+        "-u",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+        "--cohort",
+        "surgen",
+        "--model",
+        "UNI2",
+        "--seed",
+        "20261022",
+        "--mode",
+        "train"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/envs/pc_chuangyi/bin/python3.12",
+      "devices": [
+        "/dev/nvidia-uvm",
+        "/dev/nvidia3",
+        "/dev/nvidia4",
+        "/dev/nvidia5",
+        "/dev/nvidia6",
+        "/dev/nvidiactl"
+      ],
+      "fd_logs": {
+        "0": "/dev/null",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/logs/tea_graph_survival_v1/train_surgen_UNI2_20261022.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/logs/tea_graph_survival_v1/train_surgen_UNI2_20261022.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Fri Nov 13 23:54:34 2026",
+      "namespace_pids": null,
+      "classification": "genuine_training_job",
+      "evidence": [
+        "TEA-graph survival worker/controller source; real cohort/model/seed arguments and live experiment logs; PyTorch training with optimizer/checkpoints"
+      ],
+      "gpu_assignment_environment": "1",
+      "environment_values": "private manifest only",
+      "action": "none"
+    },
+    {
+      "pid": 1471,
+      "ppid": 26041,
+      "state": "R",
+      "start_ticks": 2933826595,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+        "-u",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+        "--cohort",
+        "mbc",
+        "--model",
+        "UNI2",
+        "--seed",
+        "20261022",
+        "--mode",
+        "train"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/envs/pc_chuangyi/bin/python3.12",
+      "devices": [
+        "/dev/nvidia-uvm",
+        "/dev/nvidia3",
+        "/dev/nvidia4",
+        "/dev/nvidia5",
+        "/dev/nvidia6",
+        "/dev/nvidiactl"
+      ],
+      "fd_logs": {
+        "0": "/dev/null",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/logs/tea_graph_survival_v1/train_mbc_UNI2_20261022.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/logs/tea_graph_survival_v1/train_mbc_UNI2_20261022.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Sat Nov 14 01:18:55 2026",
+      "namespace_pids": null,
+      "classification": "genuine_training_job",
+      "evidence": [
+        "TEA-graph survival worker/controller source; real cohort/model/seed arguments and live experiment logs; PyTorch training with optimizer/checkpoints"
+      ],
+      "gpu_assignment_environment": "3",
+      "environment_values": "private manifest only",
+      "action": "none"
+    },
+    {
+      "pid": 1917,
+      "ppid": 26041,
+      "state": "R",
+      "start_ticks": 2933988628,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+        "-u",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+        "--cohort",
+        "surgen",
+        "--model",
+        "UNI2",
+        "--seed",
+        "20261023",
+        "--mode",
+        "train"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/envs/pc_chuangyi/bin/python3.12",
+      "devices": [
+        "/dev/nvidia-uvm",
+        "/dev/nvidia3",
+        "/dev/nvidia4",
+        "/dev/nvidia5",
+        "/dev/nvidia6",
+        "/dev/nvidiactl"
+      ],
+      "fd_logs": {
+        "0": "/dev/null",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/logs/tea_graph_survival_v1/train_surgen_UNI2_20261023.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/logs/tea_graph_survival_v1/train_surgen_UNI2_20261023.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Sat Nov 14 01:45:56 2026",
+      "namespace_pids": null,
+      "classification": "genuine_training_job",
+      "evidence": [
+        "TEA-graph survival worker/controller source; real cohort/model/seed arguments and live experiment logs; PyTorch training with optimizer/checkpoints"
+      ],
+      "gpu_assignment_environment": "0",
+      "environment_values": "private manifest only",
+      "action": "none"
+    },
+    {
+      "pid": 3295,
+      "ppid": 26041,
+      "state": "R",
+      "start_ticks": 2934050644,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+        "-u",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+        "--cohort",
+        "mbc",
+        "--model",
+        "UNI2",
+        "--seed",
+        "20261023",
+        "--mode",
+        "train"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/envs/pc_chuangyi/bin/python3.12",
+      "devices": [
+        "/dev/nvidia-uvm",
+        "/dev/nvidia3",
+        "/dev/nvidia4",
+        "/dev/nvidia5",
+        "/dev/nvidia6",
+        "/dev/nvidiactl"
+      ],
+      "fd_logs": {
+        "0": "/dev/null",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/logs/tea_graph_survival_v1/train_mbc_UNI2_20261023.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/logs/tea_graph_survival_v1/train_mbc_UNI2_20261023.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Sat Nov 14 01:56:16 2026",
+      "namespace_pids": null,
+      "classification": "genuine_training_job",
+      "evidence": [
+        "TEA-graph survival worker/controller source; real cohort/model/seed arguments and live experiment logs; PyTorch training with optimizer/checkpoints"
+      ],
+      "gpu_assignment_environment": "2",
+      "environment_values": "private manifest only",
+      "action": "none"
+    },
+    {
+      "pid": 26041,
+      "ppid": 1,
+      "state": "S",
+      "start_ticks": 2912061385,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+        "-u",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/controller.py"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/envs/pc_chuangyi/bin/python3.12",
+      "devices": [],
+      "fd_logs": {
+        "0": "/dev/null",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/logs/tea_graph_survival_v1/controller.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/logs/tea_graph_survival_v1/controller.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Wed Nov 11 12:51:23 2026",
+      "namespace_pids": null,
+      "classification": "genuine_training_job",
+      "evidence": [
+        "TEA-graph survival worker/controller source; real cohort/model/seed arguments and live experiment logs; PyTorch training with optimizer/checkpoints"
+      ],
+      "gpu_assignment_environment": null,
+      "environment_values": "private manifest only",
+      "action": "none"
+    },
+    {
+      "pid": 39703,
+      "ppid": 1,
+      "state": "T",
+      "start_ticks": 2754188734,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-u",
+        "scripts/gpu_utilization_supplement.py"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+      "devices": [
+        "/dev/nvidia-uvm",
+        "/dev/nvidia3",
+        "/dev/nvidia4",
+        "/dev/nvidia5",
+        "/dev/nvidia6",
+        "/dev/nvidiactl"
+      ],
+      "fd_logs": {
+        "0": "pipe:[2422392850]",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Sat Oct 24 06:19:17 2026",
+      "namespace_pids": null,
+      "classification": "gpu_holder_keepalive",
+      "evidence": [
+        "original ECHO script uses repeated random-matrix torch.mm; no scientific input/model/metrics",
+        "exact parent/child identities match genuine controller suspension record"
+      ],
+      "gpu_assignment_environment": null,
+      "environment_values": "private manifest only",
+      "action": "none"
+    },
+    {
+      "pid": 39705,
+      "ppid": 39703,
+      "state": "S",
+      "start_ticks": 2754188750,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-c",
+        "from multiprocessing.resource_tracker import main;main(10)"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+      "devices": [],
+      "fd_logs": {
+        "0": "pipe:[2422392850]",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Sat Oct 24 06:19:17 2026",
+      "namespace_pids": null,
+      "classification": "resource_monitor",
+      "evidence": [
+        "Python multiprocessing resource tracker for holder; no CUDA descriptors"
+      ],
+      "gpu_assignment_environment": null,
+      "environment_values": "private manifest only",
+      "action": "none"
+    },
+    {
+      "pid": 39706,
+      "ppid": 39703,
+      "state": "T",
+      "start_ticks": 2754188761,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=17)",
+        "--multiprocessing-fork"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+      "devices": [
+        "/dev/nvidia-uvm",
+        "/dev/nvidia3",
+        "/dev/nvidiactl"
+      ],
+      "fd_logs": {
+        "0": "pipe:[2422392850]",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Sat Oct 24 06:19:17 2026",
+      "namespace_pids": null,
+      "classification": "gpu_holder_keepalive",
+      "evidence": [
+        "original ECHO script uses repeated random-matrix torch.mm; no scientific input/model/metrics",
+        "exact parent/child identities match genuine controller suspension record"
+      ],
+      "gpu_assignment_environment": null,
+      "environment_values": "private manifest only",
+      "action": "none"
+    },
+    {
+      "pid": 39707,
+      "ppid": 39703,
+      "state": "T",
+      "start_ticks": 2754188762,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=21)",
+        "--multiprocessing-fork"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+      "devices": [
+        "/dev/nvidia-uvm",
+        "/dev/nvidia4",
+        "/dev/nvidiactl"
+      ],
+      "fd_logs": {
+        "0": "pipe:[2422392850]",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Sat Oct 24 06:19:17 2026",
+      "namespace_pids": null,
+      "classification": "gpu_holder_keepalive",
+      "evidence": [
+        "original ECHO script uses repeated random-matrix torch.mm; no scientific input/model/metrics",
+        "exact parent/child identities match genuine controller suspension record"
+      ],
+      "gpu_assignment_environment": null,
+      "environment_values": "private manifest only",
+      "action": "none"
+    },
+    {
+      "pid": 39708,
+      "ppid": 39703,
+      "state": "T",
+      "start_ticks": 2754188764,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=25)",
+        "--multiprocessing-fork"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+      "devices": [
+        "/dev/nvidia-uvm",
+        "/dev/nvidia5",
+        "/dev/nvidiactl"
+      ],
+      "fd_logs": {
+        "0": "pipe:[2422392850]",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Sat Oct 24 06:19:17 2026",
+      "namespace_pids": null,
+      "classification": "gpu_holder_keepalive",
+      "evidence": [
+        "original ECHO script uses repeated random-matrix torch.mm; no scientific input/model/metrics",
+        "exact parent/child identities match genuine controller suspension record"
+      ],
+      "gpu_assignment_environment": null,
+      "environment_values": "private manifest only",
+      "action": "none"
+    },
+    {
+      "pid": 39709,
+      "ppid": 39703,
+      "state": "T",
+      "start_ticks": 2754188765,
+      "uid": 19128,
+      "argv": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=29)",
+        "--multiprocessing-fork"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+      "devices": [
+        "/dev/nvidia-uvm",
+        "/dev/nvidia6",
+        "/dev/nvidiactl"
+      ],
+      "fd_logs": {
+        "0": "pipe:[2422392850]",
+        "1": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log",
+        "2": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/logs/gpu_utilization_supplement.log"
+      },
+      "cgroup": "12:name=cgp:/\n11:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n10:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n9:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n8:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n7:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n6:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n5:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n4:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n3:cpuacct,cpu:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n2:net_prio,net_cls:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod463d0202_5461_4448_bebd_b2c23d905e79.slice/docker-1918d66f946b081744619741ca88dd4b7c4dd354a6447f995d059618c90a6000.scope\n",
+      "start_time": "Sat Oct 24 06:19:17 2026",
+      "namespace_pids": null,
+      "classification": "gpu_holder_keepalive",
+      "evidence": [
+        "original ECHO script uses repeated random-matrix torch.mm; no scientific input/model/metrics",
+        "exact parent/child identities match genuine controller suspension record"
+      ],
+      "gpu_assignment_environment": null,
+      "environment_values": "private manifest only",
+      "action": "none"
+    }
+  ],
+  "unreadable_proc_entries": [
+    1,
+    161,
+    166,
+    167,
+    168,
+    169,
+    170,
+    175,
+    176,
+    177,
+    3871,
+    10093,
+    15119,
+    15121,
+    17828,
+    17830,
+    20927,
+    24805,
+    24897,
+    52389,
+    52391
+  ],
+  "host_pid_mapping": "Not proven; old kernel exposes no NSpid field. NVML host PIDs with Not Found remain unknown and are never signal targets."
+}

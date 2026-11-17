@@ -1,0 +1,17 @@
+{
+  "examples": 10,
+  "episodes": 10,
+  "v1_json_valid": 0,
+  "v1_output_valid": 0,
+  "v2_json_valid": 10,
+  "v2_output_valid": 10,
+  "recovered_predictions": 10,
+  "target_hits": 7,
+  "hit_rate_among_valid": 0.7,
+  "overall_hit_rate": 0.7,
+  "overall_output_validity": 1.0,
+  "mean_point_to_target_distance_valid_only": 141.23722645071658,
+  "inference_rerun": false,
+  "localization_improvement_claimed": false,
+  "full_pilot_ready": false
+}

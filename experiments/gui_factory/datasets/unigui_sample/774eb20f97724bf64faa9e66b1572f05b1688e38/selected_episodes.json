@@ -1,0 +1,22 @@
+[
+  {
+    "task_path": "split1_1004_ExpenseAddMultipleFromGallery/task.json",
+    "app": "pro expense",
+    "steps": 18
+  },
+  {
+    "task_path": "split1_1005_SimpleCalendarNextMeetingWithPerson/task.json",
+    "app": "simple calendar pro",
+    "steps": 4
+  },
+  {
+    "task_path": "split1_1007_SystemBrightnessMaxVerify/task.json",
+    "app": "settings",
+    "steps": 9
+  },
+  {
+    "task_path": "split1_1009_TasksCompletedTasksForDate/task.json",
+    "app": "tasks",
+    "steps": 5
+  }
+]

@@ -1,0 +1,429 @@
+{
+    "task": "OpenMobile",
+    "app": "simple calendar pro",
+    "app_package": "com.simplemobiletools.calendar.pro",
+    "app_packages": [
+        "com.simplemobiletools.calendar.pro"
+    ],
+    "screen_resolution": [
+        1080,
+        2400
+    ],
+    "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+    "episode_id": "split1_1008_SimpleCalendarAddRepeatingEvent",
+    "is_delete": false,
+    "is_mock": false,
+    "device": "mobile",
+    "data": [
+        {
+            "step": 0,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "The user wants to modify an event named 'Meeting with Dr. Smith' in the Simple Calendar Pro app by creating a new event type called 'Medical' and assigning it to this event. Looking at the current screen, I am on the Android home screen. The Simple Calendar Pro app icon is not visible among the shortcuts currently displayed (Gmail, Photos, YouTube, Phone, Messages, Chrome). To find and launch the Simple Calendar Pro app, I need to access the app drawer where all installed applications are listed. I will perform a swipe up gesture from the bottom area of the screen to open the app drawer.",
+            "action": "I swiped up on the home screen to open the app drawer.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "swipe",
+                    "coordinate": [
+                        500,
+                        800
+                    ],
+                    "coordinate2": [
+                        500,
+                        200
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    300,
+                    700
+                ],
+                [
+                    700,
+                    900
+                ]
+            ],
+            "screenshot": "screenshot_step0.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step0.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train",
+            "bbox2": [
+                [
+                    300,
+                    100
+                ],
+                [
+                    700,
+                    300
+                ]
+            ]
+        },
+        {
+            "step": 1,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "The user's instruction requires me to modify an event named 'Meeting with Dr. Smith' in the Simple Calendar Pro app by creating a new event type called 'Medical'. Since I am currently on the app drawer screen, my first step is to locate and launch the target application. Looking at the available icons, there are two calendar apps: one with a blue icon and one with an orange icon. The orange icon labeled \"Calendar\" is the Simple Calendar Pro app, while the blue one is Google Calendar. Therefore, I need to tap the orange Calendar icon to open the app and proceed with finding the event.",
+            "action": "I tapped on the orange Calendar app icon to launch Simple Calendar Pro.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        164,
+                        457
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    91,
+                    424
+                ],
+                [
+                    237,
+                    490
+                ]
+            ],
+            "screenshot": "screenshot_step1.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step1.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 2,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "The user instruction requires me to locate an existing event named 'Meeting with Dr. Smith' and change its event type to a new one called 'Medical'. Having just opened the Simple Calendar Pro app, I am currently on the main monthly calendar view. There are multiple events visible throughout the month, but scanning through them manually to find the specific meeting would be inefficient and time-consuming. To quickly and accurately locate 'Meeting with Dr. Smith', I should utilize the app's search functionality. I can see a search bar positioned prominently at the top of the screen. Tapping on this search bar will activate it, likely bringing up the keyboard and allowing me to type in the event's name, which is the most direct way to find the event I need to edit.",
+            "action": "I tapped on the search bar at the top of the screen to find the \\\"Meeting with Dr. Smith\\\" event.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        241,
+                        88
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    175,
+                    76
+                ],
+                [
+                    308,
+                    100
+                ]
+            ],
+            "screenshot": "screenshot_step2.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step2.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 3,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "To achieve the user's goal of modifying the \"Meeting with Dr. Smith\" event, I first need to locate it within the calendar. In the previous step, I tapped the search bar at the top of the screen, which has successfully brought up the on-screen keyboard and focused the input field. Now, the most direct way to find the target event among the various entries shown on the calendar is to perform a text search. I will type the exact name of the event, \"Meeting with Dr. Smith\", into the search bar and execute the search. This will filter the view to show only the relevant event, allowing me to select it and proceed with changing its event type to \"Medical\".",
+            "action": "I typed \\\"Meeting with Dr. Smith\\\" into the search bar and pressed enter to locate the specific event.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "type",
+                    "text": "Meeting with Dr. Smith"
+                }
+            },
+            "bbox": [],
+            "screenshot": "screenshot_step3.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step3.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 4,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "The overall goal is to classify the 'Meeting with Dr. Smith' event under a new event type called 'Medical' and save the changes. Following the previous steps, I have successfully executed a search for this specific event. Looking at the current screen, the search results are displayed, and I can clearly see the event card for \"Meeting with Dr. Smith\" scheduled for October 29th. To modify the event's properties and create the new event type, I first need to access the event's details page. Therefore, my next logical step is to tap directly on the \"Meeting with Dr. Smith\" event card in the search results. This action will open the event, allowing me to find the option to edit its classification.",
+            "action": "I tapped on the \\\"Meeting with Dr. Smith\\\" event from the search results to open its details view for editing.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        500,
+                        235
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    39,
+                    198
+                ],
+                [
+                    961,
+                    272
+                ]
+            ],
+            "screenshot": "screenshot_step4.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step4.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 5,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "I have successfully opened the \"Edit Event\" screen for the \"Meeting with Dr. Smith\" event. My overall instruction is to classify this event under a new event type named \"Medical\" and then save the changes. Looking at the current screen, I can see various fields for editing the event's details, such as title, location, description, time, reminders, and repetition. Towards the bottom of the list, there is a field currently set to \"Regular event\" with a category icon next to it. This indicates the current event type. To change this to a new \"Medical\" type, I first need to access the event type selection menu. Therefore, I will tap on the \"Regular event\" option to open the dropdown or dialog that will allow me to select or create a new event type.",
+            "action": "I tapped on the \\\"Regular event\\\" option to open the event type selection menu, which will allow me to create and select the new \\\"Medical\\\" event type.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        500,
+                        738
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    0,
+                    703
+                ],
+                [
+                    1000,
+                    774
+                ]
+            ],
+            "screenshot": "screenshot_step5.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step5.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 6,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "The overall goal is to classify the \"Meeting with Dr. Smith\" event under a newly created event type named \"Medical\". In the previous step, I tapped on the current event type to open the selection menu. Looking at the current screen, a dialog box has appeared offering the choices \"Regular event\", \"Add a new type\", and \"Manage event types\". Since the instruction specifically requires creating a new event type called \"Medical\", I need to initiate the creation process. Therefore, I will tap on the \"Add a new type\" option in this dialog. This should bring up a prompt or a new screen where I can enter the name for the new category.",
+            "action": "I tapped on \\\"Add a new type\\\" in the event type selection menu to begin creating the new \\\"Medical\\\" category.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        500,
+                        519
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    84,
+                    485
+                ],
+                [
+                    916,
+                    553
+                ]
+            ],
+            "screenshot": "screenshot_step6.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step6.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 7,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "The \"Add a new type\" dialog is currently open on the screen, with the \"Title\" text field already active and the on-screen keyboard displayed. According to the user's instruction, I need to classify the \"Meeting with Dr. Smith\" event under a newly created event type named \"Medical\". Since the input field is ready, my immediate next step is to input the name of this new category. I will type \"Medical\" into the title field to define the new event type. Once the text is entered, I will be able to confirm the creation of this type and proceed to save the changes to the event.",
+            "action": "I typed \\\"Medical\\\" into the Title input field to name the new event type.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "type",
+                    "text": "Medical"
+                }
+            },
+            "bbox": [],
+            "screenshot": "screenshot_step7.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step7.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 8,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "The overall goal is to classify the \"Meeting with Dr. Smith\" event under a new \"Medical\" event type and save it. Following the previous step where I entered the text, the current screen displays the \"Add a new type\" dialog box with the word \"Medical\" correctly filled into the \"Title\" field. The keyboard is still visible on the screen. To finalize the creation of this new event category, I need to confirm my input. Looking at the dialog box, there are \"Cancel\" and \"OK\" buttons at the bottom right. I will tap the \"OK\" button to save this new \"Medical\" event type. This action should close the dialog, apply the newly created type to the event, and return me to the main \"Edit Event\" screen so I can proceed to save the overall changes to the event.",
+            "action": "I tapped the \\\"OK\\\" button to confirm and save the new \\\"Medical\\\" event type.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        779,
+                        453
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    718,
+                    434
+                ],
+                [
+                    840,
+                    472
+                ]
+            ],
+            "screenshot": "screenshot_step8.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step8.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 9,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "The previous steps successfully guided me through creating the new \"Medical\" event type and assigning it to the \"Meeting with Dr. Smith\" event. Looking at the current \"Edit Event\" screen, I can verify that the event type field near the bottom now displays \"Medical\", confirming the classification was applied correctly. The final part of the user's instruction is to save these changes. In this app's interface, the checkmark icon located in the top right corner of the top app bar is the standard button used to save modifications to an event. I will tap this checkmark icon to finalize the edit and save the updated event details.",
+            "action": "I tapped the checkmark icon at the top right to save the changes to the event and complete the task.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        608,
+                        87
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    560,
+                    63
+                ],
+                [
+                    657,
+                    111
+                ]
+            ],
+            "screenshot": "screenshot_step9.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step9.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 10,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "The event \"Meeting with Dr. Smith\" has been successfully updated with the new \"Medical\" event type and saved in the previous steps. I am now back on the search results screen, which still displays the query \"Meeting with Dr. Smith\". To fully complete the task and return the app to its default state, I should exit the search mode. The most direct way to do this is to clear the current search query. I will tap the 'X' icon located inside the search bar, right next to the search text, to clear the input and navigate back towards the main calendar view.",
+            "action": "I intended to save the modifications by tapping the checkmark icon, but I mistakenly tapped the 'X' button in the search bar to clear the search query.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        608,
+                        88
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    578,
+                    64
+                ],
+                [
+                    638,
+                    112
+                ]
+            ],
+            "screenshot": "screenshot_step10.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step10.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 11,
+            "query": "In Simple Calendar Pro, classify the 'Meeting with Dr. Smith' event under a new event type named 'Medical' and save the changes.",
+            "thought": "The user's instruction is to classify the 'Meeting with Dr. Smith' event under a newly created 'Medical' event type and save the changes within Simple Calendar Pro. Looking at the step history, I have already located the event, opened its details, created the new 'Medical' event type, assigned it to the event, and tapped the checkmark icon to save the modifications. The current screenshot shows the search results screen with the 'Meeting with Dr. Smith' event listed, indicating that the app has successfully exited the edit screen and returned to the previous view. This confirms that the save action was processed correctly. Since all parts of the user's request have been fulfilled, I can now conclude that the task has been successfully completed. I will issue a terminate action with a success status.",
+            "action": "I have successfully completed the task by saving the event with the new \\\"Medical\\\" type, returning to the search results screen.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "terminate",
+                    "status": "success"
+                }
+            },
+            "bbox": [],
+            "screenshot": "screenshot_step11.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1008_SimpleCalendarAddRepeatingEvent/screenshot_step11.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        }
+    ]
+}

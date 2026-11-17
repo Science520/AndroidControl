@@ -1,0 +1,215 @@
+{
+    "task": "OpenMobile",
+    "app": "tasks",
+    "app_package": "org.tasks",
+    "app_packages": [
+        "org.tasks"
+    ],
+    "screen_resolution": [
+        1080,
+        2400
+    ],
+    "query": "Open the task 'Read 'The Martian'' in the Tasks app and inspect its details. What is its current priority color, due day, and is there a location attached? Answer in the format: 'Priority Color: [Color], Due: [Day], Location: [Yes/No]'.",
+    "episode_id": "split1_1009_TasksCompletedTasksForDate",
+    "is_delete": false,
+    "is_mock": false,
+    "device": "mobile",
+    "data": [
+        {
+            "step": 0,
+            "query": "Open the task 'Read 'The Martian'' in the Tasks app and inspect its details. What is its current priority color, due day, and is there a location attached? Answer in the format: 'Priority Color: [Color], Due: [Day], Location: [Yes/No]'.",
+            "thought": "The user wants me to find specific details about the task 'Read 'The Martian'' within the 'Tasks' app, specifically its priority color, due day, and whether a location is attached. Currently, I am looking at the home screen of the device. I can see a few apps like Gmail, Photos, YouTube, Phone, Messages, Chrome, and Play Store, but the 'Tasks' app is not visible here. To locate and launch the 'Tasks' app, I need to access the app drawer where all installed applications are listed. I will perform a swipe up gesture from the bottom area of the screen to open the app drawer.",
+            "action": "I swiped up on the home screen to open the app drawer so I can find the 'Tasks' app.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "swipe",
+                    "coordinate": [
+                        500,
+                        800
+                    ],
+                    "coordinate2": [
+                        500,
+                        200
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    400,
+                    700
+                ],
+                [
+                    600,
+                    900
+                ]
+            ],
+            "screenshot": "screenshot_step0.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/tasks/split1_1009_TasksCompletedTasksForDate/screenshot_step0.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train",
+            "bbox2": [
+                [
+                    400,
+                    100
+                ],
+                [
+                    600,
+                    300
+                ]
+            ]
+        },
+        {
+            "step": 1,
+            "query": "Open the task 'Read 'The Martian'' in the Tasks app and inspect its details. What is its current priority color, due day, and is there a location attached? Answer in the format: 'Priority Color: [Color], Due: [Day], Location: [Yes/No]'.",
+            "thought": "The user's goal is to open the 'Tasks' app to inspect the details of the 'Read 'The Martian'' task. In the previous step, I successfully opened the app drawer. Analyzing the current screen, I can see the app drawer is displaying apps alphabetically, currently showing apps from 'A' (AndroidWorld) down to 'M' (Messages). Since the 'Tasks' app starts with the letter 'T', it is located further down the alphabetical list and is not currently visible on the screen. To locate it, I need to scroll down through the app drawer. I will perform a swipe up action to scroll the list downwards, which will bring the apps starting with 'T' into view.",
+            "action": "The 'Tasks' app is not visible in the current view of the app drawer, so I swiped up to scroll down and find it.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "swipe",
+                    "coordinate": [
+                        500,
+                        800
+                    ],
+                    "coordinate2": [
+                        500,
+                        200
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    400,
+                    700
+                ],
+                [
+                    600,
+                    900
+                ]
+            ],
+            "screenshot": "screenshot_step1.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/tasks/split1_1009_TasksCompletedTasksForDate/screenshot_step1.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train",
+            "bbox2": [
+                [
+                    400,
+                    100
+                ],
+                [
+                    600,
+                    300
+                ]
+            ]
+        },
+        {
+            "step": 2,
+            "query": "Open the task 'Read 'The Martian'' in the Tasks app and inspect its details. What is its current priority color, due day, and is there a location attached? Answer in the format: 'Priority Color: [Color], Due: [Day], Location: [Yes/No]'.",
+            "thought": "The overall instruction is to open the 'Tasks' app to inspect the details of the task 'Read 'The Martian'' and extract specific information about it. After scrolling down the app drawer in the previous step, I can now see the apps in the lower alphabetical range. Scanning the current screen, I successfully locate the 'Tasks' app icon, which features a blue circular background with a red checkmark symbol, positioned in the second column near the bottom. To proceed with finding the specific task and checking its priority color, due day, and location status, I need to launch this application. I will click on the 'Tasks' app icon to open it and begin searching for the required task.",
+            "action": "I located the 'Tasks' app in the app drawer and clicked on its icon to open it.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        387,
+                        777
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    314,
+                    728
+                ],
+                [
+                    461,
+                    826
+                ]
+            ],
+            "screenshot": "screenshot_step2.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/tasks/split1_1009_TasksCompletedTasksForDate/screenshot_step2.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 3,
+            "query": "Open the task 'Read 'The Martian'' in the Tasks app and inspect its details. What is its current priority color, due day, and is there a location attached? Answer in the format: 'Priority Color: [Color], Due: [Day], Location: [Yes/No]'.",
+            "thought": "The Tasks app has successfully launched, and I am now viewing the 'My Tasks' list. The user's instruction requires me to inspect the details of a specific task named \"Read 'The Martian'\" to determine its priority color, due day, and whether a location is attached. Scanning the list of tasks currently visible on the screen, I can see \"Organize Closet\", \"Attend Team Meeting\", \"Water Plants\", and right below that, \"Read 'The Martian'\". Since the target task is clearly visible in the list, I do not need to scroll or search further. To access the detailed information required to answer the user's query, I need to open this specific task. Therefore, I will click directly on the \"Read 'The Martian'\" list item to navigate to its details page, where I can gather the requested data.",
+            "action": "I clicked on the task \\\"Read 'The Martian'\\\" in the list to open its details view and find the required information.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        500,
+                        381
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    0,
+                    350
+                ],
+                [
+                    1000,
+                    413
+                ]
+            ],
+            "screenshot": "screenshot_step3.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/tasks/split1_1009_TasksCompletedTasksForDate/screenshot_step3.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 4,
+            "query": "Open the task 'Read 'The Martian'' in the Tasks app and inspect its details. What is its current priority color, due day, and is there a location attached? Answer in the format: 'Priority Color: [Color], Due: [Day], Location: [Yes/No]'.",
+            "thought": "I have successfully opened the details screen for the task \"Read 'The Martian'\". Now I need to extract the specific information requested by the user: the priority color, the due day, and whether a location is attached. Scanning the screen, I see the \"Priority\" section where the third option is selected, which is marked by a yellow circle, indicating the priority color is Yellow. Next, I look for the due date; next to the clock icon, the text clearly states \"Thursday\". Finally, I check the location field next to the map pin icon, which displays \"Add location\". This indicates that no location has been attached to this task yet. Having gathered all the necessary details, I can now format the final response exactly as requested: 'Priority Color: Yellow, Due: Thursday, Location: No'. I will use the answer action to provide this information to the user and complete the task.",
+            "action": "I inspected the task details for \\\"Read 'The Martian'\\\" and found the priority color is yellow, the due day is Thursday, and there is no location attached. I then provided the final answer in the requested format.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "answer",
+                    "text": "Priority Color: Yellow, Due: Thursday, Location: No"
+                }
+            },
+            "bbox": [],
+            "screenshot": "screenshot_step4.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/tasks/split1_1009_TasksCompletedTasksForDate/screenshot_step4.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        }
+    ]
+}

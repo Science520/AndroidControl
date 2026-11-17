@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-17T06:59:42.812520+00:00",
+  "factory_apparent_bytes": 40660656,
+  "quota_verified": false,
+  "dataset_payload_bytes": 16171395,
+  "accounting_scope": "factory files only; model reused outside factory",
+  "shared_storage": "Filesystem           1B-blocks            Used      Available Use% Mounted on\ncpfs01         429496729600000 343132658991104 86364070608896  80% /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n",
+  "factory_disk_usage": "49345024\t/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory\n"
+}

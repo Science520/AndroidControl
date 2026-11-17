@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GUI factory source record v1; human-reviewed labels live in separate checkpoints",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "source_id",
+    "episode_id",
+    "step_id",
+    "screenshot",
+    "instruction",
+    "action",
+    "next_screenshot",
+    "accessibility_tree",
+    "app_id",
+    "split",
+    "source_hash",
+    "provenance",
+    "license"
+  ],
+  "properties": {
+    "dataset_id": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "episode_id": {
+      "type": "string"
+    },
+    "step_id": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "screenshot": {},
+    "instruction": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "action": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "next_screenshot": {},
+    "accessibility_tree": {},
+    "app_id": {},
+    "split": {
+      "enum": [
+        "train",
+        "validation",
+        "test",
+        "unassigned"
+      ]
+    },
+    "source_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "annotation_channel",
+        "human_approved"
+      ],
+      "properties": {
+        "human_approved": {
+          "const": false
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "required": [
+        "declared",
+        "source"
+      ]
+    }
+  }
+}

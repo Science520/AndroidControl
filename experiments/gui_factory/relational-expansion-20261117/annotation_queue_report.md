@@ -1,0 +1,11 @@
+# Human authoring queue
+
+[Open Project 10](http://127.0.0.1:8081/projects/10/data/) via the existing local 8081 → server 8080 tunnel. 100 tasks, one screenshot per task, 49 eligible AITW General training episodes, 12 apps. Chrome contributes 45/100; this is not balanced app coverage. Exact distribution and task IDs: review_receipt.json. The new project alone received tasks; no annotations, predictions or source-action hints were imported. Each served screenshot was verified against the original hash.
+
+1. Inspect the screenshot. The displayed AITW goal is verbatim trajectory context; it does not uniquely specify a next action on every screen.
+2. Choose two visibly grounded, different next actions. Draw one blue **A** and one orange **B** visual rectangle on their respective targets. Avoid controls whose identity depends on another screen.
+3. Write **A1** and **A2** for the same target and intended operation, using distinct natural wording. Repeat for **B1** and **B2**. A↔B is a proposed contrast; A1↔A2 and B1↔B2 are proposed paraphrase relations. Record whether either intent connects to the source goal, and how. Do not claim a counterfactual was executed.
+4. Choose ambiguity and decision. If either target is unclear, mark needs_context or reject; do not invent a second intent. “Submit for independent review” sends a proposal only. No app replay or functional region is requested.
+5. A second, distinct reviewer must verify both boxes and all four expressions against the original screenshot before any group is admitted. Preserve reviewer identities, timestamps, exact strings, rejections and reconciliation records. Do not train on author submissions alone.
+
+candidate_groups.json preserves exact original instruction, instruction and screenshot hashes, episode/step, source record hash, object, app and license. No visual or functional label was automatically assigned. A fixed greedy selection spread screens over episodes/apps and excluded exact/near Project 9 screenshots and near duplicates within the queue. Source gesture eligibility is a screen sampling rule, not evidence of different intents. Label Studio initially rejected an overlong project title; the corrected new project was imported once.

@@ -1,0 +1,230 @@
+{
+  "kind": "full-three-pass-b1",
+  "files": [
+    {
+      "path": "frozen_inputs.json",
+      "bytes": 1809,
+      "sha256": "8f38f656f856a373f242875a815c3537ee9c7f36652f004d3256d3bdffd0be58"
+    },
+    {
+      "path": "EXECUTION.md",
+      "bytes": 2989,
+      "sha256": "b7d76689f99ded63f43bfb7c902655ebc56da87ccfe24ee7536d7cfd92108309"
+    },
+    {
+      "path": "protocol.md",
+      "bytes": 2305,
+      "sha256": "2e897edf41c2adcae192312a1925a68c619220b5ce33dd1cf66936cf365194a8"
+    },
+    {
+      "path": "data/eligible_validation.jsonl",
+      "bytes": 73960,
+      "sha256": "fcc8446b107ec4cb3ac9b71d1471695958a02932de6e2dfd93aca429cccb56c3"
+    },
+    {
+      "path": "data/eligible_train.jsonl",
+      "bytes": 719775,
+      "sha256": "cac388a17154dfff221052516c618b53cc37a5ab37a4c6cb76f5f84f345bf5e7"
+    },
+    {
+      "path": "data/eligibility.json",
+      "bytes": 27331,
+      "sha256": "c45c514bc209be08eff72554f90aebb0a64ca581e2955a3ab69d1a9316b512dd"
+    },
+    {
+      "path": "operations/verify_checkpoints.py",
+      "bytes": 1088,
+      "sha256": "14f00358221ac04db0de5fe87a4c1fcdc1e921fc7720b19d3858b06748470ecc"
+    },
+    {
+      "path": "operations/run.sh",
+      "bytes": 760,
+      "sha256": "a877bdb0194b6ae526ab903de664ff6258fbffb937b4008fea382270183fea95"
+    },
+    {
+      "path": "operations/finish.py",
+      "bytes": 989,
+      "sha256": "6cd02eecb854692fdec03b69c45aa7cb4d9efb9daf8102597e90d5ac32617dc1"
+    },
+    {
+      "path": "operations/analyze_results.py",
+      "bytes": 3665,
+      "sha256": "1b7edcb199eb188298d86343f8c78bd9889d6edc519fa33a0f27a42ffc509fb1"
+    },
+    {
+      "path": "operations/finalize.py",
+      "bytes": 10333,
+      "sha256": "7e767a069f80306fe3506c327880074f32d69caeff5feddca13a6cee332d872a"
+    },
+    {
+      "path": "operations/finalize.sh",
+      "bytes": 580,
+      "sha256": "6201e082a343f8a41b5f1375766900cc2588655f742dacd9ed11870a75bcaebc"
+    },
+    {
+      "path": "operations/selection_feasibility.py",
+      "bytes": 4493,
+      "sha256": "24548c0405d647b50abdaafd1a771cdbfcb4c1530aba371788d425fae8ce3023"
+    },
+    {
+      "path": "scripts/train_bc.py",
+      "bytes": 14466,
+      "sha256": "f70e83a1cce6450b3cd307976adb4ca243e6e6314096dc742fa7bfe921f93bca"
+    },
+    {
+      "path": "runs/b1/config.json",
+      "bytes": 48198,
+      "sha256": "dc21949c968789b5355e821257e43b73698ae3a99a57fa7a9bef09b054d1bd2f"
+    },
+    {
+      "path": "runs/b1/initial_predictions.jsonl",
+      "bytes": 9479,
+      "sha256": "5a914c88c129f7650b2d054e7fb3a73189c532055cfa5b8d4f0da95e65849445"
+    },
+    {
+      "path": "runs/b1/exposures.jsonl",
+      "bytes": 411459,
+      "sha256": "28b4b4009a81f98d1113c4ad7cc08ec7801ef2d384e5542994adc87b433c0c6c"
+    },
+    {
+      "path": "runs/b1/selected_predictions.jsonl",
+      "bytes": 12141,
+      "sha256": "2161b0b810595656cc20e6e791f42e798df03071774e207b3a8d579f8df21e9b"
+    },
+    {
+      "path": "runs/b1/initial_validation.json",
+      "bytes": 621,
+      "sha256": "3efcc8458f67ad85dbccbfc4cb652dcfea83c9c9b7b44d86539e9f42cee99570"
+    },
+    {
+      "path": "runs/b1/result.json",
+      "bytes": 955,
+      "sha256": "ec602e96e9b0c47248b136d126a5cd0e9bf44fa5e3f315fee24f63d477f5177e"
+    },
+    {
+      "path": "runs/b1/training.jsonl",
+      "bytes": 95348,
+      "sha256": "d3359d036cce75d34c67fc702d3d7f31cc8180d8b613c751462c9263a9b6618a"
+    },
+    {
+      "path": "runs/smoke/result.json",
+      "bytes": 553,
+      "sha256": "d3db6aa956777f402406cd585bb5864c225ce52d9b5942119984d68f1a856fc2"
+    },
+    {
+      "path": "runs/b1/checkpoint-0120/adapter_model.safetensors",
+      "bytes": 7391728,
+      "sha256": "594fc48862859f62c17886d3fe2ae8d4389e045263e60b18d9ce8e9919d30ba7"
+    },
+    {
+      "path": "runs/b1/checkpoint-0120/adapter_config.json",
+      "bytes": 926,
+      "sha256": "e90a2ed0afa7f133d772ea4da4b8d8fd4a659fc7c0efc0493a6641efa7915634"
+    },
+    {
+      "path": "runs/b1/checkpoint-0120/README.md",
+      "bytes": 5248,
+      "sha256": "2c8ff8e00b73ff07659a694e122ca7b22cbdd16964b0034dfb589cb830e1929c"
+    },
+    {
+      "path": "runs/b1/checkpoint-0120/state.pt",
+      "bytes": 14860258,
+      "sha256": "2d980fe2f4eedb2d8b356f973a4c5548b330b7087c40f9461e5a7c84efeebe00"
+    },
+    {
+      "path": "runs/b1/checkpoint-0120/manifest.json",
+      "bytes": 400,
+      "sha256": "39b2542db717676e063d1eb8008086df80e3be3c9bd523f3499f35eef22c847d"
+    },
+    {
+      "path": "runs/b1/checkpoint-0240/adapter_model.safetensors",
+      "bytes": 7391728,
+      "sha256": "73f90c1972af617d03681a78119c66f8cb455ce513778583979f8df6089b9da3"
+    },
+    {
+      "path": "runs/b1/checkpoint-0240/adapter_config.json",
+      "bytes": 926,
+      "sha256": "e90a2ed0afa7f133d772ea4da4b8d8fd4a659fc7c0efc0493a6641efa7915634"
+    },
+    {
+      "path": "runs/b1/checkpoint-0240/README.md",
+      "bytes": 5248,
+      "sha256": "2c8ff8e00b73ff07659a694e122ca7b22cbdd16964b0034dfb589cb830e1929c"
+    },
+    {
+      "path": "runs/b1/checkpoint-0240/state.pt",
+      "bytes": 14860258,
+      "sha256": "dc2cd194a1faa7469731276c2d9bc10c03e8a3ca2be281d4bb0460a08ea76ad2"
+    },
+    {
+      "path": "runs/b1/checkpoint-0240/manifest.json",
+      "bytes": 400,
+      "sha256": "f5183f47876e91a690beda8e3408387e071b88239984fb3ed868b7871466ca87"
+    },
+    {
+      "path": "runs/b1/checkpoint-0359/adapter_model.safetensors",
+      "bytes": 7391728,
+      "sha256": "543fff53f0134246eee93080182797409d74dab259b3b5d57385761fbb560e60"
+    },
+    {
+      "path": "runs/b1/checkpoint-0359/adapter_config.json",
+      "bytes": 926,
+      "sha256": "e90a2ed0afa7f133d772ea4da4b8d8fd4a659fc7c0efc0493a6641efa7915634"
+    },
+    {
+      "path": "runs/b1/checkpoint-0359/README.md",
+      "bytes": 5248,
+      "sha256": "2c8ff8e00b73ff07659a694e122ca7b22cbdd16964b0034dfb589cb830e1929c"
+    },
+    {
+      "path": "runs/b1/checkpoint-0359/state.pt",
+      "bytes": 14860322,
+      "sha256": "e4739adcfb1971077423209b8118e8bcbafb8b7f12245cb66c182ddba20edd7d"
+    },
+    {
+      "path": "runs/b1/checkpoint-0359/manifest.json",
+      "bytes": 400,
+      "sha256": "9dbedaacb4be6447c293365ba1ad2650f9edc3f39bf9bf8adad73e2a17e61ee9"
+    },
+    {
+      "path": "leases/b1-full-v3/restoration_report.json",
+      "bytes": 3223,
+      "sha256": "fc491e740758f16ed68ff19b3e4ed3ced84a384bb942de509501218ad23d922e"
+    },
+    {
+      "path": "leases/b1-full-v3/job.log",
+      "bytes": 104224,
+      "sha256": "9c5daf4a3b4c59daeff9f64242c30145962f66a111dcc59466ca32459f066a2d"
+    },
+    {
+      "path": "leases/b1-full-v3/original_state.json",
+      "bytes": 2563,
+      "sha256": "2103560e9b6412eb02ed0118c0bc23c1fea072f03786a5a2b16ce16d179e9783"
+    },
+    {
+      "path": "leases/b1-full-v3/released.json",
+      "bytes": 97,
+      "sha256": "f971bfe9aa57a8146bec1eb6fe41f02f5ffa1408134f950f6a09f1a78e4da44d"
+    },
+    {
+      "path": "leases/b1-full-v3/child.json",
+      "bytes": 102,
+      "sha256": "acd31d02c8da9f4bf893088ae49ec5187a0afa3f50d0be2563fb49c226020990"
+    },
+    {
+      "path": "leases/b1-full-v3/lease.json",
+      "bytes": 837,
+      "sha256": "a6cfeef392012e250929917e8aac72bc5565d9a6c84aeec6bb91c3b792e4a4a2"
+    },
+    {
+      "path": "leases/b1-full-v3/verification-beb95b41063146059018641915cf6ea1.json",
+      "bytes": 3223,
+      "sha256": "fc491e740758f16ed68ff19b3e4ed3ced84a384bb942de509501218ad23d922e"
+    },
+    {
+      "path": "leases/b1-full-v3/lease.sha256",
+      "bytes": 65,
+      "sha256": "2313e726465f8a4bb0ee707516c47b724309c8d78f412900d25a6cb4c9666bc0"
+    }
+  ]
+}

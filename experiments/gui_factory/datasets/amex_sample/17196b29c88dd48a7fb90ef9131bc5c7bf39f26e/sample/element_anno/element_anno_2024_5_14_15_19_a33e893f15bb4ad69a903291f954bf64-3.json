@@ -1,0 +1,425 @@
+{
+    "page_caption": "This is the main page of the Amazon shopping app, showing various categories and products available for purchase, along with search and navigation options.",
+    "image_path": "2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-3.png",
+    "clickable_elements": [
+        {
+            "bbox": [
+                0,
+                72,
+                1440,
+                252
+            ],
+            "xml_desc": [
+                "Search",
+                "Search",
+                "Search Amazon",
+                "scan it",
+                "Voice search, double tap and say what you want to search for"
+            ],
+            "type": "ICON_Magnifying_Glass",
+            "idx": 0,
+            "functionality": "Click to search for products on Amazon."
+        },
+        {
+            "bbox": [
+                1131,
+                96,
+                1263,
+                228
+            ],
+            "xml_desc": [
+                "scan it"
+            ],
+            "type": "ICON_Camera",
+            "idx": 1,
+            "functionality": "Click to use the camera for scanning barcodes or searching for products using images."
+        },
+        {
+            "bbox": [
+                1263,
+                96,
+                1395,
+                228
+            ],
+            "xml_desc": [
+                "Voice search, double tap and say what you want to search for"
+            ],
+            "type": "ICON_Microphone",
+            "idx": 2,
+            "functionality": "Click to use voice search to find products on Amazon."
+        },
+        {
+            "bbox": [
+                0,
+                252,
+                309,
+                384
+            ],
+            "xml_desc": [
+                "Groceries"
+            ],
+            "type": "Element('Groceries')",
+            "idx": 3,
+            "functionality": "Click to view and purchase grocery items."
+        },
+        {
+            "bbox": [
+                309,
+                252,
+                691,
+                384
+            ],
+            "xml_desc": [
+                "Medical Care"
+            ],
+            "type": "Element('Medical Care')",
+            "idx": 4,
+            "functionality": "Click to view and purchase medical care products."
+        },
+        {
+            "bbox": [
+                691,
+                252,
+                1014,
+                384
+            ],
+            "xml_desc": [
+                "Pharmacy"
+            ],
+            "type": "Element('Pharmacy')",
+            "idx": 5,
+            "functionality": "Click to view and purchase pharmacy products."
+        },
+        {
+            "bbox": [
+                1014,
+                252,
+                1417,
+                384
+            ],
+            "xml_desc": [
+                "In-Store Code"
+            ],
+            "type": "Element('In-Store Code')",
+            "idx": 6,
+            "functionality": "Click to access in-store codes for purchasing items in physical stores."
+        },
+        {
+            "bbox": [
+                0,
+                384,
+                1440,
+                516
+            ],
+            "xml_desc": [
+                "Deliver to New York 10025 \u2335"
+            ],
+            "type": "Element('Delivery Location')",
+            "idx": 7,
+            "functionality": "Click to change the delivery location."
+        },
+        {
+            "bbox": [
+                0,
+                516,
+                1440,
+                1425
+            ],
+            "xml_desc": [
+                "Watch the Amazon Original Series Maxton Hall: The World Between Us with Prime now on Prime Video",
+                "Watch the Amazon Original Series Maxton Hall: The World Between Us with Prime now on Prime Video"
+            ],
+            "type": "Element('Maxton Hall New Series Prime')",
+            "idx": 8,
+            "functionality": "Click to view details about the new series 'Maxton Hall' available on Amazon Prime."
+        },
+        {
+            "bbox": [
+                24,
+                1437,
+                432,
+                1980
+            ],
+            "xml_desc": [
+                "Keep shopping for Cell phones",
+                "Keep shopping for",
+                "Cell phones"
+            ],
+            "type": "Element('Keep shopping for Cell phones')",
+            "idx": 9,
+            "functionality": "Click to view and purchase cell phones."
+        },
+        {
+            "bbox": [
+                456,
+                1437,
+                864,
+                1980
+            ],
+            "xml_desc": [
+                "Keep shopping for Books",
+                "Keep shopping for",
+                "Books"
+            ],
+            "type": "Element('Keep shopping for Books')",
+            "idx": 10,
+            "functionality": "Click to view and purchase books."
+        },
+        {
+            "bbox": [
+                888,
+                1437,
+                1296,
+                1980
+            ],
+            "xml_desc": [
+                "Keep shopping for Women's dresses",
+                "Keep shopping for",
+                "Women's dresses"
+            ],
+            "type": "Element('Keep shopping for Women's dresses')",
+            "idx": 11,
+            "functionality": "Click to view and purchase women's dresses."
+        },
+        {
+            "bbox": [
+                0,
+                1992,
+                1440,
+                2220
+            ],
+            "xml_desc": [
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type $ 59 99 Prime",
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type",
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type",
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type",
+                "$",
+                "59",
+                "99",
+                "Prime"
+            ],
+            "type": "Element('Travel Converter - Sponsored')",
+            "idx": 12,
+            "functionality": "Click to view sponsored Travel Converter."
+        },
+        {
+            "bbox": [
+                1203,
+                2214,
+                1428,
+                2307
+            ],
+            "xml_desc": [
+                "Leave feedback on Sponsored ad",
+                "Sponsored "
+            ],
+            "type": "Element('sponsored')",
+            "idx": 13,
+            "functionality": "Click to view offers sponsored."
+        },
+        {
+            "bbox": [
+                45,
+                2412,
+                708,
+                2960
+            ],
+            "xml_desc": [
+                "SAMSUNG Galaxy Tab A9+ Tablet 11\u201d 64GB Android Tablet, Big Screen, Quad Speakers, Upgraded Chipset, Multi Window Display, Slim, Light, Durable Design, US Version, 2024, Graphite 23% off Limited time deal",
+                "SAMSUNG Galaxy Tab A9+ Tablet 11\u201d 64GB Android Tablet, Big Screen, Quad Speakers, Upgraded Chipset, Multi Window Display, Slim, Light, Durable Design, US Version, 2024, Graphite"
+            ],
+            "type": "Element('tablet deal')",
+            "idx": 14,
+            "functionality": "Click to view and purchase the tablet on offer."
+        },
+        {
+            "bbox": [
+                732,
+                2412,
+                1395,
+                2960
+            ],
+            "xml_desc": [
+                "SAMSUNG Galaxy S23 FE AI Phone, 128GB Unlocked Android Smartphone, Long Battery Life, Premium Processor, Tough Gorilla Glass Display, Hi-Res 50MP Camera, US Version, 2023, Graphite 17% off Limited time deal",
+                "SAMSUNG Galaxy S23 FE AI Phone, 128GB Unlocked Android Smartphone, Long Battery Life, Premium Processor, Tough Gorilla Glass Display, Hi-Res 50MP Camera, US Version, 2023, Graphite"
+            ],
+            "type": "Element('phone deal')",
+            "idx": 15,
+            "functionality": "Click to view and purchase the phone on offer."
+        },
+        {
+            "bbox": [
+                0,
+                2816,
+                284,
+                2960
+            ],
+            "xml_desc": [
+                "Home Tab 1 of 5"
+            ],
+            "type": "ICON_Home",
+            "idx": 16,
+            "functionality": "Click to go to the home tab."
+        },
+        {
+            "bbox": [
+                284,
+                2816,
+                574,
+                2960
+            ],
+            "xml_desc": [
+                "Inspire feed Tab 2 of 5"
+            ],
+            "type": "ICON_Inspire",
+            "idx": 17,
+            "functionality": "Click to go to the inspire tab."
+        },
+        {
+            "bbox": [
+                574,
+                2816,
+                864,
+                2960
+            ],
+            "xml_desc": [
+                "Your Amazon.com Tab 3 of 5"
+            ],
+            "type": "ICON_Profile",
+            "idx": 18,
+            "functionality": "Click to view user's profile tab."
+        },
+        {
+            "bbox": [
+                864,
+                2816,
+                1155,
+                2960
+            ],
+            "xml_desc": [
+                "Cart 8 items Tab 4 of 5",
+                "8"
+            ],
+            "type": "ICON_Cart",
+            "idx": 19,
+            "functionality": "Click to open the cart."
+        },
+        {
+            "bbox": [
+                1155,
+                2816,
+                1440,
+                2960
+            ],
+            "xml_desc": [
+                "Browse menu Tab 5 of 5"
+            ],
+            "type": "ICON_Menu",
+            "idx": 20,
+            "functionality": "Click to view the menu."
+        }
+    ],
+    "scrollable_elements": [
+        {
+            "bbox": [
+                0,
+                252,
+                1440,
+                384
+            ],
+            "xml_desc": [
+                "Groceries",
+                "Medical Care",
+                "Pharmacy",
+                "In-Store Code"
+            ],
+            "type": "Element('Scrollable section 1')",
+            "idx": 21,
+            "functionality": "Scroll to view more items in this section."
+        },
+        {
+            "bbox": [
+                0,
+                516,
+                1440,
+                2960
+            ],
+            "xml_desc": [
+                "Amazon.com. Spend less. Smile more.",
+                "Watch the Amazon Original Series Maxton Hall: The World Between Us with Prime now on Prime Video",
+                "Watch the Amazon Original Series Maxton Hall: The World Between Us with Prime now on Prime Video",
+                "Keep shopping for Cell phones",
+                "Keep shopping for",
+                "Cell phones",
+                "Keep shopping for Books",
+                "Keep shopping for",
+                "Books",
+                "Keep shopping for Women's dresses",
+                "Keep shopping for",
+                "Women's dresses",
+                "Deals for you in Computer tablets",
+                "Deals for you in",
+                "Computer tablets",
+                "Sponsored",
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type $ 59 99 Prime",
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type",
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type",
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type",
+                "$",
+                "59",
+                "99",
+                "Prime",
+                "Leave feedback on Sponsored ad",
+                "Sponsored ",
+                "Deals for you",
+                "SAMSUNG Galaxy Tab A9+ Tablet 11\u201d 64GB Android Tablet, Big Screen, Quad Speakers, Upgraded Chipset, Multi Window Display, Slim, Light, Durable Design, US Version, 2024, Graphite 23% off Limited time deal",
+                "SAMSUNG Galaxy Tab A9+ Tablet 11\u201d 64GB Android Tablet, Big Screen, Quad Speakers, Upgraded Chipset, Multi Window Display, Slim, Light, Durable Design, US Version, 2024, Graphite",
+                "SAMSUNG Galaxy S23 FE AI Phone, 128GB Unlocked Android Smartphone, Long Battery Life, Premium Processor, Tough Gorilla Glass Display, Hi-Res 50MP Camera, US Version, 2023, Graphite 17% off Limited time deal",
+                "SAMSUNG Galaxy S23 FE AI Phone, 128GB Unlocked Android Smartphone, Long Battery Life, Premium Processor, Tough Gorilla Glass Display, Hi-Res 50MP Camera, US Version, 2023, Graphite"
+            ],
+            "type": "Element('Scrollable section 2')",
+            "idx": 22,
+            "functionality": "Scroll to view more items in this section."
+        },
+        {
+            "bbox": [
+                0,
+                1992,
+                1440,
+                2220
+            ],
+            "xml_desc": [
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type $ 59 99 Prime",
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type",
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type",
+                "Universal 100V-220V Travel Converter, 250W Travel Voltage Converter for curlers straighteners Chargers, Power Plugs with 4 USB Charging Ports and 3 AC Plugs Including A, C, D, G, I, L Type",
+                "$",
+                "59",
+                "99",
+                "Prime"
+            ],
+            "type": "Element('Scrollable section 3')",
+            "idx": 23,
+            "functionality": "Scroll to view more items in this section."
+        },
+        {
+            "bbox": [
+                0,
+                2816,
+                1440,
+                2960
+            ],
+            "xml_desc": [
+                "Home Tab 1 of 5",
+                "Inspire feed Tab 2 of 5",
+                "Your Amazon.com Tab 3 of 5",
+                "Cart 8 items Tab 4 of 5",
+                "8",
+                "Browse menu Tab 5 of 5"
+            ],
+            "type": "Element('Scrollable section 4')",
+            "idx": 24,
+            "functionality": "Scroll to view more items in this section."
+        }
+    ]
+}

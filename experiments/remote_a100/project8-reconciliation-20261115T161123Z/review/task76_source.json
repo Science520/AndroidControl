@@ -1,0 +1,31 @@
+{
+  "example_id": "ac-8befccd654afc44ad200aa83",
+  "episode_id": "457",
+  "duplicate_cluster_id": "sha256-4fa120a1f9bd004c3bfd829690dedca5dcf9563894f686c3de73b385bda1ce9c",
+  "instruction": "click on the search bar",
+  "instruction_sha256": "fa2df462b9018536e27404dfc57fb5ceafd25272d22a8a314fcaf027f8c8df75",
+  "image_sha256": "4fa120a1f9bd004c3bfd829690dedca5dcf9563894f686c3de73b385bda1ce9c",
+  "original_size": [
+    1080,
+    2400
+  ],
+  "image": "human_review/screenshots/ac-8befccd654afc44ad200aa83.png",
+  "served_image": "/data/local-files/?d=images/4fa120a1f9bd004c3bfd829690dedca5dcf9563894f686c3de73b385bda1ce9c.png",
+  "source_observation_path": "data/canonical/observations/ac-8befccd654afc44ad200aa83.json",
+  "source_observation_sha256": "bf6a4babdf3892be0c2b2d46eb37ad0f95fc267e044a541e53f6f6a49d1fa032",
+  "raw_record_path": "data/canonical/records/9c7d014d3da8fb2be3d75eb63a11dac61b29479822779ddb0b17d8befcca9cc6.example",
+  "raw_record_sha256": "9c7d014d3da8fb2be3d75eb63a11dac61b29479822779ddb0b17d8befcca9cc6",
+  "step_index": 0,
+  "application_package": "com.ril.ajio",
+  "application_identity_method": "Most frequent non-SystemUI/non-keyboard package in source-verified accessibility tree; no target selection",
+  "package_counts": {
+    "com.ril.ajio": 170
+  },
+  "upstream_full_object_verified": false,
+  "contrast": "pending_human_review",
+  "review_decision": "pending",
+  "visual_target_region": null,
+  "verified_action_region": [],
+  "interaction_evidence": [],
+  "region_status": null
+}

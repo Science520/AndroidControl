@@ -1,0 +1,82 @@
+[
+  {
+    "data": {
+      "example_id": "ac-0299abda112efe53265e33cb",
+      "image": "/data/local-files/?d=images/b10aec79bcf2396fc521cce9372674e0a1609fb6233cd3fb65556cf88eff3e71.png",
+      "instruction": "click on similar product",
+      "image_sha256": "b10aec79bcf2396fc521cce9372674e0a1609fb6233cd3fb65556cf88eff3e71"
+    }
+  },
+  {
+    "data": {
+      "example_id": "ac-10ccf5e92358f6c5607dbfb0",
+      "image": "/data/local-files/?d=images/25af41b0f71eee1a5a5b71f6b75eb571d742e4660f1d02d95d47e5ce2554a2d0.png",
+      "instruction": "Click on the Cruises section",
+      "image_sha256": "25af41b0f71eee1a5a5b71f6b75eb571d742e4660f1d02d95d47e5ce2554a2d0"
+    }
+  },
+  {
+    "data": {
+      "example_id": "ac-183f94e6059387a69c4f17e6",
+      "image": "/data/local-files/?d=images/0f2a0f37d559521ac4a50f4fecf3ff12c9588ce93c2e270e3d54c361c0c337cb.png",
+      "instruction": "Click on the Gmail icon on the bottom left corner of the screen.",
+      "image_sha256": "0f2a0f37d559521ac4a50f4fecf3ff12c9588ce93c2e270e3d54c361c0c337cb"
+    }
+  },
+  {
+    "data": {
+      "example_id": "ac-199a63e49dc33d80cf4e2876",
+      "image": "/data/local-files/?d=images/c287baf5c4fedd0001f74d5ac75a6ec95df6cec85404b777dfa7810f893c0a96.png",
+      "instruction": "Click on the more icon at the top left corner of the screen.",
+      "image_sha256": "c287baf5c4fedd0001f74d5ac75a6ec95df6cec85404b777dfa7810f893c0a96"
+    }
+  },
+  {
+    "data": {
+      "example_id": "ac-19e11bc7396e132ff6fc5adb",
+      "image": "/data/local-files/?d=images/31f1152ea499011c2e432f9b5b7c99b136f960cf380c4fa59ff3c61649b36048.png",
+      "instruction": "Select the Difficulty level as Easy",
+      "image_sha256": "31f1152ea499011c2e432f9b5b7c99b136f960cf380c4fa59ff3c61649b36048"
+    }
+  },
+  {
+    "data": {
+      "example_id": "ac-1b505a6af5ddea31bb2fdca4",
+      "image": "/data/local-files/?d=images/9531fbc43f6f46cd193a5d2aecfac1c61e42b3cc70432c999cd575a4c8c6d2f5.png",
+      "instruction": "Click on suggestion email.",
+      "image_sha256": "9531fbc43f6f46cd193a5d2aecfac1c61e42b3cc70432c999cd575a4c8c6d2f5"
+    }
+  },
+  {
+    "data": {
+      "example_id": "ac-1d1eaefb29c60a222185ca8a",
+      "image": "/data/local-files/?d=images/a85b0c620e53fd5b883621619740ca5bb0b8c31cc82ed9134772ac0c52d15b54.png",
+      "instruction": "Click on All lists at the top of the screen",
+      "image_sha256": "a85b0c620e53fd5b883621619740ca5bb0b8c31cc82ed9134772ac0c52d15b54"
+    }
+  },
+  {
+    "data": {
+      "example_id": "ac-1e016ddb1faafacc7e1699ea",
+      "image": "/data/local-files/?d=images/44206fdabaa625d17b97546ff566cd6f9a9d15ff33a0efec7ff350b6fd778316.png",
+      "instruction": "Click on the first train.",
+      "image_sha256": "44206fdabaa625d17b97546ff566cd6f9a9d15ff33a0efec7ff350b6fd778316"
+    }
+  },
+  {
+    "data": {
+      "example_id": "ac-2fc82dfffb380caafde0bc74",
+      "image": "/data/local-files/?d=images/b542095553a2c5e2b3a9ced6e3526b193a03265ee6b635700d084d82df763711.png",
+      "instruction": "click on the set goal option",
+      "image_sha256": "b542095553a2c5e2b3a9ced6e3526b193a03265ee6b635700d084d82df763711"
+    }
+  },
+  {
+    "data": {
+      "example_id": "ac-32ea906595089c450f877aee",
+      "image": "/data/local-files/?d=images/eab662ed1d1d93a59987eb8b0f31906fde8f6a25eadf50ef60b7e2fda090caad.png",
+      "instruction": "Click on the done button.",
+      "image_sha256": "eab662ed1d1d93a59987eb8b0f31906fde8f6a25eadf50ef60b7e2fda090caad"
+    }
+  }
+]

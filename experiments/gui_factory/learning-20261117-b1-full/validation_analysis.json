@@ -1,0 +1,133 @@
+{
+  "validation_examples": 32,
+  "episode_clusters": 5,
+  "initial": {
+    "loss": 1.3209044197795314,
+    "generation": {
+      "n": 32,
+      "episodes": 5,
+      "invalid_rate": 0.8125,
+      "action_type_accuracy": 0.0625,
+      "episode_macro_action_type_accuracy": 0.06857142857142857,
+      "conditional_mean_touch_distance": null,
+      "functional_success": null,
+      "metric_scope": "offline validation, conditional coordinate error excludes invalid/non-gesture predictions; not benchmark action matching"
+    },
+    "generation_provenance": "reused frozen-base predictions; no new initial generation",
+    "source_prediction_sha256": "5a914c88c129f7650b2d054e7fb3a73189c532055cfa5b8d4f0da95e65849445"
+  },
+  "selected": {
+    "completed": true,
+    "optimizer_steps": 359,
+    "best_validation_loss": 0.5388900502512791,
+    "selected_checkpoint": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-b1-full/runs/b1/checkpoint-0359",
+    "validation_metrics": {
+      "n": 32,
+      "episodes": 5,
+      "invalid_rate": 0.0,
+      "action_type_accuracy": 0.53125,
+      "episode_macro_action_type_accuracy": 0.5161904761904761,
+      "conditional_mean_touch_distance": 0.2851096707955136,
+      "functional_success": null,
+      "metric_scope": "offline validation, conditional coordinate error excludes invalid/non-gesture predictions; not benchmark action matching"
+    },
+    "elapsed_training_and_final_eval_seconds": 480.79462280869484,
+    "image_exposures": 1434,
+    "nonpadding_tokens": 574371,
+    "supervised_tokens": 44523,
+    "peak_gpu_memory_bytes": 8399875584,
+    "test_evaluation": false,
+    "base_weights_modified": false
+  },
+  "episode_cluster_bootstrap_action_type_95_interval": [
+    0.3793103448275862,
+    0.6666666666666666
+  ],
+  "bootstrap": "descriptive paired episode resampling,9999 percentile replicates; selected checkpoint evaluated on same validation subset; not an unbiased final-test interval",
+  "training_majority_action_type": 4,
+  "majority_type_only_validation_accuracy": 0.6875,
+  "majority_baseline_is_not_complete_action_policy": true,
+  "per_episode": {
+    "13131092047255325603": {
+      "n": 7,
+      "action_type_correct": 5,
+      "base_action_type_correct": 0,
+      "invalid": 0
+    },
+    "14964119257570835434": {
+      "n": 5,
+      "action_type_correct": 1,
+      "base_action_type_correct": 1,
+      "invalid": 0
+    },
+    "1579510489886000703": {
+      "n": 7,
+      "action_type_correct": 3,
+      "base_action_type_correct": 1,
+      "invalid": 0
+    },
+    "3773553433338569519": {
+      "n": 7,
+      "action_type_correct": 4,
+      "base_action_type_correct": 0,
+      "invalid": 0
+    },
+    "4245290634238052462": {
+      "n": 6,
+      "action_type_correct": 4,
+      "base_action_type_correct": 0,
+      "invalid": 0
+    }
+  },
+  "per_action_type": {
+    "3": {
+      "n": 5,
+      "action_type_correct": 4,
+      "invalid": 0
+    },
+    "4": {
+      "n": 22,
+      "action_type_correct": 12,
+      "invalid": 0
+    },
+    "7": {
+      "n": 1,
+      "action_type_correct": 0,
+      "invalid": 0
+    },
+    "10": {
+      "n": 4,
+      "action_type_correct": 1,
+      "invalid": 0
+    }
+  },
+  "gesture_coordinate_denominator": 12,
+  "ground_truth_gestures": 22,
+  "mean_lift_distance_conditional": 0.3770782495733236,
+  "mean_touch_pixel_distance_conditional": 339.7858813491997,
+  "typed_text_exact": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "apps_train": {
+    "com.android.chrome": 178,
+    "com.google.android.calendar": 5,
+    "com.google.android.googlequicksearchbox": 73,
+    "com.google.android.youtube": 79,
+    "com.google.android.gms": 4,
+    "com.amazon.dee.app": 12,
+    "com.android.settings": 7,
+    "com.android.vending": 13,
+    "com.google.android.apps.maps": 11,
+    "bbc.mobile.news.ww": 26,
+    "com.google.android.deskclock": 50,
+    "com.facebook.katana": 20
+  },
+  "apps_validation": {
+    "com.android.chrome": 15,
+    "com.android.vending": 13,
+    "com.google.android.googlequicksearchbox": 21
+  }
+}

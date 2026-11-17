@@ -1,0 +1,10 @@
+{
+  "source_ids": [
+    "unigui:split1_1009_TasksCompletedTasksForDate:2",
+    "amex:a33e893f15bb4ad69a903291f954bf64:4"
+  ],
+  "raw_responses": [
+    "```json\n{\n  \"point_2d\": [259, 1130]\n}\n```",
+    "```json\n{\n    \"point_2d\": [115, 973]\n}\n```"
+  ]
+}

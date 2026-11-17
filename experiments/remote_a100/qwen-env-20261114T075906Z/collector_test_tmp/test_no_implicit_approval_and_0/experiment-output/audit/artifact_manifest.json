@@ -1,0 +1,19 @@
+{
+  "format": "pilot-artifact-v2",
+  "created_at": "2026-11-14T08:14:35.382628+00:00",
+  "files": {
+    "checkpoint_inventory.json": "abc65b928bf3a20fc824869b3faf22313f11e2d2cc4f7c882f1d582cccebc8ed",
+    "collector_qa.json": "f4741d80bbbc69181635c3f699ec90ca749f4ab6b3a840a4d12ce1a74b551cd1",
+    "draft_resolutions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "exclusions.jsonl": "96afd230d160606ec91066b5948ef33980556be4875cee04e2700e0ee54d30a4",
+    "latest_canonical_checkpoint/checkpoint_manifest.json": "0dc71105448a8ac71f7921d97064086a2739f43544e73e0c10ae7397cf90aaa9",
+    "latest_canonical_checkpoint/ls_initial.json": "4748ae9110fb2b50da45b4b58e09634531c81a23be0e01506a069e9913fb39b2",
+    "latest_canonical_checkpoint/ls_reviews.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "live_projects.json": "24a8aff2aafd2d0102c9bbfe46f17022d61a3a7b8beaed68375ca862cf1f31cc",
+    "project_registry.json": "ba483f31a22f4c4cee140f37d85547adf5f1d140d5da910ce0eee69c46ca910b",
+    "source_drift.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "status_by_group.csv": "7735f0abb402a17c45c2fde4b4f114a4260fc7c2b9dab19998fbdff7746cab1f",
+    "summary.json": "75e268adc8c5c981d4d45bfcbfd89bde50f370d357238e98565e49f673f6ec92"
+  },
+  "artifact_id": "7fab22e80306b9689f7fbd294a5135d9614f96a7b9596084ff7084df55ee435a"
+}

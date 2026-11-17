@@ -1,0 +1,279 @@
+{
+  "group_id": "ac-19e11bc7396e132ff6fc5adb",
+  "source": {
+    "dataset": "AndroidControl",
+    "source_shard": "gs://gresearch/android_control/android_control-00015-of-00020",
+    "source_record_index": 11,
+    "episode_id": "276",
+    "step_index": 8,
+    "source_checksum": {
+      "record_sha256": "e74cda8fdaac6b4de6d97669efb35152c2c4682a60600d4152cde8b7cbce2ebb",
+      "upstream_object": {
+        "kind": "storage#object",
+        "id": "gresearch/android_control/android_control-00015-of-00020/1717542237746755",
+        "selfLink": "https://www.googleapis.com/storage/v1/b/gresearch/o/android_control%2Fandroid_control-00015-of-00020",
+        "mediaLink": "https://storage.googleapis.com/download/storage/v1/b/gresearch/o/android_control%2Fandroid_control-00015-of-00020?generation=1717542237746755&alt=media",
+        "name": "android_control/android_control-00015-of-00020",
+        "bucket": "gresearch",
+        "generation": "1717542237746755",
+        "metageneration": "1",
+        "contentType": "application/octet-stream",
+        "storageClass": "MULTI_REGIONAL",
+        "size": "2345501105",
+        "md5Hash": "fpY5ZABCLM6bNS6m3Yi3uA==",
+        "crc32c": "CNt3Xw==",
+        "etag": "CMPs3reHw4YDEAE=",
+        "timeCreated": "2024-06-04T23:03:57.814Z",
+        "updated": "2024-06-04T23:03:57.814Z",
+        "timeStorageClassUpdated": "2024-06-04T23:03:57.814Z",
+        "timeFinalized": "2024-06-04T23:03:57.814Z"
+      },
+      "full_object_verified": false
+    },
+    "source_memberships": [
+      "splits.json:train"
+    ],
+    "source_split_raw": {
+      "splits.json": {
+        "sha256": "aa0943b0b4eb354796f3daf4a6e36836918c71254db2d4060b45ae98213ad2b6",
+        "structure": {
+          "test": 1543,
+          "validation": 137,
+          "train": 13603
+        }
+      },
+      "test_subsplits.json": {
+        "sha256": "a20313f0be8ea3dc294e0d3755887564f390210f41ca418a350e179db474cd4e",
+        "structure": {
+          "IDD": 721,
+          "category_unseen": 700,
+          "app_unseen": 631,
+          "task_unseen": 803
+        }
+      }
+    },
+    "image_relpath": "media/images/31f1152ea499011c2e432f9b5b7c99b136f960cf380c4fa59ff3c61649b36048.png",
+    "image_sha256": "31f1152ea499011c2e432f9b5b7c99b136f960cf380c4fa59ff3c61649b36048",
+    "width": 1080,
+    "height": 2400,
+    "app_or_package": "unknown",
+    "app_identity_provenance": "unknown",
+    "source_manifest_id": "dfdbd7fc666c30f2d6e9f2b9c87c7ea3b8358db1eb9e2c58d924e676d959f5c1",
+    "importer_version": "0.1.0"
+  },
+  "is_final_observation": false,
+  "source_reference": {
+    "goal_original": "Open All Trails app, search for trails near 98103, make sure to sort by distance up to 20 miles and set the difficulty filter to Easy",
+    "step_instruction_original": "Select the Difficulty level as Easy",
+    "action_original": {
+      "action_type": "click",
+      "x": 966,
+      "y": 976
+    },
+    "accessibility_reference": {
+      "raw_path": "canonical/trees/906993cb0712128656d20f7d-8.pb",
+      "parsed_path": "canonical/trees/906993cb0712128656d20f7d-8.pb.json",
+      "status": "parsed",
+      "parser_version": "android_env:f1f51b4897e8a000bb352784e5350521666140db;protobuf-v1"
+    },
+    "context_reference": {
+      "policy": "reference_only",
+      "episode_manifest": "canonical/episodes/906993cb0712128656d20f7d.json",
+      "observation_index": 8
+    }
+  },
+  "normalized_action": {
+    "action_type": "click",
+    "raw": {
+      "action_type": "click",
+      "x": 966,
+      "y": 976
+    },
+    "coordinate_unit": "original_png_pixels",
+    "x": 966,
+    "y": 976,
+    "conversion_version": "identity-v1"
+  },
+  "nominations": [
+    {
+      "node_ref": {
+        "episode_id": "276",
+        "observation": 8,
+        "window": 1,
+        "node": 10,
+        "window_id": 600,
+        "node_id": 10
+      },
+      "text": "",
+      "content_description": "Navigate up",
+      "bbox": [
+        0,
+        178,
+        147,
+        241
+      ]
+    },
+    {
+      "node_ref": {
+        "episode_id": "276",
+        "observation": 8,
+        "window": 1,
+        "node": 33,
+        "window_id": 600,
+        "node_id": 33
+      },
+      "text": "Clear",
+      "content_description": "",
+      "bbox": [
+        42,
+        2148,
+        193,
+        2274
+      ]
+    },
+    {
+      "node_ref": {
+        "episode_id": "276",
+        "observation": 8,
+        "window": 1,
+        "node": 39,
+        "window_id": 600,
+        "node_id": 39
+      },
+      "text": "See 253 trails",
+      "content_description": "",
+      "bbox": [
+        540,
+        2148,
+        1038,
+        2274
+      ]
+    },
+    {
+      "node_ref": {
+        "episode_id": "276",
+        "observation": 8,
+        "window": 1,
+        "node": 46,
+        "window_id": 600,
+        "node_id": 46
+      },
+      "text": "Show more",
+      "content_description": "",
+      "bbox": [
+        42,
+        607,
+        269,
+        697
+      ]
+    },
+    {
+      "node_ref": {
+        "episode_id": "276",
+        "observation": 8,
+        "window": 1,
+        "node": 55,
+        "window_id": 600,
+        "node_id": 55
+      },
+      "text": "Mountain biking",
+      "content_description": "",
+      "bbox": [
+        42,
+        311,
+        1017,
+        427
+      ]
+    },
+    {
+      "node_ref": {
+        "episode_id": "276",
+        "observation": 8,
+        "window": 1,
+        "node": 56,
+        "window_id": 600,
+        "node_id": 56
+      },
+      "text": "Running",
+      "content_description": "",
+      "bbox": [
+        42,
+        459,
+        1017,
+        575
+      ]
+    },
+    {
+      "node_ref": {
+        "episode_id": "276",
+        "observation": 8,
+        "window": 1,
+        "node": 63,
+        "window_id": 600,
+        "node_id": 63
+      },
+      "text": "0 mi",
+      "content_description": "",
+      "bbox": [
+        42,
+        1514,
+        540,
+        1572
+      ]
+    },
+    {
+      "node_ref": {
+        "episode_id": "276",
+        "observation": 8,
+        "window": 1,
+        "node": 64,
+        "window_id": 600,
+        "node_id": 64
+      },
+      "text": "50+ mi",
+      "content_description": "",
+      "bbox": [
+        540,
+        1514,
+        1038,
+        1572
+      ]
+    },
+    {
+      "node_ref": {
+        "episode_id": "276",
+        "observation": 8,
+        "window": 1,
+        "node": 68,
+        "window_id": 600,
+        "node_id": 68
+      },
+      "text": "0 ft",
+      "content_description": "",
+      "bbox": [
+        42,
+        1932,
+        540,
+        1990
+      ]
+    },
+    {
+      "node_ref": {
+        "episode_id": "276",
+        "observation": 8,
+        "window": 1,
+        "node": 69,
+        "window_id": 600,
+        "node_id": 69
+      },
+      "text": "5,000+ ft",
+      "content_description": "",
+      "bbox": [
+        540,
+        1932,
+        1038,
+        1990
+      ]
+    }
+  ]
+}

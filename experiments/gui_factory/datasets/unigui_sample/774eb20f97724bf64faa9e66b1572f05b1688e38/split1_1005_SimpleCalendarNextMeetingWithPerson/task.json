@@ -1,0 +1,165 @@
+{
+    "task": "OpenMobile",
+    "app": "simple calendar pro",
+    "app_package": "com.simplemobiletools.calendar.pro",
+    "app_packages": [
+        "com.simplemobiletools.calendar.pro"
+    ],
+    "screen_resolution": [
+        1080,
+        2400
+    ],
+    "query": "In Simple Calendar Pro, what is the title of the event scheduled for October 17, 2023? Answer with the exact event title.",
+    "episode_id": "split1_1005_SimpleCalendarNextMeetingWithPerson",
+    "is_delete": false,
+    "is_mock": false,
+    "device": "mobile",
+    "data": [
+        {
+            "step": 0,
+            "query": "In Simple Calendar Pro, what is the title of the event scheduled for October 17, 2023? Answer with the exact event title.",
+            "thought": "The user's instruction requires finding a specific event in the Simple Calendar Pro app. Looking at the current home screen, the app is not visible among the available icons. Therefore, I will swipe up to open the app drawer so I can locate and launch Simple Calendar Pro.",
+            "action": "I swiped up on the home screen to open the app drawer in order to find the Simple Calendar Pro app.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "swipe",
+                    "coordinate": [
+                        500,
+                        800
+                    ],
+                    "coordinate2": [
+                        500,
+                        200
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    350,
+                    700
+                ],
+                [
+                    650,
+                    900
+                ]
+            ],
+            "screenshot": "screenshot_step0.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1005_SimpleCalendarNextMeetingWithPerson/screenshot_step0.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train",
+            "bbox2": [
+                [
+                    350,
+                    100
+                ],
+                [
+                    650,
+                    300
+                ]
+            ]
+        },
+        {
+            "step": 1,
+            "query": "In Simple Calendar Pro, what is the title of the event scheduled for October 17, 2023? Answer with the exact event title.",
+            "thought": "The user's instruction is to find the exact title of an event scheduled for October 17, 2023, within the Simple Calendar Pro application. In the previous step, I swiped up to open the app drawer to locate the app. Looking at the current screen, I can see the app drawer with various installed applications. There are two apps labeled \"Calendar\" visible here. One has a blue and white icon with the number 15, which is typically the default Google Calendar. The other has an orange circular icon with a white calendar grid inside. This orange icon is the standard logo for Simple Calendar Pro from the Simple Mobile Tools suite. To proceed with the task, I need to open the correct application, so I will tap on the orange \"Calendar\" icon.",
+            "action": "I tapped on the \\\"Calendar\\\" app with the orange icon to open Simple Calendar Pro.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        164,
+                        471
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    68,
+                    423
+                ],
+                [
+                    261,
+                    519
+                ]
+            ],
+            "screenshot": "screenshot_step1.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1005_SimpleCalendarNextMeetingWithPerson/screenshot_step1.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 2,
+            "query": "In Simple Calendar Pro, what is the title of the event scheduled for October 17, 2023? Answer with the exact event title.",
+            "thought": "The user's instruction is to find the exact title of the event scheduled for October 17, 2023, within the Simple Calendar Pro app. Having successfully opened the application, I am now looking at the monthly calendar view for October. Scanning the calendar grid, I can easily locate the 17th. Under this date, I see multiple event blocks, such as \"Catch up on Budget\" and another that reads \"Appointm\", which appears to be cut off due to space constraints in the monthly view. To ensure I get the exact and complete title of the event as requested, I need to switch to a more detailed view. By tapping directly on the date \"17\", I can open the daily agenda view for that specific day. This will display the full text of all scheduled events, allowing me to accurately identify and extract the required event title.",
+            "action": "I tapped on October 17 in the calendar to view the full details of the events scheduled for that day.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        357,
+                        610
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    286,
+                    595
+                ],
+                [
+                    428,
+                    625
+                ]
+            ],
+            "screenshot": "screenshot_step2.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1005_SimpleCalendarNextMeetingWithPerson/screenshot_step2.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 3,
+            "query": "In Simple Calendar Pro, what is the title of the event scheduled for October 17, 2023? Answer with the exact event title.",
+            "thought": "The daily view for October 17, 2023, is now open on the screen. My goal is to find the exact title of the event scheduled for this date. Scanning the screen, I can clearly see two distinct events listed for today. The first event is titled \"Appointment for Budget Planning\" scheduled from 10:15 to 10:45. The second event is titled \"Catch up on Budget Planning\" scheduled from 23:47 to 00:17. Since the user asked for the title of the event and there are multiple events, I need to provide both titles to ensure the answer is complete and accurate. I have all the necessary information, so I will now use the answer action to output the exact event titles to the user.",
+            "action": "I found the events scheduled for October 17, 2023, and provided their titles, \\\"Appointment for Budget Planning\\\" and \\\"Catch up on Budget Planning\\\", to answer the user's question.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "answer",
+                    "text": "The events scheduled for October 17, 2023, are \"Appointment for Budget Planning\" and \"Catch up on Budget Planning\"."
+                }
+            },
+            "bbox": [],
+            "screenshot": "screenshot_step3.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/simple calendar pro/split1_1005_SimpleCalendarNextMeetingWithPerson/screenshot_step3.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        }
+    ]
+}

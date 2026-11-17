@@ -1,0 +1,731 @@
+[
+  {
+    "source_id": "13131092047255325603:2",
+    "image": "5356aff47fc9d0e3e4ed398849f082cffd9d2b426245ead2ade730f0c8f77f90.png",
+    "instruction": "What's on the menu at Subway?",
+    "source": {
+      "action": "type",
+      "text": "What's on the menu at Subway"
+    },
+    "prediction": {
+      "action": "type",
+      "text": "What's on the menu at Subway?"
+    },
+    "app": "com.android.chrome",
+    "type_correct": true
+  },
+  {
+    "source_id": "14964119257570835434:2",
+    "image": "22df1b87311a958d37dfa3eb9eeddcf8c26e17a9c53dbc3520dbae01cdecd225.png",
+    "instruction": "What's the news about the US dollar exchange rate?",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.1975,
+        0.1707
+      ],
+      "lift": [
+        0.1975,
+        0.1707
+      ]
+    },
+    "prediction": {
+      "action": "complete"
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": false
+  },
+  {
+    "source_id": "1579510489886000703:1",
+    "image": "d9ce6063c1260e054a544ee56584b3e980fc60f7fcdf14152a1f2df90162f522.png",
+    "instruction": "Find the nearest grocery store",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.6717,
+        0.4748
+      ],
+      "lift": [
+        0.6717,
+        0.4748
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.5823,
+        0.6479
+      ],
+      "lift": [
+        0.5823,
+        0.6479
+      ]
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": true
+  },
+  {
+    "source_id": "3773553433338569519:5",
+    "image": "13072bed22c443f01d4f7c89a415fd50ccfdc281d46140b31cb55e164521ccfb.png",
+    "instruction": "Search for flights from Boston to Zurich",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.4005,
+        0.123
+      ],
+      "lift": [
+        0.4005,
+        0.123
+      ]
+    },
+    "prediction": {
+      "action": "complete"
+    },
+    "app": "com.android.chrome",
+    "type_correct": false
+  },
+  {
+    "source_id": "4245290634238052462:2",
+    "image": "961503d0c47e705fec4b909dadcea3d81e48f578f899593f7100f11435687c09.png",
+    "instruction": "Open Reddit",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.4313,
+        0.5321
+      ],
+      "lift": [
+        0.4851,
+        0.2254
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.6273,
+        0.8495
+      ],
+      "lift": [
+        0.6273,
+        0.8495
+      ]
+    },
+    "app": "com.android.vending",
+    "type_correct": true
+  },
+  {
+    "source_id": "13131092047255325603:0",
+    "image": "4145b3e9358aacf737c1a4dad8663d17a12213b0abfce2e2d9e6ddf05049d29f.png",
+    "instruction": "What's on the menu at Subway?",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.3515,
+        0.8945
+      ],
+      "lift": [
+        0.3515,
+        0.8945
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.5932,
+        0.8764
+      ],
+      "lift": [
+        0.5932,
+        0.8764
+      ]
+    },
+    "app": "com.android.chrome",
+    "type_correct": true
+  },
+  {
+    "source_id": "14964119257570835434:1",
+    "image": "d81b83abe9d7322c749b56034b9fafa887f783464206ffc0fbe17c7b0adcd0d8.png",
+    "instruction": "What's the news about the US dollar exchange rate?",
+    "source": {
+      "action": "enter"
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.5234,
+        0.0869
+      ],
+      "lift": [
+        0.5234,
+        0.0869
+      ]
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": false
+  },
+  {
+    "source_id": "1579510489886000703:5",
+    "image": "c18fda40ff7798e1a08457e22c6e00a02478be7929d31fedaeb92cf016f1c25a.png",
+    "instruction": "Find the nearest grocery store",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.9168,
+        0.0561
+      ],
+      "lift": [
+        0.9168,
+        0.0561
+      ]
+    },
+    "prediction": {
+      "action": "type",
+      "text": "nearest grocery store"
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": false
+  },
+  {
+    "source_id": "3773553433338569519:7",
+    "image": "443ff5541203437cee3c904d4cadfc0d40c9e43ff67b755e4830040ff03f2abf.png",
+    "instruction": "Search for flights from Boston to Zurich",
+    "source": {
+      "action": "complete"
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.3274,
+        0.5189
+      ],
+      "lift": [
+        0.3274,
+        0.5189
+      ]
+    },
+    "app": "com.android.chrome",
+    "type_correct": false
+  },
+  {
+    "source_id": "4245290634238052462:9",
+    "image": "54f08c54b808ba107baa370102352198a477c71f96dcdf4855c7b512aae3de90.png",
+    "instruction": "Open Reddit",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.5291,
+        0.8996
+      ],
+      "lift": [
+        0.5291,
+        0.8996
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.4273,
+        0.8956
+      ],
+      "lift": [
+        0.4273,
+        0.8956
+      ]
+    },
+    "app": "com.android.vending",
+    "type_correct": true
+  },
+  {
+    "source_id": "13131092047255325603:1",
+    "image": "bf0a5307c8ce97f6d473fddc5a01fec8b2ed92d3db4dbfc3569a349fba54ff8f.png",
+    "instruction": "What's on the menu at Subway?",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.4831,
+        0.8918
+      ],
+      "lift": [
+        0.4831,
+        0.8918
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.5936,
+        0.8724
+      ],
+      "lift": [
+        0.5936,
+        0.8724
+      ]
+    },
+    "app": "com.android.chrome",
+    "type_correct": true
+  },
+  {
+    "source_id": "14964119257570835434:0",
+    "image": "ccb57c349db213d45ee3593aa2283ec936999d78c32d689ba12f21ff2e80f755.png",
+    "instruction": "What's the news about the US dollar exchange rate?",
+    "source": {
+      "action": "type",
+      "text": "What's the news about the US dollar exchange rate?"
+    },
+    "prediction": {
+      "action": "type",
+      "text": "news in argentina"
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": true
+  },
+  {
+    "source_id": "1579510489886000703:9",
+    "image": "e6c0f656bce51517bbf028bcab09af0e35bd0215519d9cd8a51841847b312f3d.png",
+    "instruction": "Find the nearest grocery store",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.131,
+        0.1172
+      ],
+      "lift": [
+        0.131,
+        0.1172
+      ]
+    },
+    "prediction": {
+      "action": "type",
+      "text": "Find the nearest grocery store"
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": false
+  },
+  {
+    "source_id": "3773553433338569519:3",
+    "image": "187af1922ff1dafe04fa5ee79054949986f9d7a890687949932992f76a41323d.png",
+    "instruction": "Search for flights from Boston to Zurich",
+    "source": {
+      "action": "type",
+      "text": "flights from boston to zurich"
+    },
+    "prediction": {
+      "action": "type",
+      "text": "flights from Boston to Zurich"
+    },
+    "app": "com.android.chrome",
+    "type_correct": true
+  },
+  {
+    "source_id": "4245290634238052462:8",
+    "image": "031034ca4b0de9d0b0d6a6ae39dce79629abc96e871754512300a46603360453.png",
+    "instruction": "Open Reddit",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.3648,
+        0.2443
+      ],
+      "lift": [
+        0.3648,
+        0.2443
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.5823,
+        0.7694
+      ],
+      "lift": [
+        0.5823,
+        0.7694
+      ]
+    },
+    "app": "com.android.vending",
+    "type_correct": true
+  },
+  {
+    "source_id": "14964119257570835434:3",
+    "image": "8dec3b6ea26b0de5988cb19ef67e968c438e872cff86f1500b1f2562c0e6bab9.png",
+    "instruction": "What's the news about the US dollar exchange rate?",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.6644,
+        0.2525
+      ],
+      "lift": [
+        0.6644,
+        0.2525
+      ]
+    },
+    "prediction": {
+      "action": "complete"
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": false
+  },
+  {
+    "source_id": "1579510489886000703:8",
+    "image": "e6c0f656bce51517bbf028bcab09af0e35bd0215519d9cd8a51841847b312f3d.png",
+    "instruction": "Find the nearest grocery store",
+    "source": {
+      "action": "type",
+      "text": "Search for flights from Mexico city to Boston "
+    },
+    "prediction": {
+      "action": "type",
+      "text": "Find the nearest grocery store"
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": true
+  },
+  {
+    "source_id": "3773553433338569519:0",
+    "image": "a834aca8ec2a3cdf46d85e8c6a4ec2db735d6d06b230a9478fba88e0ad6b0179.png",
+    "instruction": "Search for flights from Boston to Zurich",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.6997,
+        0.7983
+      ],
+      "lift": [
+        0.6997,
+        0.7983
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.6273,
+        0.8495
+      ],
+      "lift": [
+        0.6273,
+        0.8495
+      ]
+    },
+    "app": "com.android.chrome",
+    "type_correct": true
+  },
+  {
+    "source_id": "4245290634238052462:12",
+    "image": "773b54f88e46179dd546b4f532d0776cb47aa0cc812d297c40ceaef11f1e4535.png",
+    "instruction": "Open Reddit",
+    "source": {
+      "action": "complete"
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.6237,
+        0.4589
+      ],
+      "lift": [
+        0.6237,
+        0.4589
+      ]
+    },
+    "app": "com.android.vending",
+    "type_correct": false
+  },
+  {
+    "source_id": "13131092047255325603:3",
+    "image": "b9807090da81ed787d6df04b7eb713aebef126d43b08a4b9f74a2a8b72ca134a.png",
+    "instruction": "What's on the menu at Subway?",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.4902,
+        0.1204
+      ],
+      "lift": [
+        0.4902,
+        0.1204
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.3425,
+        0.1368
+      ],
+      "lift": [
+        0.3425,
+        0.1368
+      ]
+    },
+    "app": "com.android.chrome",
+    "type_correct": true
+  },
+  {
+    "source_id": "14964119257570835434:4",
+    "image": "82d517faa64bb92595ff124ad0084a33379c16226b9dac6ff6ca667ce52eb6a1.png",
+    "instruction": "What's the news about the US dollar exchange rate?",
+    "source": {
+      "action": "complete"
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.5823,
+        0.4679
+      ],
+      "lift": [
+        0.5823,
+        0.4679
+      ]
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": false
+  },
+  {
+    "source_id": "1579510489886000703:7",
+    "image": "d0b52386e781e0a402a79de4d206ceff01be379b0b735b0f0a6144603cf6bb0d.png",
+    "instruction": "Find the nearest grocery store",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.4557,
+        0.0525
+      ],
+      "lift": [
+        0.4557,
+        0.0525
+      ]
+    },
+    "prediction": {
+      "action": "type",
+      "text": "Find the nearest grocery store"
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": false
+  },
+  {
+    "source_id": "3773553433338569519:2",
+    "image": "1134c71ed5182bccda80c05f54ec1a54f7875005427f5a2140f9a8d4e3653d4f.png",
+    "instruction": "Search for flights from Boston to Zurich",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.9221,
+        0.0565
+      ],
+      "lift": [
+        0.9221,
+        0.0565
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.6273,
+        0.8495
+      ],
+      "lift": [
+        0.6273,
+        0.8495
+      ]
+    },
+    "app": "com.android.chrome",
+    "type_correct": true
+  },
+  {
+    "source_id": "4245290634238052462:5",
+    "image": "3c2c7258fcb5712219007a85b367523c6e105927889f69ce1bfe8e396c4f4934.png",
+    "instruction": "Open Reddit",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.5913,
+        0.1779
+      ],
+      "lift": [
+        0.5913,
+        0.1779
+      ]
+    },
+    "prediction": {
+      "action": "type",
+      "text": "Reddit"
+    },
+    "app": "com.android.vending",
+    "type_correct": false
+  },
+  {
+    "source_id": "13131092047255325603:4",
+    "image": "24cf5334951664e89461ecddeef102372a35f9b5f7d0fcd18e465e7f67ec587e.png",
+    "instruction": "What's on the menu at Subway?",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.7331,
+        0.7156
+      ],
+      "lift": [
+        0.7265,
+        0.5448
+      ]
+    },
+    "prediction": {
+      "action": "complete"
+    },
+    "app": "com.android.chrome",
+    "type_correct": false
+  },
+  {
+    "source_id": "1579510489886000703:12",
+    "image": "c24677f923c09a4c0a0e9eda003cc24db9aaed181a822aec7736fd1bdeeb0433.png",
+    "instruction": "Find the nearest grocery store",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.5932,
+        0.0498
+      ],
+      "lift": [
+        0.5932,
+        0.0498
+      ]
+    },
+    "prediction": {
+      "action": "type",
+      "text": "Find the nearest grocery store"
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": false
+  },
+  {
+    "source_id": "3773553433338569519:4",
+    "image": "f8b3ec21b60e52162f3c12133183acfff921e088b79831e9e6c018f1471238f9.png",
+    "instruction": "Search for flights from Boston to Zurich",
+    "source": {
+      "action": "type",
+      "text": ""
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.7238,
+        0.1249
+      ],
+      "lift": [
+        0.7238,
+        0.1249
+      ]
+    },
+    "app": "com.android.chrome",
+    "type_correct": false
+  },
+  {
+    "source_id": "4245290634238052462:3",
+    "image": "961503d0c47e705fec4b909dadcea3d81e48f578f899593f7100f11435687c09.png",
+    "instruction": "Open Reddit",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.4838,
+        0.8658
+      ],
+      "lift": [
+        0.1211,
+        0.0092
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.6273,
+        0.8495
+      ],
+      "lift": [
+        0.6273,
+        0.8495
+      ]
+    },
+    "app": "com.android.vending",
+    "type_correct": true
+  },
+  {
+    "source_id": "13131092047255325603:5",
+    "image": "71b70cce08c71ced049f10e617edb257567e252fc2e24336510bc84debe68b79.png",
+    "instruction": "What's on the menu at Subway?",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.1696,
+        0.795
+      ],
+      "lift": [
+        0.1696,
+        0.795
+      ]
+    },
+    "prediction": {
+      "action": "complete"
+    },
+    "app": "com.android.chrome",
+    "type_correct": false
+  },
+  {
+    "source_id": "1579510489886000703:4",
+    "image": "54a2439f9309f78baf6e5e1bb39322d144af4388be989586ee157b17ecf3c0bf.png",
+    "instruction": "Find the nearest grocery store",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.4745,
+        0.107
+      ],
+      "lift": [
+        0.4745,
+        0.107
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.5823,
+        0.0467
+      ],
+      "lift": [
+        0.5823,
+        0.0467
+      ]
+    },
+    "app": "com.google.android.googlequicksearchbox",
+    "type_correct": true
+  },
+  {
+    "source_id": "3773553433338569519:6",
+    "image": "d524c973b1897afadb06d539a650b2e61fc70bfaf1a650b1370a1bf4d7a39813.png",
+    "instruction": "Search for flights from Boston to Zurich",
+    "source": {
+      "action": "gesture",
+      "touch": [
+        0.2683,
+        0.3873
+      ],
+      "lift": [
+        0.2683,
+        0.3873
+      ]
+    },
+    "prediction": {
+      "action": "gesture",
+      "touch": [
+        0.5823,
+        0.7469
+      ],
+      "lift": [
+        0.5823,
+        0.7469
+      ]
+    },
+    "app": "com.android.chrome",
+    "type_correct": true
+  }
+]

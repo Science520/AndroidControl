@@ -1,0 +1,41 @@
+{
+  "at": "2026-11-14T05:51:34.352907+00:00",
+  "quota": "unknown",
+  "filesystem_available_bytes": 92159940231168,
+  "available_inodes": 903653974,
+  "destination": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models",
+  "commands": [
+    {
+      "command": [
+        "df",
+        "-h",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models"
+      ],
+      "exit": 0,
+      "stdout": "Filesystem      Size  Used Avail Use% Mounted on\ncpfs01          391T  307T   84T  79% /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "df",
+        "-i",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models"
+      ],
+      "exit": 0,
+      "stdout": "Filesystem          Inodes       IUsed     IFree IUse% Mounted on\ncpfs01         20600357888 19696703914 903653974   96% /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "du",
+        "-x",
+        "-B1",
+        "--max-depth=1",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science"
+      ],
+      "exit": 0,
+      "stdout": "1024\t/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/.vscode\n15883749888\t/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl\n15927267328\t/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science\n",
+      "stderr": ""
+    }
+  ]
+}

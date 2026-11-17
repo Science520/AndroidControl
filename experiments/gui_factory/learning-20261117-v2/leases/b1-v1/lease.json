@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "at": "2026-11-17T08:23:00.487939+00:00",
+  "controller_sha256": "8a9f706524b51b4986ac122966d25599739a34b43b4f276284358a966d439631",
+  "lease_id": "645f55e3c9884d759fe34345a40fbb5e",
+  "gpu_uuid": "GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b",
+  "owner": {
+    "pid": 106268,
+    "start_ticks": 2962290932,
+    "boot_id": "291165c3-2d4c-45ee-802b-7e5d2359be7e"
+  },
+  "original_workloads": [],
+  "original_state_sha256": "67e90f2fb678e1a5bc4f1bba8c3dda2f72831b43d37bbaaa3547b007532e1a41",
+  "argv": [
+    "experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/gui_factory/learning-20261117-v2/scripts/train_bc.py",
+    "--mode",
+    "b1"
+  ],
+  "resource_estimate": {
+    "peak_memory_gib": 24.0,
+    "runtime_seconds": 3600
+  },
+  "mode": "idle_only_fail_closed_on_busy"
+}

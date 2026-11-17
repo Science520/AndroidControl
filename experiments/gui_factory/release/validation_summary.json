@@ -1,0 +1,11 @@
+{
+  "adapter_queue_tests_passed": 11,
+  "human_ingestion_contract_tests_passed": 8,
+  "common_schema_records_passed": 74,
+  "protected_files_unchanged": 1438,
+  "teacher_failed_attempts": 1,
+  "teacher_successful_attempts": 1,
+  "training_readiness_not_training": "readiness job succeeded by reporting blocked data gate; zero model updates",
+  "live_workers": "ac_download: 1 windows (created Sat Nov 14 04:54:39 2026)\nac_eval: 1 windows (created Sat Nov 14 05:58:15 2026)\nac_prepare: 2 windows (created Fri Nov 13 16:06:30 2026)\nac_restore: 1 windows (created Sat Nov 14 08:34:39 2026)\nclinical: 1 windows (created Fri Oct 23 09:53:02 2026)\ngui_embeddings: 1 windows (created Tue Nov 17 06:43:00 2026)\ngui_evaluation: 1 windows (created Tue Nov 17 06:43:00 2026)\ngui_factory: 4 windows (created Tue Nov 17 06:20:44 2026) (attached)\ngui_relations: 1 windows (created Tue Nov 17 06:43:00 2026)\ngui_teacher: 1 windows (created Tue Nov 17 06:43:00 2026)\ngui_training: 1 windows (created Tue Nov 17 06:43:00 2026)\n",
+  "output_verification_manifest_sha256": "8132471152c4cce9674ea7ae63b75d18a4cae422c07ced90e2f1eaf62e9769b8"
+}

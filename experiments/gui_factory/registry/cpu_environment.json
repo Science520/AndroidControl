@@ -1,0 +1,5 @@
+{
+  "python": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/python",
+  "freeze_exit": 1,
+  "stderr": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/python: No module named pip\n"
+}

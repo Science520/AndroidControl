@@ -1,0 +1,100 @@
+[
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:3",
+    "image_sha256": "ea807778dc33664c675b3f0aceca1e1a11546caf3e598d02999c087cf39fe708",
+    "instruction_sha256": "0f20cf511f5459a20e89d6de9ea8cb3273d426dc8e9085e43505a21d61fed5bc",
+    "raw_response": "```json\n{\n    \"point_2d\": [469, 1395]\n}\n```",
+    "prompt": "Locate the target for this instruction in the image: Open Amazon. In your \"Cart\", change the \"AirPods Pro\" quantity to 2. What is the total number of items in the cart?\nReturn only a JSON object with exactly one key, point_2d, containing [x, y]. Use absolute pixel coordinates in the processed image, whose width is 672 and height is 1428. The origin is the top-left corner; x increases rightward and y increases downward. Do not normalize coordinates. Do not include explanations.",
+    "rendered_prompt_sha256": "471a362ba98dae646e3e1d36ebb52caee766fedcf4396e33bdb4ff18c268213a",
+    "processed_size": [
+      672,
+      1428
+    ],
+    "original_size": [
+      1440,
+      2960
+    ],
+    "image_grid_thw": [
+      1,
+      102,
+      48
+    ],
+    "parsed": {
+      "raw_text": "```json\n{\n    \"point_2d\": [469, 1395]\n}\n```",
+      "recognized_single_outer_json_fence": true,
+      "normalization_applied": "removed_one_outer_json_fence",
+      "json_valid": true,
+      "parsed_json": {
+        "point_2d": [
+          469,
+          1395
+        ]
+      },
+      "output_valid": true,
+      "original_point": [
+        1005.0,
+        2891.5966386554624
+      ],
+      "error": null
+    },
+    "first_token_entropy_nats": 0.5834084749221802,
+    "uncertainty_calibrated": false,
+    "semantic_confidence": null,
+    "compatibility": "not_assessed; episode-goal instructions may need additional context",
+    "authority": "machine_generated_candidate",
+    "human_approved": false,
+    "batch_latency_seconds": 1.558390386402607,
+    "batch_size": 2,
+    "peak_gpu_allocated_bytes": 8733913600,
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:2",
+    "image_sha256": "6c5b2f065f89555a23acfb51920d71485ad4c756e38ad747e5ee7acaa6cbb761",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "raw_response": "```json\n{\n    \"point_2d\": [259, 934]\n}\n```",
+    "prompt": "Locate the target for this instruction in the image: In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.\nReturn only a JSON object with exactly one key, point_2d, containing [x, y]. Use absolute pixel coordinates in the processed image, whose width is 672 and height is 1484. The origin is the top-left corner; x increases rightward and y increases downward. Do not normalize coordinates. Do not include explanations.",
+    "rendered_prompt_sha256": "1566fe9d2164fa679717672ba9ef0ed3774b095be09c8034269a66ec4b301a75",
+    "processed_size": [
+      672,
+      1484
+    ],
+    "original_size": [
+      1080,
+      2400
+    ],
+    "image_grid_thw": [
+      1,
+      106,
+      48
+    ],
+    "parsed": {
+      "raw_text": "```json\n{\n    \"point_2d\": [259, 934]\n}\n```",
+      "recognized_single_outer_json_fence": true,
+      "normalization_applied": "removed_one_outer_json_fence",
+      "json_valid": true,
+      "parsed_json": {
+        "point_2d": [
+          259,
+          934
+        ]
+      },
+      "output_valid": true,
+      "original_point": [
+        416.25,
+        1510.512129380054
+      ],
+      "error": null
+    },
+    "first_token_entropy_nats": 0.23440539836883545,
+    "uncertainty_calibrated": false,
+    "semantic_confidence": null,
+    "compatibility": "not_assessed; episode-goal instructions may need additional context",
+    "authority": "machine_generated_candidate",
+    "human_approved": false,
+    "batch_latency_seconds": 1.558390386402607,
+    "batch_size": 2,
+    "peak_gpu_allocated_bytes": 8733913600,
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  }
+]

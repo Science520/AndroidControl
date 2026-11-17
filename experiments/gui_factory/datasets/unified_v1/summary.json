@@ -1,0 +1,16 @@
+{
+  "records": 38,
+  "pilot_records": 5,
+  "episodes": 1,
+  "source_split_counts": {
+    "androidcontrol:test": 33,
+    "amex:unassigned": 5
+  },
+  "pilot_episode_counts": {
+    "amex:a33e893f15bb4ad69a903291f954bf64": 5
+  },
+  "quarantined": 228,
+  "instruction_policy": "exact source strings; no merge by similarity",
+  "selection": "deterministic round-robin episode, max128, train/unassigned only; no model outputs",
+  "created_at": "2026-11-17T06:36:50.220515+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "repo": "lgy0404/MemGUI-3K",
+  "revision": "003822b5aa3d5450232b8e6305d3094f564a1cf1",
+  "license": "apache-2.0",
+  "file_count": 12,
+  "total_bytes": 48714083624,
+  "files": [
+    {
+      "rfilename": "image_archives/images.zip",
+      "blobId": "770c732b5b72f4deacbcfb8169c8a00d4e58e59e",
+      "size": 5223032870,
+      "lfs": {
+        "sha256": "a4c7322ae5aaf944abd68f75fa5f2bf276bd5891fa2fc9c67493eb3ed83e7561",
+        "size": 5223032870,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "metadata.json",
+      "blobId": "e3b8b5502b89ca39540c1668f0d95e63a66ec582",
+      "size": 3926
+    },
+    {
+      "rfilename": "split.json",
+      "blobId": "54c25908ad68d1c15887f28037ba6033a1b52cdf",
+      "size": 2541631
+    },
+    {
+      "rfilename": "test_trajectories.jsonl",
+      "blobId": "c8d744a154b18056818a01b0fe9c7cb7964ab983",
+      "size": 53274335,
+      "lfs": {
+        "sha256": "8c6cb21e017b8e0f68327d25e17efd9bffe4c4cfeea2229d03bfae645ce97181",
+        "size": 53274335,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "train_trajectories.jsonl",
+      "blobId": "a2cf071b36920d251c35b78b9ea4a1d943b6f22c",
+      "size": 485544663,
+      "lfs": {
+        "sha256": "7d093184e05508f50bcc6a9584fe5af1686a693bcb8b8d5dd50d55d039095a03",
+        "size": 485544663,
+        "pointerSize": 134
+      }
+    }
+  ]
+}

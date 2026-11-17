@@ -1,0 +1,7 @@
+{
+  "policy": "inspect at most24 lexically ordered task.json files; choose up to4 distinct source apps, <=24 source steps per episode, complete referenced PNG set; no outputs or target labels used",
+  "budget_bytes": 67108864,
+  "source_revision": "774eb20f97724bf64faa9e66b1572f05b1688e38",
+  "split": "unassigned until an independent split protocol is registered",
+  "scope": "machine-generated source trajectories, not human approved"
+}

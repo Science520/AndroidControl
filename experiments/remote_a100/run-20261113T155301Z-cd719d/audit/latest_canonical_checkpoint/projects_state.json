@@ -1,0 +1,56 @@
+{
+  "initial": {
+    "protocol_pilot": {
+      "project_id": 1,
+      "tasks": {
+        "ac-b31b499067956f95033326cb": 1,
+        "ac-82aa9120fbbb521ef1efb884": 2,
+        "ac-ec00064962457b59fa4f8c1d": 3,
+        "ac-7f4ab17f8de19be2afbb7ced": 4,
+        "ac-61d0585c61f114c25c6adced": 5,
+        "ac-5f7557052ab5e72106c154a3": 6,
+        "ac-66e0ca6ccebaa5031408e9f8": 7,
+        "ac-8654b9f9a8c2aef1f954274a": 8,
+        "ac-98c93bfba46bb71feaa72b70": 9,
+        "ac-8023f9672d560057fca23bf1": 10,
+        "ac-6bbc4492888852cbc9fb5456": 11,
+        "ac-7e0614812885d56abb6b12b2": 12,
+        "ac-7a52f012f26d0c8c07476d39": 13,
+        "ac-fbfe8b77cf58aca2b3ae3d3e": 14,
+        "ac-474d11677d1c6cabc81c9529": 15,
+        "ac-d848a4b9bc2f9efffc3c9b66": 16,
+        "ac-66e08c12be5ed0fbfa0401d5": 17,
+        "ac-af925da7dc2c07f709330b44": 18,
+        "ac-097cdd6de4908af7b9af78f7": 19,
+        "ac-41ec59a036a5b0ca7eaab514": 20
+      }
+    }
+  },
+  "reviews": {},
+  "reference": {
+    "project_id": 4,
+    "tasks": {
+      "ac-05e42e162cbd4feb89333f90": 23,
+      "ac-096aa94bce992b9ee221d55f": 24,
+      "ac-25b803eba2f33ff63fb6ca5b": 25,
+      "ac-8ec58eaa6a44c53c0006bde7": 26,
+      "ac-8edc89db37d1628c50b8b4c1": 27,
+      "ac-95fd367a515e4c9b18d0ed33": 28,
+      "ac-a8d09a79d652ea7678ec807a": 29,
+      "ac-b5f0b93d66542f28d707daec": 30,
+      "ac-bc8cb5d697721a264d16b99c": 31,
+      "ac-e257d0b7c8dc9bfe2b0afa6d": 32,
+      "ac-fbfe8b77cf58aca2b3ae3d3e": 33
+    }
+  },
+  "pilot_sessions": {
+    "fa2bc86b14c8a64e7e93ef958fb3598545eb10de1f6d4917780dc59118b72235": {
+      "path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/state/pilot_reviews/session-20261112T083006.558954Z-b93865",
+      "session_id": "c9d94beb9761c1c2d9839bc3c6a4fcc545e7288b1c7254e2b36e8da2fb1f7068"
+    },
+    "0b65c47fec356a65264c1560af8fef40907383998dfc1925ce3aac97a83fa388": {
+      "path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/state/pilot_reviews/source-reconciliation-20261113T160734.536019Z-d549a4",
+      "session_id": "8a9fba8964083928fbac9823008578a99dbc2100f999f7c762550fad9d266429"
+    }
+  }
+}

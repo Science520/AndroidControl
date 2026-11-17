@@ -1,0 +1,9 @@
+# Actual Projects-HDD storage checks
+
+Destination: `/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models` on GPFS cpfs01. Personal/group/fileset quota: **unknown**. The user's revised instruction explicitly permits transfer based on actual destination write access, capacity and inodes; absence of quota tools is not treated as zero storage.
+
+Before: see storage_before.json and timestamped download log (includes write/fsync probe, exact mount, inodes and science directory usage). The production gate requires selected model bytes plus 10 GiB reserve. Existing models/partials were listed before transfer. After: 92,159,940,231,168 bytes shared available (83.82 TiB), 903,653,974 available inodes; actual science directory usage is in storage_after.json. Shared free space changes also reflect other filesystem users and are not a personal quota measurement.
+
+All model weights and model/package caches/temp paths are under science. CUDA was disabled. The downloader logs allocated/logical model-directory bytes and free bytes/inodes every 15 seconds. Native file transfers are sequential and resumable. Wrapped EDQUOT/ENOSPC and quota-exceeded messages stop the attempt before the next file, preserving partials; no automatic storage-error retry or deletion is performed.
+
+Eight meaningful downloader tests passed, including insufficient capacity/inodes, explicit unknown-quota policy, default attestation policy, pinned hashes, wrapped storage errors and stopping before a second file after quota failure while preserving a partial file. Earlier test-only failures and the HTTP/Brotli client failures remain in their timestamped runs. The client compatibility issue was resolved using the supported Accept-Encoding: identity header, without changing shared or Label Studio environments.

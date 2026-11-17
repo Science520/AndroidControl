@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-14T05:51:34.451064+00:00",
+  "files": {
+    "REPORT.md": "f5dc09a0d2e2589a2befb13367137eb7f1595877381f1290677d52aeceb5f100",
+    "SHA256SUMS": "9843616e18816a059dc56e68eb90b9263bd82b340a43be2134fedc22432a2aa0",
+    "attempts/download-20261114T052647Z-da691d.json": "91a623bb04dcbcfb0ff7d84d885979218af99feb6d0faa55fbaaedcd510d95bd",
+    "cache_locations_verified.json": "9d932c7f60489fe93b37d17ca5391d32fcd69bb34b66ff427b7fc05a5c8d2170",
+    "code_snapshot/download_models.py": "e8b918400ed9de5a81fea13f90c72537cd65ba3856d689a7e9a1f272aa575be6",
+    "code_snapshot/test_download_models.py": "0349a3f3beaecd407ab2ad522125df436c85ae4847e36f345587a1c926d23818",
+    "download_environment.json": "a597a1b0342bc49f69a671392edf8ff1b04a22687aa42fa8f72f002cbe660911",
+    "finish_download_report.py": "111547061b0ab77a9ffe3a2243c03258d745b32dbceb6b87eb6df41fc6ebea2e",
+    "finished_at.txt": "98e6dfcdcfae1c508e0977300c67d10c82d5231938224d88bf4615326c95a2ab",
+    "model_download_manifest.json": "91a623bb04dcbcfb0ff7d84d885979218af99feb6d0faa55fbaaedcd510d95bd",
+    "model_verification_report.md": "fdaaef628a4c7a875ce08b9f8c56666a3b2e0aa5319542e75cf0854bf3ec9ef8",
+    "qwen3b.pinned.yaml": "48001cbfe79c8e0032f4dd252550c522b083b51aad35c1a7818fd8a473e13801",
+    "run_download.sh": "718f10d0fe57569c1f752531d378052cf857d0e6fe4e82ff16fc139bec41e36d",
+    "run_finish_report.sh": "3cff2830549a363ba46d388d2e786e0d72af29aa9ecaa9a0faaa48567ae53c4a",
+    "run_status.json": "509ac9b9d516840390ff20a09fd5040cfd2513282ae7be089f98f98fcafa35c8",
+    "runner.pid": "b31c93d51cafee2445de07d90f40ecc74503c22ab68756a1d665b4128687e54e",
+    "storage_after.json": "98549456e647be875443c38c272ad80732325409fc070e4e5484ca9bd81fb4d1",
+    "storage_before.json": "6cf3f4350981d197970904868555b8c887055fb409e9c6539e0223d7e8d27096",
+    "storage_checks.py": "efc44fe995a2e49e67e34b63de361ffc373300aebb548d5995794161303753f4",
+    "storage_report.md": "01291919037b2d2758952dcab15b2ab0cc9c0774aaf75a53300a33f3eb7699fb",
+    "verified_model_receipt.json": "f0d4e057c9d432e6eb51f50b968eafcd2758532e827355a8176b34a6a37d8100"
+  },
+  "scope": "static run artifacts; logs, test scratch and exit receipts retained separately; model weights bound by VERIFIED.json"
+}

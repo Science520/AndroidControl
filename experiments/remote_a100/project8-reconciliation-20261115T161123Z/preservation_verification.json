@@ -1,0 +1,51 @@
+{
+  "before": {
+    "task": {
+      "rows": 87,
+      "sha256": "304bce0f2b90f91067d52cb97faa29540275db700bd5c525c37d39a6a97fcdf8"
+    },
+    "task_completion": {
+      "rows": 77,
+      "sha256": "86020772c0619d308ba3c19f08cbde30ad8bf1820fbc568b4a8ec7e940baaa6c"
+    },
+    "tasks_annotationdraft": {
+      "rows": 1,
+      "sha256": "1138109f9e0573acd072d76cecf62e10bbf2abe58941fedc3113513674813619"
+    },
+    "prediction": {
+      "rows": 25,
+      "sha256": "86523f5c1a221666f1af32044652bb6d11ca72754c52cc675b25bd6c22202604"
+    },
+    "project": {
+      "rows": 7,
+      "sha256": "a934ff5b45d35151d8ce5b4af66d618397619fb6e48e8518352f7ac756e209c1"
+    }
+  },
+  "after": {
+    "task": {
+      "rows": 87,
+      "sha256": "304bce0f2b90f91067d52cb97faa29540275db700bd5c525c37d39a6a97fcdf8"
+    },
+    "task_completion": {
+      "rows": 77,
+      "sha256": "86020772c0619d308ba3c19f08cbde30ad8bf1820fbc568b4a8ec7e940baaa6c"
+    },
+    "tasks_annotationdraft": {
+      "rows": 1,
+      "sha256": "1138109f9e0573acd072d76cecf62e10bbf2abe58941fedc3113513674813619"
+    },
+    "prediction": {
+      "rows": 25,
+      "sha256": "86523f5c1a221666f1af32044652bb6d11ca72754c52cc675b25bd6c22202604"
+    },
+    "project": {
+      "rows": 7,
+      "sha256": "a934ff5b45d35151d8ce5b4af66d618397619fb6e48e8518352f7ac756e209c1"
+    }
+  },
+  "native_tasks_annotations_drafts_predictions_and_other_projects_unchanged": true,
+  "backup_sha256": "e86ebbbc1f7bb87070c7892890a003fab947d5f0f1ceba91149d09a35bd30184",
+  "form_only_change": true,
+  "browser_interaction_tested": false,
+  "form_note": "No dependency preventing not_assessed found in XML. Added field headings only; could not reproduce reported browser interaction failure."
+}

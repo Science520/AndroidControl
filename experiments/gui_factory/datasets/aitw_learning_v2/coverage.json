@@ -1,0 +1,11 @@
+{
+  "records": 527,
+  "steps_by_split": {
+    "train": 478,
+    "validation": 49
+  },
+  "pool": "A publisher human trajectories; not local human approvals",
+  "test_rows": 0,
+  "teacher_rows": 0,
+  "training_checkpoint_inputs_unchanged": true
+}

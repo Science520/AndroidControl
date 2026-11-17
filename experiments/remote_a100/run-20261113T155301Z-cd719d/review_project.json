@@ -1,0 +1,66 @@
+{
+  "created": 20,
+  "total": 20,
+  "excluded": 0,
+  "project_id": 6,
+  "url": "http://127.0.0.1:8080/projects/6/data/",
+  "attention": [
+    {
+      "original_task_id": 4,
+      "review_task_id": 38,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=38"
+    },
+    {
+      "original_task_id": 7,
+      "review_task_id": 39,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=39"
+    },
+    {
+      "original_task_id": 11,
+      "review_task_id": 40,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=40"
+    },
+    {
+      "original_task_id": 13,
+      "review_task_id": 41,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=41"
+    },
+    {
+      "original_task_id": 14,
+      "review_task_id": 42,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=42"
+    },
+    {
+      "original_task_id": 19,
+      "review_task_id": 43,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=43"
+    },
+    {
+      "original_task_id": 1,
+      "review_task_id": 44,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=44"
+    },
+    {
+      "original_task_id": 6,
+      "review_task_id": 45,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=45"
+    },
+    {
+      "original_task_id": 5,
+      "review_task_id": 46,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=46"
+    },
+    {
+      "original_task_id": 9,
+      "review_task_id": 47,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=47"
+    },
+    {
+      "original_task_id": 2,
+      "review_task_id": 48,
+      "url": "http://127.0.0.1:8080/projects/6/data?task=48"
+    }
+  ],
+  "checkpoint": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/checkpoints/checkpoint-20261113T160743.949317Z-2b6496",
+  "session": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/state/pilot_reviews/source-reconciliation-20261113T160734.536019Z-d549a4"
+}

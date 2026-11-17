@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "8803bedd82356f25a9005d2fc8c31ebeeefaed3abd8e1d489d6efd4159eea196"
+    },
+    {
+      "path": "AMENDMENT.md",
+      "sha256": "e9309975e5eef72695b27641aa686268081d2fca1abdd34787e70a68b8437a5e"
+    },
+    {
+      "path": "applied.json",
+      "sha256": "a83352d4b30e7064ad53f494962846cfa799b213ceb5278db31ee5a09fc249ef"
+    },
+    {
+      "path": "apply_fix.py",
+      "sha256": "6f8fe60189c640bac1af755b25e360f6c4372e560190eb16ef196dbcebe60f7c"
+    },
+    {
+      "path": "clickable_region_schema.json",
+      "sha256": "20d9b61c7559b386ed93dbce7e67f149c402258b591e9e53f7b71b74849e47b1"
+    },
+    {
+      "path": "label_config.xml",
+      "sha256": "bff0517bcfe71eac1231694aea216cb139b9d74445d2cd8d7374cb723149815e"
+    },
+    {
+      "path": "label_config_before.xml",
+      "sha256": "3d7b28c3578253ca1d55c77308d9ee4bb429fbd4029266a730fef690688f32a0"
+    },
+    {
+      "path": "prepare.log",
+      "sha256": "e0d61ab400bd6c45e1c32418d505940f011019c3375fc5e758079b4f594cfdc0"
+    },
+    {
+      "path": "prepare_fix.py",
+      "sha256": "87ad08f4f5c93d78af8d418e14668f31f5749e70505db3dc635fa690e96a4dd7"
+    },
+    {
+      "path": "private/before.sqlite3",
+      "sha256": "b4fed2cda8266a4d9644d34dbe50387e21b74f5016625684ef0669f7b931f18b"
+    },
+    {
+      "path": "test_form_fix.py",
+      "sha256": "64d005f634e4c6944250b8f9a5196a62c33c43a4f960449066b64de7473a9a60"
+    },
+    {
+      "path": "tests.log",
+      "sha256": "1874b47a6432969fc829a7aa42f0385f4307a8d7af57a127368403918405344e"
+    },
+    {
+      "path": "validate_review.py",
+      "sha256": "fc383b3bb0485e9fb2d0f04536cfeb251cf2091e83480c3464c5fde02dd55cac"
+    }
+  ],
+  "excluded": [
+    "artifact_manifest.json",
+    "apply.log (active log)"
+  ]
+}

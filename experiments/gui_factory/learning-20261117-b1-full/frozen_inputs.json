@@ -1,0 +1,20 @@
+{
+  "source_release": "experiments/gui_factory/learning-20261117-v2/artifact_manifest.json",
+  "source_release_sha256": "978f215c7fb3bf196f62b7df18dc12343cbe66cefae2fab3c2d319df5fc963bf",
+  "purpose": "three complete training passes; source pool unchanged",
+  "files": {
+    "learning-20261117-b1-full/scripts/train_bc.py": "f70e83a1cce6450b3cd307976adb4ca243e6e6314096dc742fa7bfe921f93bca",
+    "learning-20261117-b1-full/protocol.md": "2e897edf41c2adcae192312a1925a68c619220b5ce33dd1cf66936cf365194a8",
+    "learning-20261117-b1-full/data/eligible_validation.jsonl": "fcc8446b107ec4cb3ac9b71d1471695958a02932de6e2dfd93aca429cccb56c3",
+    "learning-20261117-b1-full/data/eligible_train.jsonl": "cac388a17154dfff221052516c618b53cc37a5ab37a4c6cb76f5f84f345bf5e7",
+    "learning-20261117-b1-full/data/eligibility.json": "c45c514bc209be08eff72554f90aebb0a64ca581e2955a3ab69d1a9316b512dd",
+    "resource_manager/v2/capture_original_state.py": "68e78c02794c44aef805bdbaff7f47629504ca4c85c8d5f95ddef2f692283980",
+    "resource_manager/v2/release_gpu_lease.py": "6e154a3273e30a3ff0fde54bbe60d3577285425f4331f9b31e241db5609a55a2",
+    "resource_manager/v2/verify_restoration.py": "80a9da6035f653c9690b5f252e4646eded199738e90db9192d2f1f61016eb360",
+    "resource_manager/v2/restore_original_tasks.py": "6e154a3273e30a3ff0fde54bbe60d3577285425f4331f9b31e241db5609a55a2",
+    "resource_manager/v2/acquire_gpu_lease.py": "1c0575ff12bf334de20926fc6571b5b9458b41359e5b48d5638cd97a08affeab",
+    "resource_manager/v2/registered_exec.py": "b61172d95ced265f53007cf5b1aeeae9956d1d874c12a835d04e689e51bc1b58",
+    "resource_manager/v2/lease.py": "8a9f706524b51b4986ac122966d25599739a34b43b4f276284358a966d439631",
+    "resource_manager/v2/test_lease.py": "b75a24280ecfbef9426c1cb8cd2a5b3b7dc95a2107b979fbd52a86301a6e0f7d"
+  }
+}

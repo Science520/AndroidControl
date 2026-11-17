@@ -1,0 +1,99 @@
+{
+  "repo": "UI-MOPD/Uni-GUI-OpenMobile",
+  "revision": "774eb20f97724bf64faa9e66b1572f05b1688e38",
+  "license": "apache-2.0",
+  "file_count": 41539,
+  "total_bytes": 9384688170,
+  "files": [
+    {
+      "rfilename": "split1_1004_ExpenseAddMultipleFromGallery/result.json",
+      "blobId": "cd1d571ea59b5cc722651558591f302a1080700e",
+      "size": 57135
+    },
+    {
+      "rfilename": "split1_1004_ExpenseAddMultipleFromGallery/task.json",
+      "blobId": "df600646ce098d050bf50389ab44d09a21cf61f1",
+      "size": 36347
+    },
+    {
+      "rfilename": "split1_1005_SimpleCalendarNextMeetingWithPerson/result.json",
+      "blobId": "7b62305ba15cbbc02be6e6d3d6f4edff2ba213c9",
+      "size": 4066
+    },
+    {
+      "rfilename": "split1_1005_SimpleCalendarNextMeetingWithPerson/task.json",
+      "blobId": "0ca0b0defe9cffa913f4f29b98d777e432b2219d",
+      "size": 8540
+    },
+    {
+      "rfilename": "split1_1006_ExpenseAddSingle/result.json",
+      "blobId": "7d5e0c4ab83d4a42fea74df8f52800f5b221ffb9",
+      "size": 46667
+    },
+    {
+      "rfilename": "split1_1006_ExpenseAddSingle/task.json",
+      "blobId": "1dbd4284800c7c1879be9191076ba3e1e84e1d17",
+      "size": 29868
+    },
+    {
+      "rfilename": "split1_1007_SystemBrightnessMaxVerify/result.json",
+      "blobId": "f5afdab0f8ee279c1e9e10d68aee351cbf3fc12a",
+      "size": 13964
+    },
+    {
+      "rfilename": "split1_1007_SystemBrightnessMaxVerify/task.json",
+      "blobId": "6f7c8ee5d94efc6e94ddf49a45a5ece6cd250ce5",
+      "size": 18875
+    },
+    {
+      "rfilename": "split1_1008_SimpleCalendarAddRepeatingEvent/result.json",
+      "blobId": "c3ba2150eeab87e036f96b066a430e353a84afa4",
+      "size": 24437
+    },
+    {
+      "rfilename": "split1_1008_SimpleCalendarAddRepeatingEvent/task.json",
+      "blobId": "c2b6abea125df931538b04c0a253e0091d287151",
+      "size": 24026
+    },
+    {
+      "rfilename": "split1_1009_TasksCompletedTasksForDate/result.json",
+      "blobId": "fd08db39ec752e37720f1566f58f9724c21e8483",
+      "size": 6154
+    },
+    {
+      "rfilename": "split1_1009_TasksCompletedTasksForDate/task.json",
+      "blobId": "7d0f3014159939455e4f7072dabf08b23302c2eb",
+      "size": 11731
+    },
+    {
+      "rfilename": "split1_100_ClockTimerEntry/result.json",
+      "blobId": "fb09262454ba54a03e04fca2a73db7d1cf24a1be",
+      "size": 32188
+    },
+    {
+      "rfilename": "split1_100_ClockTimerEntry/task.json",
+      "blobId": "a24dcb253670303257b6cf1319b53387898cfbdc",
+      "size": 28646
+    },
+    {
+      "rfilename": "split1_1010_SystemBluetoothTurnOnVerify/result.json",
+      "blobId": "9daba155422f375f46d104c3ceec1ad4a61f7fe0",
+      "size": 25715
+    },
+    {
+      "rfilename": "split1_1010_SystemBluetoothTurnOnVerify/task.json",
+      "blobId": "1f2ef99b07b16fced9e36927cab18c67c1ea3a70",
+      "size": 19389
+    },
+    {
+      "rfilename": "split1_1013_BrowserMaze/result.json",
+      "blobId": "43acc2435910e85a5540643be0e94641139a5327",
+      "size": 9061
+    },
+    {
+      "rfilename": "split1_1013_BrowserMaze/task.json",
+      "blobId": "bb9ee30a6c4c8c83fc7dc25a3bf8ca79feb0047d",
+      "size": 12110
+    }
+  ]
+}

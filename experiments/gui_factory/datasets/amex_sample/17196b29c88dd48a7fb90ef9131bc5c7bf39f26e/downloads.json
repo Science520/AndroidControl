@@ -1,0 +1,79 @@
+[
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-1.json",
+    "path": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-1.json",
+    "bytes": 2870,
+    "sha256": "342dd2210fdfb23250e186b1556eef57d08afcbf1a7a8329593cfec1daa679bd",
+    "publisher_checksum_verified": true
+  },
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-2.json",
+    "path": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-2.json",
+    "bytes": 12284,
+    "sha256": "f835429bbfb1015b4113c0e9d75cae072755aafef1157d3c613c0c8e49003c70",
+    "publisher_checksum_verified": true
+  },
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-3.json",
+    "path": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-3.json",
+    "bytes": 15663,
+    "sha256": "0de98cc4eb322aeb56237cce3add2d75c58f38ad34a232d43db855d4bfa9f9ef",
+    "publisher_checksum_verified": true
+  },
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-4.json",
+    "path": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-4.json",
+    "bytes": 14315,
+    "sha256": "b97a06129ecf382039c71a1bf52246c0f65fd917062ada46ce8ea75fcf29a261",
+    "publisher_checksum_verified": true
+  },
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-5.json",
+    "path": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-5.json",
+    "bytes": 15104,
+    "sha256": "f56f9879c6b78f9ed8c4a3eb7cc58605e5a1b825ac3517d1f794eabd909e7215",
+    "publisher_checksum_verified": true
+  },
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/instruction_anno/instruction_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64.json",
+    "path": "sample/instruction_anno/instruction_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64.json",
+    "bytes": 4006,
+    "sha256": "edd2fa024cbcaf6aefaa88e62feacee93f8edb722eab5d89d564bade66893aa7",
+    "publisher_checksum_verified": true
+  },
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-1.png",
+    "path": "sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-1.png",
+    "bytes": 1088685,
+    "sha256": "e0753cfc4e0887227a9159c40a3922130c903a6cb83b7c32c2b167febc9b82b8",
+    "publisher_checksum_verified": true
+  },
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-2.png",
+    "path": "sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-2.png",
+    "bytes": 821499,
+    "sha256": "9ec616b951d902b14391812305fe9264539f8e49a22c6bdb8deaec6cba0cbf72",
+    "publisher_checksum_verified": true
+  },
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-3.png",
+    "path": "sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-3.png",
+    "bytes": 2737713,
+    "sha256": "ea807778dc33664c675b3f0aceca1e1a11546caf3e598d02999c087cf39fe708",
+    "publisher_checksum_verified": true
+  },
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-4.png",
+    "path": "sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-4.png",
+    "bytes": 905752,
+    "sha256": "3073f046366faf97dee1d74e577b61f0e7dcf41acad9707e124e49450cd80945",
+    "publisher_checksum_verified": true
+  },
+  {
+    "url": "https://huggingface.co/datasets/Yuxiang007/AMEX/resolve/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-5.png",
+    "path": "sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-5.png",
+    "bytes": 907831,
+    "sha256": "cd5d2e596eba2a68ab428a61b82b7930567b70189d1bb16e8619e512be1c660e",
+    "publisher_checksum_verified": true
+  }
+]

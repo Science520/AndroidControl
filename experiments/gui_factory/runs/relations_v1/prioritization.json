@@ -1,0 +1,775 @@
+{
+  "formula": "3*invalid + entropy/10 capped1 + nearest cosine distance + .5*episode_goal_flag + min(relation_degree,10)/10",
+  "predeclared_selection_budget": 10,
+  "per_episode_cap": 2,
+  "near_duplicate_suppression": "visual cosine >.995; heuristic, uncalibrated",
+  "candidates": [
+    {
+      "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:1",
+      "score": 1.6009573936462402,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.10095739364624023,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:0",
+      "score": 1.5001194477081299,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.00011944770812988281,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 12,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:0",
+      "score": 1.5001194477081299,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.00011944770812988281,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 12,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:0",
+      "score": 1.503758192062378,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0037581920623779297,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:0",
+      "score": 1.501368522644043,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0013685226440429688,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 12,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:2",
+      "score": 1.5875477552413941,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.06042048931121826,
+        "visual_novelty": 0.02712726593017578,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 13,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:1",
+      "score": 1.5000299215316772,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 2.9921531677246094e-05,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 12,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:1",
+      "score": 1.539822655916214,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.039792734384536746,
+        "visual_novelty": 2.9921531677246094e-05,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 13,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:1",
+      "score": 1.4058616995811462,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.00586169958114624,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:1",
+      "score": 1.5000799894332886,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 7.998943328857422e-05,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 12,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:3",
+      "score": 1.6643802523612976,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.05834084749221802,
+        "visual_novelty": 0.10603940486907959,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:2",
+      "score": 1.5235522985458374,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.023440539836883545,
+        "visual_novelty": 0.00011175870895385742,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 12,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:2",
+      "score": 1.6641856014728547,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.05371363759040833,
+        "visual_novelty": 0.11047196388244629,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 14,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:2",
+      "score": 1.4316496282815934,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.028092661499977113,
+        "visual_novelty": 0.003556966781616211,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:2",
+      "score": 1.546561074256897,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.04644931554794311,
+        "visual_novelty": 0.00011175870895385742,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 12,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:4",
+      "score": 1.5334269613027574,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.03261216580867767,
+        "visual_novelty": 0.0008147954940795898,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 12,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:3",
+      "score": 1.502035140991211,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0020351409912109375,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:3",
+      "score": 1.5537012815475464,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.05370128154754639,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:3",
+      "score": 1.4243276953697204,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.02432769536972046,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:3",
+      "score": 1.5408281683921814,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.040828168392181396,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 11,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:5",
+      "score": 1.4008147954940795,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0008147954940795898,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:4",
+      "score": 1.407742404937744,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.007742404937744141,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:4",
+      "score": 1.4243276953697204,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.02432769536972046,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:4",
+      "score": 1.3408281683921814,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.040828168392181396,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 8,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:5",
+      "score": 1.329893159866333,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.029893159866333008,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 8,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:5",
+      "score": 1.4365167260169982,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.03651672601699829,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:6",
+      "score": 1.30066077709198,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0006607770919799805,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 8,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:6",
+      "score": 1.4625997185707091,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.06259971857070923,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:7",
+      "score": 1.4003138184547423,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.00031381845474243164,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:7",
+      "score": 1.4312206149101256,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.031220614910125732,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:8",
+      "score": 1.4003138184547423,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.00031381845474243164,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:8",
+      "score": 1.1739628076553346,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.07396280765533447,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 6,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:9",
+      "score": 1.4002312660217284,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.00023126602172851562,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:10",
+      "score": 1.4000698566436767,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 6.985664367675781e-05,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:11",
+      "score": 1.5004620552062988,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0004620552062988281,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:12",
+      "score": 1.3002312660217286,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.00023126602172851562,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 8,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:14",
+      "score": 1.400352382659912,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0003523826599121094,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:15",
+      "score": 1.4000698566436767,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 6.985664367675781e-05,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:16",
+      "score": 1.401874566078186,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0018745660781860352,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:17",
+      "score": 1.5004620552062988,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0004620552062988281,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:18",
+      "score": 1.202035140991211,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0020351409912109375,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 7,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    }
+  ],
+  "selected": [
+    {
+      "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:3",
+      "score": 1.6643802523612976,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.05834084749221802,
+        "visual_novelty": 0.10603940486907959,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:2",
+      "score": 1.6641856014728547,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.05371363759040833,
+        "visual_novelty": 0.11047196388244629,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 14,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:1",
+      "score": 1.6009573936462402,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.10095739364624023,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:3",
+      "score": 1.5537012815475464,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.05370128154754639,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:2",
+      "score": 1.546561074256897,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": 0.04644931554794311,
+        "visual_novelty": 0.00011175870895385742,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 12,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:3",
+      "score": 1.5408281683921814,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.040828168392181396,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 11,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:0",
+      "score": 1.503758192062378,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0037581920623779297,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:3",
+      "score": 1.502035140991211,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0020351409912109375,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:11",
+      "score": 1.5004620552062988,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.0004620552062988281,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 10,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    },
+    {
+      "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:6",
+      "score": 1.4625997185707091,
+      "components": {
+        "invalid_teacher": 0,
+        "uncertainty": null,
+        "visual_novelty": 0.06259971857070923,
+        "instruction_scope_ambiguity": 1,
+        "relation_degree": 9,
+        "model_disagreement": null,
+        "contrast_coverage": null,
+        "expected_annotation_value": "unvalidated proxy"
+      },
+      "human_approved": false
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+    "instruction": "Open Amazon. In your \"Cart\", change the \"AirPods Pro\" quantity to 2. What is the total number of items in the cart?",
+    "episode_id": "a33e893f15bb4ad69a903291f954bf64",
+    "steps": [
+        {
+            "step_id": 1,
+            "action": "SWIPE",
+            "touch_coord": [
+                744,
+                2020
+            ],
+            "lift_coord": [
+                746,
+                1231
+            ],
+            "device_dim": [
+                1440,
+                2960
+            ],
+            "package_name": "com.android.launcher3",
+            "type_text": "",
+            "need_human_check": false,
+            "interest_region": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0
+                ]
+            ],
+            "image_path": "2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-1.png"
+        },
+        {
+            "step_id": 2,
+            "action": "TAP",
+            "touch_coord": [
+                705,
+                419
+            ],
+            "lift_coord": [
+                705,
+                419
+            ],
+            "device_dim": [
+                1440,
+                2960
+            ],
+            "package_name": "com.android.launcher3",
+            "type_text": "",
+            "need_human_check": false,
+            "interest_region": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0
+                ]
+            ],
+            "image_path": "2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-2.png"
+        },
+        {
+            "step_id": 3,
+            "action": "TAP",
+            "touch_coord": [
+                1021,
+                2885
+            ],
+            "lift_coord": [
+                1021,
+                2885
+            ],
+            "device_dim": [
+                1440,
+                2960
+            ],
+            "package_name": "com.amazon.mShop.android.shopping",
+            "type_text": "",
+            "need_human_check": false,
+            "interest_region": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0
+                ]
+            ],
+            "image_path": "2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-3.png"
+        },
+        {
+            "step_id": 4,
+            "action": "TAP",
+            "touch_coord": [
+                416,
+                2013
+            ],
+            "lift_coord": [
+                416,
+                2013
+            ],
+            "device_dim": [
+                1440,
+                2960
+            ],
+            "package_name": "com.amazon.mShop.android.shopping",
+            "type_text": "",
+            "need_human_check": false,
+            "interest_region": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    0
+                ]
+            ],
+            "image_path": "2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-4.png"
+        },
+        {
+            "step_id": 5,
+            "action": "TASK_COMPLETE",
+            "touch_coord": [
+                0,
+                0
+            ],
+            "lift_coord": [
+                0,
+                0
+            ],
+            "device_dim": [
+                1440,
+                2960
+            ],
+            "package_name": "com.amazon.mShop.android.shopping",
+            "type_text": "",
+            "need_human_check": false,
+            "interest_region": [
+                [
+                    367,
+                    751
+                ],
+                [
+                    1069,
+                    865
+                ]
+            ],
+            "image_path": "2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-5.png"
+        }
+    ]
+}

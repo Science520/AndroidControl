@@ -1,0 +1,16 @@
+{
+  "format": "pilot-approved-self-review-v1",
+  "approved_groups": 0,
+  "examples": 0,
+  "checkpoint_path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/collector_test_tmp/test_no_implicit_approval_and_0/source_checkpoints/synthetic-checkpoint",
+  "checkpoint_id": "synthetic-not-real",
+  "input_keys": [
+    "raw_screenshot",
+    "current_instruction"
+  ],
+  "labels_are_evaluator_only": true,
+  "audit_manifest_id": "7fab22e80306b9689f7fbd294a5135d9614f96a7b9596084ff7084df55ee435a",
+  "group_ids": [],
+  "excluded_groups": 1,
+  "dataset_id": "6dffdb665aba0cf661ec3cc7cc8afc1244b207ecd79587988c98a39342309389"
+}

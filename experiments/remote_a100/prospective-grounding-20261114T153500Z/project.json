@@ -1,0 +1,9 @@
+{
+  "project_id": 8,
+  "url": "http://127.0.0.1:8081/projects/8/data/",
+  "server_url": "http://127.0.0.1:8080/projects/8/data/",
+  "created_at": "2026-11-14T15:18:35.894723+00:00",
+  "label_config_sha256": "3d7b28c3578253ca1d55c77308d9ee4bb429fbd4029266a730fef690688f32a0",
+  "service": "Existing ac_prepare:review_service tmux pane; not restarted",
+  "status": "awaiting_human_submissions"
+}

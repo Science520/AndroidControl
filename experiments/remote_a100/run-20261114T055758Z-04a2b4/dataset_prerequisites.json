@@ -1,0 +1,79 @@
+{
+  "checkpoint_id": "6d37189251d73eaa51bd217f6f803b0a7525dfc0a2f108c7bddae7fa9dda36bb",
+  "checkpoint_path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/checkpoints/checkpoint-20261114T045045.504734Z-0a197b",
+  "dataset_path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/run-20261114T045025Z-47df2e/dataset",
+  "approved_groups": 19,
+  "instructions": 76,
+  "episodes": 15,
+  "screenshot_hashes_verified": 19,
+  "source_review_bindings": "revalidated by official collector; exported groups identical",
+  "excluded": [
+    {
+      "group_id": "ac-82aa9120fbbb521ef1efb884",
+      "source_task_id": 2,
+      "reasons": [
+        "review_decision_rejected",
+        "source_annotation_rejected",
+        "working_content_check:initial_status_rejected"
+      ]
+    }
+  ],
+  "collector_qa": {
+    "counts": {
+      "submitted": 19,
+      "review_approved": 19,
+      "rejected": 1,
+      "review_rejected": 1,
+      "candidates": 88,
+      "valid_groups": 19,
+      "approved": 19,
+      "expanded_instructions": 76,
+      "different_screenshots": 19,
+      "episodes": 15,
+      "known_apps": 0,
+      "pilot": 19,
+      "candidate_pilot": 20,
+      "conflict_candidates": 0,
+      "needs_context": 0,
+      "needs_review": 0,
+      "draft": 0,
+      "duplicate_observations": 0
+    },
+    "issues": {
+      "review_decision_rejected": 1,
+      "not_imported": 68
+    },
+    "contrast_types": {
+      "function": 11,
+      "object": 4,
+      "condition_or_scope": 1,
+      "attribute": 1,
+      "spatial": 2
+    },
+    "languages": {
+      "en": 76
+    },
+    "text_origins": {
+      "human_counterfactual": 36,
+      "source_correction": 3,
+      "source_exact": 13,
+      "human_paraphrase": 24
+    },
+    "review_types": {
+      "self_review": 19
+    },
+    "source_audit": {
+      "artifacts_verified": 1129,
+      "imported_episodes": 40,
+      "full_upstream_objects_verified": 0,
+      "stream_prefixes": 1,
+      "duplicate_check_scope": "Duplicate/leakage checks cover imported observations only, not unread episodes or the full upstream corpus."
+    },
+    "scientific_limit": "结构校验与复核记录不证明同义性、语义互斥或 B 分支执行成功；由人判断。",
+    "selection": {
+      "language": "en",
+      "exclude_pilot": false,
+      "annotation_policy": "newest updated_at then ID; pending draft/cancel blocks; newest review project; exact source revision binding"
+    }
+  }
+}

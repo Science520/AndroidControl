@@ -1,0 +1,47 @@
+[
+  {
+    "checkpoint": "runs/b1/checkpoint-0016",
+    "hashes_verified": true,
+    "step": 16,
+    "scheduler_step": 16,
+    "optimizer_states": 144,
+    "cuda_rng_states": 1,
+    "python_numpy_torch_rng_present": true
+  },
+  {
+    "checkpoint": "runs/b1/checkpoint-0032",
+    "hashes_verified": true,
+    "step": 32,
+    "scheduler_step": 32,
+    "optimizer_states": 144,
+    "cuda_rng_states": 1,
+    "python_numpy_torch_rng_present": true
+  },
+  {
+    "checkpoint": "runs/b1/checkpoint-0048",
+    "hashes_verified": true,
+    "step": 48,
+    "scheduler_step": 48,
+    "optimizer_states": 144,
+    "cuda_rng_states": 1,
+    "python_numpy_torch_rng_present": true
+  },
+  {
+    "checkpoint": "runs/b1/checkpoint-0064",
+    "hashes_verified": true,
+    "step": 64,
+    "scheduler_step": 64,
+    "optimizer_states": 144,
+    "cuda_rng_states": 1,
+    "python_numpy_torch_rng_present": true
+  },
+  {
+    "checkpoint": "runs/smoke/checkpoint-0002",
+    "hashes_verified": true,
+    "step": 2,
+    "scheduler_step": 2,
+    "optimizer_states": 144,
+    "cuda_rng_states": 1,
+    "python_numpy_torch_rng_present": true
+  }
+]

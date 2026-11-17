@@ -1,0 +1,27 @@
+{
+  "original": {
+    "path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/state/label-studio/label_studio.sqlite3",
+    "size": 4071424,
+    "sha256": "2428e8ab3b336cc6749dae58b380079e7b4b287434d4af323322c4dc6dad9f78",
+    "mode": "0o644",
+    "uid": 19128,
+    "gid": 19128
+  },
+  "backup_path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/native-review-import-20261114T103500Z/private/label_studio.sqlite3",
+  "backup_sha256": "5971ea8f23c4575245c8f1da32a30b3f8db72c8661c6778e9dd632e68bed0c6e",
+  "integrity": "ok",
+  "existing_before": {
+    "project": {
+      "rows": 6,
+      "sha256": "bd84f34f4d8a946733a72ae33222a6f4df6df714fbfb90fb70c0aad3a9a5a331"
+    },
+    "task": {
+      "rows": 57,
+      "sha256": "0b2f0b2cbf0666fcd518bba297cbcab0dc377d110727447a0c1d4250f63b63bc"
+    },
+    "task_completion": {
+      "rows": 46,
+      "sha256": "80bec98e22648f207588b51079303ca7e9c4739578d822a2b14dcbe1bca96d62"
+    }
+  }
+}

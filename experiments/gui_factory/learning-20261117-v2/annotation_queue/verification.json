@@ -1,0 +1,19 @@
+{
+  "tasks": 10,
+  "task_ids": [
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97
+  ],
+  "annotations": 0,
+  "predictions": 0,
+  "image_hashes_verified": true,
+  "existing_projects_modified": false
+}

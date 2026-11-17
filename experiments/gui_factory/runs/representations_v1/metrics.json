@@ -1,0 +1,15 @@
+{
+  "seconds": 24.661069061607122,
+  "unique_images": 41,
+  "instructions": 41,
+  "regions": 92,
+  "temporal_pairs": 35,
+  "peak_gpu_allocated_bytes": 7696273408,
+  "peak_gpu_reserved_bytes": 8222932992,
+  "invalid_outputs": 0,
+  "feature_failures": 0,
+  "encoder": "frozen Qwen native features; no learned semantic calibration",
+  "entities_and_attributes": "not extracted; no unsupported entity labels synthesized",
+  "gpu_name": "NVIDIA A100-SXM4-80GB",
+  "images_per_second_end_to_end": 1.6625394421294442
+}

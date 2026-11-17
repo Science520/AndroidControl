@@ -1,0 +1,44 @@
+{
+  "repo": "alibabagroup/CMGUI",
+  "revision": "bd62dc5652ba565341a8217398aa251cc5aca6d5",
+  "license": "cc-by-4.0",
+  "file_count": 40,
+  "total_bytes": 175267654043,
+  "files": [
+    {
+      "rfilename": "episode_annotation_test.jsonl",
+      "blobId": "d7e23242f03e858d8c9acac0cc39add87ef8e053",
+      "size": 708768
+    },
+    {
+      "rfilename": "episode_annotation_train.jsonl",
+      "blobId": "ef203afce4404cbe8d7d148d4a6ca433510e8f00",
+      "size": 27640096,
+      "lfs": {
+        "sha256": "20ae9cdab52e8e5bd66f18c076ab9690bd720687162c4ad697cab257b5d1ba0a",
+        "size": 27640096,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "screenshot_zip/screenshot_test.zip",
+      "blobId": "f922f6a6c314116e3ea9f05b4bcd354862143a81",
+      "size": 4499514184,
+      "lfs": {
+        "sha256": "bdaf0a35018599e9b6ac83f89915612735479b9e45fdacd924c46082005afb55",
+        "size": 4499514184,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "screenshot_zip/screenshot_train.zip",
+      "blobId": "66d47a4340bb01e13f96fc03ecdae7bab086ac02",
+      "size": 1185035928,
+      "lfs": {
+        "sha256": "8a63d81d0238533062c69368ccacc5a76b58f6112bb6b9fbdacf86cf344e7156",
+        "size": 1185035928,
+        "pointerSize": 135
+      }
+    }
+  ]
+}

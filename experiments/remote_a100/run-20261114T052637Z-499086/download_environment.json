@@ -1,0 +1,16 @@
+{
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python",
+  "packages": {
+    "huggingface_hub": "2.3.0",
+    "httpx2": "2.16.0",
+    "brotli": null,
+    "Brotli": null,
+    "PyYAML": "6.0.3",
+    "filelock": "3.20.0",
+    "pytest": "8.4.2"
+  },
+  "http_accept_encoding": "identity",
+  "CUDA_VISIBLE_DEVICES": "",
+  "policy": "quota unknown explicitly authorized by user; storage failures halt without retry or deletion"
+}

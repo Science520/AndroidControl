@@ -1,0 +1,72 @@
+{
+  "observed_at": "2026-11-14T04:59:02.038563+00:00",
+  "processes": [
+    {
+      "pid": 537,
+      "same_start_time_still_present": true,
+      "current_state": "S",
+      "action_by_this_run": "none"
+    },
+    {
+      "pid": 1471,
+      "same_start_time_still_present": true,
+      "current_state": "R",
+      "action_by_this_run": "none"
+    },
+    {
+      "pid": 1917,
+      "same_start_time_still_present": true,
+      "current_state": "R",
+      "action_by_this_run": "none"
+    },
+    {
+      "pid": 3295,
+      "same_start_time_still_present": true,
+      "current_state": "R",
+      "action_by_this_run": "none"
+    },
+    {
+      "pid": 26041,
+      "same_start_time_still_present": true,
+      "current_state": "S",
+      "action_by_this_run": "none"
+    },
+    {
+      "pid": 39703,
+      "same_start_time_still_present": true,
+      "current_state": "T",
+      "action_by_this_run": "none"
+    },
+    {
+      "pid": 39705,
+      "same_start_time_still_present": true,
+      "current_state": "S",
+      "action_by_this_run": "none"
+    },
+    {
+      "pid": 39706,
+      "same_start_time_still_present": true,
+      "current_state": "T",
+      "action_by_this_run": "none"
+    },
+    {
+      "pid": 39707,
+      "same_start_time_still_present": true,
+      "current_state": "T",
+      "action_by_this_run": "none"
+    },
+    {
+      "pid": 39708,
+      "same_start_time_still_present": true,
+      "current_state": "T",
+      "action_by_this_run": "none"
+    },
+    {
+      "pid": 39709,
+      "same_start_time_still_present": true,
+      "current_state": "T",
+      "action_by_this_run": "none"
+    }
+  ],
+  "notes": "Existing controllers can naturally advance workers. No signal/restart was sent by this run. Existing holder suspension belongs to pancancer controller."
+}

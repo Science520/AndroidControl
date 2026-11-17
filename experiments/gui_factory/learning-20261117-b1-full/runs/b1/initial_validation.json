@@ -1,0 +1,15 @@
+{
+  "loss": 1.3209044197795314,
+  "generation": {
+    "n": 32,
+    "episodes": 5,
+    "invalid_rate": 0.8125,
+    "action_type_accuracy": 0.0625,
+    "episode_macro_action_type_accuracy": 0.06857142857142857,
+    "conditional_mean_touch_distance": null,
+    "functional_success": null,
+    "metric_scope": "offline validation, conditional coordinate error excludes invalid/non-gesture predictions; not benchmark action matching"
+  },
+  "generation_provenance": "reused frozen-base predictions; no new initial generation",
+  "source_prediction_sha256": "5a914c88c129f7650b2d054e7fb3a73189c532055cfa5b8d4f0da95e65849445"
+}

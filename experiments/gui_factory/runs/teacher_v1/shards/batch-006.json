@@ -1,0 +1,100 @@
+[
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:2",
+    "image_sha256": "2bb2ceda8470b6b494462da801bc628f165ae2cf04e0cb50d4a42a8ab8d31b90",
+    "instruction_sha256": "d91ce5a8c595e0e22725b8cf82f4c576836073a49842dc974e52c4ddd4129e4c",
+    "raw_response": "```json\n{\n  \"point_2d\": [259, 1130]\n}\n```",
+    "prompt": "Locate the target for this instruction in the image: Open the task 'Read 'The Martian'' in the Tasks app and inspect its details. What is its current priority color, due day, and is there a location attached? Answer in the format: 'Priority Color: [Color], Due: [Day], Location: [Yes/No]'.\nReturn only a JSON object with exactly one key, point_2d, containing [x, y]. Use absolute pixel coordinates in the processed image, whose width is 672 and height is 1484. The origin is the top-left corner; x increases rightward and y increases downward. Do not normalize coordinates. Do not include explanations.",
+    "rendered_prompt_sha256": "bd64d83d11484c563775f856e7f47f0798e343d856ca7c3e90f92abe74e34a4c",
+    "processed_size": [
+      672,
+      1484
+    ],
+    "original_size": [
+      1080,
+      2400
+    ],
+    "image_grid_thw": [
+      1,
+      106,
+      48
+    ],
+    "parsed": {
+      "raw_text": "```json\n{\n  \"point_2d\": [259, 1130]\n}\n```",
+      "recognized_single_outer_json_fence": true,
+      "normalization_applied": "removed_one_outer_json_fence",
+      "json_valid": true,
+      "parsed_json": {
+        "point_2d": [
+          259,
+          1130
+        ]
+      },
+      "output_valid": true,
+      "original_point": [
+        416.25,
+        1827.4932614555255
+      ],
+      "error": null
+    },
+    "first_token_entropy_nats": 0.46449315547943115,
+    "uncertainty_calibrated": false,
+    "semantic_confidence": null,
+    "compatibility": "not_assessed; episode-goal instructions may need additional context",
+    "authority": "machine_generated_candidate",
+    "human_approved": false,
+    "batch_latency_seconds": 1.5340269058942795,
+    "batch_size": 2,
+    "peak_gpu_allocated_bytes": 8747000832,
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:4",
+    "image_sha256": "3073f046366faf97dee1d74e577b61f0e7dcf41acad9707e124e49450cd80945",
+    "instruction_sha256": "0f20cf511f5459a20e89d6de9ea8cb3273d426dc8e9085e43505a21d61fed5bc",
+    "raw_response": "```json\n{\n    \"point_2d\": [115, 973]\n}\n```",
+    "prompt": "Locate the target for this instruction in the image: Open Amazon. In your \"Cart\", change the \"AirPods Pro\" quantity to 2. What is the total number of items in the cart?\nReturn only a JSON object with exactly one key, point_2d, containing [x, y]. Use absolute pixel coordinates in the processed image, whose width is 672 and height is 1428. The origin is the top-left corner; x increases rightward and y increases downward. Do not normalize coordinates. Do not include explanations.",
+    "rendered_prompt_sha256": "471a362ba98dae646e3e1d36ebb52caee766fedcf4396e33bdb4ff18c268213a",
+    "processed_size": [
+      672,
+      1428
+    ],
+    "original_size": [
+      1440,
+      2960
+    ],
+    "image_grid_thw": [
+      1,
+      102,
+      48
+    ],
+    "parsed": {
+      "raw_text": "```json\n{\n    \"point_2d\": [115, 973]\n}\n```",
+      "recognized_single_outer_json_fence": true,
+      "normalization_applied": "removed_one_outer_json_fence",
+      "json_valid": true,
+      "parsed_json": {
+        "point_2d": [
+          115,
+          973
+        ]
+      },
+      "output_valid": true,
+      "original_point": [
+        246.42857142857142,
+        2016.862745098039
+      ],
+      "error": null
+    },
+    "first_token_entropy_nats": 0.32612165808677673,
+    "uncertainty_calibrated": false,
+    "semantic_confidence": null,
+    "compatibility": "not_assessed; episode-goal instructions may need additional context",
+    "authority": "machine_generated_candidate",
+    "human_approved": false,
+    "batch_latency_seconds": 1.5340269058942795,
+    "batch_size": 2,
+    "peak_gpu_allocated_bytes": 8747000832,
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  }
+]

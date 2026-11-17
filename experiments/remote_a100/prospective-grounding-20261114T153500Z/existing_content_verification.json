@@ -1,0 +1,47 @@
+{
+  "before": {
+    "project": {
+      "count": 7,
+      "sha256": "e37949623bbc1a86cf6fb02672747e66f1035aa636f6bdf2d8c0382314ff202c"
+    },
+    "task": {
+      "count": 67,
+      "sha256": "d5034d5ac744d9ab764ad0f551d575278be5f44dd94284fdecf825811048cb45"
+    },
+    "task_completion": {
+      "count": 56,
+      "sha256": "64275c1db328fc059b63f74439203f272530456d2204805e71b706ad3ec07df1"
+    },
+    "tasks_annotationdraft": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "prediction": {
+      "count": 25,
+      "sha256": "70041c7a68b4a8b10b44615d2aca760b711faa3abeb63c0248781622200e10db"
+    }
+  },
+  "after": {
+    "project": {
+      "count": 7,
+      "sha256": "e37949623bbc1a86cf6fb02672747e66f1035aa636f6bdf2d8c0382314ff202c"
+    },
+    "task": {
+      "count": 67,
+      "sha256": "d5034d5ac744d9ab764ad0f551d575278be5f44dd94284fdecf825811048cb45"
+    },
+    "task_completion": {
+      "count": 56,
+      "sha256": "64275c1db328fc059b63f74439203f272530456d2204805e71b706ad3ec07df1"
+    },
+    "tasks_annotationdraft": {
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "prediction": {
+      "count": 25,
+      "sha256": "70041c7a68b4a8b10b44615d2aca760b711faa3abeb63c0248781622200e10db"
+    }
+  },
+  "unchanged": true
+}

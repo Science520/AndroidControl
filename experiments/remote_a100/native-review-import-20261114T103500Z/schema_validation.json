@@ -1,0 +1,133 @@
+{
+  "project_id": 7,
+  "source_config_exact_match": true,
+  "server_parsed_config": {
+    "target": {
+      "type": "RectangleLabels",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [
+        "target"
+      ],
+      "labels_attrs": {
+        "target": {
+          "value": "target"
+        }
+      }
+    },
+    "decision": {
+      "type": "Choices",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [
+        "approved",
+        "rejected",
+        "needs_context"
+      ],
+      "labels_attrs": {
+        "approved": {
+          "value": "approved"
+        },
+        "rejected": {
+          "value": "rejected"
+        },
+        "needs_context": {
+          "value": "needs_context"
+        }
+      }
+    },
+    "contrast": {
+      "type": "Choices",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [
+        "object",
+        "function",
+        "attribute",
+        "spatial",
+        "condition",
+        "other_or_not_applicable"
+      ],
+      "labels_attrs": {
+        "object": {
+          "value": "object"
+        },
+        "function": {
+          "value": "function"
+        },
+        "attribute": {
+          "value": "attribute"
+        },
+        "spatial": {
+          "value": "spatial"
+        },
+        "condition": {
+          "value": "condition"
+        },
+        "other_or_not_applicable": {
+          "value": "other_or_not_applicable"
+        }
+      }
+    },
+    "notes": {
+      "type": "TextArea",
+      "to_name": [
+        "image"
+      ],
+      "inputs": [
+        {
+          "type": "Image",
+          "valueType": null,
+          "value": "image"
+        }
+      ],
+      "labels": [],
+      "labels_attrs": {}
+    }
+  },
+  "exact_instructions_verified": 10,
+  "original_images_verified": 10,
+  "empty_annotations": 10,
+  "empty_predictions": 10,
+  "rectangle_label": "target",
+  "rectangle_limit": "Supplied schema supports rectangles but does not enforce a maximum count. Exactly one for approved tasks is a human-review and post-export validation rule.",
+  "decisions": [
+    "approved",
+    "rejected",
+    "needs_context"
+  ],
+  "contrast_categories": [
+    "object",
+    "function",
+    "attribute",
+    "spatial",
+    "condition",
+    "other_or_not_applicable"
+  ],
+  "identity_and_timestamps": "Native submitted annotations retain completed_by, created_at, updated_at; no submissions created for testing.",
+  "browser_visual_tested": false
+}

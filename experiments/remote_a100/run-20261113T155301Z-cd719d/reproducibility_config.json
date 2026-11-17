@@ -1,0 +1,123 @@
+{
+  "created_at": "2026-11-13T16:17:32.580178+00:00",
+  "run": "run-20261113T155301Z-cd719d",
+  "git_head": "10e87bd61bff2ae76c74387703d75900fd7d6569",
+  "dirty_tree_preserved": true,
+  "modified_source_files_this_task": [
+    {
+      "path": "src/androidcontrol_annotation/source_reconciliation.py",
+      "before_sha256": null,
+      "after_sha256": "fdcf842dada65007d9e65a1824f48f59db4c40c73814957d551a61d3a6402d3d"
+    },
+    {
+      "path": "src/androidcontrol_annotation/pilot_review.py",
+      "before_sha256": "3aa70270c0b72eaf4d8324202e89d62ac2c268fef5ae75f549327c1dcc89164a",
+      "after_sha256": "30185aeb3a050134b6ebef7ec7ed0852aedb79b2f50097e1f6a53b120d7512b2"
+    },
+    {
+      "path": "src/androidcontrol_annotation/cli.py",
+      "before_sha256": "dfb69824c5972a3aa7ff2674dd705816d921d9bc32e4f6982a01cbcd0ba1fc3f",
+      "after_sha256": "668aba815f29152dc56472c7ef9e0858f32645ce41d00388318ecd27e86d441d"
+    },
+    {
+      "path": "src/androidcontrol_annotation/exporter.py",
+      "before_sha256": "c12dc57d1ab7081d4b657d1f1f9c8fa36db4450ff9ff722060d632d091927455",
+      "after_sha256": "f1848b2200ff942a67dafe64235aadca46cd89278050b8b8cf296afd9dd5c4cf"
+    },
+    {
+      "path": "src/androidcontrol_annotation/annotations.py",
+      "before_sha256": "983fd92ede54352fd5856a0657e16d154be695c58b485efa24b260ea0bc18095",
+      "after_sha256": "a1180cecf5083c65cd0d86ffc365dac0952bac730faeeb29e15bb23db251861d"
+    }
+  ],
+  "python": "3.12.12 (main, Oct 28 2025, 12:10:49) [Clang 20.1.4 ]",
+  "python_executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/python",
+  "review_packages": {
+    "label-studio": "1.23.2",
+    "label-studio-sdk": "2.1.2",
+    "pytest": "9.0.2",
+    "Pillow": "12.3.0",
+    "PyYAML": "6.0.3"
+  },
+  "model_config": "code_snapshot/experiments/pilot_20/configs/models.yaml",
+  "review_runtime_config": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/config.yaml",
+  "human_review_project": {
+    "created": 20,
+    "total": 20,
+    "excluded": 0,
+    "project_id": 6,
+    "url": "http://127.0.0.1:8080/projects/6/data/",
+    "attention": [
+      {
+        "original_task_id": 4,
+        "review_task_id": 38,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=38"
+      },
+      {
+        "original_task_id": 7,
+        "review_task_id": 39,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=39"
+      },
+      {
+        "original_task_id": 11,
+        "review_task_id": 40,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=40"
+      },
+      {
+        "original_task_id": 13,
+        "review_task_id": 41,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=41"
+      },
+      {
+        "original_task_id": 14,
+        "review_task_id": 42,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=42"
+      },
+      {
+        "original_task_id": 19,
+        "review_task_id": 43,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=43"
+      },
+      {
+        "original_task_id": 1,
+        "review_task_id": 44,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=44"
+      },
+      {
+        "original_task_id": 6,
+        "review_task_id": 45,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=45"
+      },
+      {
+        "original_task_id": 5,
+        "review_task_id": 46,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=46"
+      },
+      {
+        "original_task_id": 9,
+        "review_task_id": 47,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=47"
+      },
+      {
+        "original_task_id": 2,
+        "review_task_id": 48,
+        "url": "http://127.0.0.1:8080/projects/6/data?task=48"
+      }
+    ],
+    "checkpoint": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/checkpoints/checkpoint-20261113T160743.949317Z-2b6496",
+    "session": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/state/pilot_reviews/source-reconciliation-20261113T160734.536019Z-d549a4"
+  },
+  "seeds": {
+    "planned_training": [
+      13,
+      37,
+      71
+    ],
+    "bootstrap": 20261113
+  },
+  "inference_performed": false,
+  "prompt_selected_on_test_data": false,
+  "GPU_assignments": [],
+  "preparation_logs": "logs/",
+  "service_log_is_live": "logs/review_service.log"
+}

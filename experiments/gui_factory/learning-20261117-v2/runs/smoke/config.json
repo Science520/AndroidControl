@@ -1,0 +1,126 @@
+{
+  "mode": "smoke",
+  "seed": 20261117,
+  "steps": 2,
+  "gradient_accumulation": 2,
+  "batch_size": 1,
+  "learning_rate": 0.0002,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "warmup_steps": 0,
+  "max_pixels": 200704,
+  "min_pixels": 50176,
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ]
+  },
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "model_files": [
+    {
+      "path": "LICENSE",
+      "bytes": 7387,
+      "sha256": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50",
+      "git_blob": "87f48cf86671d627b4dd4b8e5189b8e32ae11dd8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 18276,
+      "sha256": "0b6da5a154b923da4dc66e416140c9b7f235f9b08fbbcc27fd9df7b586e3150d",
+      "git_blob": "d09bc2825f7d1dc394ee6766e2e95bcc59f47196"
+    },
+    {
+      "path": "chat_template.json",
+      "bytes": 1050,
+      "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "git_blob": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24"
+    },
+    {
+      "path": "config.json",
+      "bytes": 1373,
+      "sha256": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+      "git_blob": "0ae1866f05ab0153ad293bdc92bb1b842c4d95b1"
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 216,
+      "sha256": "533f191cc257b7de37a4fccd0a7a1706d75e1aa660f93efaa54e5a2a9f9aace9",
+      "git_blob": "1dfafa23e24b68b694722c6211e7da36730e9917"
+    },
+    {
+      "path": "merges.txt",
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+    },
+    {
+      "path": "model-00001-of-00002.safetensors",
+      "bytes": 3982649232,
+      "sha256": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+      "git_blob": null
+    },
+    {
+      "path": "model-00002-of-00002.safetensors",
+      "bytes": 3526688744,
+      "sha256": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4",
+      "git_blob": null
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "bytes": 65448,
+      "sha256": "c7dd78a4c6bea60b51332f1baf37b8f8124ecab2c35395a29a29825bf2619768",
+      "git_blob": "7a3ec4f48662e38593f8cab48fe12a4f28003aba"
+    },
+    {
+      "path": "preprocessor_config.json",
+      "bytes": 350,
+      "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+      "git_blob": "7f3b746825e5eef53ed8ed57a91df9e86ee62c0a"
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 7031645,
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "git_blob": "443909a61d429dff23010e5bddd28ff530edda00"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 5702,
+      "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "git_blob": "91684ea3dc135a7d815e2c932054ce88c1aab41f"
+    },
+    {
+      "path": "vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569"
+    }
+  ],
+  "system_prompt": "You control an Android device. Given one screenshot and one task instruction, return only one JSON action. Supported schemas: {\"action\":\"gesture\",\"touch\":[x,y],\"lift\":[x,y]} with normalized coordinates from 0 to 1; {\"action\":\"type\",\"text\":\"...\"}; or {\"action\":\"back\"}, {\"action\":\"home\"}, {\"action\":\"enter\"}, {\"action\":\"complete\"}, {\"action\":\"impossible\"}. A gesture represents the original touch and lift points, including taps and swipes. Do not include explanations.",
+  "system_prompt_sha256": "e7d669abe24d0039f4227265561812a57757c1a69491b8fbadea874ac2899a17",
+  "source_code_sha256": "1a5b02d528a7b3008eee8a93a207d642c34ec3fc4005bb34e642cbbcb96b8823",
+  "data_hashes": {
+    "train": "cac388a17154dfff221052516c618b53cc37a5ab37a4c6cb76f5f84f345bf5e7",
+    "validation": "fcc8446b107ec4cb3ac9b71d1471695958a02932de6e2dfd93aca429cccb56c3"
+  },
+  "schedule": [
+    "7827133217840436025:7",
+    "17765723289915999826:4",
+    "7971212456355434368:3",
+    "17692387067677554356:3"
+  ],
+  "validation_ids": [
+    "13131092047255325603:2",
+    "14964119257570835434:2",
+    "1579510489886000703:1",
+    "3773553433338569519:5"
+  ],
+  "selection_rule": "lowest token-weighted validation loss among every16-step checkpoints, tie earlier",
+  "final_test_used": false,
+  "coordinate_adapter": "raw normalized yx -> xy, round4 max abs quantization error .00005; raw preserved",
+  "image_exposure_budget": 4
+}

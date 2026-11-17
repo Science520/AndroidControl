@@ -1,0 +1,461 @@
+{
+    "page_caption": "This page is the shopping cart of the Amazon app, showing items added to the cart, their prices, and options to proceed to checkout or modify the cart contents.",
+    "image_path": "2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-5.png",
+    "clickable_elements": [
+        {
+            "bbox": [
+                0,
+                72,
+                1440,
+                252
+            ],
+            "xml_desc": [
+                "Search",
+                "Search",
+                "Search Amazon",
+                "scan it",
+                "Voice search, double tap and say what you want to search for"
+            ],
+            "type": "ICON_Magnifying_Glass",
+            "idx": 0,
+            "functionality": "Opens the search bar to allow the user to search for products on Amazon."
+        },
+        {
+            "bbox": [
+                1131,
+                96,
+                1263,
+                228
+            ],
+            "xml_desc": [
+                "scan it"
+            ],
+            "type": "ICON_Camera",
+            "idx": 1,
+            "functionality": "Opens the camera for scanning barcodes or taking pictures to search for products on Amazon."
+        },
+        {
+            "bbox": [
+                1263,
+                96,
+                1395,
+                228
+            ],
+            "xml_desc": [
+                "Voice search, double tap and say what you want to search for"
+            ],
+            "type": "ICON_Microphone",
+            "idx": 2,
+            "functionality": "Click to use voice search for finding items on Amazon."
+        },
+        {
+            "bbox": [
+                0,
+                252,
+                207,
+                384
+            ],
+            "xml_desc": [
+                "Cart"
+            ],
+            "type": "Text('Cart')",
+            "idx": 3,
+            "functionality": "Navigates to the shopping cart page."
+        },
+        {
+            "bbox": [
+                207,
+                252,
+                532,
+                384
+            ],
+            "xml_desc": [
+                "Buy Again"
+            ],
+            "type": "Text('Buy Again')",
+            "idx": 4,
+            "functionality": "Takes the user to a page showing items they have previously purchased, allowing them to repurchase those items."
+        },
+        {
+            "bbox": [
+                532,
+                252,
+                1027,
+                384
+            ],
+            "xml_desc": [
+                "Keep shopping for"
+            ],
+            "type": "Text('Keep shopping for')",
+            "idx": 5,
+            "functionality": "Takes the user to a page showing recommendations based on their browsing and purchase history."
+        },
+        {
+            "bbox": [
+                1027,
+                252,
+                1430,
+                384
+            ],
+            "xml_desc": [
+                "In-Store Code"
+            ],
+            "type": "Text('In-Store Code')",
+            "idx": 6,
+            "functionality": "Opens a page or a scanner to show or scan an in-store code for purchases or promotions."
+        },
+        {
+            "bbox": [
+                318,
+                603,
+                543,
+                660
+            ],
+            "xml_desc": [
+                "See details",
+                "See details"
+            ],
+            "type": "Text('See details')",
+            "idx": 7,
+            "functionality": "Displays more information about the free shipping qualification."
+        },
+        {
+            "bbox": [
+                45,
+                735,
+                1395,
+                876
+            ],
+            "xml_desc": [
+                "Proceed to checkout (9 items)"
+            ],
+            "type": "Button('Proceed to checkout (9 items)')",
+            "idx": 8,
+            "functionality": "Takes the user to the checkout process to finalize the purchase of the items in the cart."
+        },
+        {
+            "bbox": [
+                54,
+                978,
+                123,
+                1050
+            ],
+            "xml_desc": [
+                "Send as a gift. Include custom message"
+            ],
+            "type": "Checkbox('Send as a gift')",
+            "idx": 9,
+            "functionality": "Allows the user to mark the order as a gift and include a custom message."
+        },
+        {
+            "bbox": [
+                0,
+                1149,
+                405,
+                1206
+            ],
+            "xml_desc": [
+                "Deselect all items",
+                "Deselect all items"
+            ],
+            "type": "Text('Deselect all items')",
+            "idx": 10,
+            "functionality": "Deselects all items in the cart, possibly for removal or modification."
+        },
+        {
+            "bbox": [
+                483,
+                1311,
+                1392,
+                1431
+            ],
+            "xml_desc": [
+                "Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive Audio, Personalized Spatial Audio",
+                "Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive Audio, Personalized Spatial Audio"
+            ],
+            "type": "Text('Apple AirPods Pro (2nd Generation)')",
+            "idx": 11,
+            "functionality": "Opens the product details page for the Apple AirPods Pro (2nd Generation)."
+        },
+        {
+            "bbox": [
+                483,
+                1635,
+                720,
+                1692
+            ],
+            "xml_desc": [
+                "FREE Returns",
+                "FREE Returns"
+            ],
+            "type": "Text('FREE Returns')",
+            "idx": 12,
+            "functionality": "Opens information about the return policy for the item."
+        },
+        {
+            "bbox": [
+                402,
+                1803,
+                555,
+                1854
+            ],
+            "xml_desc": [
+                "Layaway",
+                "Layaway"
+            ],
+            "type": "Button('Layaway')",
+            "idx": 13,
+            "functionality": "Click to view the layaway policy."
+        },
+        {
+            "bbox": [
+                486,
+                1965,
+                678,
+                2070
+            ],
+            "xml_desc": [
+                "Delete Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive Audio, Personalized Spatial Audio"
+            ],
+            "type": "Button('Delete')",
+            "idx": 14,
+            "functionality": "Click to delete the product."
+        },
+        {
+            "bbox": [
+                711,
+                1965,
+                1026,
+                2070
+            ],
+            "xml_desc": [
+                "Save for later Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive Audio, Personalized Spatial Audio"
+            ],
+            "type": "Button('Save for later')",
+            "idx": 15,
+            "functionality": "Click to save the product in the wishlist for later purchase."
+        },
+        {
+            "bbox": [
+                234,
+                1983,
+                267,
+                2052
+            ],
+            "xml_desc": [
+                "2",
+                "2"
+            ],
+            "type": "Button('2')",
+            "idx": 16,
+            "functionality": "Click to change the number of the product in cart."
+        },
+        {
+            "bbox": [
+                51,
+                2097,
+                609,
+                2199
+            ],
+            "xml_desc": [
+                "Compare with similar items"
+            ],
+            "type": "Button('Compare with similar items')",
+            "idx": 17,
+            "functionality": "Click to compare the product with similar items."
+        },
+        {
+            "bbox": [
+                483,
+                2343,
+                1392,
+                2463
+            ],
+            "xml_desc": [
+                "The Great Gatsby: The Original 1925 Edition (Booklover's Library Classics)",
+                "The Great Gatsby: The Original 1925 Edition (Booklover's Library Classics)"
+            ],
+            "type": "Text('The Great Gatsby: The Original 1925 Edition')",
+            "idx": 18,
+            "functionality": "Opens the product details page for the book 'The Great Gatsby: The Original 1925 Edition'."
+        },
+        {
+            "bbox": [
+                0,
+                2816,
+                284,
+                2960
+            ],
+            "xml_desc": [
+                "Home Tab 1 of 5"
+            ],
+            "type": "ICON_Home",
+            "idx": 19,
+            "functionality": "Navigates to the home page of the Amazon app."
+        },
+        {
+            "bbox": [
+                284,
+                2816,
+                574,
+                2960
+            ],
+            "xml_desc": [
+                "Inspire feed Tab 2 of 5"
+            ],
+            "type": "ICON_Inspire",
+            "idx": 20,
+            "functionality": "Opens the inspiration page."
+        },
+        {
+            "bbox": [
+                574,
+                2816,
+                864,
+                2960
+            ],
+            "xml_desc": [
+                "Your Amazon.com Tab 3 of 5"
+            ],
+            "type": "ICON_Profile",
+            "idx": 21,
+            "functionality": "Click to open the user profile and account settings."
+        },
+        {
+            "bbox": [
+                864,
+                2816,
+                1155,
+                2960
+            ],
+            "xml_desc": [
+                "Cart 9 items Tab 4 of 5",
+                "9"
+            ],
+            "type": "ICON_Cart",
+            "idx": 22,
+            "functionality": "Opens the shopping cart."
+        },
+        {
+            "bbox": [
+                1155,
+                2816,
+                1440,
+                2960
+            ],
+            "xml_desc": [
+                "Browse menu Tab 5 of 5"
+            ],
+            "type": "ICON_Menu",
+            "idx": 23,
+            "functionality": "Click to open the menu page of categories on Amazon."
+        }
+    ],
+    "scrollable_elements": [
+        {
+            "bbox": [
+                0,
+                252,
+                1440,
+                384
+            ],
+            "xml_desc": [
+                "Cart",
+                "Buy Again",
+                "Keep shopping for",
+                "In-Store Code"
+            ],
+            "type": "Scrollable('section 1')",
+            "idx": 24,
+            "functionality": ""
+        },
+        {
+            "bbox": [
+                0,
+                384,
+                1440,
+                2949
+            ],
+            "xml_desc": [
+                "Amazon.com Shopping Cart",
+                "Subtotal (9 items):",
+                "$1,230.85",
+                "Your order qualifies for FREE Shipping. ",
+                "Choose this option at checkout. ",
+                " ",
+                "See details",
+                "See details",
+                "Proceed to checkout (9 items)",
+                "Send as a gift. Include custom message",
+                "Send as a gift. Include custom message",
+                "Deselect all items",
+                "Deselect all items",
+                "Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive Audio, Personalized Spatial Audio",
+                "Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive Audio, Personalized Spatial Audio",
+                "Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive Audio, Personalized Spatial Audio",
+                "10K+ bought in past month",
+                "$189.99",
+                "FREE delivery ",
+                "Mon, May 20",
+                " available at checkout",
+                "FREE Returns",
+                "FREE Returns",
+                "In Stock",
+                "Reserve with\u00a0Layaway\u00a0for\u00a0$38.00\u00a0per item. Item ships after payments are complete.",
+                "Reserve with\u00a0",
+                "Layaway",
+                "Layaway",
+                "\u00a0for",
+                "\u00a0$38.00",
+                "\u00a0per item",
+                ". Item ships after payments are complete.",
+                "-",
+                "2",
+                "2",
+                "+",
+                "Delete Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive Audio, Personalized Spatial Audio",
+                "Save for later Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive Audio, Personalized Spatial Audio",
+                "Compare with similar items",
+                "The Great Gatsby: The Original 1925 Edition (Booklover's Library Classics)",
+                "The Great Gatsby: The Original 1925 Edition (Booklover's Library Classics)",
+                "The Great Gatsby: The Original 1925 Edition (Booklover's Library Classics)",
+                "by F. Scott Fitzgerald",
+                "2.5K+ bought or read in past month",
+                "Hardcover",
+                "$13.97",
+                "FREE delivery available at checkout",
+                "FREE Returns",
+                "FREE Returns",
+                "Usually ships within 5 days",
+                "-",
+                "3",
+                "3",
+                "+",
+                "Delete",
+                "Save for later"
+            ],
+            "type": "Scrollable('section 2')",
+            "idx": 25,
+            "functionality": ""
+        },
+        {
+            "bbox": [
+                0,
+                2816,
+                1440,
+                2960
+            ],
+            "xml_desc": [
+                "Home Tab 1 of 5",
+                "Inspire feed Tab 2 of 5",
+                "Your Amazon.com Tab 3 of 5",
+                "Cart 9 items Tab 4 of 5",
+                "9",
+                "Browse menu Tab 5 of 5"
+            ],
+            "type": "Scrollable('section 3')",
+            "idx": 26,
+            "functionality": ""
+        }
+    ]
+}

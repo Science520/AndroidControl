@@ -1,0 +1,60 @@
+{
+  "kind": "baseline-readiness-v1",
+  "training_started": false,
+  "plan": {
+    "status": "blocked_no_valid_training_validation_pool",
+    "training_records": 0,
+    "validation_records": 0,
+    "test_records_excluded": 33,
+    "unassigned_records_not_relabelled": 41,
+    "initial_objective": "frozen screenshot+instruction features -> small action-type and optional point heads, before any VLM fine-tuning",
+    "seeds": [
+      13,
+      37,
+      73
+    ],
+    "fixed_initialization": "same saved initialization hash for matched conditions at each seed",
+    "optimizer": {
+      "name": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.01,
+      "schedule": "fixed cosine schedule; equal update counts"
+    },
+    "batch_size": 8,
+    "maximum_initial_updates": 100,
+    "validation_policy": "episode and exact/near-duplicate component safe; original test never used for tuning",
+    "precision": "float32 head baseline",
+    "resumable_checkpoint": [
+      "model",
+      "optimizer",
+      "scheduler",
+      "rng_states",
+      "step",
+      "manifest_hash",
+      "split_hash"
+    ],
+    "logging": [
+      "per-step loss",
+      "validation action accuracy",
+      "validation coordinate distance where licensed source targets valid",
+      "peak_memory",
+      "throughput"
+    ],
+    "training_started": false,
+    "prerequisite": "acquire valid official training episodes or pre-register an episode/duplicate-component split for unassigned corpus before inspecting predictions used as labels; record provenance separately",
+    "fine_tuning_gate": "measure actual baseline memory/throughput and data adequacy before LoRA/QLoRA/full fine-tuning"
+  },
+  "files": [
+    {
+      "path": "TRAINING_PLAN.md",
+      "bytes": 480,
+      "sha256": "1d319aa412193fc805e321fe26bbe95e4dc454eb96a5c97a0f42afabe659ea0d"
+    },
+    {
+      "path": "baseline_config.json",
+      "bytes": 1518,
+      "sha256": "7adaaff99c8b1238387f24b036b9008aef0cc6c55885967f5e0dd38c55377814"
+    }
+  ],
+  "manifest_id": "e1546d32edb686f39f00bc2924e268a2c0e40e3bcb0a8fa5bc5f3ebffcea982f"
+}

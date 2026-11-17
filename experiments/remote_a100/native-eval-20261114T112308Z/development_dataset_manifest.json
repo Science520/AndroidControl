@@ -1,0 +1,9 @@
+{
+  "status": "reviewed_and_validated",
+  "approved_examples": 10,
+  "episodes": 10,
+  "source_run": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/native-grounding-20261114T092631Z",
+  "model_inputs_sha256": "3ec61b47885570bfd3d78d1fd54f591366e153796ae8a2bd1e45d9f980925ac2",
+  "ground_truth_sha256": "c09243ac03a9121864c4b4f93c8f9b7981614756b958cd81a9d7fba1e23f0fc1",
+  "review_validation_sha256": "1ee7a75e768a42639902d0a1c92f6cf3510ec3badb1635059f29ae3a03f705c9"
+}

@@ -1,0 +1,10 @@
+{
+  "args": [
+    "nvidia-smi",
+    "--query-gpu=index,uuid,name,memory.used,memory.free,utilization.gpu",
+    "--format=csv"
+  ],
+  "exit": 0,
+  "stdout": "index, uuid, name, memory.used [MiB], memory.free [MiB], utilization.gpu [%]\n0, GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b, NVIDIA A100-SXM4-80GB, 24642 MiB, 56395 MiB, 94 %\n1, GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02, NVIDIA A100-SXM4-80GB, 24672 MiB, 56365 MiB, 92 %\n2, GPU-f88cf351-0ffe-8914-8f5b-657c2f162c8c, NVIDIA A100-SXM4-80GB, 39534 MiB, 41503 MiB, 93 %\n3, GPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d, NVIDIA A100-SXM4-80GB, 39534 MiB, 41503 MiB, 93 %\n",
+  "stderr": ""
+}

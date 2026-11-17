@@ -1,0 +1,38 @@
+{
+  "status": "blocked_experiment_1_not_completed_and_reviewed",
+  "training_executed": false,
+  "training_smoke_test_executed": false,
+  "independent_split_validated": false,
+  "training_groups": null,
+  "validation_groups": null,
+  "test_groups": null,
+  "planned_model": "qwen25_vl_3b",
+  "planned_seeds": [
+    13,
+    37,
+    71
+  ],
+  "planned_conditions": [
+    "random_individual",
+    "intent_balanced",
+    "paraphrase_preserving",
+    "pair_preserving"
+  ],
+  "required_matching": [
+    "initial_weights",
+    "total_examples",
+    "actual_nonpadding_tokens",
+    "image_exposure",
+    "optimizer",
+    "learning_rate",
+    "steps",
+    "precision",
+    "seeds"
+  ],
+  "limitations": [
+    "20 candidates are not 20 approved groups",
+    "No independent split or test set was fabricated",
+    "Use group/episode/duplicate-connected partitions",
+    "If a valid split is infeasible, only a training-pipeline smoke test is permissible after prerequisites"
+  ]
+}

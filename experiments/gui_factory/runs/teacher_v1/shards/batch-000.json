@@ -1,0 +1,100 @@
+[
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:2",
+    "image_sha256": "9ec616b951d902b14391812305fe9264539f8e49a22c6bdb8deaec6cba0cbf72",
+    "instruction_sha256": "0f20cf511f5459a20e89d6de9ea8cb3273d426dc8e9085e43505a21d61fed5bc",
+    "raw_response": "```json\n{\n    \"point_2d\": [330, 205]\n}\n```",
+    "prompt": "Locate the target for this instruction in the image: Open Amazon. In your \"Cart\", change the \"AirPods Pro\" quantity to 2. What is the total number of items in the cart?\nReturn only a JSON object with exactly one key, point_2d, containing [x, y]. Use absolute pixel coordinates in the processed image, whose width is 672 and height is 1428. The origin is the top-left corner; x increases rightward and y increases downward. Do not normalize coordinates. Do not include explanations.",
+    "rendered_prompt_sha256": "471a362ba98dae646e3e1d36ebb52caee766fedcf4396e33bdb4ff18c268213a",
+    "processed_size": [
+      672,
+      1428
+    ],
+    "original_size": [
+      1440,
+      2960
+    ],
+    "image_grid_thw": [
+      1,
+      102,
+      48
+    ],
+    "parsed": {
+      "raw_text": "```json\n{\n    \"point_2d\": [330, 205]\n}\n```",
+      "recognized_single_outer_json_fence": true,
+      "normalization_applied": "removed_one_outer_json_fence",
+      "json_valid": true,
+      "parsed_json": {
+        "point_2d": [
+          330,
+          205
+        ]
+      },
+      "output_valid": true,
+      "original_point": [
+        707.1428571428571,
+        424.9299719887955
+      ],
+      "error": null
+    },
+    "first_token_entropy_nats": 0.6042048931121826,
+    "uncertainty_calibrated": false,
+    "semantic_confidence": null,
+    "compatibility": "not_assessed; episode-goal instructions may need additional context",
+    "authority": "machine_generated_candidate",
+    "human_approved": false,
+    "batch_latency_seconds": 2.082727372646332,
+    "batch_size": 2,
+    "peak_gpu_allocated_bytes": 8583111168,
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:1",
+    "image_sha256": "c0ec55a157a80b7d4647405b8a585d1f20163bf7da4b01bb37451c70bb54587b",
+    "instruction_sha256": "49194f2b90a66a0929917aa9127077dec20acd58f1fe33e0b698e20d95528630",
+    "raw_response": "```json\n{\n    \"point_2d\": [559, 478]\n}\n```",
+    "prompt": "Locate the target for this instruction in the image: In Simple Calendar Pro, what is the title of the event scheduled for October 17, 2023? Answer with the exact event title.\nReturn only a JSON object with exactly one key, point_2d, containing [x, y]. Use absolute pixel coordinates in the processed image, whose width is 672 and height is 1484. The origin is the top-left corner; x increases rightward and y increases downward. Do not normalize coordinates. Do not include explanations.",
+    "rendered_prompt_sha256": "157593312c46c59255abd8effafa2907dcc431f2557abe10615169aba45de300",
+    "processed_size": [
+      672,
+      1484
+    ],
+    "original_size": [
+      1080,
+      2400
+    ],
+    "image_grid_thw": [
+      1,
+      106,
+      48
+    ],
+    "parsed": {
+      "raw_text": "```json\n{\n    \"point_2d\": [559, 478]\n}\n```",
+      "recognized_single_outer_json_fence": true,
+      "normalization_applied": "removed_one_outer_json_fence",
+      "json_valid": true,
+      "parsed_json": {
+        "point_2d": [
+          559,
+          478
+        ]
+      },
+      "output_valid": true,
+      "original_point": [
+        898.3928571428571,
+        773.0458221024259
+      ],
+      "error": null
+    },
+    "first_token_entropy_nats": 0.39792734384536743,
+    "uncertainty_calibrated": false,
+    "semantic_confidence": null,
+    "compatibility": "not_assessed; episode-goal instructions may need additional context",
+    "authority": "machine_generated_candidate",
+    "human_approved": false,
+    "batch_latency_seconds": 2.082727372646332,
+    "batch_size": 2,
+    "peak_gpu_allocated_bytes": 8583111168,
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  }
+]

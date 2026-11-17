@@ -1,0 +1,373 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Visual/action regions v1.1: independent visual identification and action testability",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "example_id",
+    "image_sha256",
+    "instruction_sha256",
+    "original_size",
+    "decision",
+    "contrast",
+    "visual_target_region",
+    "verified_action_region",
+    "interaction_evidence",
+    "region_status",
+    "functional_coverage",
+    "notes",
+    "reviewer",
+    "submitted_at",
+    "visual_identification_status",
+    "recorded_region_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "visual-action-regions-v1.1"
+    },
+    "example_id": {
+      "type": "string"
+    },
+    "image_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "instruction_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "original_size": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "integer",
+          "minimum": 1
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "decision": {
+      "enum": [
+        "approved",
+        "rejected",
+        "needs_context"
+      ]
+    },
+    "contrast": {
+      "enum": [
+        "object",
+        "function",
+        "attribute",
+        "spatial",
+        "condition",
+        "other_or_not_applicable"
+      ]
+    },
+    "visual_target_region": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "minItems": 4,
+          "maxItems": 4,
+          "description": "[left,top,right,bottom] in unrounded original-image pixels; left/top inclusive, right/bottom exclusive. Bounds checked against source dimensions."
+        }
+      ]
+    },
+    "verified_action_region": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "region_id",
+          "rectangle",
+          "control_identity",
+          "evidence_ids"
+        ],
+        "properties": {
+          "region_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rectangle": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "minItems": 4,
+            "maxItems": 4,
+            "description": "[left,top,right,bottom] in unrounded original-image pixels; left/top inclusive, right/bottom exclusive. Bounds checked against source dimensions."
+          },
+          "control_identity": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "interaction_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "evidence_id",
+          "kind",
+          "capture_identity",
+          "before_image_sha256",
+          "artifacts",
+          "observed_result",
+          "supports_intended_action",
+          "extent_basis",
+          "extent_justification",
+          "reviewer"
+        ],
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "exact_state_replay",
+              "recorded_source_transition",
+              "version_linked_implementation"
+            ]
+          },
+          "capture_identity": {
+            "type": "string",
+            "minLength": 1,
+            "description": "App version/build and state identity, or raw-record SHA256 + episode + step for a source transition; unknown version explicitly stated."
+          },
+          "before_image_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "artifacts": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "sha256"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              }
+            }
+          },
+          "observed_result": {
+            "type": "string",
+            "minLength": 1
+          },
+          "supports_intended_action": {
+            "const": true
+          },
+          "extent_basis": {
+            "enum": [
+              "point_only",
+              "systematic_region_replay",
+              "version_linked_hit_test_mapping"
+            ]
+          },
+          "extent_justification": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Justify the full region extent, internal exclusions and distinct child actions. A single demonstrated tap cannot justify a full parent box."
+          },
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "region_status": {
+      "enum": [
+        "visually_identified",
+        "interaction_verified",
+        "ambiguous",
+        "not_testable"
+      ]
+    },
+    "functional_coverage": {
+      "enum": [
+        "not_assessed",
+        "partial",
+        "complete"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "submitted_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "visual_identification_status": {
+      "enum": [
+        "visually_identified",
+        "not_recorded"
+      ],
+      "description": "Explicit human selection only. Legacy approvals without this selection are not silently rewritten."
+    },
+    "recorded_region_status": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "maxItems": 2,
+      "items": {
+        "enum": [
+          "visually_identified",
+          "interaction_verified",
+          "ambiguous",
+          "not_testable"
+        ]
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "decision": {
+            "const": "approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "visual_target_region": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "minItems": 4,
+            "maxItems": 4,
+            "description": "[left,top,right,bottom] in unrounded original-image pixels; left/top inclusive, right/bottom exclusive. Bounds checked against source dimensions."
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "region_status": {
+            "const": "interaction_verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "verified_action_region": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "functional_coverage": {
+            "enum": [
+              "partial",
+              "complete"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "verified_action_region": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "functional_coverage": {
+            "const": "not_assessed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "verified_action_region": {
+            "maxItems": 0
+          }
+        }
+      }
+    }
+  ],
+  "description": "Append-only amendment. region_status retains the normalized legacy action status for scoring compatibility; visual_identification_status and recorded_region_status retain the independent human choices. At most one action-status checkbox may be selected along with visually_identified. Same boxes, evidence and scoring rules."
+}

@@ -1,0 +1,7 @@
+{
+  "project_id": 9,
+  "server_url": "http://127.0.0.1:8080/projects/9/data/",
+  "forwarded_user_url": "http://127.0.0.1:8081/projects/9/data/",
+  "forwarding": "local8081 -> remote127.0.0.1:8080",
+  "created_at": "2026-11-17T08:35:23Z"
+}

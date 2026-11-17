@@ -1,0 +1,67 @@
+{
+  "updated_at": "2026-11-17T06:59:40.759183+00:00",
+  "jobs": [
+    {
+      "id": "00_ingestion_v2",
+      "class": "factory",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:43:13.538895+00:00",
+      "error": null
+    },
+    {
+      "id": "01_embeddings_v1",
+      "class": "embeddings",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:44:52.684822+00:00",
+      "error": null
+    },
+    {
+      "id": "02_teacher_v1",
+      "class": "teacher",
+      "state": "succeeded",
+      "attempt": 2,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:48:56.072228+00:00",
+      "error": null
+    },
+    {
+      "id": "03_relations_v1",
+      "class": "relations",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:49:22.825702+00:00",
+      "error": null
+    },
+    {
+      "id": "04_training_readiness_v1",
+      "class": "training",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:49:30.688828+00:00",
+      "error": null
+    },
+    {
+      "id": "05_verification_v1",
+      "class": "evaluation",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:52:49.283139+00:00",
+      "error": null
+    }
+  ],
+  "resource_policy": "only free visible GPUs, no preemption; protected pilot/dev/test excluded",
+  "persistent_queue": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/queue/jobs.sqlite3"
+}

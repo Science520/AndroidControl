@@ -1,0 +1,245 @@
+{
+  "_id": "6669b2171dc4ee44bd102f5f",
+  "id": "Yuxiang007/AMEX",
+  "author": "Yuxiang007",
+  "sha": "17196b29c88dd48a7fb90ef9131bc5c7bf39f26e",
+  "lastModified": "2024-09-27T18:06:50.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "license:cc-by-4.0",
+    "arxiv:2407.17490",
+    "region:us"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tAMEX dataset\n\t\n\nThis is the official dataset repo of paper AMEX: Android Multi-annotation Expo Dataset for Mobile GUI Agents.\nNow the repo contains a sample of the dataset, as listed below.\n\ninstruction_anno folder contains the instructions with GUI-action chains stored in json files.\nelement_anno folder contains the element annotation (bounding box, functionalities, screenshot description, etc) stored in json files.\nscreenshot folder contains the screenshots in AMEX.\n\nAnd the full… See the full description on the dataset page: https://huggingface.co/datasets/Yuxiang007/AMEX.",
+  "downloads": 3505,
+  "likes": 30,
+  "cardData": {
+    "license": "cc-by-4.0"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "97c27811a48e01c8d54687f8f562b90531e556b2",
+      "size": 3179
+    },
+    {
+      "rfilename": "AMEX/element_anno.zip",
+      "blobId": "a43ddb505d3b562aabadd54e3b29566f32ab0026",
+      "size": 115510591,
+      "lfs": {
+        "sha256": "af89e503d114ea14c1e362b32e5503ff566acdf1c0e9ff2021745b3dba72d939",
+        "size": 115510591,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "AMEX/instruction_anno.zip",
+      "blobId": "7e3e21ba3c1911802b76f2be44c06383bb029f63",
+      "size": 3105724,
+      "lfs": {
+        "sha256": "673d89f1fee1b3be6ec8c3c380e24768265c04f0ece87d852ff185b05daa585a",
+        "size": 3105724,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "AMEX/screenshot.z01",
+      "blobId": "c0d2efcdf4f94ec13f9ab4fd538091751364e46e",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "c4d217ea85bf3f288613facb266ddc7558036be42c137a42364cede81b0441e3",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "AMEX/screenshot.z02",
+      "blobId": "a85ad9b5a6219bc32c4139c32a2094fab9ac35c6",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "32ac3dfafa4e4f26f69da6d0a97327b6328bd77f75717191d6ecaedc027931a3",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "AMEX/screenshot.z03",
+      "blobId": "4aebcde3c2900a69b208eb0d4b2bb9b74a0608d6",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "144ab927dbee755125320cb38831594c70df8f2eb7c77b3048b03f686b7cc1b2",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "AMEX/screenshot.z04",
+      "blobId": "5e07f06b16e2f3ad6a28c90657abbbbf06b21000",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "580345917e5f36b4966ecebee892f6d329a95b8f2f72e1639540ee2a97ccf7bd",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "AMEX/screenshot.z05",
+      "blobId": "df36917ff3e3b944d24de1d1300fba8cdfc60bba",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "bb80a24890382830a12d04f017086e6921ed96aa7d4795d6ab5506cc34db19c0",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "AMEX/screenshot.z06",
+      "blobId": "3ee2e4ba145e3acbfbb97f58f49cb99a0cd00267",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "d137ea4fc2a0fea2db8682a799b5d8e5c172b4839b1612c06774deacb143ac08",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "AMEX/screenshot.z07",
+      "blobId": "278d95c994d235f4b41fad4560bca63c60eeed66",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "c92582c2037f3a7f73b98e210919d3d22506663e1067189e7fae7acb23ddb883",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "AMEX/screenshot.z08",
+      "blobId": "81b09a475219032a4e92613b73d2fb97c69a56d7",
+      "size": 10737418240,
+      "lfs": {
+        "sha256": "5c44e2fa79f07b46f3588f7539cc8972faf6459eb514d4b7ad4688ae12bb2957",
+        "size": 10737418240,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "AMEX/screenshot.zip",
+      "blobId": "831551665b45602d842d3b46cacbf3bacbf1b6cd",
+      "size": 7581961664,
+      "lfs": {
+        "sha256": "713db91427bbdbe3e21ec82e65c08f82beb475dd1824dea0684c1e444fe61d57",
+        "size": 7581961664,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "94cbf6fbc97243ea4641790c17ebac8d0e4f4e75",
+      "size": 2014
+    },
+    {
+      "rfilename": "assets/androidcontrol_exp.png",
+      "blobId": "d8ec7c0f261c67820d1ebf416f3a3678f4872b3d",
+      "size": 94804,
+      "lfs": {
+        "sha256": "0125182f99f49d9f51120945a26cf41cf6f9d5df865a7e37fc1284bf9ef0b7c8",
+        "size": 94804,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "assets/screenspot_exp.png",
+      "blobId": "8100c6cd0b75ce2312cea59200bb70f996377eb1",
+      "size": 32232,
+      "lfs": {
+        "sha256": "ea4177fb6d797ffdfe6e03fbdaedaf2411ed91c4f1242aaf4627331436fe95b7",
+        "size": 32232,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-1.json",
+      "blobId": "4647477cf7f5974858b0c40393bcc186ce8b5799",
+      "size": 2870
+    },
+    {
+      "rfilename": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-2.json",
+      "blobId": "a3d1a8deb83cf16b3c903bbe9db02da544c6b31a",
+      "size": 12284
+    },
+    {
+      "rfilename": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-3.json",
+      "blobId": "5c72336ec1430c1929c86ec6e610ad00835d2da5",
+      "size": 15663
+    },
+    {
+      "rfilename": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-4.json",
+      "blobId": "58c6896290baa5f3628c5d5390c8606a9e2fa7c9",
+      "size": 14315
+    },
+    {
+      "rfilename": "sample/element_anno/element_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-5.json",
+      "blobId": "edcdf562f047f9e1dcab3d42203a8b779f2cd1c6",
+      "size": 15104
+    },
+    {
+      "rfilename": "sample/instruction_anno/instruction_anno_2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64.json",
+      "blobId": "cca500e0f7e0ac61514ec0142b325f43a7c7bf15",
+      "size": 4006
+    },
+    {
+      "rfilename": "sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-1.png",
+      "blobId": "6eae6e1f7a62d046fb88b59dc5c1db62a3b7371c",
+      "size": 1088685,
+      "lfs": {
+        "sha256": "e0753cfc4e0887227a9159c40a3922130c903a6cb83b7c32c2b167febc9b82b8",
+        "size": 1088685,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-2.png",
+      "blobId": "eae9925778f61f8e88027fe3659145fa7043ec9c",
+      "size": 821499,
+      "lfs": {
+        "sha256": "9ec616b951d902b14391812305fe9264539f8e49a22c6bdb8deaec6cba0cbf72",
+        "size": 821499,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-3.png",
+      "blobId": "4549badb74477f9bf242d90c501410c317aa3162",
+      "size": 2737713,
+      "lfs": {
+        "sha256": "ea807778dc33664c675b3f0aceca1e1a11546caf3e598d02999c087cf39fe708",
+        "size": 2737713,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-4.png",
+      "blobId": "c2061043cda5df019df4622cbd627756a64eca5a",
+      "size": 905752,
+      "lfs": {
+        "sha256": "3073f046366faf97dee1d74e577b61f0e7dcf41acad9707e124e49450cd80945",
+        "size": 905752,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-5.png",
+      "blobId": "80eaba22f023b626693fecb55b04264115f3862f",
+      "size": 907831,
+      "lfs": {
+        "sha256": "cd5d2e596eba2a68ab428a61b82b7930567b70189d1bb16e8619e512be1c660e",
+        "size": 907831,
+        "pointerSize": 131
+      }
+    }
+  ],
+  "createdAt": "2024-06-12T14:35:03.000Z",
+  "usedStorage": 187706643000
+}

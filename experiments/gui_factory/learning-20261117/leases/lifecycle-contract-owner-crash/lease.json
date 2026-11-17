@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "at": "2026-11-17T07:49:21.503672+00:00",
+  "lease_id": "121d6df1b85e4e2eb6194801f6822976",
+  "gpu_uuid": "GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b",
+  "owner": {
+    "pid": 95128,
+    "start_ticks": 2962089046,
+    "boot_id": "291165c3-2d4c-45ee-802b-7e5d2359be7e"
+  },
+  "original_workloads": [],
+  "original_state_sha256": "7f320caa6da0a1316d49d3f62f3e07112475a16f114e08117f86115e755c97b2",
+  "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python",
+    "-c",
+    "import time; time.sleep(60)"
+  ],
+  "resource_estimate": {
+    "peak_memory_gib": 0.0,
+    "runtime_seconds": 90
+  },
+  "mode": "idle_only_fail_closed_on_busy"
+}

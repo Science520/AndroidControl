@@ -1,0 +1,112 @@
+{
+  "project_id": 6,
+  "review_tasks": 20,
+  "submitted_reviews": 0,
+  "form_parsed": true,
+  "self_review_only": true,
+  "original_images_verified": [
+    {
+      "task_id": 38,
+      "sha256": "4fcc73198b83b361da343e356b2e0fffe0f2ea3ad14144a967f20d9d09a70b94",
+      "http_status": 200
+    },
+    {
+      "task_id": 39,
+      "sha256": "3a0448a9c60094fd791d73a4e7f4bcb5563cac01cc157eae8fe8cc04a51bf39e",
+      "http_status": 200
+    },
+    {
+      "task_id": 40,
+      "sha256": "23873551bf549250d68744196b87f5e52f40d6ed8457503b67a0fea0e47b5cdc",
+      "http_status": 200
+    },
+    {
+      "task_id": 41,
+      "sha256": "09142a139373df4101636515041301e3cf09fcb6b7d13a5314b72be2137d9ae7",
+      "http_status": 200
+    },
+    {
+      "task_id": 42,
+      "sha256": "b0bbcc618a96288e18ab46e63388d4bef66e007bfc04e315e07cd3ff6aa5a147",
+      "http_status": 200
+    },
+    {
+      "task_id": 43,
+      "sha256": "71d8998b16949dee5ff3d6cb4638263037f8d1b19c6c0306470a708c8073c982",
+      "http_status": 200
+    },
+    {
+      "task_id": 44,
+      "sha256": "f857787db39538f29b67e7003582a87902444c3f386edbc4a1da2e764bfa230f",
+      "http_status": 200
+    },
+    {
+      "task_id": 45,
+      "sha256": "5fb1ec01c91a0afd8234e28291963637f08c12b6f6e0cb2d8ba27d6f5a351c44",
+      "http_status": 200
+    },
+    {
+      "task_id": 46,
+      "sha256": "3274ee4498b64aa562c4926f9908f710507bbe0fcac61d0e6337709c853e6ebd",
+      "http_status": 200
+    },
+    {
+      "task_id": 47,
+      "sha256": "0fc68c754d2ba6928816239e4deb4616ff4677020a6f644e3ecf6421e0ca540a",
+      "http_status": 200
+    },
+    {
+      "task_id": 48,
+      "sha256": "5928d3d2b5214b04da4aeddbe12e093363d7a5e89d640dc6f48bafc995730765",
+      "http_status": 200
+    },
+    {
+      "task_id": 49,
+      "sha256": "260446f06053967f35595ee0dba34f1a9fe22799b9f153fe3061441effc9e342",
+      "http_status": 200
+    },
+    {
+      "task_id": 50,
+      "sha256": "2e907d77cbf2ec45bd51d02c71608b1a5936332e914e26c31aba9a713f192a35",
+      "http_status": 200
+    },
+    {
+      "task_id": 51,
+      "sha256": "5bdffeb55e0c0f30812f5034b8eecebc8777d4e8b8651c66a2503f4f36aaa659",
+      "http_status": 200
+    },
+    {
+      "task_id": 52,
+      "sha256": "b569762b91cef55c45ff63ebe5c68dbbdf1ff2f1d8c88ac5752d6f1d4a7abc87",
+      "http_status": 200
+    },
+    {
+      "task_id": 53,
+      "sha256": "c1d26cab06dbcfa516a959e92e4ffee6a6efbff654e86f89bc514c5d449e9557",
+      "http_status": 200
+    },
+    {
+      "task_id": 54,
+      "sha256": "6989c1ca09a156b74b138b247eb61a568f32ab9cf3441fe5737bd7037fbdb235",
+      "http_status": 200
+    },
+    {
+      "task_id": 55,
+      "sha256": "6dfd5f2a9ca515f4a71895bcf4858398570069a1b0ff5f90099c1aa0336e4ff1",
+      "http_status": 200
+    },
+    {
+      "task_id": 56,
+      "sha256": "21a97d13d979c56bf49e2571d651b654686f7b7c0a7f4b09d7231955a93c6df8",
+      "http_status": 200
+    },
+    {
+      "task_id": 57,
+      "sha256": "4c34c181834bde50ebbb2e3ea4fc497c97697d717aaa51fb717caf69c3171a2f",
+      "http_status": 200
+    }
+  ],
+  "task2_source_rejected": true,
+  "browser_visual_interaction_tested": false,
+  "checked_at": "2026-11-13T16:10:45.577706+00:00"
+}

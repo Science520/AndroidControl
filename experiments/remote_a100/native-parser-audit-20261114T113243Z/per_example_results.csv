@@ -1,0 +1,11 @@
+task_id,example_id,episode_id,contrast,v1_json_valid,outer_json_fence,v2_json_valid,v2_output_valid,normalization_applied,processed_x,processed_y,original_x,original_y,hit,distance_pixels
+58,ac-0299abda112efe53265e33cb,1018,function,False,True,True,True,removed_one_outer_json_fence,305,912,490.17857142857144,1474.9326145552561,False,474.5791378225298
+59,ac-10ccf5e92358f6c5607dbfb0,477,object,False,True,True,True,removed_one_outer_json_fence,95,530,152.67857142857142,857.1428571428571,True,0.0
+60,ac-183f94e6059387a69c4f17e6,255,object,False,True,True,True,removed_one_outer_json_fence,83,1350,133.39285714285714,2183.288409703504,True,0.0
+61,ac-199a63e49dc33d80cf4e2876,557,object,False,True,True,True,removed_one_outer_json_fence,50,130,80.35714285714286,210.24258760107816,False,119.22169811320757
+62,ac-19e11bc7396e132ff6fc5adb,276,attribute,False,True,True,True,removed_one_outer_json_fence,59,603,94.82142857142857,975.2021563342319,False,818.5714285714284
+63,ac-1b505a6af5ddea31bb2fdca4,858,object,False,True,True,True,removed_one_outer_json_fence,305,400,490.17857142857144,646.9002695417789,True,0.0
+64,ac-1d1eaefb29c60a222185ca8a,798,object,False,True,True,True,removed_one_outer_json_fence,305,139,490.17857142857144,224.7978436657682,True,0.0
+65,ac-1e016ddb1faafacc7e1699ea,738,object,False,True,True,True,removed_one_outer_json_fence,350,590,562.5,954.177897574124,True,0.0
+66,ac-2fc82dfffb380caafde0bc74,135,function,False,True,True,True,removed_one_outer_json_fence,520,130,835.7142857142857,210.24258760107816,True,0.0
+67,ac-32ea906595089c450f877aee,1058,object,False,True,True,True,removed_one_outer_json_fence,490,885,787.5,1431.266846361186,True,0.0

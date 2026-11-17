@@ -1,0 +1,23 @@
+<View>
+<Header value="Prospective grounding validation — human review before predictions"/>
+<Header value="Historical submissions remain unchanged. Final metadata corrections are stored in the project8-human-reconciliation-v1 canonical checkpoint; old submissions may still display partial."/>
+<Text name="instruction" value="$instruction"/>
+<Header value="Read the exact instruction. Draw one blue visual target for approval. Green action regions are optional and require independent evidence for each region."/>
+<Image name="image" value="$image"/>
+<RectangleLabels name="regions" toName="image" canRotate="false">
+<Label value="visual_target_region" background="#2563EB"/>
+<Label value="verified_action_region" background="#16A34A"/>
+</RectangleLabels>
+<Header value="For each green region: select it, then enter its evidence JSON below. Leave this empty for blue visual targets. Parent clickability alone is insufficient."/>
+<TextArea name="interaction_evidence" toName="image" perRegion="true" rows="5"/>
+<Header value="Select visually_identified if you can identify the blue target. ALSO select not_testable if you cannot test its behavior. These are independent checkboxes. Without interaction evidence, leave green regions empty and choose functional_coverage = not_assessed."/>
+<Header value="Visual identity and interaction testability: visually_identified and not_testable can BOTH be selected."/>
+<Choices name="region_status" toName="image" choice="multiple" required="true"><Choice value="visually_identified"/><Choice value="interaction_verified"/><Choice value="ambiguous"/><Choice value="not_testable"/></Choices>
+<Header value="FUNCTIONAL COVERAGE (separate field): choose not_assessed when interactions were not tested. Partial requires at least one independently verified green region; it is NOT visual confidence."/>
+<Choices name="functional_coverage" toName="image" choice="single" required="true"><Choice value="not_assessed"/><Choice value="partial"/><Choice value="complete"/></Choices>
+<Header value="Visual review decision: approved, rejected, or needs_context."/>
+<Choices name="decision" toName="image" choice="single" required="true"><Choice value="approved"/><Choice value="rejected"/><Choice value="needs_context"/></Choices>
+<Header value="Contrast category (visual review)."/>
+<Choices name="contrast" toName="image" choice="single" required="true"><Choice value="object"/><Choice value="function"/><Choice value="attribute"/><Choice value="spatial"/><Choice value="condition"/><Choice value="other_or_not_applicable"/></Choices>
+<TextArea name="notes" toName="image" required="true" rows="3"/>
+</View>

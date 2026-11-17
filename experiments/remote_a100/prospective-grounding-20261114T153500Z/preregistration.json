@@ -1,0 +1,14 @@
+{
+  "registered_at": "2026-11-14T15:18:35.833728+00:00",
+  "sha256": {
+    "prospective_grounding_protocol.md": "127034520349555851c8983fad28b229d1f39bd7b792297ef2df0aad1e0c2c1b",
+    "clickable_region_schema.json": "f24171cd40822d232ebddbd81a35a13cc6a02aa99d498954ff855e82d54a1c32",
+    "candidate_manifest.json": "e8df3362bf330e591ba7ccd34405b33483b6752f678b7c42f982989b38d4f0bc",
+    "validate_review.py": "a6778e3df13e0419c28c9d3174b588aedf4a559fdd165bd9334dfad94a69a9a0",
+    "human_review/label_config.xml": "3d7b28c3578253ca1d55c77308d9ee4bb429fbd4029266a730fef690688f32a0",
+    "human_review/REVIEW_INSTRUCTIONS.md": "4e068a05e644b29030462d9dfd80f41006242e4091e1fec107960396c9201976"
+  },
+  "new_predictions": 0,
+  "new_annotations": 0,
+  "existing_historical_result_unchanged": true
+}

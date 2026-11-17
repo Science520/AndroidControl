@@ -1,0 +1,9 @@
+# Human reconciliation v1
+
+This versioned sidecar is the explicit resolution of a schema that otherwise requires exactly one submission and no pending draft. It preserves the native export and binds each selected annotation and draft to SHA256, then applies only the user-authorized metadata changes. It does not alter the grounding prompt, parser, geometry, scoring, coverage thresholds, original schema or historical reports.
+
+Authorized map: Task68 submission58; Tasks69–87 sole submission. For all20 set functional_coverage=not_assessed. For19 supported targets set region_status=[visually_identified,not_testable]; for76 set region_status=[not_testable], canonical visual_identification_status=ambiguous and decision=needs_context. Other decisions and contrasts remain inherited. All blue region objects are byte-equivalent under canonical JSON comparison to the selected source; no green regions or evidence are added. Original notes are preserved, even where superseded by the explicit Task76 decision.
+
+Validate with reconcile.py. It rejects unknown task populations, source-hash changes, draft changes, unauthorized overrides and false functional claims. test_reconcile.py supplies adversarial checks before application. The frozen v1.1 schema validates the derived final annotation. The envelope carries canonical interaction_testability and reconciliation provenance without adding fields to the frozen schema. annotation.submitted_at denotes the original human source timestamp, not the later metadata correction.
+
+Canonical freeze includes all20 records and original21 submissions plus draft. Only19 approved records are eligible for future visual evaluation. Native Label Studio values are historical; do not silently prefer the latest annotation or score a plain native export. No inference authorization is supplied by this record.

@@ -1,0 +1,1041 @@
+[
+  {
+    "task_id": 68,
+    "example_id": "ac-39af27a32e55d7de5dd39725",
+    "episode_id": "155",
+    "application_package": "com.makemytrip",
+    "instruction": "Click on the where to go option.",
+    "annotations": [
+      {
+        "annotation_id": 57,
+        "choices": {
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "region_status": [
+            "visually_identified"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              455.35714285714255,
+              2199.107072790664,
+              632.1428571428568,
+              2330.3571428571436
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the \"Where2Go\" bottom navigation item. \"Where2Go\" is a stylized spelling of \"Where to Go\", semantically matching the instruction. The target is visually identifiable, although its interaction behavior has not been independently tested."
+          ]
+        ]
+      },
+      {
+        "annotation_id": 58,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "contrast": [
+            "object"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              441.9643089918395,
+              2204.4641922923124,
+              656.2500232775539,
+              2325.000023355494
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the \"Where2Go\" bottom navigation item. \"Where2Go\" is a stylized spelling of \"Where to Go\", semantically matching the instruction. The target is visually identifiable, although its interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 1
+  },
+  {
+    "task_id": 69,
+    "example_id": "ac-3dd127b5675c1b52bca27cd2",
+    "episode_id": "537",
+    "application_package": "com.conceptivapps.blossom",
+    "instruction": "Click on Madagascar Palm",
+    "annotations": [
+      {
+        "annotation_id": 59,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              40.17093639082453,
+              308.0351070428953,
+              1050.0004422735283,
+              543.7505838873257
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the Madagascar Palm selection item, including its plant image, label, and checkbox. It is visually distinguishable from the adjacent Abyssinian Banana option. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 70,
+    "example_id": "ac-3e3c3360edfc00ece7ae6568",
+    "episode_id": "517",
+    "application_package": "com.splendapps.voicerec",
+    "instruction": "Click on three dots of Office Work recording",
+    "annotations": [
+      {
+        "annotation_id": 60,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              942.8571428571428,
+              747.3214285714286,
+              999.1071428571429,
+              841.0714285714286
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the vertical three-dot menu icon associated with the \"Office Work\" recording. It is visually distinguishable from the separate menu icon belonging to the second recording. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 71,
+    "example_id": "ac-4a10c04b2e63029252ceb860",
+    "episode_id": "437",
+    "application_package": "com.hm.goe",
+    "instruction": "Click on Add button at the bottom right of the screen",
+    "annotations": [
+      {
+        "annotation_id": 61,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              543.75,
+              2145.535714285714,
+              1047.3214285714284,
+              2298.214285714286
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the Add button at the bottom right, including its shopping bag icon, text label, and button boundary. It is visually distinguishable from the adjacent Select size dropdown. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 72,
+    "example_id": "ac-520aeda86c321dcef1de14a5",
+    "episode_id": "437",
+    "application_package": "com.hm.goe",
+    "instruction": "Click on the printed denim jacket",
+    "annotations": [
+      {
+        "annotation_id": 62,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              21.42868781634196,
+              554.4643791362579,
+              533.0357142857143,
+              1553.5714285714294
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the first product card labeled \"Printed denim jacket\". Its product image and text label distinguish it from the adjacent regular denim jacket and other products. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 73,
+    "example_id": "ac-536ed30cffcf90f154d86365",
+    "episode_id": "95",
+    "application_package": "com.google.android.calendar",
+    "instruction": "Tap on general present on the screen.",
+    "annotations": [
+      {
+        "annotation_id": 63,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              144.64285714285714,
+              308.0357142857142,
+              616.0714285714284,
+              439.2857142857143
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the \"General\" settings menu item, located directly below the Settings header. It is visually distinguishable from the adjacent \"Events from Gmail\" option. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 74,
+    "example_id": "ac-55bfa59b9fe567975f9d9e61",
+    "episode_id": "95",
+    "application_package": "com.google.android.calendar",
+    "instruction": "Tap on the three lines present at the upper left corner of the screen.",
+    "annotations": [
+      {
+        "annotation_id": 64,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              40.17857142857142,
+              166.07142857142858,
+              131.24999999999997,
+              267.8571428571429
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the hamburger menu icon (three horizontal lines) at the upper-left corner of the screen. It is visually distinguishable from the adjacent month selector. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 75,
+    "example_id": "ac-747feb065179c9d076f3cbbd",
+    "episode_id": "537",
+    "application_package": "com.conceptivapps.blossom",
+    "instruction": "Click on save option at the bottom of the screen",
+    "annotations": [
+      {
+        "annotation_id": 65,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              50.89285714285713,
+              2158.928571428571,
+              1031.2499999999998,
+              2284.821428571429
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the green Save button at the bottom of the screen. The complete button, including its label and rounded boundary, is visually identifiable. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 76,
+    "example_id": "ac-8befccd654afc44ad200aa83",
+    "episode_id": "457",
+    "application_package": "com.ril.ajio",
+    "instruction": "click on the search bar",
+    "annotations": [
+      {
+        "annotation_id": 66,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              707.1428571428571,
+              150.0,
+              811.6071428571428,
+              259.8214285714286
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The instruction refers to a search bar, but the complete screenshot contains no visible search field. The magnifying-glass icon in the top navigation bar is the only identifiable search entry point and is treated as the intended target. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 77,
+    "example_id": "ac-8e22e5a840ff27f9f1c1b093",
+    "episode_id": "155",
+    "application_package": "com.makemytrip",
+    "instruction": "Click on the wildlife option.",
+    "annotations": [
+      {
+        "annotation_id": 67,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "contrast": [
+            "attribute"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              859.8214285714284,
+              1004.4642857142857,
+              1031.2499999999998,
+              1119.642857142857
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the \"Wildlife\" category chip under \"Where2Go By Travellers\". It represents a specific travel-content category and is visually distinguishable from the adjacent category options. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 78,
+    "example_id": "ac-8fa4b513284707e992cb9b4b",
+    "episode_id": "758",
+    "application_package": "com.jumia.android",
+    "instruction": "Open the LenovoIdealPad Flex 5 product",
+    "annotations": [
+      {
+        "annotation_id": 68,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              554.464239159178,
+              1304.47180618304,
+              1047.3214984040912,
+              2016.9720630934635
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the bottom-right product listing labeled \"Lenovo IdeaPad Flex 5 14ALC05\". Although several similar Lenovo IdeaPad products are displayed, the \"Flex 5\" model designation uniquely identifies the intended product. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 79,
+    "example_id": "ac-9e4e83454fb3e11f45610570",
+    "episode_id": "517",
+    "application_package": "com.splendapps.voicerec",
+    "instruction": "Click on Delete ",
+    "annotations": [
+      {
+        "annotation_id": 69,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              800.8928571428571,
+              1333.9285714285713,
+              972.3214285714286,
+              1422.3214285714287
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the DELETE confirmation button in the dialog asking \"Are you sure?\". It is visually distinguishable from the adjacent CANCEL button. The deletion action has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 80,
+    "example_id": "ac-a1ff725a54d9b5218d85172b",
+    "episode_id": "437",
+    "application_package": "com.hm.goe",
+    "instruction": "Click on the bag icon at the top right corner of the screen ",
+    "annotations": [
+      {
+        "annotation_id": 70,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              932.142857142857,
+              166.07142857142858,
+              1058.035714285714,
+              265.1785714285714
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the shopping bag icon at the top-right corner, including its visible item-count badge. It is visually distinguishable from the adjacent wishlist heart icon. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 81,
+    "example_id": "ac-b2e1adcdff844cab0645c99d",
+    "episode_id": "517",
+    "application_package": "com.splendapps.voicerec",
+    "instruction": "Click on Delete option",
+    "annotations": [
+      {
+        "annotation_id": 71,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              88.39285714285712,
+              1234.8214285714278,
+              707.1449288451724,
+              1358.0357142857135
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the \"Delete\" menu item in the Office Work.m4a context menu. It is visually distinguishable from the adjacent Rename, Set as, and Open with options. The deletion action has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 82,
+    "example_id": "ac-b61a23f02469a2d84b09dcf2",
+    "episode_id": "537",
+    "application_package": "com.conceptivapps.blossom",
+    "instruction": "Click on plus icon",
+    "annotations": [
+      {
+        "annotation_id": 72,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              889.2857142857142,
+              1939.2857142857142,
+              1036.6071428571427,
+              2086.607142857143
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the prominent standalone plus icon in the circular floating action button at the lower-right corner of the screen. A smaller compound icon containing a light symbol is also visible in the Water card, not the plus symbol; the standalone plus icon is treated as the intended target. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 83,
+    "example_id": "ac-bf63bdd4f89c1a1021dfd07c",
+    "episode_id": "336",
+    "application_package": "com.mmi.maps",
+    "instruction": "click on the directions button",
+    "annotations": [
+      {
+        "annotation_id": 73,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              83.03571428571428,
+              2148.214285714286,
+              999.1071428571429,
+              2279.464285714286
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the Directions button at the bottom of the Aravali Biodiversity Park location card, including its text label and navigation arrow icon. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 84,
+    "example_id": "ac-df253ef61e5a64034c5204a8",
+    "episode_id": "457",
+    "application_package": "com.ril.ajio",
+    "instruction": "click on the search icon",
+    "annotations": [
+      {
+        "annotation_id": 74,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              900.0,
+              166.07142857142858,
+              999.1071428571429,
+              262.5
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the magnifying-glass icon inside the application search field at the upper right. A second magnifying-glass icon appears on the on-screen keyboard as its Search action key, but this is a separate system-level input control and is not included in the target region."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 85,
+    "example_id": "ac-df5435c4aed111cc14862d75",
+    "episode_id": "155",
+    "application_package": "com.makemytrip",
+    "instruction": "Click on the Traveller Stories option.",
+    "annotations": [
+      {
+        "annotation_id": 75,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "object"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              594.6428571428571,
+              308.0357142857142,
+              1028.5714285714284,
+              391.07142857142856
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the \"Traveller Stories\" navigation tab at the top of the screen, including its icon and text label. It is visually distinguishable from the adjacent \"Discover Places\" tab. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 86,
+    "example_id": "ac-ed80203c78fb301cc01f332e",
+    "episode_id": "396",
+    "application_package": "com.google.android.apps.maps",
+    "instruction": "Tap on the bicycle option",
+    "annotations": [
+      {
+        "annotation_id": 76,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "attribute"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              827.6785714285714,
+              425.89285714285717,
+              1058.035714285714,
+              522.3214285714286
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the Bicycle travel-mode option in the route planner, including its bicycle icon and estimated travel duration of 3 hr 28 min. It is visually distinguishable from the other transportation mode options. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  },
+  {
+    "task_id": 87,
+    "example_id": "ac-fa04545f3924da15dcc1b8d8",
+    "episode_id": "95",
+    "application_package": "com.google.android.calendar",
+    "instruction": "Tap on the show week number.",
+    "annotations": [
+      {
+        "annotation_id": 77,
+        "choices": {
+          "region_status": [
+            "visually_identified",
+            "not_testable"
+          ],
+          "functional_coverage": [
+            "partial"
+          ],
+          "decision": [
+            "approved"
+          ],
+          "contrast": [
+            "attribute"
+          ]
+        },
+        "boxes": [
+          {
+            "label": [
+              "visual_target_region"
+            ],
+            "box": [
+              870.5357142857142,
+              1071.4285714285716,
+              1058.035714285714,
+              1186.607142857143
+            ],
+            "geometry_valid": true
+          }
+        ],
+        "issues": [
+          "functional coverage claims verified regions but none supplied"
+        ],
+        "notes": [
+          [
+            "The target is the toggle switch associated with the \"Show week number\" setting. It controls the visibility of week numbers in the calendar and is visually distinguishable from the adjacent \"Show declined events\" toggle. Interaction behavior has not been independently tested."
+          ]
+        ]
+      }
+    ],
+    "draft_count": 0
+  }
+]

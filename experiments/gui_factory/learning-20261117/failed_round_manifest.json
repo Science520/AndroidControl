@@ -1,0 +1,23 @@
+{
+  "reason": "insufficient independent validation after duplicate quarantine",
+  "files": {
+    "data/acquisition_summary.json": "5fac6b78499b4fe06b5adbf5f7a48cb4a36155655ffa6bd4ce884027351a4b17",
+    "data/download_manifest.progress.json": "1c29d967b598cc83d576ee8eb8d269db970e66e266bfd1a2366427eff79f08ca",
+    "data/eligibility.json": "64b4154431f2796b06460fd4c81eb3335c1b5ed453d382cd8a0c4d8f06327f80",
+    "data/test_exclusions.json": "ec29ca3cbd0b7a6e4d3c036e1fa319d18bb0b313fef3fb57877e945e3908d80e",
+    "data/download_manifest.json": "12ffdef674bbe973bc9c57505e0eac4e123367226833067f2a41ca6ed8edc7c4",
+    "data/eligible_validation.jsonl": "9c1eb54ea363ee63128aa3cb1c83c71f2ea3d53adc6010a03dc2d1c3980c39b7",
+    "data/eligible_train.jsonl": "fc501d02b683a5007cee8a73d04ef4ebc64d147174d42997cb0390ffa7c7fb82",
+    "data/validation.jsonl": "0d6ba8a9a5e454156d62cc027095f08b4864d29f97a43ea7355c0253d1316d31",
+    "data/train.jsonl": "1269a1b8205050f338ccdbd74767cf530e505525745f26c886671de8f2b0c202",
+    "protocol.md": "95c5c4b7dfb646138f030c0a039d8dc5023322684b664d110c4f4497364d1b0e",
+    "reports/relational_utility_design.md": "eac0c3726aab5608fb68245f44b2edfc6ec2cee1960a440f20a9b9fb536f4de3",
+    "reports/dataset_acquisition_audit.md": "27be8564c8c76eb10b363c6ff58c5e3b1a069b7e958400368aca5efe62f3eb7f",
+    "reports/training_pool_report.md": "69cd55c3f7cee1c017d3dfc96e55ac27366d2f7be5127826c21f2347d55f3883",
+    "reports/gpu_lease_report.md": "6dd690d680ff8e5e11575d9dc74364abcefe659bf78e9bad7d9aa9008aae898d",
+    "reports/gpu_restoration_report.md": "13cebb86c470b2747179b932f9fba670bf52390f9f687b1663d1217210f530a7",
+    "reports/split_integrity_report.md": "0e07a274d56432c55eac5d4a0c7913b18015a7bdd0c7e47697c9c71eba03bc84",
+    "reports/REPORT.md": "5c2086d06c4dce2da403e54efd1f9d61a1ee2bb41f576f4304f5735e46ad1c77",
+    "reports/baseline_training_report.md": "ab1f4a7413bfe31648fee919afd54c0307dfb297054ad1c707665b8393a31bd5"
+  }
+}

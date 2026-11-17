@@ -1,0 +1,17 @@
+{
+  "id": "02_teacher_v1",
+  "class": "teacher",
+  "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/scripts/teacher.py"
+  ],
+  "gpu": true,
+  "estimated_memory_gib": 20,
+  "estimated_runtime_minutes": 10,
+  "artifact": "experiments/gui_factory/runs/teacher_v1/manifest.json",
+  "dependencies": [
+    "01_embeddings_v1"
+  ],
+  "timeout_seconds": 1800
+}

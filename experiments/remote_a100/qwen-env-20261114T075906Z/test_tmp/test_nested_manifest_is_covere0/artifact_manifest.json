@@ -1,0 +1,9 @@
+{
+  "format": "pilot-artifact-v2",
+  "created_at": "2026-11-14T08:14:24.256015+00:00",
+  "files": {
+    "nested/artifact_manifest.json": "776c285242d132f86088d599988022eae68d8326cb7f3efae0b01fc7a2c9cbc3",
+    "nested/data.json": "efa82530f0281abdf7bff98dbf617ee4427f964100fa5fe3f2e8673792b268cf"
+  },
+  "artifact_id": "3cfc27488f17154521b0f72f8351ed359c0880115cf9189b6b9dd68ec0a55caa"
+}

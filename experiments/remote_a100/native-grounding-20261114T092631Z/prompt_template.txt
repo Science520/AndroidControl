@@ -1,0 +1,2 @@
+Locate the target for this instruction in the image: {instruction}
+Return only a JSON object with exactly one key, point_2d, containing [x, y]. Use absolute pixel coordinates in the processed image, whose width is {width} and height is {height}. The origin is the top-left corner; x increases rightward and y increases downward. Do not normalize coordinates. Do not include explanations.

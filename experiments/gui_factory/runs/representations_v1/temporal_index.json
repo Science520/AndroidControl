@@ -1,0 +1,668 @@
+[
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:1",
+    "next_sha256": "9ec616b951d902b14391812305fe9264539f8e49a22c6bdb8deaec6cba0cbf72",
+    "source_action": {
+      "action": "SWIPE",
+      "touch_coord": [
+        744,
+        2020
+      ],
+      "lift_coord": [
+        746,
+        1231
+      ],
+      "type_text": "",
+      "need_human_check": false,
+      "interest_region": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step_ids; final next state unavailable",
+    "visual_cosine_change": 0.1929948329925537
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:0",
+    "next_sha256": "718ed93da6a7b850fb9650a183961ad8e9bb3d7594fd1f35e493b27e5213b457",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "swipe",
+        "coordinate": [
+          500,
+          800
+        ],
+        "coordinate2": [
+          500,
+          200
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.10821425914764404
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:0",
+    "next_sha256": "c0ec55a157a80b7d4647405b8a585d1f20163bf7da4b01bb37451c70bb54587b",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "swipe",
+        "coordinate": [
+          500,
+          800
+        ],
+        "coordinate2": [
+          500,
+          200
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.10778748989105225
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:0",
+    "next_sha256": "43b409db542ab894b9efb1094317f8d921a406ed12dd2ba345bda5e4becde171",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "swipe",
+        "coordinate": [
+          500,
+          875
+        ],
+        "coordinate2": [
+          500,
+          125
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.11785507202148438
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:0",
+    "next_sha256": "6370345697ffe1b3e0f5ef9c2ef45ca5b1fc32569d1e30da663412b481eff90e",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "swipe",
+        "coordinate": [
+          500,
+          800
+        ],
+        "coordinate2": [
+          500,
+          200
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.1072390079498291
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:2",
+    "next_sha256": "ea807778dc33664c675b3f0aceca1e1a11546caf3e598d02999c087cf39fe708",
+    "source_action": {
+      "action": "TAP",
+      "touch_coord": [
+        705,
+        419
+      ],
+      "lift_coord": [
+        705,
+        419
+      ],
+      "type_text": "",
+      "need_human_check": false,
+      "interest_region": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step_ids; final next state unavailable",
+    "visual_cosine_change": 0.10949456691741943
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:1",
+    "next_sha256": "6c5b2f065f89555a23acfb51920d71485ad4c756e38ad747e5ee7acaa6cbb761",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "swipe",
+        "coordinate": [
+          500,
+          800
+        ],
+        "coordinate2": [
+          500,
+          200
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.007781505584716797
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:1",
+    "next_sha256": "7843344ee83c0d81df9cbdc441c2ad6e42749979fd324f5a1c6d11dcabad56ff",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          164,
+          471
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.20301741361618042
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:1",
+    "next_sha256": "beb317f8de34ed8c54fc3368fb55d04ab00a6d6ccaace02d1c5104c8c8394aad",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "swipe",
+        "coordinate": [
+          500,
+          841
+        ],
+        "coordinate2": [
+          500,
+          367
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.009891092777252197
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:1",
+    "next_sha256": "2bb2ceda8470b6b494462da801bc628f165ae2cf04e0cb50d4a42a8ab8d31b90",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "swipe",
+        "coordinate": [
+          500,
+          800
+        ],
+        "coordinate2": [
+          500,
+          200
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.007947266101837158
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:3",
+    "next_sha256": "3073f046366faf97dee1d74e577b61f0e7dcf41acad9707e124e49450cd80945",
+    "source_action": {
+      "action": "TAP",
+      "touch_coord": [
+        1021,
+        2885
+      ],
+      "lift_coord": [
+        1021,
+        2885
+      ],
+      "type_text": "",
+      "need_human_check": false,
+      "interest_region": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step_ids; final next state unavailable",
+    "visual_cosine_change": 0.10603928565979004
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:2",
+    "next_sha256": "395427d86f03a9d3117f84534744b48cbf294edceb7b10d92439ef9f8a18d659",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          387,
+          646
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.1268761157989502
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:2",
+    "next_sha256": "1032b5f75b69e77b0d1e2c627073461a6345d7753dd241597133ef1df2f4eded",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          357,
+          610
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.1589692234992981
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:2",
+    "next_sha256": "c852698231bfa19de539fe9636a1d7ad257d3ceac7bed396e93526fcfd619a53",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          834,
+          650
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.1153726577758789
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:2",
+    "next_sha256": "64a0f15608ff46de25dd4a4c75c0c907fb08261fe2eacc18477072d675dc580e",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          387,
+          777
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.12202572822570801
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:4",
+    "next_sha256": "cd5d2e596eba2a68ab428a61b82b7930567b70189d1bb16e8619e512be1c660e",
+    "source_action": {
+      "action": "TAP",
+      "touch_coord": [
+        416,
+        2013
+      ],
+      "lift_coord": [
+        416,
+        2013
+      ],
+      "type_text": "",
+      "need_human_check": false,
+      "interest_region": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step_ids; final next state unavailable",
+    "visual_cosine_change": 0.0008145570755004883
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:3",
+    "next_sha256": "3ddb51783fd21b76321d7e514ac08f644e425e1945706e6bbd50f99f968ddc14",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          892,
+          907
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.10558325052261353
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:3",
+    "next_sha256": "e8fd987bd42dc09815674bad0ac7e56e044d8f7c5e5c4a53e11c494b93c2de03",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          500,
+          369
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.024327635765075684
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:3",
+    "next_sha256": "a4726ba0210c585ab1c952667cb333098432070bdeeac6c0c9c2b559320e26c4",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          500,
+          381
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.04082810878753662
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:4",
+    "next_sha256": "315b69ccdb5e9c7371169aef0509917b2b8671eabe54ae924b1488dbcb447509",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "type",
+        "text": "Team Dinner"
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.04196202754974365
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:4",
+    "next_sha256": "4ba1b52832b2362772837635690021d1e3b3a838eeb63746537bdf94701eb6bd",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          500,
+          294
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.05125606060028076
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:5",
+    "next_sha256": "35bece6c24dec7f07464728298c688f3983e0a50eb2aa3fae81d4596eff04f6d",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "type",
+        "text": "125"
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.030751287937164307
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:5",
+    "next_sha256": "f83d71196a887581b240e1cf31e95419c1c162dc2ebc70637e57da875fbcef7c",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          500,
+          534
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.07558315992355347
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:6",
+    "next_sha256": "fa0c96502fdb3511fec22408ad56b089f82470ed96bd3c9386a5b03057e87593",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "type",
+        "text": "Quarterly review"
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.0006610751152038574
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:6",
+    "next_sha256": "69f404026471651053426da504a1436e76f7fc74860aa9d267dd7e22ea0efb1e",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          500,
+          358
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.062599778175354
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:7",
+    "next_sha256": "c8ea69b0fa4655de8e49270a1b0038f44e5c880ecc7d71cad86ed6ce15c5a197",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          657,
+          340
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.0003139972686767578
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:7",
+    "next_sha256": "710e3d84ecb374a348d1ee8ec29db708866995f394891e7d871a59bb0daa71c1",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          269,
+          464
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.16721898317337036
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:8",
+    "next_sha256": "47a0470b177d14ff3f1f5b3eb6ecb3630b38b424e729f9897531991095e2b0a8",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          823,
+          84
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.06658631563186646
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:9",
+    "next_sha256": "3e85d06efffc1b454b0539a6eeda759a8c46c2b4df61a02f56a5dc808fb1737c",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          385,
+          625
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.009302496910095215
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:10",
+    "next_sha256": "fa7ec54d0ee74a24690ec5955c1783cf36fe3e3ce790565650bd05e6c8645fc6",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          500,
+          643
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.06045931577682495
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:11",
+    "next_sha256": "a6b2053db8e0eab255abdc39ba87eeea6dcd75984dc5ec4f34d517792edd646c",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          823,
+          84
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.05736744403839111
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:14",
+    "next_sha256": "c829b2f47e4cd29cdc07c3d4b93e9db7b14fc26b8b7cb3bc7d30e6bfc29f2492",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          500,
+          644
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.0003745555877685547
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:15",
+    "next_sha256": "d3ed74429145478cc293d31044e5940b500bd51c814acf3aaf81752ba18adbdb",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          500,
+          642
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.0019505023956298828
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:16",
+    "next_sha256": "4a9d449911ee5530f710a15d4fd4389e096b81abcd260ed200aa542576a20c44",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          714,
+          700
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.05961596965789795
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:17",
+    "next_sha256": "afef68de64bd34653193e87ce81f34e812e03da716b1cdc1c27a3fc6a76e9b16",
+    "source_action": {
+      "name": "mobile_use",
+      "arguments": {
+        "action": "click",
+        "coordinate": [
+          419,
+          542
+        ]
+      }
+    },
+    "action_embedding": "not_learned; raw action conditioning metadata only",
+    "basis": "consecutive source step numbers",
+    "visual_cosine_change": 0.08178937435150146
+  }
+]

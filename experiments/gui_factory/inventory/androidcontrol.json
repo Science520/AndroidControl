@@ -1,0 +1,239 @@
+{
+  "canonical_episode_count": 40,
+  "observation_count": 261,
+  "available_shards_episodes": {
+    "gs://gresearch/android_control/android_control-00015-of-00020": [
+      "336",
+      "356",
+      "798",
+      "316",
+      "557",
+      "276",
+      "858",
+      "738",
+      "135",
+      "477",
+      "938",
+      "978",
+      "195",
+      "1058",
+      "998",
+      "758",
+      "778",
+      "35",
+      "537",
+      "958",
+      "517",
+      "818",
+      "898",
+      "617",
+      "115",
+      "95",
+      "396",
+      "255",
+      "437",
+      "1018",
+      "215",
+      "416",
+      "457",
+      "55",
+      "15",
+      "75",
+      "697",
+      "296",
+      "717",
+      "155"
+    ]
+  },
+  "raw_files": [
+    {
+      "path": "data/raw/discovery.json",
+      "bytes": 23330,
+      "sha256": "15cd6b577346d15076933f024f70e9f709557c6fb6d6a2c198f8c93346e87597"
+    },
+    {
+      "path": "data/raw/objects/splits.json",
+      "bytes": 98603,
+      "sha256": "aa0943b0b4eb354796f3daf4a6e36836918c71254db2d4060b45ae98213ad2b6"
+    },
+    {
+      "path": "data/raw/objects/splits.json.part.json",
+      "bytes": 859,
+      "sha256": "f8ea20f3292fccb100b704e3c8fa175d2ccaa1aa0e2add75821ef968155d2ae9"
+    },
+    {
+      "path": "data/raw/objects/splits.json.source.json",
+      "bytes": 1087,
+      "sha256": "31ef59cd0dc34eab845c9bb661819598b639277c0207d99b708f633dba938e1d"
+    },
+    {
+      "path": "data/raw/objects/test_subsplits.json",
+      "bytes": 18414,
+      "sha256": "a20313f0be8ea3dc294e0d3755887564f390210f41ca418a350e179db474cd4e"
+    },
+    {
+      "path": "data/raw/objects/test_subsplits.json.part.json",
+      "bytes": 891,
+      "sha256": "92bac880383b8689563c1ee0ec47adb73363b2cef002a00377dae9933bc896fd"
+    },
+    {
+      "path": "data/raw/objects/test_subsplits.json.source.json",
+      "bytes": 1127,
+      "sha256": "27e90fe879e23535d1918b5d0727782af2b488ad8b9c66d89bff507ae77114aa"
+    },
+    {
+      "path": "data/raw/streams/prefix-20261108T071404.335131Z-764abd/original-prefix.gz.partial",
+      "bytes": 125173770,
+      "sha256": "22b71f7b0f8bd79814c3772b17985dd6d6083d875bf9a96bc42ed2497e8200d1"
+    },
+    {
+      "path": "data/raw/streams/prefix-20261108T071404.335131Z-764abd/sample.tfrecord",
+      "bytes": 139626197,
+      "sha256": "03d5d8161e549891885d8a3742f30678cb712972be729dc24d2a7b67a83f83ad"
+    },
+    {
+      "path": "data/raw/streams/prefix-20261108T071404.335131Z-764abd/sample.tfrecord.source.json",
+      "bytes": 1593,
+      "sha256": "45527ad473eb4c3f0b91b30344f6f901d35e87fa0492df0170ce93f3d55f8d6f"
+    }
+  ],
+  "remote_objects": [
+    {
+      "name": "android_control/",
+      "bytes": 98603,
+      "generation": "1717536826366654"
+    },
+    {
+      "name": "android_control/android_control-00000-of-00020",
+      "bytes": 2492987829,
+      "generation": "1717537205165914"
+    },
+    {
+      "name": "android_control/android_control-00001-of-00020",
+      "bytes": 2381590403,
+      "generation": "1717537500637737"
+    },
+    {
+      "name": "android_control/android_control-00002-of-00020",
+      "bytes": 2524501320,
+      "generation": "1717537877247114"
+    },
+    {
+      "name": "android_control/android_control-00003-of-00020",
+      "bytes": 2521787571,
+      "generation": "1717538172092003"
+    },
+    {
+      "name": "android_control/android_control-00004-of-00020",
+      "bytes": 2492154967,
+      "generation": "1717538447138615"
+    },
+    {
+      "name": "android_control/android_control-00005-of-00020",
+      "bytes": 2494079253,
+      "generation": "1717538744465503"
+    },
+    {
+      "name": "android_control/android_control-00006-of-00020",
+      "bytes": 2581962545,
+      "generation": "1717539074311832"
+    },
+    {
+      "name": "android_control/android_control-00007-of-00020",
+      "bytes": 2676941243,
+      "generation": "1717539507177189"
+    },
+    {
+      "name": "android_control/android_control-00008-of-00020",
+      "bytes": 2483337369,
+      "generation": "1717539815868564"
+    },
+    {
+      "name": "android_control/android_control-00009-of-00020",
+      "bytes": 2630264084,
+      "generation": "1717540230695334"
+    },
+    {
+      "name": "android_control/android_control-00010-of-00020",
+      "bytes": 2495033402,
+      "generation": "1717540606015314"
+    },
+    {
+      "name": "android_control/android_control-00011-of-00020",
+      "bytes": 2418884116,
+      "generation": "1717540936822111"
+    },
+    {
+      "name": "android_control/android_control-00012-of-00020",
+      "bytes": 2503753753,
+      "generation": "1717541240506712"
+    },
+    {
+      "name": "android_control/android_control-00013-of-00020",
+      "bytes": 2516494995,
+      "generation": "1717541655245559"
+    },
+    {
+      "name": "android_control/android_control-00014-of-00020",
+      "bytes": 2453866804,
+      "generation": "1717541918186796"
+    },
+    {
+      "name": "android_control/android_control-00015-of-00020",
+      "bytes": 2345501105,
+      "generation": "1717542237746755"
+    },
+    {
+      "name": "android_control/android_control-00016-of-00020",
+      "bytes": 2398778868,
+      "generation": "1717542722987392"
+    },
+    {
+      "name": "android_control/android_control-00017-of-00020",
+      "bytes": 2421224827,
+      "generation": "1717543085141265"
+    },
+    {
+      "name": "android_control/android_control-00018-of-00020",
+      "bytes": 2538585489,
+      "generation": "1717543461446530"
+    },
+    {
+      "name": "android_control/android_control-00019-of-00020",
+      "bytes": 2558503032,
+      "generation": "1717543885076524"
+    },
+    {
+      "name": "android_control/splits.json",
+      "bytes": 98603,
+      "generation": "1717536900388589"
+    },
+    {
+      "name": "android_control/test_subsplits.json",
+      "bytes": 18414,
+      "generation": "1723564107024194"
+    }
+  ],
+  "uncollected_shards": [
+    "android_control/android_control-00000-of-00020",
+    "android_control/android_control-00001-of-00020",
+    "android_control/android_control-00002-of-00020",
+    "android_control/android_control-00003-of-00020",
+    "android_control/android_control-00004-of-00020",
+    "android_control/android_control-00005-of-00020",
+    "android_control/android_control-00006-of-00020",
+    "android_control/android_control-00007-of-00020",
+    "android_control/android_control-00008-of-00020",
+    "android_control/android_control-00009-of-00020",
+    "android_control/android_control-00010-of-00020",
+    "android_control/android_control-00011-of-00020",
+    "android_control/android_control-00012-of-00020",
+    "android_control/android_control-00013-of-00020",
+    "android_control/android_control-00014-of-00020",
+    "android_control/android_control-00016-of-00020",
+    "android_control/android_control-00017-of-00020",
+    "android_control/android_control-00018-of-00020",
+    "android_control/android_control-00019-of-00020"
+  ],
+  "full_dataset": false
+}

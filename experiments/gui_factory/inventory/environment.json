@@ -1,0 +1,91 @@
+{
+  "at": "2026-11-17T06:32:40.668113+00:00",
+  "commands": [
+    {
+      "argv": [
+        "hostname"
+      ],
+      "code": 0,
+      "stdout": "dsw-35068-7c896fb5c6-4n5fz\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "nvidia-smi",
+        "--query-gpu=index,uuid,name,memory.total,memory.used,utilization.gpu",
+        "--format=csv"
+      ],
+      "code": 0,
+      "stdout": "index, uuid, name, memory.total [MiB], memory.used [MiB], utilization.gpu [%]\n0, GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b, NVIDIA A100-SXM4-80GB, 81920 MiB, 0 MiB, 0 %\n1, GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02, NVIDIA A100-SXM4-80GB, 81920 MiB, 0 MiB, 0 %\n2, GPU-f88cf351-0ffe-8914-8f5b-657c2f162c8c, NVIDIA A100-SXM4-80GB, 81920 MiB, 0 MiB, 0 %\n3, GPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d, NVIDIA A100-SXM4-80GB, 81920 MiB, 0 MiB, 0 %\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "nvidia-smi",
+        "--query-compute-apps=gpu_uuid,pid,process_name,used_gpu_memory",
+        "--format=csv"
+      ],
+      "code": 0,
+      "stdout": "gpu_uuid, pid, process_name, used_gpu_memory [MiB]\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "ps",
+        "-eo",
+        "pid,ppid,user,comm,args"
+      ],
+      "code": 0,
+      "stdout": "   PID   PPID USER     COMMAND         COMMAND\n     1      0 root     bash            bash /etc/dsw/bin/entrypoint\n   161      1 root     supervisord     /etc/dsw/bin/python /etc/dsw/bin/supervisord -c /etc/dsw/supervisor.conf\n   166      1 root     sshd            sshd: /usr/sbin/sshd [listener] 0 of 10-100 startups\n   167    161 root     supervisor_stdo /etc/dsw/bin/python /etc/dsw/bin/supervisor_stdout\n   168    161 root     launch_dswagent /bin/bash /etc/dsw/launch_dswagent.sh\n   169    161 root     launch_jupyterl /bin/bash /etc/dsw/launch_jupyterlab.sh\n   170    161 root     launch_code_ser /bin/bash /etc/dsw/launch_code_server.sh\n   175    168 root     sudo            sudo -E -u shuhan bash -c cd /etc/dsw/dsw-agent && ./app --host=172.20.12.202 --port=8888 --forbid_files_download=False\n   176    170 root     sudo            sudo -E PATH=/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/.local/bin:/home/shuhan/.local/bin:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/.local/bin:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/condabin:/etc/dsw/node/bin:/hmmer/bin:/alphafold3_venv/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin -u shuhan bash -c /etc/dsw/code-server/bin/code-server /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan --auth none --port 8082 --host 127.0.0.1\n   177    169 root     sudo            sudo -E PATH=/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/.local/bin:/home/shuhan/.local/bin:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/.local/bin:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/condabin:/etc/dsw/node/bin:/hmmer/bin:/alphafold3_venv/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin -u shuhan bash -c /etc/dsw/bin/jupyter lab --allow-root --ip=127.0.0.1 --port=8088 --JupyterApp.config_file_name=/etc/dsw/.jupyter/jupyter_notebook_config.py --notebook-dir=/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n   178    177 shuhan   jupyter-lab     /etc/dsw/bin/python /etc/dsw/bin/jupyter-lab --allow-root --ip=127.0.0.1 --port=8088 --JupyterApp.config_file_name=/etc/dsw/.jupyter/jupyter_notebook_config.py --notebook-dir=/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n   179    176 shuhan   node            /etc/dsw/code-server/lib/node /etc/dsw/code-server /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan --auth none --port 8082 --host 127.0.0.1\n   187    175 shuhan   app             ./app --host=172.20.12.202 --port=8888 --forbid_files_download=False\n   198    179 shuhan   node            /etc/dsw/code-server/lib/node /etc/dsw/code-server/out/node/entry\n   216    187 shuhan   app             ./app --host=172.20.12.202 --port=8888 --forbid_files_download=False\n   365    178 shuhan   dsw_server-linu /etc/dsw/lib/python3.9/site-packages/dsw_demo_extension/bin/dsw_server-linux -p 3011 --log-path /etc/dsw-logs\n   403    178 shuhan   bash            /bin/bash -l\n   407    403 shuhan   bash            bash\n   567    178 shuhan   bash            /bin/bash -l\n   570    567 shuhan   bash            bash\n   676    178 shuhan   bash            /bin/bash -l\n   679    676 shuhan   bash            bash\n  1586      1 shuhan   node            node /home/shuhan/.local/bin/codex -c features.code_mode_host=true app-server --listen unix://\n  1597   1586 shuhan   codex           /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex -c features.code_mode_host=true app-server --listen unix://\n  5316   1597 shuhan   codex-code-mode /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex-code-mode-host\n  8888  75310 shuhan   python          /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/python /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/label-studio start --no-browser --internal-host 127.0.0.1 --port 8080 --enable-legacy-api-token --log-level WARNING\n 22937  75310 shuhan   bash            -bash\n 24313      1 shuhan   code-6d62b1d5da /home/shuhan/.vscode-server/code-6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1 --cli-data-dir /home/shuhan/.vscode-server/cli agent host\n 24926      1 shuhan   bash            /bin/bash --init-file /home/shuhan/.vscode-server/cli/servers/Stable-6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\n 25505      1 shuhan   bash            /bin/bash --init-file /home/shuhan/.vscode-server/cli/servers/Stable-6d62b1d5dace93a33b3a6d3eca1317bd5e15bcb1/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\n 35440  75310 shuhan   bash            -bash\n 38496  75310 shuhan   bash            -bash\n 52389    166 root     sshd            sshd: shuhan [priv]\n 52391  52389 shuhan   sshd            sshd: shuhan\n 60811    166 root     sshd            sshd: shuhan [priv]\n 60813  60811 shuhan   sshd            sshd: shuhan@notty\n 60814  60813 shuhan   node            node /home/shuhan/.local/bin/codex app-server proxy\n 60881  60814 shuhan   codex           /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex app-server proxy\n 62124      1 shuhan   sh              sh /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/bin/code-server --connection-token=remotessh --accept-server-license-terms --agent-host-bridge-port=34144 --agent-host-bridge-host=127.0.0.1 --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-5926b37f-19bb-4cc1-94f0-06396d5fa51f\n 62128  62124 shuhan   MainThread      /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/server-main.js --connection-token=remotessh --accept-server-license-terms --agent-host-bridge-port=34144 --agent-host-bridge-host=127.0.0.1 --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-5926b37f-19bb-4cc1-94f0-06396d5fa51f\n 62149  62128 shuhan   MainThread      /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node --dns-result-order=ipv4first /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false\n 62161  24313 shuhan   sh              sh /home/shuhan/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/bin/code-server --socket-path /tmp/code-4d183420-b76c-427e-a937-12404f036e8a --agent-host-path /tmp/code-ed3f3fde-eab0-461a-bf29-0b00e5c4db5a --start-server --accept-server-license-terms --enable-remote-auto-shutdown --without-connection-token\n 62165  62128 shuhan   MainThread      /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/bootstrap-fork --type=fileWatcher\n 62166  62161 shuhan   MainThread      /home/shuhan/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/node /home/shuhan/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/out/server-main.js --socket-path /tmp/code-4d183420-b76c-427e-a937-12404f036e8a --agent-host-path /tmp/code-ed3f3fde-eab0-461a-bf29-0b00e5c4db5a --start-server --accept-server-license-terms --enable-remote-auto-shutdown --without-connection-token\n 62199  62166 shuhan   MainThread      /home/shuhan/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/node /home/shuhan/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/out/bootstrap-fork --type=agentHost --logsPath /home/shuhan/.vscode-server/data/logs/20261117T053712 --user-data-dir /home/shuhan/.vscode-server/data --telemetry-level all\n 62218  62128 shuhan   MainThread      /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/bootstrap-fork --type=ptyHost --logsPath /home/shuhan/.vscode-server/data/logs/20261117T053711\n 62229  62199 shuhan   copilot-runtime /home/shuhan/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/node_modules/@github/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-login\n 62299  62149 shuhan   MainThread      /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/extensions/markdown-language-features/dist/serverWorkerMain --node-ipc --clientProcessId=62149\n 62338  62149 shuhan   pet             /home/shuhan/.vscode-server/extensions/ms-python.vscode-python-envs-1.42.0-linux-x64/python-env-tools/bin/pet server\n 62554  62149 shuhan   codex           /home/shuhan/.vscode-server/extensions/openai.chatgpt-26.1111.21308-linux-x64/bin/linux-x86_64/codex -c features.code_mode_host=true -c features.windows_sandbox_service=true app-server --analytics-default-enabled\n 62919  62218 shuhan   bash            /bin/bash --init-file /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\n 62921  62218 shuhan   bash            /bin/bash --init-file /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\n 63053  62149 shuhan   MainThread      /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /home/shuhan/.vscode-server/extensions/ms-python.vscode-pylance-2026.4.1/dist/server.bundle.js --cancellationReceive=file:6ba15649a9c79f9cd5d38229ce382b17e312cfc891 --node-ipc --clientProcessId=62149\n 63153  62921 shuhan   node            node /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/codex resume\n 63172  63153 shuhan   codex           /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/bin/codex resume\n 64119  62149 shuhan   MainThread      /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/node /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/extensions/html-language-features/server/dist/node/htmlServerMain --node-ipc --clientProcessId=62149\n 65586    166 root     sshd            sshd: shuhan [priv]\n 65588  65586 shuhan   sshd            sshd: shuhan@notty\n 65589  65588 shuhan   bash            -bash\n 65592  65589 shuhan   sh              sh\n 65610  65592 shuhan   code-2c33b50b16 /home/shuhan/.vscode-server/code-2c33b50b16c472efe58357d1d2a8a5414bc23fbf command-shell --cli-data-dir /home/shuhan/.vscode-server/cli --parent-process-id 65592 --on-host=127.0.0.1 --on-port\n 65796  62218 shuhan   bash            /bin/bash --init-file /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh\n 66011  75310 shuhan   bash            -bash\n 66012  65796 shuhan   tmux: client    tmux attach -t gui_factory\n 69707  65592 shuhan   sleep           sleep 180\n 70159  75310 shuhan   bash            bash -c bash AndroidControl/experiments/gui_factory/scripts/run_cpu.sh inventory > AndroidControl/experiments/gui_factory/logs/inventory.log 2>&1\n 70160  70159 shuhan   python          experiments/remote_a100/runtime/review-env/bin/python -u experiments/gui_factory/scripts/inventory.py\n 70161  75310 shuhan   bash            bash -c bash AndroidControl/experiments/gui_factory/scripts/run_cpu.sh discover > AndroidControl/experiments/gui_factory/logs/discovery.log 2>&1\n 70162  70161 shuhan   python          experiments/remote_a100/runtime/review-env/bin/python -u experiments/gui_factory/scripts/discover.py\n 70212  62218 shuhan   sh              /bin/sh -c \"/home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/vs/base/node/cpuUsage.sh\" 65796 66012\n 70213  70212 shuhan   cpuUsage.sh     /bin/bash /home/shuhan/.vscode-server/cli/servers/Stable-2c33b50b16c472efe58357d1d2a8a5414bc23fbf/server/out/vs/base/node/cpuUsage.sh 65796 66012\n 70217  70213 shuhan   sleep           sleep 1\n 70218  70160 shuhan   ps              ps -eo pid,ppid,user,comm,args\n 75310      1 shuhan   tmux: server    tmux new -s clinical\n 75311  75310 shuhan   bash            -bash\n118652  75310 shuhan   bash            /bin/bash --noprofile --norc\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "df",
+        "-B1",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl"
+      ],
+      "code": 0,
+      "stdout": "Filesystem           1B-blocks            Used      Available Use% Mounted on\ncpfs01         429496729600000 342992216915968 86504512684032  80% /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "df",
+        "-i",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl"
+      ],
+      "code": 0,
+      "stdout": "Filesystem          Inodes       IUsed     IFree IUse% Mounted on\ncpfs01         20600357888 19772684975 827672913   96% /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "quota",
+        "-s"
+      ],
+      "error": "[Errno 2] No such file or directory: 'quota'"
+    },
+    {
+      "argv": [
+        "mmlsquota",
+        "-u",
+        "shuhan",
+        "cpfs01"
+      ],
+      "error": "[Errno 2] No such file or directory: 'mmlsquota'"
+    },
+    {
+      "argv": [
+        "tmux",
+        "list-sessions"
+      ],
+      "code": 0,
+      "stdout": "ac_download: 1 windows (created Sat Nov 14 04:54:39 2026)\nac_eval: 1 windows (created Sat Nov 14 05:58:15 2026)\nac_prepare: 2 windows (created Fri Nov 13 16:06:30 2026)\nac_restore: 1 windows (created Sat Nov 14 08:34:39 2026)\nclinical: 1 windows (created Fri Oct 23 09:53:02 2026)\ngui_factory: 3 windows (created Tue Nov 17 06:20:44 2026) (attached)\n",
+      "stderr": ""
+    }
+  ],
+  "quota_verified": false,
+  "cuda_visible_devices": "",
+  "nvidia_visible_devices": null
+}

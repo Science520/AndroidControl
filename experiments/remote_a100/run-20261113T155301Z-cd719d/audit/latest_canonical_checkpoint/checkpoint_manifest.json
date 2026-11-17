@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-11-13T16:07:45.914247+00:00",
+  "format": "checkpoint-v1",
+  "source_manifest_id": "a881dcac55084408baf4d059b79d2bc0521f18d1c78c23ef15eab75bedbc5e66",
+  "files": {
+    "candidates.json": "f0fbd21c84729663edff7b290bd04661f223f497ef7d95ae07d2c9a82f192377",
+    "config_snapshot.json": "039544b8bf90d9182fe62f6c7b4f49ae9e2c7e532f986cb8b32ddca1ddab9b56",
+    "ls_initial.json": "c8f628c09e86a3c8baff3ea00eeb6aac9b4dc572957305545334f9889eb1f430",
+    "ls_reconciliations.json": "f493ade6ab04269b52c3a35daa03dbd1c99f0a79ff872c3cab9cd9143e0c97f5",
+    "ls_reviews.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "pilot_resolution.json": "afd8d3207eda38b611b4b432365591d27ce5c51017f29b099eab32d55bce75cb",
+    "projects_state.json": "61d6502946aece2c79fd3d0a922c38d985944aadd44167ee7ec74ba9f39b2a7e",
+    "revisions.json": "2b6e5ebfd0df81c10e4bd349e056c204a7c8e5001e94c7bd89a1eab135b11ac3",
+    "source_manifest.json": "e69d355de3727ed5d99d46d0178237d60e524c4943ab8096ab085fd2a41ee10d",
+    "split_grouping_manifest.json": "6f2e8174c61b4e4955fe20fdb2b9da622df9e6ecd896da49434c8741dd1bb956"
+  },
+  "checkpoint_id": "672b328bdf522fcdf978046c1dca09c6f97ed6a89b84f1169bcf15265c326c7a"
+}

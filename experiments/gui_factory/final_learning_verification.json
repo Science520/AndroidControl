@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-17T09:13:20.087223+00:00",
+  "model_files_verified_unchanged": 13,
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "gpu_state": "index, uuid, memory.used [MiB], utilization.gpu [%]\n0, GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b, 0 MiB, 0 %\n1, GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02, 0 MiB, 0 %\n2, GPU-f88cf351-0ffe-8914-8f5b-657c2f162c8c, 0 MiB, 0 %\n3, GPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d, 0 MiB, 0 %\n",
+  "gpu_processes": [],
+  "original_workloads_displaced": 0,
+  "training_release": "learning-20261117-b1-full/artifact_manifest.json",
+  "training_release_sha256": "8605c63da22a9e5799f4b893289c7fac3b4fc3676430f0775978e6ce04b027cb"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "00_ingestion_v2",
+  "class": "factory",
+  "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/python",
+    "-u",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/scripts/build_data_v2.py"
+  ],
+  "gpu": false,
+  "artifact": "experiments/gui_factory/datasets/unified_v2/manifest.json",
+  "dependencies": [],
+  "timeout_seconds": 300
+}

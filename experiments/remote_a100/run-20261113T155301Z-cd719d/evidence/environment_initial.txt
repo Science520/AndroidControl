@@ -1,0 +1,60 @@
+dsw-35068-7c896fb5c6-4n5fz
+/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl
+Linux dsw-35068-7c896fb5c6-4n5fz 3.10.0-1160.el7.x86_64 #1 SMP Mon Oct 19 16:18:59 UTC 2020 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 22.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.4 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+uid=19128(shuhan) gid=19128(shuhan) groups=19128(shuhan)
+Fri Nov 13 15:53:01 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.6     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          Off |   00000000:4D:00.0 Off |                    0 |
+| N/A   41C    P0            230W /  400W |   51238MiB /  81920MiB |     97%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA A100-SXM4-80GB          Off |   00000000:89:00.0 Off |                    0 |
+| N/A   41C    P0            184W /  400W |   24162MiB /  81920MiB |     94%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA A100-SXM4-80GB          Off |   00000000:8E:00.0 Off |                    0 |
+| N/A   35C    P0            149W /  400W |   35608MiB /  81920MiB |     94%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA A100-SXM4-80GB          Off |   00000000:AD:00.0 Off |                    0 |
+| N/A   36C    P0            180W /  400W |   39516MiB /  81920MiB |     88%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
++-----------------------------------------------------------------------------------------+
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b)
+GPU 1: NVIDIA A100-SXM4-80GB (UUID: GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02)
+GPU 2: NVIDIA A100-SXM4-80GB (UUID: GPU-f88cf351-0ffe-8914-8f5b-657c2f162c8c)
+GPU 3: NVIDIA A100-SXM4-80GB (UUID: GPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d)
+Filesystem      Size  Used Avail Use% Mounted on
+cpfs01          391T  307T   85T  79% /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan
+               total        used        free      shared  buff/cache   available
+Mem:           2.0Ti       126Gi       1.6Ti       4.3Gi       250Gi       1.8Ti
+Swap:             0B          0B          0B
+/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/.local/bin/tmux
+ac_prepare: 1 windows (created Fri Nov 13 15:53:01 2026)
+clinical: 1 windows (created Fri Oct 23 09:53:02 2026) (attached)
+Python 3.13.9

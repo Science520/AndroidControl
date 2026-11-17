@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/.local/bin/tmux",
+    "list-panes",
+    "-a",
+    "-F",
+    "#S:#W #{pane_id} #{pane_pid} #{pane_tty}"
+  ],
+  "exit": 0,
+  "stdout": "ac_download:shell %28 22937 /dev/pts/10\nac_prepare:bash %5 118652 /dev/pts/14\nac_prepare:review_service %17 8888 /dev/pts/11\nac_prepare:holder_inspection_050646 %32 26520 /dev/pts/12\nclinical:node %0 75311 /dev/pts/5\n",
+  "stderr": ""
+}

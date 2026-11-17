@@ -1,0 +1,10 @@
+# Annotation queue report
+
+Generated10 blind human-review tasks from41 source steps, at most2 per episode. Ranking uses invalid teacher output, first-token entropy where available, visual novelty, episode-goal ambiguity and relation degree; missing teacher uncertainty is null. Model disagreement and verified contrast coverage are unavailable. Expected annotation value is an unvalidated proxy. Exact-image deduplication and cosine>.995 near-duplicate suppression reduce repetition but do not establish semantic uniqueness.
+
+Import package: runs/relations_v1/human_review/label_studio_tasks.json, label_config.xml and images/. It contains only screenshot, exact instruction, source ID and hashes. No model point, action, source thought, score or prefilled approval is visible. This queue is prepared, NOT imported into Projects1–8. Existing sealed pilot unchanged. For a new project, follow the package README and use a separate/local-files document root; relative image URLs require that serving setup and are not automatically live in the existing service.
+
+After submission, use scripts/review_ingest.py with --export, --queue and a NEW --out checkpoint directory. It requires all queued task decisions, exactly one submitted noncancelled human annotation, identity/timestamps, unchanged source data, valid unrotated in-bounds rectangle for approval and matching image dimensions/hashes. Multiple submissions/drafts fail closed for explicit reconciliation. It preserves native export, adds human evidence separately, and emits affected-source update plans. No predictions or training are automatically approved. No new human submissions were available in this sprint, so the real ingestion integration has not been exercised end-to-end on a newly submitted project.
+
+Visual status and functional evidence remain distinct. This queue asks for visual targets only; functional_coverage is not_assessed, interaction_testability not_testable, verified_action_region and interaction_evidence empty. Functional regions require a separate independently evidenced protocol.
+

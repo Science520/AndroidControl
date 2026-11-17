@@ -1,0 +1,33 @@
+{
+  "at": "2026-11-14T05:09:15.418901+00:00",
+  "queries": [
+    {
+      "argv": [
+        "nvidia-smi"
+      ],
+      "exit": 0,
+      "stdout": "Sat Nov 14 05:09:13 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.6     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA A100-SXM4-80GB          Off |   00000000:4D:00.0 Off |                    0 |\n| N/A   41C    P0            167W /  400W |   24626MiB /  81920MiB |     94%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA A100-SXM4-80GB          Off |   00000000:89:00.0 Off |                    0 |\n| N/A   40C    P0            186W /  400W |   24664MiB /  81920MiB |     92%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   2  NVIDIA A100-SXM4-80GB          Off |   00000000:8E:00.0 Off |                    0 |\n| N/A   35C    P0            157W /  400W |   39522MiB /  81920MiB |     94%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n|   3  NVIDIA A100-SXM4-80GB          Off |   00000000:AD:00.0 Off |                    0 |\n| N/A   37C    P0            144W /  400W |   39524MiB /  81920MiB |     94%      Default |\n|                                         |                        |             Disabled |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n+-----------------------------------------------------------------------------------------+\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "nvidia-smi",
+        "--query-gpu=index,uuid,name,memory.total,memory.used,memory.free,utilization.gpu",
+        "--format=csv,noheader"
+      ],
+      "exit": 0,
+      "stdout": "0, GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b, NVIDIA A100-SXM4-80GB, 81920 MiB, 24626 MiB, 56411 MiB, 94 %\n1, GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02, NVIDIA A100-SXM4-80GB, 81920 MiB, 24664 MiB, 56373 MiB, 93 %\n2, GPU-f88cf351-0ffe-8914-8f5b-657c2f162c8c, NVIDIA A100-SXM4-80GB, 81920 MiB, 39522 MiB, 41515 MiB, 98 %\n3, GPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d, NVIDIA A100-SXM4-80GB, 81920 MiB, 39524 MiB, 41513 MiB, 88 %\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "nvidia-smi",
+        "--query-compute-apps=pid,gpu_uuid,process_name,used_memory",
+        "--format=csv,noheader"
+      ],
+      "exit": 0,
+      "stdout": "48325, GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b, [Not Found], 536 MiB\n20278, GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b, [Not Found], 24076 MiB\n48331, GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02, [Not Found], 536 MiB\n124942, GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02, [Not Found], 24114 MiB\n48344, GPU-f88cf351-0ffe-8914-8f5b-657c2f162c8c, [Not Found], 536 MiB\n50071, GPU-f88cf351-0ffe-8914-8f5b-657c2f162c8c, [Not Found], 38972 MiB\n48345, GPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d, [Not Found], 536 MiB\n124497, GPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d, [Not Found], 38974 MiB\n",
+      "stderr": ""
+    }
+  ]
+}

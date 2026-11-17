@@ -1,0 +1,23 @@
+{
+  "completed": true,
+  "optimizer_steps": 64,
+  "best_validation_loss": 0.5734690570179277,
+  "selected_checkpoint": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/runs/b1/checkpoint-0064",
+  "validation_metrics": {
+    "n": 32,
+    "episodes": 5,
+    "invalid_rate": 0.0,
+    "action_type_accuracy": 0.625,
+    "episode_macro_action_type_accuracy": 0.6180952380952381,
+    "conditional_mean_touch_distance": 0.4317642742157258,
+    "functional_success": null,
+    "metric_scope": "offline validation, conditional coordinate error excludes invalid/non-gesture predictions; not benchmark action matching"
+  },
+  "elapsed_training_and_final_eval_seconds": 145.27793984860182,
+  "image_exposures": 256,
+  "nonpadding_tokens": 102723,
+  "supervised_tokens": 8070,
+  "peak_gpu_memory_bytes": 8399875584,
+  "test_evaluation": false,
+  "base_weights_modified": false
+}

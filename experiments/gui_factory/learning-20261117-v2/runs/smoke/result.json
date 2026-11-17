@@ -1,0 +1,14 @@
+{
+  "completed": true,
+  "optimizer_steps": 2,
+  "best_validation_loss": 1.1956457303780499,
+  "selected_checkpoint": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/runs/smoke/checkpoint-0002",
+  "validation_metrics": null,
+  "elapsed_training_and_final_eval_seconds": 2.9895435497164726,
+  "image_exposures": 4,
+  "nonpadding_tokens": 1522,
+  "supervised_tokens": 102,
+  "peak_gpu_memory_bytes": 8343869952,
+  "test_evaluation": false,
+  "base_weights_modified": false
+}

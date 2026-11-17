@@ -1,0 +1,15 @@
+{
+  "id": "04_training_readiness_v1",
+  "class": "training",
+  "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review-env/bin/python",
+    "-u",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/scripts/training_plan.py"
+  ],
+  "gpu": false,
+  "artifact": "experiments/gui_factory/runs/training_readiness_v1/manifest.json",
+  "dependencies": [
+    "03_relations_v1"
+  ],
+  "timeout_seconds": 300
+}

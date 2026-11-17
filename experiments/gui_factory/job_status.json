@@ -1,0 +1,137 @@
+{
+  "updated_at": "2026-11-17T13:01:25.614611+00:00",
+  "jobs": [
+    {
+      "id": "00_ingestion_v2",
+      "class": "factory",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:43:13.538895+00:00",
+      "error": null
+    },
+    {
+      "id": "01_embeddings_v1",
+      "class": "embeddings",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:44:52.684822+00:00",
+      "error": null
+    },
+    {
+      "id": "02_teacher_v1",
+      "class": "teacher",
+      "state": "succeeded",
+      "attempt": 2,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:48:56.072228+00:00",
+      "error": null
+    },
+    {
+      "id": "03_relations_v1",
+      "class": "relations",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:49:22.825702+00:00",
+      "error": null
+    },
+    {
+      "id": "04_training_readiness_v1",
+      "class": "training",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:49:30.688828+00:00",
+      "error": null
+    },
+    {
+      "id": "05_verification_v1",
+      "class": "evaluation",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T06:52:49.283139+00:00",
+      "error": null
+    },
+    {
+      "id": "06_aitw_b1_learning_v1",
+      "class": "training",
+      "state": "failed",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T07:56:12.662718+00:00",
+      "error": "exit1; see /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/logs/06_aitw_b1_learning_v1.attempt1.log"
+    },
+    {
+      "id": "07_aitw_b1_learning_v2",
+      "class": "training",
+      "state": "failed",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T08:19:49.639039+00:00",
+      "error": "exit1; see /cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/logs/07_aitw_b1_learning_v2.attempt1.log"
+    },
+    {
+      "id": "08_b1_after_verified_smoke_v2",
+      "class": "training",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T08:27:26.700945+00:00",
+      "error": null
+    },
+    {
+      "id": "09_learning_release_verification_v2",
+      "class": "evaluation",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T08:52:54.309117+00:00",
+      "error": null
+    },
+    {
+      "id": "10_aitw_common_schema_export_v2",
+      "class": "factory",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T08:51:15.801303+00:00",
+      "error": null
+    },
+    {
+      "id": "11_b1_three_pass_full_v3",
+      "class": "training",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T09:08:52.516758+00:00",
+      "error": null
+    },
+    {
+      "id": "12_three_pass_b1_release_v3",
+      "class": "evaluation",
+      "state": "succeeded",
+      "attempt": 1,
+      "worker_pid": null,
+      "child_pid": null,
+      "updated": "2026-11-17T09:09:09.705018+00:00",
+      "error": null
+    }
+  ],
+  "resource_policy": "GPU jobs require v3 leases and exact original-holder restoration; genuine preemption unsupported",
+  "persistent_queue": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/queue/jobs.sqlite3"
+}

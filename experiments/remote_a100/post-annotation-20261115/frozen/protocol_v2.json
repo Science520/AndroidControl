@@ -1,0 +1,12 @@
+{
+  "version": "native-processed-point-v2-fence-adapter-1",
+  "parser_sha256": "c2d3567f499dde0fd1df88e5f6f138fa88b73ae09550536eee07193579a7b0ee",
+  "source_v1_protocol_sha256": "8adffadf9a71ce805151329ced8c2a0db40a2b27c5912bf364ad7ae6a0bf5915",
+  "fence": "exactly ```json followed by LF or CRLF, single JSON object, newline and closing ```; surrounding ASCII whitespace allowed",
+  "bare_json_allowed": true,
+  "duplicate_keys_allowed": false,
+  "coordinate_convention": "absolute processed-image pixels; half-open bounds; independent x/y rescaling to original",
+  "model_prompt_changed": false,
+  "inference_rerun": false,
+  "status": "retrospective parser adapter; fresh validation still required"
+}

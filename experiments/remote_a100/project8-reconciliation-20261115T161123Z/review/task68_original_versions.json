@@ -1,0 +1,318 @@
+[
+  {
+    "id": 57,
+    "result": [
+      {
+        "original_width": 1080,
+        "original_height": 2400,
+        "image_rotation": 0,
+        "value": {
+          "x": 42.16269841269838,
+          "y": 91.62946136627767,
+          "width": 16.36904761904762,
+          "height": 5.468752919436655,
+          "rotation": 0,
+          "rectanglelabels": [
+            "visual_target_region"
+          ]
+        },
+        "id": "dHQRzALNSZ",
+        "from_name": "regions",
+        "to_name": "image",
+        "type": "rectanglelabels",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "approved"
+          ]
+        },
+        "id": "L53y0TyOBh",
+        "from_name": "decision",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "object"
+          ]
+        },
+        "id": "QbdK_7N1Mu",
+        "from_name": "contrast",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "partial"
+          ]
+        },
+        "id": "l6pVFFoYjI",
+        "from_name": "functional_coverage",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "visually_identified"
+          ]
+        },
+        "id": "bHGmWLMx07",
+        "from_name": "region_status",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "text": [
+            "The target is the \"Where2Go\" bottom navigation item. \"Where2Go\" is a stylized spelling of \"Where to Go\", semantically matching the instruction. The target is visually identifiable, although its interaction behavior has not been independently tested."
+          ]
+        },
+        "id": "tkUV4YJWTz",
+        "from_name": "notes",
+        "to_name": "image",
+        "type": "textarea",
+        "origin": "manual"
+      }
+    ],
+    "created_username": " annotator@localhost.local, 1",
+    "created_ago": "5 hours, 23 minutes",
+    "completed_by": {
+      "id": 1,
+      "first_name": "",
+      "last_name": "",
+      "avatar": null,
+      "email": "annotator@localhost.local",
+      "initials": "an"
+    },
+    "was_cancelled": false,
+    "ground_truth": false,
+    "created_at": "2026-11-15T10:48:56.820312Z",
+    "updated_at": "2026-11-15T10:48:56.820333Z",
+    "draft_created_at": "2026-11-15T10:23:44.259235Z",
+    "lead_time": 16081.576,
+    "import_id": null,
+    "last_action": null,
+    "bulk_created": false,
+    "task": 68,
+    "project": 8,
+    "updated_by": 1,
+    "parent_prediction": null,
+    "parent_annotation": null,
+    "last_created_by": null
+  },
+  {
+    "id": 58,
+    "result": [
+      {
+        "original_width": 1080,
+        "original_height": 2400,
+        "image_rotation": 0,
+        "value": {
+          "x": 40.9226212029481,
+          "y": 91.85267467884634,
+          "width": 19.841269841269842,
+          "height": 5.022326294299227,
+          "rotation": 0,
+          "rectanglelabels": [
+            "visual_target_region"
+          ]
+        },
+        "id": "LBRdhjN6XT",
+        "from_name": "regions",
+        "to_name": "image",
+        "type": "rectanglelabels",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "visually_identified",
+            "not_testable"
+          ]
+        },
+        "id": "mhKFcR4iLQ",
+        "from_name": "region_status",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "object"
+          ]
+        },
+        "id": "aHOCMZ3vDL",
+        "from_name": "contrast",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "partial"
+          ]
+        },
+        "id": "W3_caRTWac",
+        "from_name": "functional_coverage",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "approved"
+          ]
+        },
+        "id": "dQqsZFzSUq",
+        "from_name": "decision",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "text": [
+            "The target is the \"Where2Go\" bottom navigation item. \"Where2Go\" is a stylized spelling of \"Where to Go\", semantically matching the instruction. The target is visually identifiable, although its interaction behavior has not been independently tested."
+          ]
+        },
+        "id": "HIu39emG3X",
+        "from_name": "notes",
+        "to_name": "image",
+        "type": "textarea",
+        "origin": "manual"
+      }
+    ],
+    "created_username": " annotator@localhost.local, 1",
+    "created_ago": "4 hours, 54 minutes",
+    "completed_by": {
+      "id": 1,
+      "first_name": "",
+      "last_name": "",
+      "avatar": null,
+      "email": "annotator@localhost.local",
+      "initials": "an"
+    },
+    "was_cancelled": false,
+    "ground_truth": false,
+    "created_at": "2026-11-15T11:17:20.039962Z",
+    "updated_at": "2026-11-15T11:17:20.039976Z",
+    "draft_created_at": "2026-11-15T11:16:12.061187Z",
+    "lead_time": 93.098,
+    "import_id": null,
+    "last_action": null,
+    "bulk_created": false,
+    "task": 68,
+    "project": 8,
+    "updated_by": 1,
+    "parent_prediction": null,
+    "parent_annotation": null,
+    "last_created_by": null
+  },
+  {
+    "id": 106,
+    "user": "annotator@localhost.local",
+    "created_username": "annotator@localhost.local, 1",
+    "created_ago": "5 hours, 18 minutes",
+    "result": [
+      {
+        "original_width": 1080,
+        "original_height": 2400,
+        "image_rotation": 0,
+        "value": {
+          "x": 42.16269841269838,
+          "y": 91.62946136627767,
+          "width": 16.36904761904762,
+          "height": 5.468752919436655,
+          "rotation": 0,
+          "rectanglelabels": [
+            "visual_target_region"
+          ]
+        },
+        "id": "dHQRzALNSZ",
+        "from_name": "regions",
+        "to_name": "image",
+        "type": "rectanglelabels",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "approved"
+          ]
+        },
+        "id": "L53y0TyOBh",
+        "from_name": "decision",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "object"
+          ]
+        },
+        "id": "QbdK_7N1Mu",
+        "from_name": "contrast",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "partial"
+          ]
+        },
+        "id": "l6pVFFoYjI",
+        "from_name": "functional_coverage",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "choices": [
+            "visually_identified"
+          ]
+        },
+        "id": "bHGmWLMx07",
+        "from_name": "region_status",
+        "to_name": "image",
+        "type": "choices",
+        "origin": "manual"
+      },
+      {
+        "value": {
+          "text": [
+            "The target is the \"Where2Go\" bottom navigation item. \"Where2Go\" is a stylized spelling of \"Where to Go\", semantically matching the instruction. The target is visually identifiable, although its interaction behavior has not been independently tested."
+          ]
+        },
+        "id": "tkUV4YJWTz",
+        "from_name": "notes",
+        "to_name": "image",
+        "type": "textarea",
+        "origin": "manual"
+      }
+    ],
+    "lead_time": 306.525,
+    "was_postponed": false,
+    "import_id": null,
+    "created_at": "2026-11-15T10:54:03.783800Z",
+    "updated_at": "2026-11-15T10:54:03.783814Z",
+    "task": 68,
+    "annotation": 57
+  }
+]

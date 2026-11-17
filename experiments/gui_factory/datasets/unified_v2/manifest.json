@@ -1,0 +1,53 @@
+{
+  "kind": "source-preserving-unified-v1",
+  "adapter_sha256": "41f428ea85208ab77f67653621b3a3873b924886e52e7b2fac697cb948fd012f",
+  "summary": {
+    "records": 74,
+    "pilot_records": 41,
+    "episodes": 5,
+    "source_split_counts": {
+      "androidcontrol:test": 33,
+      "amex:unassigned": 5,
+      "unigui_openmobile:unassigned": 36
+    },
+    "pilot_episode_counts": {
+      "amex:a33e893f15bb4ad69a903291f954bf64": 5,
+      "unigui_openmobile:split1_1004_ExpenseAddMultipleFromGallery": 18,
+      "unigui_openmobile:split1_1005_SimpleCalendarNextMeetingWithPerson": 4,
+      "unigui_openmobile:split1_1007_SystemBrightnessMaxVerify": 9,
+      "unigui_openmobile:split1_1009_TasksCompletedTasksForDate": 5
+    },
+    "quarantined": 228,
+    "instruction_policy": "exact source strings; no merge by similarity",
+    "selection": "deterministic round-robin episode, max128, train/unassigned only; no model outputs",
+    "created_at": "2026-11-17T06:43:13.423206+00:00"
+  },
+  "files": [
+    {
+      "path": "pilot.jsonl",
+      "bytes": 109913,
+      "sha256": "8a4557f216e6d47fbfd012d29e9841ec6d21cc86f6e3b3bf6891f90afc346d3d"
+    },
+    {
+      "path": "quarantine.json",
+      "bytes": 29628,
+      "sha256": "3a7651442f82bd928cfcd9208b3cc9d1609afbc6e43dd3524c75d6e9a3594638"
+    },
+    {
+      "path": "records.jsonl",
+      "bytes": 173604,
+      "sha256": "5e7dd33c8cfc87ee96e8bed227ca72d5bc4be5e7d7c8921d250366745d484e3d"
+    },
+    {
+      "path": "split_guard.json",
+      "bytes": 17070,
+      "sha256": "524ac4f0d282a254781d4e2ffe7317fd77a9eb373dc0755aa29a9f14438c7aa6"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 795,
+      "sha256": "df2c0f23518104e5c2dfdf3761700ca717681c1839253eab700bde6dd72d7204"
+    }
+  ],
+  "manifest_id": "c97fd9cdf29dc8dab650fb9168dd056743800f407542a355688f41d3dd3ca075"
+}

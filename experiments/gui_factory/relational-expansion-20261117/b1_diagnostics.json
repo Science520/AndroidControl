@@ -1,0 +1,61 @@
+{
+  "balanced_accuracy": 0.39886363636363636,
+  "macro_f1_supported": 0.3467032967032967,
+  "conditional_parameters": {
+    "typed_mismatches": 4,
+    "tap -> tap": 10,
+    "swipe -> tap": 2
+  },
+  "signed_xy_mean": {
+    "touch_x": 0.052075,
+    "touch_y": 0.17647500000000002,
+    "lift_x": 0.07781666666666667,
+    "lift_y": 0.2734166666666667
+  },
+  "apps": {
+    "com.android.chrome": {
+      "n": 14,
+      "correct": 9
+    },
+    "com.google.android.googlequicksearchbox": {
+      "n": 12,
+      "correct": 4
+    },
+    "com.android.vending": {
+      "n": 6,
+      "correct": 4
+    }
+  },
+  "quantization_max_axis": 4.97420310974217e-05,
+  "train_window_mean": [
+    [
+      1,
+      120,
+      0.6395584178060137
+    ],
+    [
+      121,
+      240,
+      0.5229213740783355
+    ],
+    [
+      241,
+      359,
+      0.4963186877728792
+    ]
+  ],
+  "validation_loss": [
+    [
+      120,
+      0.5484631169948754
+    ],
+    [
+      240,
+      0.5399202614392167
+    ],
+    [
+      359,
+      0.5388900502512791
+    ]
+  ]
+}

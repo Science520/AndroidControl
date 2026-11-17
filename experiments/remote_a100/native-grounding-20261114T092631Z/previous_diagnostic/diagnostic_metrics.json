@@ -1,0 +1,34 @@
+{
+  "conditions": {
+    "A": {
+      "synthetic_instructions": 2,
+      "unique_screenshots": 1,
+      "user_confirmed_OPEN_hit": false,
+      "valid_outputs": 2,
+      "invalid_output_rate": 0.0,
+      "descriptive_center_or_point_hits": 0,
+      "abstentions": 0
+    },
+    "B": {
+      "synthetic_instructions": 2,
+      "unique_screenshots": 1,
+      "user_confirmed_OPEN_hit": false,
+      "valid_outputs": 1,
+      "invalid_output_rate": 0.5,
+      "descriptive_center_or_point_hits": 1,
+      "abstentions": 0
+    },
+    "C": {
+      "synthetic_instructions": 2,
+      "unique_screenshots": 1,
+      "user_confirmed_OPEN_hit": false,
+      "valid_outputs": 0,
+      "invalid_output_rate": 1.0,
+      "descriptive_center_or_point_hits": 0,
+      "abstentions": 0
+    }
+  },
+  "scope": "descriptive fixtures only, not independently reviewed benchmark",
+  "independent_screens": 1,
+  "bootstrap": "not computed: one screen; two instructions are dependent"
+}

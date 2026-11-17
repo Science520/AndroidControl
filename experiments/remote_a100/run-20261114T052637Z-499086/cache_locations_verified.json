@@ -1,0 +1,14 @@
+{
+  "pid": 30600,
+  "paths": {
+    "HF_HOME": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/cache/huggingface",
+    "HF_HUB_CACHE": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/cache/huggingface/hub",
+    "XDG_CACHE_HOME": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/cache/xdg",
+    "UV_CACHE_DIR": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/cache/uv",
+    "PIP_CACHE_DIR": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/cache/pip",
+    "TORCH_HOME": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/cache/torch",
+    "PYTHONPYCACHEPREFIX": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/cache/pycache",
+    "TMPDIR": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/tmp"
+  },
+  "CUDA_VISIBLE_DEVICES": ""
+}

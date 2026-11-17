@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "rg",
+    "-n",
+    "-l",
+    "gpu_utilization_supplement|suspended_holders",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/scripts",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/hiseqgpt_survival_v1"
+  ],
+  "exit": 0,
+  "stdout": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/hiseqgpt_survival_v1/gpu_holders.py\n/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/hiseqgpt_survival_v1/smoke.py\n/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/controller.py\n/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/hiseqgpt_survival_v1/controller.py\n/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO/scripts/gpu_utilization_supplement.py\n",
+  "stderr": ""
+}

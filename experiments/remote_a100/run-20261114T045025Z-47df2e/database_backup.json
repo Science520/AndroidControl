@@ -1,0 +1,12 @@
+{
+  "source": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/state/label-studio/label_studio.sqlite3",
+  "source_size": 4071424,
+  "source_sha256_before_backup": "2428e8ab3b336cc6749dae58b380079e7b4b287434d4af323322c4dc6dad9f78",
+  "backup": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/run-20261114T045025Z-47df2e/private/label_studio.sqlite3.backup",
+  "backup_sha256": "a2c8ca297ca25c3fcba32e95fdbc0833d552423f26973ad1c2be051acc62b0b7",
+  "integrity": [
+    [
+      "ok"
+    ]
+  ]
+}

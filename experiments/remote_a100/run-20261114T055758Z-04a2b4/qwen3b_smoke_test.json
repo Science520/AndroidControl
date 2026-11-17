@@ -1,0 +1,4 @@
+{
+  "status": "not_run",
+  "reason": "no_idle_allocated_gpu; all four assigned to genuine pancancer training"
+}

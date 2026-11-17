@@ -1,0 +1,12 @@
+{
+  "phase": 1,
+  "status": "blocked_on_human_annotation_resolution",
+  "checkpoint_id": "f6e92b47d4f6d27583402c847b103502e40c02010e928b6ef2442a0afffc4e19",
+  "reports_complete": 6,
+  "development_predictions": 0,
+  "sealed_pilot_run": false,
+  "additional_models_downloaded": false,
+  "training_started": false,
+  "background_inference_scheduled": false,
+  "user_action_required": true
+}

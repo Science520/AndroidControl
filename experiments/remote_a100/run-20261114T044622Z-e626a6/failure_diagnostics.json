@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-11-14T04:48:49.208790+00:00",
+  "projects_unchanged": {
+    "1": true,
+    "5": true,
+    "6": true
+  },
+  "latest_checkpoint_unchanged": true,
+  "sqlite_integrity": [
+    [
+      "ok"
+    ]
+  ],
+  "backup_sha256_verified": true,
+  "affected_task": {
+    "original_task_id": 5,
+    "review_task_id": 46,
+    "group_id": "ac-61d0585c61f114c25c6adced",
+    "errors": [
+      "source_version: Selected source version differs from edited content; choose manual_reconciliation"
+    ],
+    "annotation_id": 35,
+    "reviewer_id": "ls_user:1",
+    "original_annotator_id": "ls_user:1",
+    "review_type": "self_review",
+    "review_decision": "approved",
+    "source_version_decision": "use_current_source",
+    "proposal_disposition": "accept",
+    "source_content_hash": "8696db1295ed26588e2e1ac91f165070eff9c1bc57675aaf7a4b7003c812e77c",
+    "review_content_hash": "68e537dc761085477ce9d29a7d11ca5ff291c639a3cefc3793eac9635e1fb21f",
+    "review_data_hash": "ff7d39f50bd51c97f845fc0d735145d7d5c23c6cbe4e41d5e27988f3fbfa6524",
+    "resolution_proof_hash": "767f93f614a6bb27d1d87b7d622b22acb5266dcb1d144a592f58f9212cfe93e2",
+    "screenshot_sha256": "3274ee4498b64aa562c4926f9908f710507bbe0fcac61d0e6337709c853e6ebd",
+    "content_validation": "pass",
+    "version_mismatch_fields": [
+      "target_boxes"
+    ]
+  },
+  "exact_match_to_submitted_project5_working_copy": true
+}

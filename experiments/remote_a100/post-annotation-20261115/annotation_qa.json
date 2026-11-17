@@ -1,0 +1,142 @@
+{
+  "project_id": 8,
+  "tasks": 20,
+  "submitted_tasks": 20,
+  "valid_tasks": 0,
+  "invalid_tasks": [
+    {
+      "task_id": 68,
+      "errors": [
+        "pending draft requires human resolution"
+      ]
+    },
+    {
+      "task_id": 69,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 70,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 71,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 72,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 73,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 74,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 75,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 76,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 77,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 78,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 79,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 80,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 81,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 82,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 83,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 84,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 85,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 86,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    },
+    {
+      "task_id": 87,
+      "errors": [
+        "[] should be non-empty\n\nFailed validating 'minItems' in schema['allOf'][2]['then']['properties']['verified_action_region']:\n    {'minItems': 1}\n\nOn instance['verified_action_region']:\n    []"
+      ]
+    }
+  ],
+  "approved_valid": 0,
+  "episode_counts": {},
+  "application_counts": {},
+  "contrast_counts": {},
+  "functional_complete": 0,
+  "functional_partial": 0,
+  "duplicate_screenshots": 0,
+  "repeated_episodes": {},
+  "review_gate_error": "pending draft requires human resolution",
+  "coverage_gate_passed": false,
+  "phase1_structural_gate_passed": false,
+  "inference_started": false,
+  "semantic_visual_audit": "pending",
+  "all_tasks_exactly_expected": true
+}

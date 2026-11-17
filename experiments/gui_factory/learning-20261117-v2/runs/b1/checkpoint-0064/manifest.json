@@ -1,0 +1,9 @@
+{
+  "step": 64,
+  "files": {
+    "adapter_model.safetensors": "c94105046b72dd7c5a22a936ca6f4a731a67a506630391d53ef45223b077e814",
+    "adapter_config.json": "e90a2ed0afa7f133d772ea4da4b8d8fd4a659fc7c0efc0493a6641efa7915634",
+    "README.md": "2c8ff8e00b73ff07659a694e122ca7b22cbdd16964b0034dfb589cb830e1929c",
+    "state.pt": "7360566965a2d3dc131456b21d8cd0d15885505d694f9b553af7724cd92cc54b"
+  }
+}

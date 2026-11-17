@@ -1,0 +1,126 @@
+{
+  "validation_examples": 32,
+  "episode_clusters": 5,
+  "initial": {
+    "loss": 1.3209044197795314,
+    "generation": {
+      "n": 32,
+      "episodes": 5,
+      "invalid_rate": 0.8125,
+      "action_type_accuracy": 0.0625,
+      "episode_macro_action_type_accuracy": 0.06857142857142857,
+      "conditional_mean_touch_distance": null,
+      "functional_success": null,
+      "metric_scope": "offline validation, conditional coordinate error excludes invalid/non-gesture predictions; not benchmark action matching"
+    }
+  },
+  "selected": {
+    "completed": true,
+    "optimizer_steps": 64,
+    "best_validation_loss": 0.5734690570179277,
+    "selected_checkpoint": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/runs/b1/checkpoint-0064",
+    "validation_metrics": {
+      "n": 32,
+      "episodes": 5,
+      "invalid_rate": 0.0,
+      "action_type_accuracy": 0.625,
+      "episode_macro_action_type_accuracy": 0.6180952380952381,
+      "conditional_mean_touch_distance": 0.4317642742157258,
+      "functional_success": null,
+      "metric_scope": "offline validation, conditional coordinate error excludes invalid/non-gesture predictions; not benchmark action matching"
+    },
+    "elapsed_training_and_final_eval_seconds": 145.27793984860182,
+    "image_exposures": 256,
+    "nonpadding_tokens": 102723,
+    "supervised_tokens": 8070,
+    "peak_gpu_memory_bytes": 8399875584,
+    "test_evaluation": false,
+    "base_weights_modified": false
+  },
+  "episode_cluster_bootstrap_action_type_95_interval": [
+    0.4838709677419355,
+    0.7575757575757576
+  ],
+  "bootstrap": "descriptive paired episode resampling,9999 percentile replicates; selected checkpoint evaluated on same validation subset; not an unbiased final-test interval",
+  "training_majority_action_type": 4,
+  "majority_type_only_validation_accuracy": 0.6875,
+  "majority_baseline_is_not_complete_action_policy": true,
+  "per_episode": {
+    "13131092047255325603": {
+      "n": 7,
+      "action_type_correct": 5,
+      "base_action_type_correct": 0,
+      "invalid": 0
+    },
+    "14964119257570835434": {
+      "n": 5,
+      "action_type_correct": 2,
+      "base_action_type_correct": 1,
+      "invalid": 0
+    },
+    "1579510489886000703": {
+      "n": 7,
+      "action_type_correct": 5,
+      "base_action_type_correct": 1,
+      "invalid": 0
+    },
+    "3773553433338569519": {
+      "n": 7,
+      "action_type_correct": 3,
+      "base_action_type_correct": 0,
+      "invalid": 0
+    },
+    "4245290634238052462": {
+      "n": 6,
+      "action_type_correct": 5,
+      "base_action_type_correct": 0,
+      "invalid": 0
+    }
+  },
+  "per_action_type": {
+    "3": {
+      "n": 5,
+      "action_type_correct": 0,
+      "invalid": 0
+    },
+    "4": {
+      "n": 22,
+      "action_type_correct": 19,
+      "invalid": 0
+    },
+    "7": {
+      "n": 1,
+      "action_type_correct": 0,
+      "invalid": 0
+    },
+    "10": {
+      "n": 4,
+      "action_type_correct": 1,
+      "invalid": 0
+    }
+  },
+  "gesture_coordinate_denominator": 19,
+  "ground_truth_gestures": 22,
+  "mean_lift_distance_conditional": 0.48724406627091116,
+  "mean_touch_pixel_distance_conditional": 560.6427743391282,
+  "typed_text_exact": [],
+  "apps_train": {
+    "com.android.chrome": 178,
+    "com.google.android.calendar": 5,
+    "com.google.android.googlequicksearchbox": 73,
+    "com.google.android.youtube": 79,
+    "com.google.android.gms": 4,
+    "com.amazon.dee.app": 12,
+    "com.android.settings": 7,
+    "com.android.vending": 13,
+    "com.google.android.apps.maps": 11,
+    "bbc.mobile.news.ww": 26,
+    "com.google.android.deskclock": 50,
+    "com.facebook.katana": 20
+  },
+  "apps_validation": {
+    "com.android.chrome": 15,
+    "com.android.vending": 13,
+    "com.google.android.googlequicksearchbox": 21
+  }
+}

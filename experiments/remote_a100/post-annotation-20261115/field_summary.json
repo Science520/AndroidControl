@@ -1,0 +1,47 @@
+{
+  "tasks": 20,
+  "submissions": 21,
+  "reviewer_ids": [
+    1
+  ],
+  "first_created_at": "2026-11-15T10:48:56.820312Z",
+  "last_updated_at": "2026-11-15T13:31:38.349259Z",
+  "visual_rectangles": 21,
+  "invalid_geometry": 0,
+  "verified_action_regions": 0,
+  "supplied_interaction_evidence": 0,
+  "episodes": {
+    "155": 3,
+    "537": 3,
+    "517": 3,
+    "437": 3,
+    "95": 3,
+    "457": 2,
+    "758": 1,
+    "336": 1,
+    "396": 1
+  },
+  "applications": {
+    "com.makemytrip": 3,
+    "com.conceptivapps.blossom": 3,
+    "com.splendapps.voicerec": 3,
+    "com.hm.goe": 3,
+    "com.google.android.calendar": 3,
+    "com.ril.ajio": 2,
+    "com.jumia.android": 1,
+    "com.mmi.maps": 1,
+    "com.google.android.apps.maps": 1
+  },
+  "human_contrast_per_task": {
+    "object": 17,
+    "attribute": 3
+  },
+  "unique_image_hashes": 20,
+  "eligible_under_frozen_schema": 0,
+  "semantic_spot_checks": [
+    68,
+    76,
+    82,
+    84
+  ]
+}

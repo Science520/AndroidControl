@@ -1,0 +1,12 @@
+{
+  "status": "not_run_pending_human_review",
+  "evaluated_examples": 0,
+  "eligible_reviewed_examples": 0,
+  "json_validity": null,
+  "coordinate_validity": null,
+  "target_hit_rate": null,
+  "point_to_target_distance": null,
+  "latency_seconds": null,
+  "peak_gpu_memory_bytes": null,
+  "full_pilot_ready": false
+}

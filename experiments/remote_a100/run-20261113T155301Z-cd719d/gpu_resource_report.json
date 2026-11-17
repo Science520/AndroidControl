@@ -1,0 +1,208 @@
+{
+  "checked_at": "2026-11-13T16:13:04.131393+00:00",
+  "designated_holders_verified": false,
+  "holders_paused": [],
+  "experiment_gpu_assignments": [],
+  "experiment_gpu_pids": [],
+  "gpu_processes_stopped": [],
+  "holders_restarted": [],
+  "restoration_status": "not_required_no_holders_or_GPU_processes_were_changed",
+  "candidate_processes": [
+    {
+      "pid": 39703,
+      "uid": 19128,
+      "command": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-u",
+        "scripts/gpu_utilization_supplement.py"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "starttime_ticks": "2754188734",
+      "gpu_environment": {},
+      "designation_verified": false,
+      "action_taken": "none",
+      "still_same_process": true
+    },
+    {
+      "pid": 39706,
+      "uid": 19128,
+      "command": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=17)",
+        "--multiprocessing-fork"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "starttime_ticks": "2754188761",
+      "gpu_environment": {},
+      "designation_verified": false,
+      "action_taken": "none",
+      "still_same_process": true
+    },
+    {
+      "pid": 39707,
+      "uid": 19128,
+      "command": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=21)",
+        "--multiprocessing-fork"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "starttime_ticks": "2754188762",
+      "gpu_environment": {},
+      "designation_verified": false,
+      "action_taken": "none",
+      "still_same_process": true
+    },
+    {
+      "pid": 39708,
+      "uid": 19128,
+      "command": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=25)",
+        "--multiprocessing-fork"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "starttime_ticks": "2754188764",
+      "gpu_environment": {},
+      "designation_verified": false,
+      "action_taken": "none",
+      "still_same_process": true
+    },
+    {
+      "pid": 39709,
+      "uid": 19128,
+      "command": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python3.13",
+        "-c",
+        "from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=11, pipe_handle=29)",
+        "--multiprocessing-fork"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/ECHO",
+      "starttime_ticks": "2754188765",
+      "gpu_environment": {},
+      "designation_verified": false,
+      "action_taken": "none",
+      "still_same_process": true
+    },
+    {
+      "pid": 26041,
+      "uid": 19128,
+      "command": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+        "-u",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/controller.py"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+      "starttime_ticks": "2912061385",
+      "gpu_environment": {},
+      "designation_verified": false,
+      "action_taken": "none",
+      "still_same_process": true
+    },
+    {
+      "pid": 87125,
+      "uid": 19128,
+      "command": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+        "-u",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+        "--cohort",
+        "surgen",
+        "--model",
+        "GigaPath",
+        "--seed",
+        "20261024",
+        "--mode",
+        "train"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+      "starttime_ticks": "2928780543",
+      "gpu_environment": {
+        "CUDA_VISIBLE_DEVICES": "1"
+      },
+      "designation_verified": false,
+      "action_taken": "none",
+      "still_same_process": true
+    },
+    {
+      "pid": 89197,
+      "uid": 19128,
+      "command": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+        "-u",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+        "--cohort",
+        "mbc",
+        "--model",
+        "GigaPath",
+        "--seed",
+        "20261024",
+        "--mode",
+        "train"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+      "starttime_ticks": "2929184622",
+      "gpu_environment": {
+        "CUDA_VISIBLE_DEVICES": "3"
+      },
+      "designation_verified": false,
+      "action_taken": "none",
+      "still_same_process": true
+    },
+    {
+      "pid": 90581,
+      "uid": 19128,
+      "command": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+        "-u",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+        "--cohort",
+        "surgen",
+        "--model",
+        "Virchow",
+        "--seed",
+        "20261022",
+        "--mode",
+        "train"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+      "starttime_ticks": "2929256639",
+      "gpu_environment": {
+        "CUDA_VISIBLE_DEVICES": "2"
+      },
+      "designation_verified": false,
+      "action_taken": "none",
+      "still_same_process": true
+    },
+    {
+      "pid": 93090,
+      "uid": 19128,
+      "command": [
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/runtime/venvs/pda_survival/bin/python",
+        "-u",
+        "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder/experiments/tea_graph_survival_v1/worker.py",
+        "--cohort",
+        "mbc",
+        "--model",
+        "Virchow",
+        "--seed",
+        "20261022",
+        "--mode",
+        "train"
+      ],
+      "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+      "starttime_ticks": "2929476696",
+      "gpu_environment": {
+        "CUDA_VISIBLE_DEVICES": "0"
+      },
+      "designation_verified": false,
+      "action_taken": "none",
+      "still_same_process": true
+    }
+  ],
+  "allocation_status": "blocked_pending_explicit_designation_and_allocation",
+  "tmux_panes": "ac_prepare:bash pid=118652 command=bash\nac_prepare:review_service pid=118656 command=python\nac_prepare:reports pid=121241 command=bash\nclinical:node pid=75311 command=node\n"
+}

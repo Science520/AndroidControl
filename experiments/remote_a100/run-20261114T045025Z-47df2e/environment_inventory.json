@@ -1,0 +1,18 @@
+{
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "executable": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/anaconda3/bin/python",
+  "packages": {
+    "torch": "2.13.0+cu126",
+    "torchvision": "0.28.0+cu126",
+    "transformers": null,
+    "accelerate": null,
+    "huggingface_hub": "2.3.0",
+    "safetensors": "0.8.0",
+    "Pillow": "12.0.0"
+  },
+  "inference_environment_exists": false,
+  "torch_imported": false,
+  "cuda_context_created": false,
+  "native_processor_smoke_tests": "not_run_weights_absent",
+  "review_environment_modified": false
+}

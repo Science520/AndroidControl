@@ -1,0 +1,31 @@
+{
+  "code_revision": "f7e50713d1e8f6ae832e8fa40eb2b321a1e089e4",
+  "files": {
+    "learning-20261117-v2/scripts/write_reports.py": "d56cd5a6c4221f192d81a2d8a4778a8992b538f6c23aa4a7ba69e1a358d3204e",
+    "learning-20261117-v2/scripts/finish.py": "8974b5457ced04abc1711c962b246f101a73a370e0da3ab21178e3e2d5323990",
+    "learning-20261117-v2/scripts/freeze.py": "a43a1ceb1741140b43d30a46f564b3770331b9bb4123c410b3de1755bd50c802",
+    "learning-20261117-v2/scripts/validate_pool.py": "68e3b73d287a80141c4f69ecc58cc95714e5a4fccc08b1e40020a1f26fd6dfe4",
+    "learning-20261117-v2/scripts/train_bc.py": "1a5b02d528a7b3008eee8a93a207d642c34ec3fc4005bb34e642cbbcb96b8823",
+    "learning-20261117-v2/scripts/test_actions.py": "12692a25b856335a90c6e66d7457b154eb10f019329cbb1a04ff86b5fcff914b",
+    "learning-20261117-v2/scripts/acquire_aitw.py": "f64d308b237badda783f05af243e62d39e5cf0c96d4f8375eed9754eee4176b4",
+    "learning-20261117-v2/scripts/pipeline.sh": "e670c6ac9f98eda51c93f5a7cb55fcb405db889bbc9a8ca5134aeac2918b875d",
+    "learning-20261117-v2/scripts/acquire.sh": "3146db68af2d4dcf529863cc4d2eeff764be240cdb230365efff31f6082c1c45",
+    "learning-20261117-v2/scripts/run_training.sh": "8c580422abd97fb67afeaffe2a16bf34e012f4efa49a1145ccddffa26ca8d42b",
+    "learning-20261117-v2/protocol.md": "aa9e339365b22bfeac147408dbbd0836cf0ce139ecd4bf552cc3c18bf527794e",
+    "learning-20261117-v2/protocol_amendment.md": "7e8118ddd1da4186d6b0072d23764018c2af51e053e6a8fd4be648b6f71e3c18",
+    "learning-20261117-v2/dependency_manifest.json": "2eabad1086e7aa8c3773fe60620dad04b825118f2d2f6266286ce6be542e9f42",
+    "learning-20261117-v2/data/eligible_validation.jsonl": "fcc8446b107ec4cb3ac9b71d1471695958a02932de6e2dfd93aca429cccb56c3",
+    "learning-20261117-v2/data/eligible_train.jsonl": "cac388a17154dfff221052516c618b53cc37a5ab37a4c6cb76f5f84f345bf5e7",
+    "learning-20261117-v2/data/eligibility.json": "c45c514bc209be08eff72554f90aebb0a64ca581e2955a3ab69d1a9316b512dd",
+    "resource_manager/capture_original_state.py": "68e78c02794c44aef805bdbaff7f47629504ca4c85c8d5f95ddef2f692283980",
+    "resource_manager/release_gpu_lease.py": "6e154a3273e30a3ff0fde54bbe60d3577285425f4331f9b31e241db5609a55a2",
+    "resource_manager/verify_restoration.py": "80a9da6035f653c9690b5f252e4646eded199738e90db9192d2f1f61016eb360",
+    "resource_manager/restore_original_tasks.py": "6e154a3273e30a3ff0fde54bbe60d3577285425f4331f9b31e241db5609a55a2",
+    "resource_manager/acquire_gpu_lease.py": "1c0575ff12bf334de20926fc6571b5b9458b41359e5b48d5638cd97a08affeab",
+    "resource_manager/registered_exec.py": "b61172d95ced265f53007cf5b1aeeae9956d1d874c12a835d04e689e51bc1b58",
+    "resource_manager/lease.py": "e5f8749f49c4cb2e54e6aefe4aeb16774c8ab4aa6f7e8f6231e28bf8b8aae923",
+    "resource_manager/test_lease.py": "b75a24280ecfbef9426c1cb8cd2a5b3b7dc95a2107b979fbd52a86301a6e0f7d"
+  },
+  "base_source_files_dirty_or_untracked": true,
+  "purpose": "exact code hashes authoritative in addition to Git HEAD"
+}

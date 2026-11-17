@@ -1,0 +1,9 @@
+{
+  "status": "completed",
+  "model_loaded": true,
+  "load_seconds": 8.934847507625818,
+  "examples": 10,
+  "gpu_name": "NVIDIA A100-SXM4-80GB",
+  "pancancer_identity_unchanged": true,
+  "holder_changes": false
+}

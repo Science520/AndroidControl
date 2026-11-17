@@ -1,0 +1,248 @@
+[
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:1",
+    "instruction_sha256": "0f20cf511f5459a20e89d6de9ea8cb3273d426dc8e9085e43505a21d61fed5bc",
+    "token_count": 32,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:0",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:0",
+    "instruction_sha256": "49194f2b90a66a0929917aa9127077dec20acd58f1fe33e0b698e20d95528630",
+    "token_count": 32,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:0",
+    "instruction_sha256": "d4ca61dfaef694b8199303a285146afead23be7e20c302daa4b5685e65af3a46",
+    "token_count": 34,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:0",
+    "instruction_sha256": "d91ce5a8c595e0e22725b8cf82f4c576836073a49842dc974e52c4ddd4129e4c",
+    "token_count": 60,
+    "truncated": false
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:2",
+    "instruction_sha256": "0f20cf511f5459a20e89d6de9ea8cb3273d426dc8e9085e43505a21d61fed5bc",
+    "token_count": 32,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:1",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:1",
+    "instruction_sha256": "49194f2b90a66a0929917aa9127077dec20acd58f1fe33e0b698e20d95528630",
+    "token_count": 32,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:1",
+    "instruction_sha256": "d4ca61dfaef694b8199303a285146afead23be7e20c302daa4b5685e65af3a46",
+    "token_count": 34,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:1",
+    "instruction_sha256": "d91ce5a8c595e0e22725b8cf82f4c576836073a49842dc974e52c4ddd4129e4c",
+    "token_count": 60,
+    "truncated": false
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:3",
+    "instruction_sha256": "0f20cf511f5459a20e89d6de9ea8cb3273d426dc8e9085e43505a21d61fed5bc",
+    "token_count": 32,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:2",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:2",
+    "instruction_sha256": "49194f2b90a66a0929917aa9127077dec20acd58f1fe33e0b698e20d95528630",
+    "token_count": 32,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:2",
+    "instruction_sha256": "d4ca61dfaef694b8199303a285146afead23be7e20c302daa4b5685e65af3a46",
+    "token_count": 34,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:2",
+    "instruction_sha256": "d91ce5a8c595e0e22725b8cf82f4c576836073a49842dc974e52c4ddd4129e4c",
+    "token_count": 60,
+    "truncated": false
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:4",
+    "instruction_sha256": "0f20cf511f5459a20e89d6de9ea8cb3273d426dc8e9085e43505a21d61fed5bc",
+    "token_count": 32,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:3",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:3",
+    "instruction_sha256": "49194f2b90a66a0929917aa9127077dec20acd58f1fe33e0b698e20d95528630",
+    "token_count": 32,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:3",
+    "instruction_sha256": "d4ca61dfaef694b8199303a285146afead23be7e20c302daa4b5685e65af3a46",
+    "token_count": 34,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:3",
+    "instruction_sha256": "d91ce5a8c595e0e22725b8cf82f4c576836073a49842dc974e52c4ddd4129e4c",
+    "token_count": 60,
+    "truncated": false
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:5",
+    "instruction_sha256": "0f20cf511f5459a20e89d6de9ea8cb3273d426dc8e9085e43505a21d61fed5bc",
+    "token_count": 32,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:4",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:4",
+    "instruction_sha256": "d4ca61dfaef694b8199303a285146afead23be7e20c302daa4b5685e65af3a46",
+    "token_count": 34,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:4",
+    "instruction_sha256": "d91ce5a8c595e0e22725b8cf82f4c576836073a49842dc974e52c4ddd4129e4c",
+    "token_count": 60,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:5",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:5",
+    "instruction_sha256": "d4ca61dfaef694b8199303a285146afead23be7e20c302daa4b5685e65af3a46",
+    "token_count": 34,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:6",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:6",
+    "instruction_sha256": "d4ca61dfaef694b8199303a285146afead23be7e20c302daa4b5685e65af3a46",
+    "token_count": 34,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:7",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:7",
+    "instruction_sha256": "d4ca61dfaef694b8199303a285146afead23be7e20c302daa4b5685e65af3a46",
+    "token_count": 34,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:8",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:8",
+    "instruction_sha256": "d4ca61dfaef694b8199303a285146afead23be7e20c302daa4b5685e65af3a46",
+    "token_count": 34,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:9",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:10",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:11",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:12",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:14",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:15",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:16",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:17",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:18",
+    "instruction_sha256": "e987ed57cdf685c91a4a7ab71721749e0211467ca2c651e9dd99f90c9fac49b9",
+    "token_count": 46,
+    "truncated": false
+  }
+]

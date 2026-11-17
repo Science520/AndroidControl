@@ -1,0 +1,18 @@
+{
+  "protocol_version": "native-processed-point-v1",
+  "parser_sha256": "8adffadf9a71ce805151329ced8c2a0db40a2b27c5912bf364ad7ae6a0bf5915",
+  "prompt_template_sha256": "5b752130ccfb276aff29a759b2290f37dd78ea04caf9d49fb81b47c2db581cd3",
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "transformers_version": "4.51.3",
+  "torch_version": "2.6.0+cu124",
+  "coordinate_convention": "continuous absolute processed-image pixels; top-left origin; 0<=x<width,0<=y<height",
+  "min_pixels": 200704,
+  "max_pixels": 1003520,
+  "do_sample": false,
+  "num_beams": 1,
+  "max_new_tokens": 128,
+  "seed": 13,
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "status": "frozen candidate; generation unvalidated"
+}

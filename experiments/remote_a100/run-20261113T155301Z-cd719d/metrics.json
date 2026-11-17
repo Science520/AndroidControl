@@ -1,0 +1,74 @@
+{
+  "qwen25_vl_3b": {
+    "status": "not_evaluated",
+    "evaluated_groups": 0,
+    "target_hit_rate": null,
+    "pair_joint_accuracy": null,
+    "intent_switch_accuracy": null,
+    "paraphrase_consistency": null,
+    "invalid_action_rate": null,
+    "abstention_rate": null,
+    "per_contrast_type": null,
+    "episode_cluster_bootstrap": null,
+    "blockers": [
+      "no_completed_human_self_review",
+      "model_weights_not_downloaded",
+      "GPU_allocation_unverified",
+      "inference_environment_and_native_adapters_not_smoke_validated"
+    ]
+  },
+  "qwen25_vl_7b": {
+    "status": "not_evaluated",
+    "evaluated_groups": 0,
+    "target_hit_rate": null,
+    "pair_joint_accuracy": null,
+    "intent_switch_accuracy": null,
+    "paraphrase_consistency": null,
+    "invalid_action_rate": null,
+    "abstention_rate": null,
+    "per_contrast_type": null,
+    "episode_cluster_bootstrap": null,
+    "blockers": [
+      "no_completed_human_self_review",
+      "model_weights_not_downloaded",
+      "GPU_allocation_unverified",
+      "inference_environment_and_native_adapters_not_smoke_validated"
+    ]
+  },
+  "smolvlm2_2p2b": {
+    "status": "not_evaluated",
+    "evaluated_groups": 0,
+    "target_hit_rate": null,
+    "pair_joint_accuracy": null,
+    "intent_switch_accuracy": null,
+    "paraphrase_consistency": null,
+    "invalid_action_rate": null,
+    "abstention_rate": null,
+    "per_contrast_type": null,
+    "episode_cluster_bootstrap": null,
+    "blockers": [
+      "no_completed_human_self_review",
+      "model_weights_not_downloaded",
+      "GPU_allocation_unverified",
+      "inference_environment_and_native_adapters_not_smoke_validated"
+    ]
+  },
+  "uitars15_7b": {
+    "status": "not_evaluated",
+    "evaluated_groups": 0,
+    "target_hit_rate": null,
+    "pair_joint_accuracy": null,
+    "intent_switch_accuracy": null,
+    "paraphrase_consistency": null,
+    "invalid_action_rate": null,
+    "abstention_rate": null,
+    "per_contrast_type": null,
+    "episode_cluster_bootstrap": null,
+    "blockers": [
+      "no_completed_human_self_review",
+      "model_weights_not_downloaded",
+      "GPU_allocation_unverified",
+      "inference_environment_and_native_adapters_not_smoke_validated"
+    ]
+  }
+}

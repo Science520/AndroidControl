@@ -164,3 +164,101 @@ Running record of work done on this project. Append entries; preserve prior hist
 ## 2026-11-14 15:08 UTC — GitHub upload completed
 - **Completed:** Verified dedicated SSH repository access after the user registered the public key. Fetched main, confirmed no remote divergence, and pushed a01efff (validated code/adjudication update) and ee396b7 (server authentication setup) to Science520/AndroidControl main.
 - **Preserved:** Uncommitted runtime evidence, model files, private backups, and all GPU/Pancancer processes remain untouched.
+
+## 2026-11-14T15:19:30.033065+00:00 — prospective grounding review prepared
+- **Completed:** Created Project 8 (tasks 68–87) for 20 source-verified candidates from 9 new episodes and 9 application packages, excluding all prior development/pilot episodes and their exact-image clusters. Visual-target and independently verified action regions are distinct; no boxes or predictions prefilled.
+- **Files:** experiments/remote_a100/prospective-grounding-20261114T153500Z/ contains preregistered protocol, region JSON Schema, source-only previous-miss review, candidate/coverage manifests, read-only review validator/tests and Label Studio receipts.
+- **Validation:** 15 contract tests pass; unsubmitted real export fails review gate. All 425 historical files, 78 source files and Projects 1–7 contents unchanged. Original 10/10 validity and 7/10 hits preserved.
+- **Status:** Awaiting human submissions at http://127.0.0.1:8081/projects/8/data/. Only 20 candidates available toward target 25; 9 episode clusters, human contrast/functional coverage pending. No inference, downloads, training, GPU/Pancancer/holder changes or service restart.
+
+## 2026-11-15T10:57:39.177685+00:00 — prospective form status fix
+- **Changed:** Project 8 now allows visually_identified and not_testable together via independent checkboxes. New versioned schema/export adapter preserves legacy single-choice records and separates explicit visual identification from action testability.
+- **Files:** experiments/remote_a100/prospective-form-fix-20261115/ contains amendment, configuration, validator, seven passing regression tests, backup and preservation receipts.
+- **Preserved:** All tasks, annotations, drafts, predictions, other project records and original preparation artifacts unchanged. No inference, GPU/Pancancer changes or threshold changes; waiting for human review.
+
+## 2026-11-15T13:39:19.474391+00:00 — post-annotation pipeline blocked by human QA
+- **Completed:** Exported Project 8 in tmux and sealed checkpoint f6e92b47d4f6d27583402c847b103502e40c02010e928b6ef2442a0afffc4e19. 20 submitted tasks/21 annotations, 21 valid blue rectangles, exact images/instructions verified.
+- **Gate:** All submissions select partial functional coverage without any verified action region/evidence; Task 68 has annotations 57/58 plus a draft. Task 76 search-bar versus search-icon wording flagged. No automatic corrections or approvals.
+- **Files:** experiments/remote_a100/post-annotation-20261115/ contains six requested reports, field diagnostics, protocol hold manifest, private backup and immutable checkpoint.
+- **State:** Development inference, sealed pilot, model comparison and training not run. Historical hashes and database content unchanged; no GPU/Pancancer/holder actions. Await human reconciliation, then a new checkpoint.
+
+## 2026-11-15 16: reconciliation of Project8 visual-only annotations
+- **What changed / was done:** Created versioned user-authorized reconciliation without altering any21 native submissions, draft106, task data or blue rectangles. Task68 selects58 explicitly; Task76 needs_context; all20 final functional_coverage values not_assessed. Added explanatory Project8 form headings only.
+- **Files:** experiments/remote_a100/project8-reconciliation-20261115T161123Z/ (report, comparison, immutable checkpoint, adapter, tests, backup and preservation checks).
+- **Result:**19 approved across9 episodes/9 apps,16 object/3 attribute; coverage passes,0 verified action regions.10 tests passed. Canonical checkpoint `2da30070ea505185c9c4c4434e039358a73f8b3b2893a9fa8f857af8624181e5`. Native Label Studio values remain historical; use canonical_development.json. No inference/training or GPU changes; explicit next-stage authorization required.
+
+## 2026-11-17 — GUI factory inventory, adapters and bounded feature pilot
+- **Changes:** Started experiments/gui_factory with immutable dataset acquisition receipts, source-preserving AndroidControl/AMEX/Uni-GUI adapters, episode/test exclusion guards, SQLite dependency queue and six persistent tmux worker classes. Only the verified artificial gpu_utilization_supplement process was stopped; no genuine research process was signaled or restarted. Four A100s visible, fifth unavailable; personal quota unverifiable, source downloads bounded.
+- **Results:** 40 local AndroidControl episodes from one partial shard; all 33 nonreserved observations are official test, so no eligible local training data. Imported AMEX publisher sample and four Uni-GUI episodes (~16.2 MB source payload total). 41-step representation pilot produced 41 image/41 text/92 region/35 temporal vectors on one A100 with verified local Qwen weights. 11 adapter/queue tests pass.
+- **Correction:** Teacher attempt1 failed after generation due to unary-minus precedence in entropy logging; failure log and exact code preserved. Fixed parentheses and added immediate generated-token/raw-text writes before diagnostics. No prompt/parser/threshold tuning. First failed batch's unpersisted outputs are unavailable; no fabricated recovery. Retry recorded separately.
+- **Files:** experiments/gui_factory/scripts, datasets, registry, queue, runs, logs. Model inference remains separate from human annotation and sealed pilot evaluation. Student training gated by valid splits.
+
+## 2026-11-17 — bounded GUI data-factory release completed
+- **Artifacts:** experiments/gui_factory/README.md and all requested inventory, allocation, pipeline, representation, relation, annotation-queue and training-readiness reports; static artifact manifest and immutable release snapshot.
+- **Observed:**41 sample steps/five episodes;41 image/41 instruction/92 region/35 temporal embeddings;8 valid machine teacher candidates (not verified hits);406 evidence-channel-separated relations;10 blind human-review tasks prepared, not imported into existing projects.19 contract tests and74 common-schema records validated.1,438 historical files and all prior Label Studio task/submission/draft/prediction rows unchanged.
+- **Limits:** Four visible A100s, fifth unavailable; quota unknown,16.17 MB source payload acquired, no model download. Existing official train episodes are reserved, remaining local AndroidControl is test, so zero student updates and no pilot release. Source step gap preserved. Exact Weasel/gradient utility/ANN scaling and large training remain future gated work.
+- **Persistence:** gui_factory, gui_embeddings, gui_teacher, gui_relations, gui_training, gui_evaluation tmux workers remain idle-ready; CPU monitor records utilization. No dummy GPU workloads restarted.
+
+## 2026-11-17 — source-backed learning preparation and GPU leases
+- **Changed:** Added versioned AITW acquisition and eligibility audits, Qwen3B PEFT LoRA training script, and resource_manager with private snapshots, idle-only locking, PID/start-time identities, child registration, independent watchdog and restoration verification. Busy preemption fails closed without a validated workload-specific checkpoint adapter.
+- **Evidence:** Four idle A100s visible. Official Google Research README confirms CC BY4 dataset licensing; source generation/MD5/CRC verified. Corrected initial image import after official visualization code established raw RGB format; failed attempt log retained. Acquisition bounded at2GiB/750 complete episodes; no official-test data used for model input.
+- **Status:** Data acquisition running in tmux. Training code prepared, no student update yet. Previous factory release, reserved annotations and model weights remain unchanged. PEFT0.15.2 installed into a separate dependency directory; original environments unchanged.
+
+## 2026-11-17 — AITW source expansion and failed first split gate
+- **Observed:** Acquired25 checksum-verified General shards,1,317,545,020 bytes,799 complete episodes;334 incomplete episodes excluded. Before perceptual filtering:632 train/72 validation episodes. Whole-episode duplicate quarantine leaves198 train steps/33 episodes and15 validation steps/2 episodes, failing the preregistered16-step/3-episode validation minimum.
+- **Preserved:** Failed round under experiments/gui_factory/learning-20261117 with immutable failed_round_manifest.json; no student predictions or updates generated. All286 previous factory-release files and1,438 historical files still match hashes. Six lease and four action-schema tests pass; owner-crash watchdog recovery verified using only CPU children.
+- **Next version:** learning-20261117-v2 extends ascending whole-shard acquisition to at most1500 complete episodes within the same2GiB cumulative payload budget, reusing verified source files. Duplicate and train/validation eligibility criteria are unchanged. Persistent queue runs validation then leased smoke/B1 only if gates pass.
+
+## 2026-11-17 — second acquisition completed; training safeguards refined
+- **Observed:** Second round reached the cumulative2GiB source budget at46 complete shards and2,146,460,533 bytes;1,154 complete source episodes/1,805 seen. Original verified shards/images reused through hard links; no second full download. Pixel-exact RGB-to-PNG verification and duplicate/split audit are running before training.
+- **Code:** Version2 training runner records every screenshot exposure, processor grid, nonpadding/supervised tokens, requires finite nonzero gradients and asserts only LoRA parameters are trainable. Frozen code/input hashes are checked at each launch. Added separate dependency hash manifest and automatic report refresh on successful completion.
+- **Lease correction:** Released/recovered leases now return their existing restoration receipt idempotently; explicit later verification writes a separate audit instead of overwriting a completed receipt. Six lease tests pass after this correction. No student updates yet.
+
+## 2026-11-17 — first real Qwen LoRA baseline completed
+- **Data:** Version2 passed the unchanged gate with478 training examples/53 episodes/12 activity packages and49 validation examples/5 episodes/3 packages. Complete AITW source acquisition:1,154 episodes across46 checksum-verified shards. Prior pilot/dev and33 AndroidControl test observations remain excluded.
+- **Training:** Smoke2 updates completed. Its first restoration check failed; original failed telemetry was not retained by controller v1, but the independent watchdog verified idle recovery. Preserved exception logs and documented this limitation. Versioned controller v2 adds consecutive idle samples, immutable per-attempt receipts and serialized idempotent recovery; seven tests pass. Model/data/prompt/optimizer settings remained frozen.
+- **B1 results:**64 optimizer updates,256 exposures/248 unique screenshots,102,723 nonpadding and8,070 supervised tokens; peak7.82GiB. Validation32 examples/five episodes:32 valid outputs,20 correct action types (62.5%), below68.75% majority-type comparator; conditional mean touch error0.4318 on19/22 gesture targets. Loss1.3209→0.5735. Single-seed validation only; no functional-success or algorithmic-improvement claim, no official-test or sealed-pilot evaluation.
+- **Selection gate:** SciPy/HiGHS reference budget feasible; distinct instruction selection infeasible because456 screenshots each have only one distinct source instruction. Four solver tests pass. B2/B3 and relational controlled training deferred pending a verified overcomplete instruction pool; raw coordinate variation is not treated as complementary intent.
+- **Annotation/resources:** Created Project9 with10 blind source-conflict tasks, zero annotations/predictions, no automatic training admission. Existing8 projects/87 tasks/77 annotations/1 draft/25 predictions unchanged. Remote service remains on8080 (user local forward8081), no restart. Both GPU runs have verified restoration; all four visible GPUs idle, no genuine original workload displaced. Persistent workers remain ready.
+- **Files:** experiments/gui_factory/learning-20261117-v2/reports, runs, selection, annotation_queue, execution_amendment_01*; resource_manager/v2. Original factory release and failed data round retained.
+
+## 2026-11-17 — original Pancancer restoration audit
+- **What was done:** Audited private manifest without exposing environment values, original launchers/configuration/logs, checkpoint history, and live processes. Independently validated all 42 task completions, 210 model/result hashes, 1,260 inner histories, source hashes, and historical resume checkpoints.
+- **Files:** experiments/gui_factory/reports/pancancer_current_state_and_restoration.md and pancancer_audit_20261117/{audit.py,audit.log,evidence.json}.
+- **Result:** Both interrupted UNI2 tasks resumed on November 14 and completed normally (Surgen 12:16 UTC, MBC 14:03 UTC); controller summary completed at 14:03:59 UTC. No unfinished original workload remains. No process restarted/signaled, checkpoint overwritten, or GPU holder created. Four GPUs remain idle.
+
+## 2026-11-17 — full-pass B1 budget registered after engineering run
+- **Reason:** The sealed64-update run covered only256/478 examples (about0.54 passes). To fulfill a complete bounded baseline, registered a separate fresh-initialization three-pass run before its predictions:1,434 exposures,359 updates, final microbatch2. This is an explicit development-budget revision after the engineering result, not a claim that the expanded budget was preregistered before earlier outcomes.
+- **Preserved/changed:** Same data split, source labels, prompt, processor, model revision, LoRA and optimizer hyperparameters; linear schedule spans359 updates, checkpoint/validation at120/240/359. No source/test/pilot change. Reuse identical frozen-base generation with source hashes; recompute initial loss. All prior metrics/checkpoints remain immutable.
+- **Files:** experiments/gui_factory/learning-20261117-b1-full/ protocol, frozen inputs, train_bc.py, persistent queue job11 and controller-v2 lease. New common-schema AITW adapter exports527 already eligible records without modifying training inputs; separate immutable datasets/aitw_learning_v2 manifest.
+
+## 2026-11-17 — partial GPU holder restoration inspection
+- **What was done:** Inspected original private holder manifest/environment, actual source and parent/child lifecycle; checked B1 process, UUID allocation and terminal progress without changing any workload.
+- **Result:** Original service is an all-GPU artificial matrix-multiplication load generator with no supported subset option; not restarted under user conditions. No approved scheduler interface available; GPUs1–3 remain idle pending reservation mechanism details. B1 naturally completed359 updates at09:08:44 UTC; launcher verified GPU restoration.
+- **File:** experiments/gui_factory/reports/partial_gpu_holder_restoration.md. No holder copies, new training, signals or checkpoint/log edits.
+
+## 2026-11-17 — three-pass B1 completed and sealed
+- **Observed:**359 optimizer updates,1,434 exposures (each478 training example exactly3x),574,371 nonpadding and44,523 supervised tokens. Selected step359 by the frozen validation-loss rule; loss0.538890. Peak7.82GiB; training+final evaluation480.79s, excluding initialization and initial loss.32/32 valid outputs;17/32 correct action types (53.125%), below68.75% majority-type comparator. No functional/task-success or relational-superiority claim; no final-test or sealed-pilot use.
+- **Verification:** All three full-run adapter/checkpoint hashes and optimizer/scheduler/Python/NumPy/Torch/CUDA RNG states verified. Exact three-exposure guard passed. Full-budget selection solver again finds no distinct instruction selection under exact quotas. GPU controller-v2 release verified consecutive idle samples; all four visible GPUs idle, no genuine original workload displaced.
+- **Release:** experiments/gui_factory/learning-20261117-b1-full/artifact_manifest.json ID73b1cf27a3a5ae44d97234f62d533760ebf2880bf4a62a818074e90d8ab0e24f. Earlier engineering release IDc4674aabfc780693aba78412b54bc1ecd39da39aef27f37b884029d44821ed08 remains immutable. Common-schema source export527 records sealed separately. Project9 contains10 blind visual-only source-review tasks; existing records unchanged.
+- **Deferred:** B2/B3/relational experiments require a verified overcomplete instruction pool; busy-workload preemption requires controller-specific adapters. Current workers/annotation service persist in tmux; no additional GPU job scheduled and no dummy workloads restarted.
+
+## 2026-11-17 — historical GPU holder forensic investigation
+- **What was done:** Compared November13 raw nvidia-smi/compute-app snapshots with November14 private process identities, archived source, ECHO October launch history and November17 stop receipt.
+- **Result:** Confirmed39703 as the October24 ECHO artificial-load parent and35862 as its November14 replacement. Holder was suspended during the November13 high-utilization scientific training snapshot. One global parent/four children; no subset, UUID or reservation-only mode. Official reservation mechanism remains unidentified; PID namespace mapping is not proven.
+- **File:** experiments/gui_factory/reports/historical_gpu_holder_forensic_report.md. No existing process or completed B1/Pancancer artifact changed.
+
+## 2026-11-17 — exact original holder restored after B1
+- **Result:** Original ECHO supervisor restored as PID4148, workers4150–4153 on GPUs0–3;545MiB and88% observed each. Original115-variable environment, argv, cwd, source hash and supervision verified; repeated restore produced no duplicate. No B1/Pancancer rerun or interruption. All65 frozen full-B1 artifacts unchanged.
+- **Changes:** Added resource_manager/v3 with explicit suspension ledger, separate release/restoration states, idempotent recovery and independent retrying watchdog; default CLI wrappers route to v3, prior wrapper bytes archived. Nine safety tests pass. Idle queue workers migrated to versioned jobs_v3.py so declared GPU jobs require leases; same tmux session names restored after a recorded session-exit migration failure.
+- **Report:** experiments/gui_factory/learning-20261117-b1-full/reports/original_gpu_holder_restoration.md. Historical reports, checkpoints and logs preserved; new policy supersedes no-holder-restoration for this exact user-authorized service.
+
+## 2026-11-17 — retrospective B1 diagnosis and new relational authoring queue
+- Verified frozen B1 artifacts; 32 saved predictions gave 39.89% balanced accuracy and 34.67% supported-class macro-F1. Generated per-class diagnostics and original-screen gallery without GPU use.
+- Verified 46 AITW source shards; 275 objects remain cataloged. No new payload acquired without confirmed personal quota. All five existing eligible validation episodes already contributed to selection.
+- Project 10 holds 100 train-only authoring tasks across 49 episodes and 12 apps. Exact-budget CPU solver again ruled out a distinct instruction selection in the current eligible pool; no training launched. Reports: experiments/gui_factory/relational-expansion-20261117/REPORT.md.
+
+## 2026-11-17 — Git snapshot of current project
+- **What changed / was done:** Prepared a local Git snapshot of current GUI factory code, experiment artifacts, training checkpoints and remote evaluation records, respecting existing ignore rules.
+- **Why:** User requested committing the current project contents.
+- **Validation:** Reviewed repository status, file sizes and common credential patterns. No code behavior changed or experiments rerun for this snapshot.

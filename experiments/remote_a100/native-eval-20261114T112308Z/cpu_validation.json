@@ -1,0 +1,88 @@
+{
+  "synthetic_transform_tests": [
+    {
+      "original_size": [
+        560,
+        840
+      ],
+      "processed_size": [
+        560,
+        840
+      ],
+      "grid": [
+        1,
+        60,
+        40
+      ],
+      "landmarks_passed": 4
+    },
+    {
+      "original_size": [
+        1080,
+        2400
+      ],
+      "processed_size": [
+        672,
+        1484
+      ],
+      "grid": [
+        1,
+        106,
+        48
+      ],
+      "landmarks_passed": 4
+    },
+    {
+      "original_size": [
+        2400,
+        1080
+      ],
+      "processed_size": [
+        1484,
+        672
+      ],
+      "grid": [
+        1,
+        48,
+        106
+      ],
+      "landmarks_passed": 4
+    },
+    {
+      "original_size": [
+        301,
+        499
+      ],
+      "processed_size": [
+        364,
+        588
+      ],
+      "grid": [
+        1,
+        42,
+        26
+      ],
+      "landmarks_passed": 4
+    },
+    {
+      "original_size": [
+        84,
+        112
+      ],
+      "processed_size": [
+        392,
+        532
+      ],
+      "grid": [
+        1,
+        38,
+        28
+      ],
+      "landmarks_passed": 4
+    }
+  ],
+  "roundtrip_landmarks_passed": 20,
+  "invalid_outputs_rejected": 11,
+  "cuda_initialized": false,
+  "full_model_loaded": false
+}

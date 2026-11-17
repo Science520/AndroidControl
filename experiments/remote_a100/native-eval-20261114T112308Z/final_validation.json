@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-11-14T11:27:48.661437+00:00",
+  "annotations_unchanged_after_inference": 10,
+  "comparison_excludes_only_volatile_display_field": "created_ago; original failed full-object check preserved in seal.log",
+  "image_hashes_verified": 10,
+  "gpu0_contexts_released": true,
+  "figure_inspected_by_assistant": "overview.png inspected; ten correctly matched original screenshots and green human boxes, INVALID labels, no inferred model points",
+  "human_model_output_inspection": "not yet performed",
+  "protocol_status": "failed strict output format on all ten responses"
+}

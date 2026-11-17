@@ -1,0 +1,265 @@
+{
+  "kind": "bounded-b1-completion",
+  "files": [
+    {
+      "path": "runs/b1/config.json",
+      "sha256": "141426c1d2169949da537f6f2ae2ac89aeb0833f7dd6f392c05dee61c0910908",
+      "bytes": 13012
+    },
+    {
+      "path": "runs/b1/initial_predictions.jsonl",
+      "sha256": "5a914c88c129f7650b2d054e7fb3a73189c532055cfa5b8d4f0da95e65849445",
+      "bytes": 9479
+    },
+    {
+      "path": "runs/b1/exposures.jsonl",
+      "sha256": "693b6b3be63e5f4da7ebc0a8d47ae3ebe7ed458c26f5de727c7c18e8fce035f4",
+      "bytes": 73245
+    },
+    {
+      "path": "runs/b1/selected_predictions.jsonl",
+      "sha256": "d067cb500076a87be6df814d62b5ff7dc33e3cc115d870d676e678ca02b35fcb",
+      "bytes": 13649
+    },
+    {
+      "path": "runs/b1/initial_validation.json",
+      "sha256": "15e3d5cd4f10b9f12064aa3e50962ae0d27a1bb6dff1581d63b44ac46a193e98",
+      "bytes": 435
+    },
+    {
+      "path": "runs/b1/result.json",
+      "sha256": "9a98c51881f7ad9c2fae81753c8e522d4a83c021be04b4dbc3556a57d14a8520",
+      "bytes": 945
+    },
+    {
+      "path": "runs/b1/training.jsonl",
+      "sha256": "d37ebb19f78237568b20621510195a3a7155a27a5ccce3956f784a7a98cab477",
+      "bytes": 16642
+    },
+    {
+      "path": "runs/smoke/config.json",
+      "sha256": "9c48d4b80f111b193a86513449cd7a816f3486d9177552cccac56bfd257a15e7",
+      "bytes": 4660
+    },
+    {
+      "path": "runs/smoke/exposures.jsonl",
+      "sha256": "b09ad9d4206eafffdf615206165143cf73ee8d6530abfc4add4f7515678536c7",
+      "bytes": 1139
+    },
+    {
+      "path": "runs/smoke/initial_validation.json",
+      "sha256": "f44668fa9965072a161ed1d7a3d27cafefbc6f34579f3a0498e6bc74de7d3a0d",
+      "bytes": 55
+    },
+    {
+      "path": "runs/smoke/result.json",
+      "sha256": "d3db6aa956777f402406cd585bb5864c225ce52d9b5942119984d68f1a856fc2",
+      "bytes": 553
+    },
+    {
+      "path": "runs/smoke/training.jsonl",
+      "sha256": "3aed547194ba5788ae129ad9c0c17a07e2f7875c18a2356fa9e9207f8046342e",
+      "bytes": 517
+    },
+    {
+      "path": "runs/smoke/checkpoint-0002/adapter_model.safetensors",
+      "sha256": "7d58e416caf9dc907558cf256e2c348cf1ae171f6ab31ac9792e4781595bd4e1",
+      "bytes": 7391728
+    },
+    {
+      "path": "runs/smoke/checkpoint-0002/adapter_config.json",
+      "sha256": "d7a84452ebb690a9506824311a8ddf26a756c722a5afdd1a408cae1184b3c37b",
+      "bytes": 926
+    },
+    {
+      "path": "runs/smoke/checkpoint-0002/README.md",
+      "sha256": "2c8ff8e00b73ff07659a694e122ca7b22cbdd16964b0034dfb589cb830e1929c",
+      "bytes": 5248
+    },
+    {
+      "path": "runs/smoke/checkpoint-0002/state.pt",
+      "sha256": "2f089f5fdb3c545db9fa82f64766048ffeb1a90aceeddb3a605cbfb40f8a2b59",
+      "bytes": 14860258
+    },
+    {
+      "path": "runs/smoke/checkpoint-0002/manifest.json",
+      "sha256": "e5eccc2429448daf1504e2bfb6b0c7a8ddbdcc773d209ca86f21df00bd5d6dd0",
+      "bytes": 398
+    },
+    {
+      "path": "runs/b1/checkpoint-0048/adapter_model.safetensors",
+      "sha256": "68b1a0a67b0b43975faa746fa0aad41103dfddd97609a74510c95561308e025a",
+      "bytes": 7391728
+    },
+    {
+      "path": "runs/b1/checkpoint-0048/adapter_config.json",
+      "sha256": "e90a2ed0afa7f133d772ea4da4b8d8fd4a659fc7c0efc0493a6641efa7915634",
+      "bytes": 926
+    },
+    {
+      "path": "runs/b1/checkpoint-0048/README.md",
+      "sha256": "2c8ff8e00b73ff07659a694e122ca7b22cbdd16964b0034dfb589cb830e1929c",
+      "bytes": 5248
+    },
+    {
+      "path": "runs/b1/checkpoint-0048/state.pt",
+      "sha256": "db6927315d7907f027f9c90d3c82558a3813ad437246bdd1c577256231dd4618",
+      "bytes": 14860258
+    },
+    {
+      "path": "runs/b1/checkpoint-0048/manifest.json",
+      "sha256": "158c6ff560a7efc2d0266f9f31251bf6d4a9a286178666d87a513a7e06f33401",
+      "bytes": 399
+    },
+    {
+      "path": "runs/b1/checkpoint-0064/adapter_model.safetensors",
+      "sha256": "c94105046b72dd7c5a22a936ca6f4a731a67a506630391d53ef45223b077e814",
+      "bytes": 7391728
+    },
+    {
+      "path": "runs/b1/checkpoint-0064/adapter_config.json",
+      "sha256": "e90a2ed0afa7f133d772ea4da4b8d8fd4a659fc7c0efc0493a6641efa7915634",
+      "bytes": 926
+    },
+    {
+      "path": "runs/b1/checkpoint-0064/README.md",
+      "sha256": "2c8ff8e00b73ff07659a694e122ca7b22cbdd16964b0034dfb589cb830e1929c",
+      "bytes": 5248
+    },
+    {
+      "path": "runs/b1/checkpoint-0064/state.pt",
+      "sha256": "7360566965a2d3dc131456b21d8cd0d15885505d694f9b553af7724cd92cc54b",
+      "bytes": 14860258
+    },
+    {
+      "path": "runs/b1/checkpoint-0064/manifest.json",
+      "sha256": "1d121009428aede85d22e81619bca07e5ad831626a41ea72bfce6df1e62e3490",
+      "bytes": 399
+    },
+    {
+      "path": "runs/b1/checkpoint-0016/adapter_model.safetensors",
+      "sha256": "20082b59c9b0f0dc852f27f959eb4aecddcd9469e120e4b96b94399826da58d7",
+      "bytes": 7391728
+    },
+    {
+      "path": "runs/b1/checkpoint-0016/adapter_config.json",
+      "sha256": "e90a2ed0afa7f133d772ea4da4b8d8fd4a659fc7c0efc0493a6641efa7915634",
+      "bytes": 926
+    },
+    {
+      "path": "runs/b1/checkpoint-0016/README.md",
+      "sha256": "2c8ff8e00b73ff07659a694e122ca7b22cbdd16964b0034dfb589cb830e1929c",
+      "bytes": 5248
+    },
+    {
+      "path": "runs/b1/checkpoint-0016/state.pt",
+      "sha256": "0692ffd542c0709d26977ed83fd334ccbb8cd21900b17daff379b6febf5a5974",
+      "bytes": 14860258
+    },
+    {
+      "path": "runs/b1/checkpoint-0016/manifest.json",
+      "sha256": "2f6ef2c6b220b91ea65ae468f39ff6422f05144cc1a096550bf35a0ef34fd640",
+      "bytes": 399
+    },
+    {
+      "path": "runs/b1/checkpoint-0032/adapter_model.safetensors",
+      "sha256": "28bd76ee8b43bac1182efe04e3c5ce7070a5fdde0657be08299dff0d86910f26",
+      "bytes": 7391728
+    },
+    {
+      "path": "runs/b1/checkpoint-0032/adapter_config.json",
+      "sha256": "e90a2ed0afa7f133d772ea4da4b8d8fd4a659fc7c0efc0493a6641efa7915634",
+      "bytes": 926
+    },
+    {
+      "path": "runs/b1/checkpoint-0032/README.md",
+      "sha256": "2c8ff8e00b73ff07659a694e122ca7b22cbdd16964b0034dfb589cb830e1929c",
+      "bytes": 5248
+    },
+    {
+      "path": "runs/b1/checkpoint-0032/state.pt",
+      "sha256": "f431c190a2e12cabb0e3985a64ee09761d83153d3bdbafc405ccfa4a9d17915d",
+      "bytes": 14860258
+    },
+    {
+      "path": "runs/b1/checkpoint-0032/manifest.json",
+      "sha256": "c171af128572dddbb98affbe5bae9a7bc9a8e7b58c06d58f2fdfe0cfa31e4aa9",
+      "bytes": 399
+    },
+    {
+      "path": "leases/b1-v1/restoration_report.json",
+      "sha256": "df6b0db2bb9c9a5266ea8d95a86edf811c068f4341c0357ffe82501f7abc5828",
+      "bytes": 3223
+    },
+    {
+      "path": "leases/b1-v1/job.log",
+      "sha256": "739f7361a63cad5f334471f20e48eb35931de5ac47d0a7e25ac7cc4040a85750",
+      "bytes": 19282
+    },
+    {
+      "path": "leases/b1-v1/original_state.json",
+      "sha256": "67e90f2fb678e1a5bc4f1bba8c3dda2f72831b43d37bbaaa3547b007532e1a41",
+      "bytes": 2563
+    },
+    {
+      "path": "leases/b1-v1/verification-2c874cc23751468bb141ee0d1498630c.json",
+      "sha256": "df6b0db2bb9c9a5266ea8d95a86edf811c068f4341c0357ffe82501f7abc5828",
+      "bytes": 3223
+    },
+    {
+      "path": "leases/b1-v1/released.json",
+      "sha256": "153afee1bbe86afd9782e61207878fc25c30d1e1c34d468c0b0b06a6d82f6243",
+      "bytes": 97
+    },
+    {
+      "path": "leases/b1-v1/child.json",
+      "sha256": "4fa30c0f34d6c073e01dc539e8fbf3cac019961ac3eeed1507504148d64da180",
+      "bytes": 102
+    },
+    {
+      "path": "leases/b1-v1/lease.json",
+      "sha256": "04807499661423b3ec11a32a04a579e9301a4175f8ad0252981f3a606f56a965",
+      "bytes": 832
+    },
+    {
+      "path": "leases/b1-v1/lease.sha256",
+      "sha256": "7ad6500cc55a5bef60172aaf6904b96b2d68f233fa37107812bd267d4f44ce44",
+      "bytes": 65
+    },
+    {
+      "path": "leases/smoke-v1/restoration_report.json",
+      "sha256": "448ce5bada9c4a52c7c8abbbe3c22cde4a58eeec401904cb393010628f7d49be",
+      "bytes": 931
+    },
+    {
+      "path": "leases/smoke-v1/job.log",
+      "sha256": "58071fa88031cb5227ccd7a9cc909b19fd4abd42aa11be02f7b6ee97af986bf3",
+      "bytes": 1422
+    },
+    {
+      "path": "leases/smoke-v1/original_state.json",
+      "sha256": "1d1a4a7c8de36ac4ac6adbdb3492d1618fd85c69b97c166538223f76a6a3787e",
+      "bytes": 2563
+    },
+    {
+      "path": "leases/smoke-v1/recovered.json",
+      "sha256": "07a54c34c887915b616800d97fdf2e131db30e050e0a2f4b4a7a5d8127a81761",
+      "bytes": 91
+    },
+    {
+      "path": "leases/smoke-v1/child.json",
+      "sha256": "d119d0aed06888e226d279465141e6492c2b7a6ed67550f897a2a055829140a3",
+      "bytes": 102
+    },
+    {
+      "path": "leases/smoke-v1/lease.json",
+      "sha256": "887553bdbf93d68107d7c9a826aaa0f0b5c11e007dc9704f005a2cab9d38fb7d",
+      "bytes": 744
+    },
+    {
+      "path": "leases/smoke-v1/lease.sha256",
+      "sha256": "11f4651670a3c0f00d451f81eb8910d84262208b24bfefa817a2bde792d11f0c",
+      "bytes": 65
+    }
+  ]
+}

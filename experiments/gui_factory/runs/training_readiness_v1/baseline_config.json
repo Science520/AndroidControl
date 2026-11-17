@@ -1,0 +1,43 @@
+{
+  "status": "blocked_no_valid_training_validation_pool",
+  "training_records": 0,
+  "validation_records": 0,
+  "test_records_excluded": 33,
+  "unassigned_records_not_relabelled": 41,
+  "initial_objective": "frozen screenshot+instruction features -> small action-type and optional point heads, before any VLM fine-tuning",
+  "seeds": [
+    13,
+    37,
+    73
+  ],
+  "fixed_initialization": "same saved initialization hash for matched conditions at each seed",
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "schedule": "fixed cosine schedule; equal update counts"
+  },
+  "batch_size": 8,
+  "maximum_initial_updates": 100,
+  "validation_policy": "episode and exact/near-duplicate component safe; original test never used for tuning",
+  "precision": "float32 head baseline",
+  "resumable_checkpoint": [
+    "model",
+    "optimizer",
+    "scheduler",
+    "rng_states",
+    "step",
+    "manifest_hash",
+    "split_hash"
+  ],
+  "logging": [
+    "per-step loss",
+    "validation action accuracy",
+    "validation coordinate distance where licensed source targets valid",
+    "peak_memory",
+    "throughput"
+  ],
+  "training_started": false,
+  "prerequisite": "acquire valid official training episodes or pre-register an episode/duplicate-component split for unassigned corpus before inspecting predictions used as labels; record provenance separately",
+  "fine_tuning_gate": "measure actual baseline memory/throughput and data adequacy before LoRA/QLoRA/full fine-tuning"
+}

@@ -1,0 +1,8 @@
+{
+  "observed_at": "2026-11-14T09:12:26.766668+00:00",
+  "gpu_uuid": "GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b",
+  "authorization": "user requested this diagnostic on available GPU0; prior exclusive research ownership authorization",
+  "compute_apps_before": "GPU-2c2a579c-59d7-a2aa-0578-6f9130148c02, 12958\nGPU-ba0fee6a-6a1f-6333-652f-c0c2b63e274d, 12959\n",
+  "holder_action": "none; original controller owns suspension",
+  "allocation_scope": "this diagnostic only"
+}

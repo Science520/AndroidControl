@@ -1,0 +1,51 @@
+task_id,example_id,episode_id,contrast,json_valid,coordinate_valid,hit,distance_pixels,predicted_x,predicted_y,latency_seconds,peak_allocated_bytes,raw_response
+58,ac-0299abda112efe53265e33cb,1018,function,False,False,False,,,,5.207712039351463,8041218560,"```json
+{
+    ""point_2d"": [305, 912]
+}
+```"
+59,ac-10ccf5e92358f6c5607dbfb0,477,object,False,False,False,,,,0.910747904330492,8041927680,"```json
+{
+    ""point_2d"": [95, 530]
+}
+```"
+60,ac-183f94e6059387a69c4f17e6,255,object,False,False,False,,,,0.9546702653169632,8044370944,"```json
+{
+    ""point_2d"": [83, 1350]
+}
+```"
+61,ac-199a63e49dc33d80cf4e2876,557,object,False,False,False,,,,0.9671445526182652,8044371456,"```json
+{
+  ""point_2d"": [50, 130]
+}
+```"
+62,ac-19e11bc7396e132ff6fc5adb,276,attribute,False,False,False,,,,0.9216777049005032,8041928192,"```json
+{
+    ""point_2d"": [59, 603]
+}
+```"
+63,ac-1b505a6af5ddea31bb2fdca4,858,object,False,False,False,,,,0.9562786445021629,8041229824,"```json
+{
+    ""point_2d"": [305, 400]
+}
+```"
+64,ac-1d1eaefb29c60a222185ca8a,798,object,False,False,False,,,,0.9468490295112133,8043323904,"```json
+{
+    ""point_2d"": [305, 139]
+}
+```"
+65,ac-1e016ddb1faafacc7e1699ea,738,object,False,False,False,,,,0.9467384479939938,8041579520,"```json
+{
+    ""point_2d"": [350, 590]
+}
+```"
+66,ac-2fc82dfffb380caafde0bc74,135,function,False,False,False,,,,0.9585367925465107,8041927680,"```json
+{
+    ""point_2d"": [520, 130]
+}
+```"
+67,ac-32ea906595089c450f877aee,1058,object,False,False,False,,,,0.9964996799826622,8041579008,"```json
+{
+    ""point_2d"": [490, 885]
+}
+```"

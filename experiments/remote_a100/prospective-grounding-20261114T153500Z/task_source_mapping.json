@@ -1,0 +1,182 @@
+[
+  {
+    "task_id": 68,
+    "example_id": "ac-39af27a32e55d7de5dd39725",
+    "episode_id": "155",
+    "application_package": "com.makemytrip",
+    "instruction": "Click on the where to go option.",
+    "image_sha256": "5e9234fc64645e8d9b66f1deace808f42f052bee6f941d7880ec5d603db9cb22",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=68"
+  },
+  {
+    "task_id": 69,
+    "example_id": "ac-3dd127b5675c1b52bca27cd2",
+    "episode_id": "537",
+    "application_package": "com.conceptivapps.blossom",
+    "instruction": "Click on Madagascar Palm",
+    "image_sha256": "a535f4ed1e619bed3427b0a978ea617cc83f7243991a1ea70d82114306b72a82",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=69"
+  },
+  {
+    "task_id": 70,
+    "example_id": "ac-3e3c3360edfc00ece7ae6568",
+    "episode_id": "517",
+    "application_package": "com.splendapps.voicerec",
+    "instruction": "Click on three dots of Office Work recording",
+    "image_sha256": "6c94e77ecacb131bc746b93404962f26098e791258209da2ebd32565159b4da4",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=70"
+  },
+  {
+    "task_id": 71,
+    "example_id": "ac-4a10c04b2e63029252ceb860",
+    "episode_id": "437",
+    "application_package": "com.hm.goe",
+    "instruction": "Click on Add button at the bottom right of the screen",
+    "image_sha256": "1583a4f20a2da82fab59cebed3da2ce1acacfab58afa00140951a2131814b6b8",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=71"
+  },
+  {
+    "task_id": 72,
+    "example_id": "ac-520aeda86c321dcef1de14a5",
+    "episode_id": "437",
+    "application_package": "com.hm.goe",
+    "instruction": "Click on the printed denim jacket",
+    "image_sha256": "8f7054cd4656a6e97382ca11bf8e45e1b53b55bd35c371f88b56f9fa8947e653",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=72"
+  },
+  {
+    "task_id": 73,
+    "example_id": "ac-536ed30cffcf90f154d86365",
+    "episode_id": "95",
+    "application_package": "com.google.android.calendar",
+    "instruction": "Tap on general present on the screen.",
+    "image_sha256": "83a4a20e8478e0b9aad09528db0059c6f5ce5a8b0ca6f008ecfd9f59e06774cd",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=73"
+  },
+  {
+    "task_id": 74,
+    "example_id": "ac-55bfa59b9fe567975f9d9e61",
+    "episode_id": "95",
+    "application_package": "com.google.android.calendar",
+    "instruction": "Tap on the three lines present at the upper left corner of the screen.",
+    "image_sha256": "e947aa6c0b847384c75c36235d3287fe13f14c7931096cf755d8dfded5ddbd1d",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=74"
+  },
+  {
+    "task_id": 75,
+    "example_id": "ac-747feb065179c9d076f3cbbd",
+    "episode_id": "537",
+    "application_package": "com.conceptivapps.blossom",
+    "instruction": "Click on save option at the bottom of the screen",
+    "image_sha256": "097aa980dc49edd79fb3b4e73de7d93bb207faa99dd1531c69ba24938025dd61",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=75"
+  },
+  {
+    "task_id": 76,
+    "example_id": "ac-8befccd654afc44ad200aa83",
+    "episode_id": "457",
+    "application_package": "com.ril.ajio",
+    "instruction": "click on the search bar",
+    "image_sha256": "4fa120a1f9bd004c3bfd829690dedca5dcf9563894f686c3de73b385bda1ce9c",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=76"
+  },
+  {
+    "task_id": 77,
+    "example_id": "ac-8e22e5a840ff27f9f1c1b093",
+    "episode_id": "155",
+    "application_package": "com.makemytrip",
+    "instruction": "Click on the wildlife option.",
+    "image_sha256": "0f231715ed05cb9926fed92600d4a9087d034cc2d46318bfd73462cd6a2eb52c",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=77"
+  },
+  {
+    "task_id": 78,
+    "example_id": "ac-8fa4b513284707e992cb9b4b",
+    "episode_id": "758",
+    "application_package": "com.jumia.android",
+    "instruction": "Open the LenovoIdealPad Flex 5 product",
+    "image_sha256": "1d4ea1cbc92b4b50407ec08300438d00136596fa07d4d7e7148d5475fc63e6e1",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=78"
+  },
+  {
+    "task_id": 79,
+    "example_id": "ac-9e4e83454fb3e11f45610570",
+    "episode_id": "517",
+    "application_package": "com.splendapps.voicerec",
+    "instruction": "Click on Delete ",
+    "image_sha256": "6bbebc02133dbb1aa33bfb727aa2e5b369f58cfc63f5e0ccdca75eacf5ef3781",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=79"
+  },
+  {
+    "task_id": 80,
+    "example_id": "ac-a1ff725a54d9b5218d85172b",
+    "episode_id": "437",
+    "application_package": "com.hm.goe",
+    "instruction": "Click on the bag icon at the top right corner of the screen ",
+    "image_sha256": "6edd305e1e00086ba0cc221398089a53c2a4b148fa0bec30524adff46708ffb6",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=80"
+  },
+  {
+    "task_id": 81,
+    "example_id": "ac-b2e1adcdff844cab0645c99d",
+    "episode_id": "517",
+    "application_package": "com.splendapps.voicerec",
+    "instruction": "Click on Delete option",
+    "image_sha256": "c6b8d1c2187f4fa7ffecab0b96187994dca1760cfabfe24d41a280e1f7022ac5",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=81"
+  },
+  {
+    "task_id": 82,
+    "example_id": "ac-b61a23f02469a2d84b09dcf2",
+    "episode_id": "537",
+    "application_package": "com.conceptivapps.blossom",
+    "instruction": "Click on plus icon",
+    "image_sha256": "fb389ecfc1a63c8bdf3766b930f63e87dbadb31e79a1ea7a402a6503f7c760ea",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=82"
+  },
+  {
+    "task_id": 83,
+    "example_id": "ac-bf63bdd4f89c1a1021dfd07c",
+    "episode_id": "336",
+    "application_package": "com.mmi.maps",
+    "instruction": "click on the directions button",
+    "image_sha256": "96a9b40aeeb98860b3136c37e985e11ea2c2b5499dec624cf65d8385f9a108a3",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=83"
+  },
+  {
+    "task_id": 84,
+    "example_id": "ac-df253ef61e5a64034c5204a8",
+    "episode_id": "457",
+    "application_package": "com.ril.ajio",
+    "instruction": "click on the search icon",
+    "image_sha256": "13aeefaebed841fa440fe835351aa251745a8167571ebe8d866d3b961c3545b2",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=84"
+  },
+  {
+    "task_id": 85,
+    "example_id": "ac-df5435c4aed111cc14862d75",
+    "episode_id": "155",
+    "application_package": "com.makemytrip",
+    "instruction": "Click on the Traveller Stories option.",
+    "image_sha256": "e65df28a069000fa84a7d4056d896be4d680ec49ea6aee946b8d1c6bb49e628d",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=85"
+  },
+  {
+    "task_id": 86,
+    "example_id": "ac-ed80203c78fb301cc01f332e",
+    "episode_id": "396",
+    "application_package": "com.google.android.apps.maps",
+    "instruction": "Tap on the bicycle option",
+    "image_sha256": "bf7fce0b00e25218106e65f45207da78f8e516717437bed9dd0e7b14e4e078b8",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=86"
+  },
+  {
+    "task_id": 87,
+    "example_id": "ac-fa04545f3924da15dcc1b8d8",
+    "episode_id": "95",
+    "application_package": "com.google.android.calendar",
+    "instruction": "Tap on the show week number.",
+    "image_sha256": "0703299e41bf2273129343cc92802b673e8bee8b78994631405ed5305d4a7de2",
+    "url": "http://127.0.0.1:8081/projects/8/data?task=87"
+  }
+]

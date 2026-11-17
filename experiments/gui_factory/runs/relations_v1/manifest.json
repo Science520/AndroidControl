@@ -1,0 +1,121 @@
+{
+  "kind": "evidence_separated_relations_v1",
+  "representation_manifest": "071e2ed49205e67627da990e68710d9c135990631237adc8d90ad1b5a3f09c0b",
+  "metrics": {
+    "nodes": 41,
+    "edges": 406,
+    "types": {
+      "uncertain_relation": 268,
+      "temporal_dependency": 35,
+      "action_similarity": 103
+    },
+    "exact_duplicate_clusters": 0,
+    "queue_size": 10,
+    "seconds": 0.47711435705423355,
+    "confirmed_complementarity": 0,
+    "human_approved_relations": 0
+  },
+  "files": [
+    {
+      "path": "duplicate_index.json",
+      "bytes": 5423,
+      "sha256": "b98b55803e410138946bdc6c41ebb2acc76b9e1d023b7622a9bef3c45ae09012"
+    },
+    {
+      "path": "embedding_index/index.json",
+      "bytes": 12118,
+      "sha256": "141cadbf8a28a1f3602a589caecadf02bbeb5753944a284412aa116e9b35f8cb"
+    },
+    {
+      "path": "embedding_index/vectors.npy",
+      "bytes": 336000,
+      "sha256": "dc695cf4436d5b2c533c2f792131c493c1d48df56f30b91e5ed3ab5ac6d27aac"
+    },
+    {
+      "path": "human_review/README.md",
+      "bytes": 599,
+      "sha256": "331088e8f4ae06fb77eecc1559cafeccb7ee9a4c3247f25fd039a115ad5f4598"
+    },
+    {
+      "path": "human_review/images/1032b5f75b69e77b0d1e2c627073461a6345d7753dd241597133ef1df2f4eded.png",
+      "bytes": 96319,
+      "sha256": "1032b5f75b69e77b0d1e2c627073461a6345d7753dd241597133ef1df2f4eded"
+    },
+    {
+      "path": "human_review/images/2bb2ceda8470b6b494462da801bc628f165ae2cf04e0cb50d4a42a8ab8d31b90.png",
+      "bytes": 253011,
+      "sha256": "2bb2ceda8470b6b494462da801bc628f165ae2cf04e0cb50d4a42a8ab8d31b90"
+    },
+    {
+      "path": "human_review/images/395427d86f03a9d3117f84534744b48cbf294edceb7b10d92439ef9f8a18d659.png",
+      "bytes": 121629,
+      "sha256": "395427d86f03a9d3117f84534744b48cbf294edceb7b10d92439ef9f8a18d659"
+    },
+    {
+      "path": "human_review/images/64a0f15608ff46de25dd4a4c75c0c907fb08261fe2eacc18477072d675dc580e.png",
+      "bytes": 161333,
+      "sha256": "64a0f15608ff46de25dd4a4c75c0c907fb08261fe2eacc18477072d675dc580e"
+    },
+    {
+      "path": "human_review/images/6e221e3a934007d0fad729a4641eea7dc6e669f5c48a8a853d9802f6b058907a.png",
+      "bytes": 1226934,
+      "sha256": "6e221e3a934007d0fad729a4641eea7dc6e669f5c48a8a853d9802f6b058907a"
+    },
+    {
+      "path": "human_review/images/7843344ee83c0d81df9cbdc441c2ad6e42749979fd324f5a1c6d11dcabad56ff.png",
+      "bytes": 223460,
+      "sha256": "7843344ee83c0d81df9cbdc441c2ad6e42749979fd324f5a1c6d11dcabad56ff"
+    },
+    {
+      "path": "human_review/images/e0753cfc4e0887227a9159c40a3922130c903a6cb83b7c32c2b167febc9b82b8.png",
+      "bytes": 1088685,
+      "sha256": "e0753cfc4e0887227a9159c40a3922130c903a6cb83b7c32c2b167febc9b82b8"
+    },
+    {
+      "path": "human_review/images/ea807778dc33664c675b3f0aceca1e1a11546caf3e598d02999c087cf39fe708.png",
+      "bytes": 2737713,
+      "sha256": "ea807778dc33664c675b3f0aceca1e1a11546caf3e598d02999c087cf39fe708"
+    },
+    {
+      "path": "human_review/images/f83d71196a887581b240e1cf31e95419c1c162dc2ebc70637e57da875fbcef7c.png",
+      "bytes": 64832,
+      "sha256": "f83d71196a887581b240e1cf31e95419c1c162dc2ebc70637e57da875fbcef7c"
+    },
+    {
+      "path": "human_review/images/fa7ec54d0ee74a24690ec5955c1783cf36fe3e3ce790565650bd05e6c8645fc6.png",
+      "bytes": 69105,
+      "sha256": "fa7ec54d0ee74a24690ec5955c1783cf36fe3e3ce790565650bd05e6c8645fc6"
+    },
+    {
+      "path": "human_review/label_config.xml",
+      "bytes": 633,
+      "sha256": "92230650705cb6c51550bfe18adb4fec976106d443846d78154e0e651660f86f"
+    },
+    {
+      "path": "human_review/label_studio_tasks.json",
+      "bytes": 5816,
+      "sha256": "e1781612464010f1f438020c18f8d3c182ddeef47dd2065769a913efc44d4e78"
+    },
+    {
+      "path": "metrics.json",
+      "bytes": 297,
+      "sha256": "b3ea079374c22c139ae39224cdfa318eded56122d76b3c2f368ab15a53a25594"
+    },
+    {
+      "path": "prioritization.json",
+      "bytes": 25358,
+      "sha256": "fc0f35c7a013c2c0f680f37990d06e236661ef4b1041147b2823882f54042a42"
+    },
+    {
+      "path": "relations.jsonl",
+      "bytes": 220556,
+      "sha256": "dd5069afa926c6c374cd576c288b4bba310f10e200a9c7fe28dd709d5a0a2b01"
+    },
+    {
+      "path": "relations.sqlite3",
+      "bytes": 630784,
+      "sha256": "85d02ec3308d6e51114b712a862f52b3c63ac4244801186b2cd105cf6481299c"
+    }
+  ],
+  "manifest_id": "4a06b1222f22a1765f528324578c09741f9a2484ee744d957872e337671dcaef"
+}

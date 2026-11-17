@@ -1,0 +1,978 @@
+[
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:1",
+    "valid_source_elements": 9,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [
+      [
+        0.03680555555555556,
+        0.09324324324324325,
+        0.13680555555555557,
+        0.14189189189189189
+      ],
+      [
+        0.13680555555555557,
+        0.0956081081081081,
+        0.9534722222222223,
+        0.13952702702702702
+      ],
+      [
+        0.21041666666666667,
+        0.6959459459459459,
+        0.40347222222222223,
+        0.8611486486486486
+      ],
+      [
+        0.40347222222222223,
+        0.6959459459459459,
+        0.5965277777777778,
+        0.8611486486486486
+      ],
+      [
+        0.5965277777777778,
+        0.6959459459459459,
+        0.7895833333333333,
+        0.8611486486486486
+      ],
+      [
+        0.017361111111111112,
+        0.8864864864864865,
+        0.21041666666666667,
+        0.9503378378378379
+      ],
+      [
+        0.21041666666666667,
+        0.8864864864864865,
+        0.40347222222222223,
+        0.9503378378378379
+      ],
+      [
+        0.5965277777777778,
+        0.8864864864864865,
+        0.7895833333333333,
+        0.9503378378378379
+      ],
+      [
+        0.7895833333333333,
+        0.8864864864864865,
+        0.9826388888888888,
+        0.9503378378378379
+      ]
+    ],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:0",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:0",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:0",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:0",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:2",
+    "valid_source_elements": 36,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [
+      [
+        0.04236111111111111,
+        0.04864864864864865,
+        0.9569444444444445,
+        0.0972972972972973
+      ],
+      [
+        0.016666666666666666,
+        0.08817567567567568,
+        0.20972222222222223,
+        0.2097972972972973
+      ],
+      [
+        0.20972222222222223,
+        0.08817567567567568,
+        0.40347222222222223,
+        0.2097972972972973
+      ],
+      [
+        0.40347222222222223,
+        0.08817567567567568,
+        0.5965277777777778,
+        0.2097972972972973
+      ],
+      [
+        0.5965277777777778,
+        0.08817567567567568,
+        0.7895833333333333,
+        0.2097972972972973
+      ],
+      [
+        0.7895833333333333,
+        0.08817567567567568,
+        0.9833333333333333,
+        0.2097972972972973
+      ],
+      [
+        0.016666666666666666,
+        0.2097972972972973,
+        0.20972222222222223,
+        0.3314189189189189
+      ],
+      [
+        0.20972222222222223,
+        0.2097972972972973,
+        0.40347222222222223,
+        0.3314189189189189
+      ],
+      [
+        0.40347222222222223,
+        0.2097972972972973,
+        0.5965277777777778,
+        0.3314189189189189
+      ],
+      [
+        0.5965277777777778,
+        0.2097972972972973,
+        0.7895833333333333,
+        0.3314189189189189
+      ],
+      [
+        0.7895833333333333,
+        0.2097972972972973,
+        0.9833333333333333,
+        0.3314189189189189
+      ],
+      [
+        0.016666666666666666,
+        0.3314189189189189,
+        0.20972222222222223,
+        0.45304054054054055
+      ],
+      [
+        0.20972222222222223,
+        0.3314189189189189,
+        0.40347222222222223,
+        0.45304054054054055
+      ],
+      [
+        0.40347222222222223,
+        0.3314189189189189,
+        0.5965277777777778,
+        0.45304054054054055
+      ],
+      [
+        0.5965277777777778,
+        0.3314189189189189,
+        0.7895833333333333,
+        0.45304054054054055
+      ],
+      [
+        0.7895833333333333,
+        0.3314189189189189,
+        0.9833333333333333,
+        0.45304054054054055
+      ],
+      [
+        0.016666666666666666,
+        0.45304054054054055,
+        0.20972222222222223,
+        0.5746621621621621
+      ],
+      [
+        0.20972222222222223,
+        0.45304054054054055,
+        0.40347222222222223,
+        0.5746621621621621
+      ],
+      [
+        0.40347222222222223,
+        0.45304054054054055,
+        0.5965277777777778,
+        0.5746621621621621
+      ],
+      [
+        0.5965277777777778,
+        0.45304054054054055,
+        0.7895833333333333,
+        0.5746621621621621
+      ],
+      [
+        0.7895833333333333,
+        0.45304054054054055,
+        0.9833333333333333,
+        0.5746621621621621
+      ],
+      [
+        0.016666666666666666,
+        0.5746621621621621,
+        0.20972222222222223,
+        0.6962837837837837
+      ],
+      [
+        0.20972222222222223,
+        0.5746621621621621,
+        0.40347222222222223,
+        0.6962837837837837
+      ],
+      [
+        0.40347222222222223,
+        0.5746621621621621,
+        0.5965277777777778,
+        0.6962837837837837
+      ],
+      [
+        0.5965277777777778,
+        0.5746621621621621,
+        0.7895833333333333,
+        0.6962837837837837
+      ],
+      [
+        0.7895833333333333,
+        0.5746621621621621,
+        0.9833333333333333,
+        0.6962837837837837
+      ],
+      [
+        0.016666666666666666,
+        0.6962837837837837,
+        0.20972222222222223,
+        0.8179054054054054
+      ],
+      [
+        0.20972222222222223,
+        0.6962837837837837,
+        0.40347222222222223,
+        0.8179054054054054
+      ],
+      [
+        0.40347222222222223,
+        0.6962837837837837,
+        0.5965277777777778,
+        0.8179054054054054
+      ],
+      [
+        0.5965277777777778,
+        0.6962837837837837,
+        0.7895833333333333,
+        0.8179054054054054
+      ],
+      [
+        0.7895833333333333,
+        0.6962837837837837,
+        0.9833333333333333,
+        0.8179054054054054
+      ],
+      [
+        0.016666666666666666,
+        0.8179054054054054,
+        0.20972222222222223,
+        0.9395270270270271
+      ],
+      [
+        0.20972222222222223,
+        0.8179054054054054,
+        0.40347222222222223,
+        0.9395270270270271
+      ],
+      [
+        0.40347222222222223,
+        0.8179054054054054,
+        0.5965277777777778,
+        0.9395270270270271
+      ],
+      [
+        0.5965277777777778,
+        0.8179054054054054,
+        0.7895833333333333,
+        0.9395270270270271
+      ],
+      [
+        0.7895833333333333,
+        0.8179054054054054,
+        0.9833333333333333,
+        0.9395270270270271
+      ]
+    ],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:1",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:1",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:1",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:1",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:3",
+    "valid_source_elements": 21,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [
+      [
+        0.0,
+        0.024324324324324326,
+        1.0,
+        0.08513513513513514
+      ],
+      [
+        0.7854166666666667,
+        0.032432432432432434,
+        0.8770833333333333,
+        0.07702702702702703
+      ],
+      [
+        0.8770833333333333,
+        0.032432432432432434,
+        0.96875,
+        0.07702702702702703
+      ],
+      [
+        0.0,
+        0.08513513513513514,
+        0.21458333333333332,
+        0.12972972972972974
+      ],
+      [
+        0.21458333333333332,
+        0.08513513513513514,
+        0.4798611111111111,
+        0.12972972972972974
+      ],
+      [
+        0.4798611111111111,
+        0.08513513513513514,
+        0.7041666666666667,
+        0.12972972972972974
+      ],
+      [
+        0.7041666666666667,
+        0.08513513513513514,
+        0.9840277777777777,
+        0.12972972972972974
+      ],
+      [
+        0.0,
+        0.12972972972972974,
+        1.0,
+        0.17432432432432432
+      ],
+      [
+        0.0,
+        0.17432432432432432,
+        1.0,
+        0.4814189189189189
+      ],
+      [
+        0.016666666666666666,
+        0.485472972972973,
+        0.3,
+        0.668918918918919
+      ],
+      [
+        0.31666666666666665,
+        0.485472972972973,
+        0.6,
+        0.668918918918919
+      ],
+      [
+        0.6166666666666667,
+        0.485472972972973,
+        0.9,
+        0.668918918918919
+      ],
+      [
+        0.0,
+        0.672972972972973,
+        1.0,
+        0.75
+      ],
+      [
+        0.8354166666666667,
+        0.7479729729729729,
+        0.9916666666666667,
+        0.7793918918918918
+      ],
+      [
+        0.03125,
+        0.8148648648648649,
+        0.49166666666666664,
+        1.0
+      ],
+      [
+        0.5083333333333333,
+        0.8148648648648649,
+        0.96875,
+        1.0
+      ],
+      [
+        0.0,
+        0.9513513513513514,
+        0.19722222222222222,
+        1.0
+      ],
+      [
+        0.19722222222222222,
+        0.9513513513513514,
+        0.39861111111111114,
+        1.0
+      ],
+      [
+        0.39861111111111114,
+        0.9513513513513514,
+        0.6,
+        1.0
+      ],
+      [
+        0.6,
+        0.9513513513513514,
+        0.8020833333333334,
+        1.0
+      ],
+      [
+        0.8020833333333334,
+        0.9513513513513514,
+        1.0,
+        1.0
+      ]
+    ],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:2",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:2",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:2",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:2",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:4",
+    "valid_source_elements": 24,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [
+      [
+        0.0,
+        0.024324324324324326,
+        1.0,
+        0.08513513513513514
+      ],
+      [
+        0.7854166666666667,
+        0.032432432432432434,
+        0.8770833333333333,
+        0.07702702702702703
+      ],
+      [
+        0.8770833333333333,
+        0.032432432432432434,
+        0.96875,
+        0.07702702702702703
+      ],
+      [
+        0.0,
+        0.08513513513513514,
+        0.14375,
+        0.12972972972972974
+      ],
+      [
+        0.14375,
+        0.08513513513513514,
+        0.36944444444444446,
+        0.12972972972972974
+      ],
+      [
+        0.36944444444444446,
+        0.08513513513513514,
+        0.7131944444444445,
+        0.12972972972972974
+      ],
+      [
+        0.7131944444444445,
+        0.08513513513513514,
+        0.9930555555555556,
+        0.12972972972972974
+      ],
+      [
+        0.22083333333333333,
+        0.20371621621621622,
+        0.3770833333333333,
+        0.22297297297297297
+      ],
+      [
+        0.03125,
+        0.2483108108108108,
+        0.96875,
+        0.2959459459459459
+      ],
+      [
+        0.0375,
+        0.3304054054054054,
+        0.08541666666666667,
+        0.3547297297297297
+      ],
+      [
+        0.0,
+        0.3881756756756757,
+        0.28125,
+        0.40743243243243243
+      ],
+      [
+        0.33541666666666664,
+        0.4429054054054054,
+        0.9666666666666667,
+        0.4834459459459459
+      ],
+      [
+        0.33541666666666664,
+        0.5523648648648649,
+        0.5,
+        0.5716216216216217
+      ],
+      [
+        0.2791666666666667,
+        0.6091216216216216,
+        0.3854166666666667,
+        0.6263513513513513
+      ],
+      [
+        0.3375,
+        0.6638513513513513,
+        0.4708333333333333,
+        0.6993243243243243
+      ],
+      [
+        0.49375,
+        0.6638513513513513,
+        0.7125,
+        0.6993243243243243
+      ],
+      [
+        0.1625,
+        0.6699324324324324,
+        0.18541666666666667,
+        0.6932432432432433
+      ],
+      [
+        0.035416666666666666,
+        0.7084459459459459,
+        0.42291666666666666,
+        0.7429054054054054
+      ],
+      [
+        0.33541666666666664,
+        0.7915540540540541,
+        0.9666666666666667,
+        0.8320945945945946
+      ],
+      [
+        0.0,
+        0.9513513513513514,
+        0.19722222222222222,
+        1.0
+      ],
+      [
+        0.19722222222222222,
+        0.9513513513513514,
+        0.39861111111111114,
+        1.0
+      ],
+      [
+        0.39861111111111114,
+        0.9513513513513514,
+        0.6,
+        1.0
+      ],
+      [
+        0.6,
+        0.9513513513513514,
+        0.8020833333333334,
+        1.0
+      ],
+      [
+        0.8020833333333334,
+        0.9513513513513514,
+        1.0,
+        1.0
+      ]
+    ],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:3",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:3",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:3",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:3",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "amex:a33e893f15bb4ad69a903291f954bf64:5",
+    "valid_source_elements": 24,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [
+      [
+        0.0,
+        0.024324324324324326,
+        1.0,
+        0.08513513513513514
+      ],
+      [
+        0.7854166666666667,
+        0.032432432432432434,
+        0.8770833333333333,
+        0.07702702702702703
+      ],
+      [
+        0.8770833333333333,
+        0.032432432432432434,
+        0.96875,
+        0.07702702702702703
+      ],
+      [
+        0.0,
+        0.08513513513513514,
+        0.14375,
+        0.12972972972972974
+      ],
+      [
+        0.14375,
+        0.08513513513513514,
+        0.36944444444444446,
+        0.12972972972972974
+      ],
+      [
+        0.36944444444444446,
+        0.08513513513513514,
+        0.7131944444444445,
+        0.12972972972972974
+      ],
+      [
+        0.7131944444444445,
+        0.08513513513513514,
+        0.9930555555555556,
+        0.12972972972972974
+      ],
+      [
+        0.22083333333333333,
+        0.20371621621621622,
+        0.3770833333333333,
+        0.22297297297297297
+      ],
+      [
+        0.03125,
+        0.2483108108108108,
+        0.96875,
+        0.2959459459459459
+      ],
+      [
+        0.0375,
+        0.3304054054054054,
+        0.08541666666666667,
+        0.3547297297297297
+      ],
+      [
+        0.0,
+        0.3881756756756757,
+        0.28125,
+        0.40743243243243243
+      ],
+      [
+        0.33541666666666664,
+        0.4429054054054054,
+        0.9666666666666667,
+        0.4834459459459459
+      ],
+      [
+        0.33541666666666664,
+        0.5523648648648649,
+        0.5,
+        0.5716216216216217
+      ],
+      [
+        0.2791666666666667,
+        0.6091216216216216,
+        0.3854166666666667,
+        0.6263513513513513
+      ],
+      [
+        0.3375,
+        0.6638513513513513,
+        0.4708333333333333,
+        0.6993243243243243
+      ],
+      [
+        0.49375,
+        0.6638513513513513,
+        0.7125,
+        0.6993243243243243
+      ],
+      [
+        0.1625,
+        0.6699324324324324,
+        0.18541666666666667,
+        0.6932432432432433
+      ],
+      [
+        0.035416666666666666,
+        0.7084459459459459,
+        0.42291666666666666,
+        0.7429054054054054
+      ],
+      [
+        0.33541666666666664,
+        0.7915540540540541,
+        0.9666666666666667,
+        0.8320945945945946
+      ],
+      [
+        0.0,
+        0.9513513513513514,
+        0.19722222222222222,
+        1.0
+      ],
+      [
+        0.19722222222222222,
+        0.9513513513513514,
+        0.39861111111111114,
+        1.0
+      ],
+      [
+        0.39861111111111114,
+        0.9513513513513514,
+        0.6,
+        1.0
+      ],
+      [
+        0.6,
+        0.9513513513513514,
+        0.8020833333333334,
+        1.0
+      ],
+      [
+        0.8020833333333334,
+        0.9513513513513514,
+        1.0,
+        1.0
+      ]
+    ],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:4",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:4",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1009_TasksCompletedTasksForDate:4",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:5",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:5",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:6",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:6",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:7",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:7",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:8",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:8",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:9",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:10",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:11",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:12",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:14",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:15",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:16",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:17",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  },
+  {
+    "source_id": "unigui:split1_1004_ExpenseAddMultipleFromGallery:18",
+    "valid_source_elements": 0,
+    "invalid_source_elements": 0,
+    "normalized_bounds": [],
+    "source_geometry_does_not_verify_clickability": true
+  }
+]

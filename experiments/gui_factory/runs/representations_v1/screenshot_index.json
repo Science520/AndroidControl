@@ -1,0 +1,781 @@
+[
+  {
+    "sha256": "1032b5f75b69e77b0d1e2c627073461a6345d7753dd241597133ef1df2f4eded",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1005_SimpleCalendarNextMeetingWithPerson/screenshot_step3.png",
+      "sha256": "1032b5f75b69e77b0d1e2c627073461a6345d7753dd241597133ef1df2f4eded",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "2bb2ceda8470b6b494462da801bc628f165ae2cf04e0cb50d4a42a8ab8d31b90",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1009_TasksCompletedTasksForDate/screenshot_step2.png",
+      "sha256": "2bb2ceda8470b6b494462da801bc628f165ae2cf04e0cb50d4a42a8ab8d31b90",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "3073f046366faf97dee1d74e577b61f0e7dcf41acad9707e124e49450cd80945",
+    "original": {
+      "path": "experiments/gui_factory/datasets/amex_sample/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-4.png",
+      "sha256": "3073f046366faf97dee1d74e577b61f0e7dcf41acad9707e124e49450cd80945",
+      "width": 1440,
+      "height": 2960,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      44,
+      22
+    ],
+    "processed_size": [
+      308,
+      616
+    ]
+  },
+  {
+    "sha256": "315b69ccdb5e9c7371169aef0509917b2b8671eabe54ae924b1488dbcb447509",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step5.png",
+      "sha256": "315b69ccdb5e9c7371169aef0509917b2b8671eabe54ae924b1488dbcb447509",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "35bece6c24dec7f07464728298c688f3983e0a50eb2aa3fae81d4596eff04f6d",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step6.png",
+      "sha256": "35bece6c24dec7f07464728298c688f3983e0a50eb2aa3fae81d4596eff04f6d",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "395427d86f03a9d3117f84534744b48cbf294edceb7b10d92439ef9f8a18d659",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step3.png",
+      "sha256": "395427d86f03a9d3117f84534744b48cbf294edceb7b10d92439ef9f8a18d659",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "3ddb51783fd21b76321d7e514ac08f644e425e1945706e6bbd50f99f968ddc14",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step4.png",
+      "sha256": "3ddb51783fd21b76321d7e514ac08f644e425e1945706e6bbd50f99f968ddc14",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "3e85d06efffc1b454b0539a6eeda759a8c46c2b4df61a02f56a5dc808fb1737c",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step10.png",
+      "sha256": "3e85d06efffc1b454b0539a6eeda759a8c46c2b4df61a02f56a5dc808fb1737c",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "43b409db542ab894b9efb1094317f8d921a406ed12dd2ba345bda5e4becde171",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1007_SystemBrightnessMaxVerify/screenshot_step1.png",
+      "sha256": "43b409db542ab894b9efb1094317f8d921a406ed12dd2ba345bda5e4becde171",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "47a0470b177d14ff3f1f5b3eb6ecb3630b38b424e729f9897531991095e2b0a8",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step9.png",
+      "sha256": "47a0470b177d14ff3f1f5b3eb6ecb3630b38b424e729f9897531991095e2b0a8",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "4a9d449911ee5530f710a15d4fd4389e096b81abcd260ed200aa542576a20c44",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step17.png",
+      "sha256": "4a9d449911ee5530f710a15d4fd4389e096b81abcd260ed200aa542576a20c44",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "4ba1b52832b2362772837635690021d1e3b3a838eeb63746537bdf94701eb6bd",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1007_SystemBrightnessMaxVerify/screenshot_step5.png",
+      "sha256": "4ba1b52832b2362772837635690021d1e3b3a838eeb63746537bdf94701eb6bd",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "6370345697ffe1b3e0f5ef9c2ef45ca5b1fc32569d1e30da663412b481eff90e",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1009_TasksCompletedTasksForDate/screenshot_step1.png",
+      "sha256": "6370345697ffe1b3e0f5ef9c2ef45ca5b1fc32569d1e30da663412b481eff90e",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "64a0f15608ff46de25dd4a4c75c0c907fb08261fe2eacc18477072d675dc580e",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1009_TasksCompletedTasksForDate/screenshot_step3.png",
+      "sha256": "64a0f15608ff46de25dd4a4c75c0c907fb08261fe2eacc18477072d675dc580e",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "69f404026471651053426da504a1436e76f7fc74860aa9d267dd7e22ea0efb1e",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1007_SystemBrightnessMaxVerify/screenshot_step7.png",
+      "sha256": "69f404026471651053426da504a1436e76f7fc74860aa9d267dd7e22ea0efb1e",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "6c5b2f065f89555a23acfb51920d71485ad4c756e38ad747e5ee7acaa6cbb761",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step2.png",
+      "sha256": "6c5b2f065f89555a23acfb51920d71485ad4c756e38ad747e5ee7acaa6cbb761",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "6e221e3a934007d0fad729a4641eea7dc6e669f5c48a8a853d9802f6b058907a",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1007_SystemBrightnessMaxVerify/screenshot_step0.png",
+      "sha256": "6e221e3a934007d0fad729a4641eea7dc6e669f5c48a8a853d9802f6b058907a",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "710e3d84ecb374a348d1ee8ec29db708866995f394891e7d871a59bb0daa71c1",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1007_SystemBrightnessMaxVerify/screenshot_step8.png",
+      "sha256": "710e3d84ecb374a348d1ee8ec29db708866995f394891e7d871a59bb0daa71c1",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "718ed93da6a7b850fb9650a183961ad8e9bb3d7594fd1f35e493b27e5213b457",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step1.png",
+      "sha256": "718ed93da6a7b850fb9650a183961ad8e9bb3d7594fd1f35e493b27e5213b457",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "7843344ee83c0d81df9cbdc441c2ad6e42749979fd324f5a1c6d11dcabad56ff",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1005_SimpleCalendarNextMeetingWithPerson/screenshot_step2.png",
+      "sha256": "7843344ee83c0d81df9cbdc441c2ad6e42749979fd324f5a1c6d11dcabad56ff",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "9ec616b951d902b14391812305fe9264539f8e49a22c6bdb8deaec6cba0cbf72",
+    "original": {
+      "path": "experiments/gui_factory/datasets/amex_sample/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-2.png",
+      "sha256": "9ec616b951d902b14391812305fe9264539f8e49a22c6bdb8deaec6cba0cbf72",
+      "width": 1440,
+      "height": 2960,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      44,
+      22
+    ],
+    "processed_size": [
+      308,
+      616
+    ]
+  },
+  {
+    "sha256": "a4726ba0210c585ab1c952667cb333098432070bdeeac6c0c9c2b559320e26c4",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1009_TasksCompletedTasksForDate/screenshot_step4.png",
+      "sha256": "a4726ba0210c585ab1c952667cb333098432070bdeeac6c0c9c2b559320e26c4",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "a6b2053db8e0eab255abdc39ba87eeea6dcd75984dc5ec4f34d517792edd646c",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step12.png",
+      "sha256": "a6b2053db8e0eab255abdc39ba87eeea6dcd75984dc5ec4f34d517792edd646c",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "afef68de64bd34653193e87ce81f34e812e03da716b1cdc1c27a3fc6a76e9b16",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step18.png",
+      "sha256": "afef68de64bd34653193e87ce81f34e812e03da716b1cdc1c27a3fc6a76e9b16",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "b5d697358f0002b5c61d0275987cba1bd795248ad128fd704fe339ae7f3d5071",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1009_TasksCompletedTasksForDate/screenshot_step0.png",
+      "sha256": "b5d697358f0002b5c61d0275987cba1bd795248ad128fd704fe339ae7f3d5071",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "beb317f8de34ed8c54fc3368fb55d04ab00a6d6ccaace02d1c5104c8c8394aad",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1007_SystemBrightnessMaxVerify/screenshot_step2.png",
+      "sha256": "beb317f8de34ed8c54fc3368fb55d04ab00a6d6ccaace02d1c5104c8c8394aad",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "c0ec55a157a80b7d4647405b8a585d1f20163bf7da4b01bb37451c70bb54587b",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1005_SimpleCalendarNextMeetingWithPerson/screenshot_step1.png",
+      "sha256": "c0ec55a157a80b7d4647405b8a585d1f20163bf7da4b01bb37451c70bb54587b",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "c2a521b9cc77a184297cec7b128b488c1841b8906b479699c03fd4b4d7986dae",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step0.png",
+      "sha256": "c2a521b9cc77a184297cec7b128b488c1841b8906b479699c03fd4b4d7986dae",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "c829b2f47e4cd29cdc07c3d4b93e9db7b14fc26b8b7cb3bc7d30e6bfc29f2492",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step15.png",
+      "sha256": "c829b2f47e4cd29cdc07c3d4b93e9db7b14fc26b8b7cb3bc7d30e6bfc29f2492",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "c852698231bfa19de539fe9636a1d7ad257d3ceac7bed396e93526fcfd619a53",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1007_SystemBrightnessMaxVerify/screenshot_step3.png",
+      "sha256": "c852698231bfa19de539fe9636a1d7ad257d3ceac7bed396e93526fcfd619a53",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "c8c86a30e9c063ff08dce1078302632dc15bcdeb3cb68d14f2af20671d050274",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step14.png",
+      "sha256": "c8c86a30e9c063ff08dce1078302632dc15bcdeb3cb68d14f2af20671d050274",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "c8ea69b0fa4655de8e49270a1b0038f44e5c880ecc7d71cad86ed6ce15c5a197",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step8.png",
+      "sha256": "c8ea69b0fa4655de8e49270a1b0038f44e5c880ecc7d71cad86ed6ce15c5a197",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "cd5d2e596eba2a68ab428a61b82b7930567b70189d1bb16e8619e512be1c660e",
+    "original": {
+      "path": "experiments/gui_factory/datasets/amex_sample/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-5.png",
+      "sha256": "cd5d2e596eba2a68ab428a61b82b7930567b70189d1bb16e8619e512be1c660e",
+      "width": 1440,
+      "height": 2960,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      44,
+      22
+    ],
+    "processed_size": [
+      308,
+      616
+    ]
+  },
+  {
+    "sha256": "d3ed74429145478cc293d31044e5940b500bd51c814acf3aaf81752ba18adbdb",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step16.png",
+      "sha256": "d3ed74429145478cc293d31044e5940b500bd51c814acf3aaf81752ba18adbdb",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "e0753cfc4e0887227a9159c40a3922130c903a6cb83b7c32c2b167febc9b82b8",
+    "original": {
+      "path": "experiments/gui_factory/datasets/amex_sample/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-1.png",
+      "sha256": "e0753cfc4e0887227a9159c40a3922130c903a6cb83b7c32c2b167febc9b82b8",
+      "width": 1440,
+      "height": 2960,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      44,
+      22
+    ],
+    "processed_size": [
+      308,
+      616
+    ]
+  },
+  {
+    "sha256": "e8fd987bd42dc09815674bad0ac7e56e044d8f7c5e5c4a53e11c494b93c2de03",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1007_SystemBrightnessMaxVerify/screenshot_step4.png",
+      "sha256": "e8fd987bd42dc09815674bad0ac7e56e044d8f7c5e5c4a53e11c494b93c2de03",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "ea807778dc33664c675b3f0aceca1e1a11546caf3e598d02999c087cf39fe708",
+    "original": {
+      "path": "experiments/gui_factory/datasets/amex_sample/17196b29c88dd48a7fb90ef9131bc5c7bf39f26e/sample/screenshot/2024_5_14_15_19_a33e893f15bb4ad69a903291f954bf64-3.png",
+      "sha256": "ea807778dc33664c675b3f0aceca1e1a11546caf3e598d02999c087cf39fe708",
+      "width": 1440,
+      "height": 2960,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      44,
+      22
+    ],
+    "processed_size": [
+      308,
+      616
+    ]
+  },
+  {
+    "sha256": "f83d71196a887581b240e1cf31e95419c1c162dc2ebc70637e57da875fbcef7c",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1007_SystemBrightnessMaxVerify/screenshot_step6.png",
+      "sha256": "f83d71196a887581b240e1cf31e95419c1c162dc2ebc70637e57da875fbcef7c",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "fa0a502c17a1a4ad06c6b3ed7bdb14d25e09d389e80e782c936d308b900d910b",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1005_SimpleCalendarNextMeetingWithPerson/screenshot_step0.png",
+      "sha256": "fa0a502c17a1a4ad06c6b3ed7bdb14d25e09d389e80e782c936d308b900d910b",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "fa0c96502fdb3511fec22408ad56b089f82470ed96bd3c9386a5b03057e87593",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step7.png",
+      "sha256": "fa0c96502fdb3511fec22408ad56b089f82470ed96bd3c9386a5b03057e87593",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  },
+  {
+    "sha256": "fa7ec54d0ee74a24690ec5955c1783cf36fe3e3ce790565650bd05e6c8645fc6",
+    "original": {
+      "path": "experiments/gui_factory/datasets/unigui_sample/774eb20f97724bf64faa9e66b1572f05b1688e38/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step11.png",
+      "sha256": "fa7ec54d0ee74a24690ec5955c1783cf36fe3e3ce790565650bd05e6c8645fc6",
+      "width": 1080,
+      "height": 2400,
+      "format": "PNG"
+    },
+    "grid_thw": [
+      1,
+      46,
+      20
+    ],
+    "processed_size": [
+      280,
+      644
+    ]
+  }
+]

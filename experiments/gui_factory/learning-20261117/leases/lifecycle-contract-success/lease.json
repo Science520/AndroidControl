@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "at": "2026-11-17T07:46:29.563013+00:00",
+  "lease_id": "5103bb0266a2452db3915edbd58e1d8b",
+  "gpu_uuid": "GPU-85ad0f3d-6017-50ba-720c-e4016c54ae3b",
+  "owner": {
+    "pid": 94934,
+    "start_ticks": 2962071854,
+    "boot_id": "291165c3-2d4c-45ee-802b-7e5d2359be7e"
+  },
+  "original_workloads": [],
+  "original_state_sha256": "0f66c9ade3d0c0361a84481c6fde4fa9fae4dd9e912e077f4f4a79266110523f",
+  "argv": [
+    "python",
+    "-c",
+    "print(\"Lease lifecycle contract: no CUDA context created\")"
+  ],
+  "resource_estimate": {
+    "peak_memory_gib": 0.0,
+    "runtime_seconds": 30
+  },
+  "mode": "idle_only_fail_closed_on_busy"
+}

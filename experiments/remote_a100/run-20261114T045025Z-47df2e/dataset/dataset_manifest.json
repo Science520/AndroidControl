@@ -1,0 +1,36 @@
+{
+  "format": "pilot-approved-self-review-v1",
+  "approved_groups": 19,
+  "examples": 76,
+  "checkpoint_path": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/review/checkpoints/checkpoint-20261114T045045.504734Z-0a197b",
+  "checkpoint_id": "6d37189251d73eaa51bd217f6f803b0a7525dfc0a2f108c7bddae7fa9dda36bb",
+  "input_keys": [
+    "raw_screenshot",
+    "current_instruction"
+  ],
+  "labels_are_evaluator_only": true,
+  "audit_manifest_id": "5aac9680e870464ef108a8fa934da33b8a17acfe9251b1ec9c40953fb21afb38",
+  "group_ids": [
+    "ac-097cdd6de4908af7b9af78f7",
+    "ac-41ec59a036a5b0ca7eaab514",
+    "ac-474d11677d1c6cabc81c9529",
+    "ac-5f7557052ab5e72106c154a3",
+    "ac-61d0585c61f114c25c6adced",
+    "ac-66e08c12be5ed0fbfa0401d5",
+    "ac-66e0ca6ccebaa5031408e9f8",
+    "ac-6bbc4492888852cbc9fb5456",
+    "ac-7a52f012f26d0c8c07476d39",
+    "ac-7e0614812885d56abb6b12b2",
+    "ac-7f4ab17f8de19be2afbb7ced",
+    "ac-8023f9672d560057fca23bf1",
+    "ac-8654b9f9a8c2aef1f954274a",
+    "ac-98c93bfba46bb71feaa72b70",
+    "ac-af925da7dc2c07f709330b44",
+    "ac-b31b499067956f95033326cb",
+    "ac-d848a4b9bc2f9efffc3c9b66",
+    "ac-ec00064962457b59fa4f8c1d",
+    "ac-fbfe8b77cf58aca2b3ae3d3e"
+  ],
+  "excluded_groups": 1,
+  "dataset_id": "78d0c1f0297e1674564c5482c878771ac3a19ea60e5149de4ee3341b9ca48816"
+}

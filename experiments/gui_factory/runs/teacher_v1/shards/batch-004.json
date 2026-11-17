@@ -1,0 +1,100 @@
+[
+  {
+    "source_id": "unigui:split1_1005_SimpleCalendarNextMeetingWithPerson:2",
+    "image_sha256": "7843344ee83c0d81df9cbdc441c2ad6e42749979fd324f5a1c6d11dcabad56ff",
+    "instruction_sha256": "49194f2b90a66a0929917aa9127077dec20acd58f1fe33e0b698e20d95528630",
+    "raw_response": "```json\n{\n    \"point_2d\": [235, 916]\n}\n```",
+    "prompt": "Locate the target for this instruction in the image: In Simple Calendar Pro, what is the title of the event scheduled for October 17, 2023? Answer with the exact event title.\nReturn only a JSON object with exactly one key, point_2d, containing [x, y]. Use absolute pixel coordinates in the processed image, whose width is 672 and height is 1484. The origin is the top-left corner; x increases rightward and y increases downward. Do not normalize coordinates. Do not include explanations.",
+    "rendered_prompt_sha256": "157593312c46c59255abd8effafa2907dcc431f2557abe10615169aba45de300",
+    "processed_size": [
+      672,
+      1484
+    ],
+    "original_size": [
+      1080,
+      2400
+    ],
+    "image_grid_thw": [
+      1,
+      106,
+      48
+    ],
+    "parsed": {
+      "raw_text": "```json\n{\n    \"point_2d\": [235, 916]\n}\n```",
+      "recognized_single_outer_json_fence": true,
+      "normalization_applied": "removed_one_outer_json_fence",
+      "json_valid": true,
+      "parsed_json": {
+        "point_2d": [
+          235,
+          916
+        ]
+      },
+      "output_valid": true,
+      "original_point": [
+        377.67857142857144,
+        1481.4016172506738
+      ],
+      "error": null
+    },
+    "first_token_entropy_nats": 0.5371363759040833,
+    "uncertainty_calibrated": false,
+    "semantic_confidence": null,
+    "compatibility": "not_assessed; episode-goal instructions may need additional context",
+    "authority": "machine_generated_candidate",
+    "human_approved": false,
+    "batch_latency_seconds": 1.5605472475290298,
+    "batch_size": 2,
+    "peak_gpu_allocated_bytes": 8732252672,
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  },
+  {
+    "source_id": "unigui:split1_1007_SystemBrightnessMaxVerify:2",
+    "image_sha256": "beb317f8de34ed8c54fc3368fb55d04ab00a6d6ccaace02d1c5104c8c8394aad",
+    "instruction_sha256": "d4ca61dfaef694b8199303a285146afead23be7e20c302daa4b5685e65af3a46",
+    "raw_response": "```json\n{\n    \"point_2d\": [560, 934]\n}\n```",
+    "prompt": "Locate the target for this instruction in the image: Check the security type of the 'AndroidWifi' network in the Settings app. If the security is listed as 'None', forget the network to remove its saved credentials.\nReturn only a JSON object with exactly one key, point_2d, containing [x, y]. Use absolute pixel coordinates in the processed image, whose width is 672 and height is 1484. The origin is the top-left corner; x increases rightward and y increases downward. Do not normalize coordinates. Do not include explanations.",
+    "rendered_prompt_sha256": "7b743efeeb1811e3a30fbb98047a3ed5d90807586628dd023bda9eab8804a225",
+    "processed_size": [
+      672,
+      1484
+    ],
+    "original_size": [
+      1080,
+      2400
+    ],
+    "image_grid_thw": [
+      1,
+      106,
+      48
+    ],
+    "parsed": {
+      "raw_text": "```json\n{\n    \"point_2d\": [560, 934]\n}\n```",
+      "recognized_single_outer_json_fence": true,
+      "normalization_applied": "removed_one_outer_json_fence",
+      "json_valid": true,
+      "parsed_json": {
+        "point_2d": [
+          560,
+          934
+        ]
+      },
+      "output_valid": true,
+      "original_point": [
+        900.0,
+        1510.512129380054
+      ],
+      "error": null
+    },
+    "first_token_entropy_nats": 0.2809266149997711,
+    "uncertainty_calibrated": false,
+    "semantic_confidence": null,
+    "compatibility": "not_assessed; episode-goal instructions may need additional context",
+    "authority": "machine_generated_candidate",
+    "human_approved": false,
+    "batch_latency_seconds": 1.5605472475290298,
+    "batch_size": 2,
+    "peak_gpu_allocated_bytes": 8732252672,
+    "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  }
+]

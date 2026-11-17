@@ -1,0 +1,2 @@
+{"step": 1, "training_loss": 0.8197580426931381, "gradient_norm": 0.8860269784927368, "lr": 0.0001, "seconds": 1.411618273705244, "image_exposures": 2, "nonpadding_tokens": 769, "supervised_tokens": 56, "peak_gpu_memory_bytes": 8343869952}
+{"step": 2, "training_loss": 1.09404456615448, "gradient_norm": 1.9773319959640503, "lr": 0.0, "seconds": 0.6658232025802135, "image_exposures": 4, "nonpadding_tokens": 1522, "supervised_tokens": 102, "peak_gpu_memory_bytes": 8343869952, "validation_loss": 1.1956457303780499}

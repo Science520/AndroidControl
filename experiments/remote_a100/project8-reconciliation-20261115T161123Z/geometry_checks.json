@@ -1,0 +1,596 @@
+[
+  {
+    "task_id": 68,
+    "kind": "submission",
+    "id": 57,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 42.16269841269838,
+        "y": 91.62946136627767,
+        "width": 16.36904761904762,
+        "height": 5.468752919436655,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "dHQRzALNSZ",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 68,
+    "kind": "submission",
+    "id": 58,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 40.9226212029481,
+        "y": 91.85267467884634,
+        "width": 19.841269841269842,
+        "height": 5.022326294299227,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "LBRdhjN6XT",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 68,
+    "kind": "draft",
+    "id": 106,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 42.16269841269838,
+        "y": 91.62946136627767,
+        "width": 16.36904761904762,
+        "height": 5.468752919436655,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "dHQRzALNSZ",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 69,
+    "kind": "submission",
+    "id": 59,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 3.7195311472985675,
+        "y": 12.834796126787303,
+        "width": 93.50273202617626,
+        "height": 9.821478201851262,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "_aZT5OPItc",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 70,
+    "kind": "submission",
+    "id": 60,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 87.30158730158729,
+        "y": 31.138392857142854,
+        "width": 5.208333333333343,
+        "height": 3.90625,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "oXjYK4V6Un",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 71,
+    "kind": "submission",
+    "id": 61,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 50.34722222222222,
+        "y": 89.39732142857143,
+        "width": 46.62698412698412,
+        "height": 6.361607142857139,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "90_ZDw3KC-",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 72,
+    "kind": "submission",
+    "id": 62,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 1.9841377607724036,
+        "y": 23.102682464010744,
+        "width": 47.37102096938633,
+        "height": 41.62946039313214,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "GoHrTlXkms",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 73,
+    "kind": "submission",
+    "id": 63,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 13.392857142857142,
+        "y": 12.834821428571427,
+        "width": 43.650793650793645,
+        "height": 5.46875,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "vxq0TdTsWN",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 74,
+    "kind": "submission",
+    "id": 64,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 3.7202380952380945,
+        "y": 6.919642857142858,
+        "width": 8.432539682539682,
+        "height": 4.241071428571429,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "10P9N-KnKJ",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 75,
+    "kind": "submission",
+    "id": 65,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 4.712301587301586,
+        "y": 89.95535714285714,
+        "width": 90.77380952380952,
+        "height": 5.245535714285722,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "tKG6F23oCj",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 76,
+    "kind": "submission",
+    "id": 66,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 65.47619047619047,
+        "y": 6.25,
+        "width": 9.672619047619051,
+        "height": 4.575892857142858,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "GbBwDar7z_",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 77,
+    "kind": "submission",
+    "id": 67,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 79.61309523809523,
+        "y": 41.85267857142857,
+        "width": 15.873015873015873,
+        "height": 4.799107142857146,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "rlHbzgJTUg",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 78,
+    "kind": "submission",
+    "id": 68,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 51.33928140362759,
+        "y": 54.35299192429333,
+        "width": 45.63493141156605,
+        "height": 29.687510704600967,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "BVcUbeDY1g",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 79,
+    "kind": "submission",
+    "id": 69,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 74.15674603174602,
+        "y": 55.58035714285714,
+        "width": 15.873015873015873,
+        "height": 3.6830357142857224,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "bo_DkGKisG",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 80,
+    "kind": "submission",
+    "id": 70,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 86.3095238095238,
+        "y": 6.919642857142858,
+        "width": 11.656746031746025,
+        "height": 4.129464285714285,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "4w_f4jaQA3",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 81,
+    "kind": "submission",
+    "id": 71,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 8.184523809523807,
+        "y": 51.450892857142826,
+        "width": 57.29185849095513,
+        "height": 5.133928571428569,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "LyzmpXF1tb",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 82,
+    "kind": "submission",
+    "id": 72,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 82.34126984126983,
+        "y": 80.80357142857143,
+        "width": 13.640873015873012,
+        "height": 6.138392857142861,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "IrGrMteEo4",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 83,
+    "kind": "submission",
+    "id": 73,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 7.688492063492062,
+        "y": 89.50892857142857,
+        "width": 84.82142857142857,
+        "height": 5.46875,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "6n_rlGrGwt",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 84,
+    "kind": "submission",
+    "id": 74,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 83.33333333333333,
+        "y": 6.919642857142858,
+        "width": 9.176587301587304,
+        "height": 4.017857142857142,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "iHGtQPcORV",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 85,
+    "kind": "submission",
+    "id": 75,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 55.0595238095238,
+        "y": 12.834821428571427,
+        "width": 40.17857142857142,
+        "height": 3.4598214285714306,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "rvIdkBaRSE",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 86,
+    "kind": "submission",
+    "id": 76,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 76.63690476190476,
+        "y": 17.745535714285715,
+        "width": 21.32936507936506,
+        "height": 4.017857142857142,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "IvjYwxrrwz",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  },
+  {
+    "task_id": 87,
+    "kind": "submission",
+    "id": 77,
+    "original_rectangle": {
+      "original_width": 1080,
+      "original_height": 2400,
+      "image_rotation": 0,
+      "value": {
+        "x": 80.60515873015872,
+        "y": 44.642857142857146,
+        "width": 17.3611111111111,
+        "height": 4.799107142857139,
+        "rotation": 0,
+        "rectanglelabels": [
+          "visual_target_region"
+        ]
+      },
+      "id": "MALxPH4aLk",
+      "from_name": "regions",
+      "to_name": "image",
+      "type": "rectanglelabels",
+      "origin": "manual"
+    },
+    "geometry_valid": true,
+    "timestamps_valid": true
+  }
+]

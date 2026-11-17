@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-14T03:56:01.572171+00:00",
+  "files": {
+    "REPORT.md": "137943a7fbe7eb0f18175ed91337c2bab8ebeb14a4bbc0de71ff7336d1187d1d",
+    "annotation_finalization_report.md": "9a2814016fd07526c4c32df5f038da862d7dc5f58bda6df1e06ad2b2281141ba",
+    "database_backup.json": "1f9fc0154ad15dcf21fc3f2006c5e9b72232ddd96758f30290602cc25daf6693",
+    "failure_diagnostics.json": "6d39380a1cc1e612bf1884590c60f6d0d9063b896e2954534dd15b5ea989a3c3",
+    "finalization.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "finished_at.txt": "16a6b976a5ac3960e3a4c2d10a666704abe3b70bde2f0246337c6d5fabf92354",
+    "frozen_checkpoint_verified.json": "0ce92061ea0dedc7d0255a3f5f665a52c23ef206e04c74bbc931369fc1db16b5",
+    "preflight.py": "46b1a2ed33c595f25250a8f13aab1a8d3ed1233acee976fd4a7e3e48dbadc73b",
+    "private/label_studio.sqlite3.backup": "a83ee4973250280de838952d21be38623b6a14c5d36e2efea6cfa74490d13c9e",
+    "private/latest_checkpoint.json": "5ae29e0d2391e8ed384115742ed77c91061f14671f167cfa4d384402596102e2",
+    "private/progress.json": "e4439bdf387b0f0e589f6dc14ef6ba5fa9df6c71ba18ceffe5ba31a39326ea04",
+    "private/project_snapshots.json": "40d623016c5059e4b98a0475da36c1bcc6a3763605e69ab516038b82f42cd2f7",
+    "private/projects.json": "50ab56dd0b918d36f3e829d7ec9f2721deae4a8c5826692b30b7dd7f69a079f8",
+    "private/revisions.json": "a29963553675f1f35faca77132f4d17d516ebc914d121987f1d2f5a71811c1be",
+    "private/session.json": "bebf4926894b4bc723ccba79ef617a842afd6941d0b3963bec4e0675f82ab881",
+    "report_failure.py": "cc8fb3cfa23c56da5f30147f0cd06addfa23009df1016d2f90d3bf9db24ed660",
+    "review_preflight.json": "720ea84ad705344d12087ded94738647cb7326562e45e499861cd7f41201a4dd",
+    "run_finalization.sh": "daddb85e53be863b9ff5fcdb67745711280c2245094cf4047b6e0fa51f6846c8",
+    "run_report.sh": "85231717644ab36347d7ae496db25dc372c569c8bfca6f6b8793b6896dbda96b",
+    "runner.pid": "5c5c6de7ec12502df5da89c0eadddc0cf6e7489a6e73a5ced9074ba40264a307",
+    "source_version_differences.json": "4664ee6fdad2261ecad7e2c7ba55e6b03c0ca292fb01b476ec20d24817251779"
+  }
+}

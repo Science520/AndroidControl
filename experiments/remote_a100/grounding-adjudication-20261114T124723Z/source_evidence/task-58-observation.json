@@ -1,0 +1,98 @@
+{
+  "group_id": "ac-0299abda112efe53265e33cb",
+  "source": {
+    "dataset": "AndroidControl",
+    "source_shard": "gs://gresearch/android_control/android_control-00015-of-00020",
+    "source_record_index": 38,
+    "episode_id": "1018",
+    "step_index": 3,
+    "source_checksum": {
+      "record_sha256": "d573de2030bc1df82aa9ceb2eb5e43834e86d0cf0e6d9fda32dffeda57b2c39d",
+      "upstream_object": {
+        "kind": "storage#object",
+        "id": "gresearch/android_control/android_control-00015-of-00020/1717542237746755",
+        "selfLink": "https://www.googleapis.com/storage/v1/b/gresearch/o/android_control%2Fandroid_control-00015-of-00020",
+        "mediaLink": "https://storage.googleapis.com/download/storage/v1/b/gresearch/o/android_control%2Fandroid_control-00015-of-00020?generation=1717542237746755&alt=media",
+        "name": "android_control/android_control-00015-of-00020",
+        "bucket": "gresearch",
+        "generation": "1717542237746755",
+        "metageneration": "1",
+        "contentType": "application/octet-stream",
+        "storageClass": "MULTI_REGIONAL",
+        "size": "2345501105",
+        "md5Hash": "fpY5ZABCLM6bNS6m3Yi3uA==",
+        "crc32c": "CNt3Xw==",
+        "etag": "CMPs3reHw4YDEAE=",
+        "timeCreated": "2024-06-04T23:03:57.814Z",
+        "updated": "2024-06-04T23:03:57.814Z",
+        "timeStorageClassUpdated": "2024-06-04T23:03:57.814Z",
+        "timeFinalized": "2024-06-04T23:03:57.814Z"
+      },
+      "full_object_verified": false
+    },
+    "source_memberships": [
+      "splits.json:train"
+    ],
+    "source_split_raw": {
+      "splits.json": {
+        "sha256": "aa0943b0b4eb354796f3daf4a6e36836918c71254db2d4060b45ae98213ad2b6",
+        "structure": {
+          "test": 1543,
+          "validation": 137,
+          "train": 13603
+        }
+      },
+      "test_subsplits.json": {
+        "sha256": "a20313f0be8ea3dc294e0d3755887564f390210f41ca418a350e179db474cd4e",
+        "structure": {
+          "IDD": 721,
+          "category_unseen": 700,
+          "app_unseen": 631,
+          "task_unseen": 803
+        }
+      }
+    },
+    "image_relpath": "media/images/b10aec79bcf2396fc521cce9372674e0a1609fb6233cd3fb65556cf88eff3e71.png",
+    "image_sha256": "b10aec79bcf2396fc521cce9372674e0a1609fb6233cd3fb65556cf88eff3e71",
+    "width": 1080,
+    "height": 2400,
+    "app_or_package": "unknown",
+    "app_identity_provenance": "unknown",
+    "source_manifest_id": "4820f6ff1939e4c359fbf1af4048ef8732903e670c88177f435ae3944478e1fa",
+    "importer_version": "0.1.0"
+  },
+  "is_final_observation": false,
+  "source_reference": {
+    "goal_original": "Because there are so many shoes on the market, I'd want to compare nike shoes based on their costs and ratings",
+    "step_instruction_original": "click on similar product",
+    "action_original": {
+      "action_type": "click",
+      "x": 518,
+      "y": 1477
+    },
+    "accessibility_reference": {
+      "raw_path": "canonical/trees/d6cb351f1d4768096d94c7b5-3.pb",
+      "parsed_path": "canonical/trees/d6cb351f1d4768096d94c7b5-3.pb.json",
+      "status": "parsed",
+      "parser_version": "android_env:f1f51b4897e8a000bb352784e5350521666140db;protobuf-v1"
+    },
+    "context_reference": {
+      "policy": "reference_only",
+      "episode_manifest": "canonical/episodes/d6cb351f1d4768096d94c7b5.json",
+      "observation_index": 3
+    }
+  },
+  "normalized_action": {
+    "action_type": "click",
+    "raw": {
+      "action_type": "click",
+      "x": 518,
+      "y": 1477
+    },
+    "coordinate_unit": "original_png_pixels",
+    "x": 518,
+    "y": 1477,
+    "conversion_version": "identity-v1"
+  },
+  "nominations": []
+}

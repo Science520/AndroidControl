@@ -1,0 +1,647 @@
+{
+    "task": "OpenMobile",
+    "app": "pro expense",
+    "app_package": "com.arduia.expense",
+    "app_packages": [
+        "com.arduia.expense"
+    ],
+    "screen_resolution": [
+        1080,
+        2400
+    ],
+    "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+    "episode_id": "split1_1004_ExpenseAddMultipleFromGallery",
+    "is_delete": false,
+    "is_mock": false,
+    "device": "mobile",
+    "data": [
+        {
+            "step": 0,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The user's instruction requires me to log a detailed 'Social' expense entry within the 'Pro Expense' application, which includes setting a specific amount, name, time, and note. To start this process, my first objective is to locate and open the 'Pro Expense' app. Analyzing the current screen, I am on the device's main home screen. I can see standard applications such as Gmail, Photos, YouTube, and the default dock apps at the bottom, but the 'Pro Expense' app icon is nowhere to be found. Since the app is not immediately accessible on this home screen page, I need to open the app drawer, which contains the complete list of all installed applications on the device. To access the app drawer, I will perform a swipe up gesture on the screen. This action will bring up the app menu, allowing me to find and launch 'Pro Expense' in the subsequent step to continue with the expense logging task.",
+            "action": "I swiped up on the home screen to open the app drawer in order to find the Pro Expense app.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "swipe",
+                    "coordinate": [
+                        500,
+                        800
+                    ],
+                    "coordinate2": [
+                        500,
+                        200
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    300,
+                    700
+                ],
+                [
+                    700,
+                    900
+                ]
+            ],
+            "screenshot": "screenshot_step0.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step0.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train",
+            "bbox2": [
+                [
+                    300,
+                    100
+                ],
+                [
+                    700,
+                    300
+                ]
+            ]
+        },
+        {
+            "step": 1,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The overall goal is to log a specific expense entry in the 'Pro Expense' app. After opening the app drawer in the previous step, I am now looking at the list of installed applications. Scanning the current screen, I can see that the apps are arranged alphabetically, starting from 'A' (AndroidWorld) and ending around 'M' (Maps, Markor, Messages) at the bottom of the visible area. Since the target app \"Pro Expense\" starts with the letter 'P', which comes after 'M' in the alphabet, it is further down the list and currently off-screen. To find and launch the app, I need to scroll down through the app drawer. I will perform a swipe up gesture to reveal the next set of applications.",
+            "action": "I scrolled down in the app drawer to locate the \\\"Pro Expense\\\" app.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "swipe",
+                    "coordinate": [
+                        500,
+                        800
+                    ],
+                    "coordinate2": [
+                        500,
+                        200
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    450,
+                    750
+                ],
+                [
+                    550,
+                    850
+                ]
+            ],
+            "screenshot": "screenshot_step1.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step1.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train",
+            "bbox2": [
+                [
+                    450,
+                    150
+                ],
+                [
+                    550,
+                    250
+                ]
+            ]
+        },
+        {
+            "step": 2,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The user's instruction requires me to log a specific expense entry within the 'Pro Expense' app. Following my previous action of scrolling down the app drawer, I am now looking at the updated view of the installed applications. I can clearly see the 'Pro Expense' app icon located in the middle of the screen, next to 'Photos' and 'Retro Music'. Since my immediate goal is to access the application to begin entering the expense details—such as the amount, category, time, and notes—I need to launch it first. Therefore, I will click on the 'Pro Expense' icon to open the app and proceed with the task.",
+            "action": "I clicked on the \\\"Pro Expense\\\" app icon to launch the application.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        387,
+                        646
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    294,
+                    598
+                ],
+                [
+                    481,
+                    695
+                ]
+            ],
+            "screenshot": "screenshot_step2.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step2.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 3,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The \"Pro Expense\" app has successfully launched, and I am currently on the Home screen, which displays an overview of totals, weekly expenses, and recent entries. My overarching goal is to log a new 'Social' expense of 125 for a 'Team Dinner' with specific time and note details. To begin creating this new entry, I need to initiate the add action. Scanning the interface, I see a prominent floating action button (FAB) with a red plus sign located in the bottom right corner of the screen. This is the standard Android UI pattern for adding new items. I will click this plus button to open the expense creation form, where I can proceed to input the required details for the new expense.",
+            "action": "I clicked the floating action button with a plus sign at the bottom right of the screen to add a new expense entry.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        892,
+                        907
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    824,
+                    839
+                ],
+                [
+                    961,
+                    976
+                ]
+            ],
+            "screenshot": "screenshot_step3.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step3.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 4,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "I have successfully navigated to the \"Expense Entry\" screen in the Pro Expense app. My overall goal is to log a new expense with specific details: a 'Social' category, an amount of 125, the name 'Team Dinner', a time of 7:30 PM, and a note saying 'Quarterly review'. Looking at the current screen, I see several fields available for input: Name, Amount, Category tags, and Note. The \"Name\" text field at the top is currently highlighted with a blue border, indicating that it is already focused and ready to receive text input. Since the instruction specifies that the name of the expense should be 'Team Dinner', I will directly type this text into the active field as the first step of filling out this form.",
+            "action": "I typed 'Team Dinner' into the focused Name field to set the name of the expense.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "type",
+                    "text": "Team Dinner"
+                }
+            },
+            "bbox": [],
+            "screenshot": "screenshot_step4.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step4.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 5,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The user instruction requires logging an expense of 125 named 'Team Dinner'. In the previous step, I successfully entered 'Team Dinner' into the Name field. Looking at the current screen, the focus has automatically moved to the \"Amount\" field, which is clearly indicated by its blue outline, and the numeric keypad is displayed at the bottom of the screen. The instruction specifies that the expense amount should be 125. Since the Amount text field is already active and ready for input, I can directly type '125' into it without needing to click the field first. After entering the amount, I will proceed to set the category to 'Social', adjust the time, and add the required note.",
+            "action": "I typed '125' into the focused \\\"Amount\\\" field.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "type",
+                    "text": "125"
+                }
+            },
+            "bbox": [],
+            "screenshot": "screenshot_step5.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step5.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 6,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The overall goal is to log a new expense in Pro Expense with specific details: category 'Social', amount '125', name 'Team Dinner', time '7:30 PM', and note 'Quarterly review'. Based on the step history, I have already entered the name 'Team Dinner' and the amount '125'. Looking at the current screen, the \"Note\" text field is actively focused, as shown by its blue outline and the on-screen keyboard being open. Since the field is ready for input, I can directly proceed to add the required note. I will use the type action to input 'Quarterly review' into this field. Once the note is entered, I will still need to select the 'Social' category, adjust the time to 7:30 PM, and finally save the entry to complete the task.",
+            "action": "I typed 'Quarterly review' into the currently focused \\\"Note\\\" field.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "type",
+                    "text": "Quarterly review"
+                }
+            },
+            "bbox": [],
+            "screenshot": "screenshot_step6.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step6.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 7,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The Name, Amount, and Note fields have been successfully filled with 'Team Dinner', '125', and 'Quarterly review', respectively. Reviewing the original instruction, the remaining tasks are to set the expense category to 'Social', adjust the time to 7:30 PM, and save the entry. Looking at the current screen, the category is selected as 'Food' by default. Just below the Amount field, there is a horizontally scrollable list of category buttons. I can clearly see the 'Social' option located between 'Housing' and 'Entertainment'. I will click on the 'Social' button to update the expense category before proceeding to adjust the time.",
+            "action": "I clicked the 'Social' button to set the expense category.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        657,
+                        340
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    587,
+                    316
+                ],
+                [
+                    728,
+                    364
+                ]
+            ],
+            "screenshot": "screenshot_step7.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step7.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 8,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The user instruction requires logging a new expense with specific details: name 'Team Dinner', amount '125', category 'Social', note 'Quarterly review', and time set to 7:30 PM. Reviewing the current screen state and the step history, I can confirm that the name, amount, category, and note have all been successfully entered. The next requirement is to adjust the time to 7:30 PM. Currently, the time displayed under the \"Expense Entry\" title is \"3:34 PM\". To modify this, I need to access the time settings. Looking at the top right corner of the app bar, there is a clock icon situated next to a calendar icon. Clicking this clock icon should open the time picker dialog, allowing me to specify the requested time before I proceed to save the entry.",
+            "action": "I clicked on the clock icon in the top right corner to open the time picker so I can set the time to 7:30 PM.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        823,
+                        84
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    765,
+                    55
+                ],
+                [
+                    882,
+                    113
+                ]
+            ],
+            "screenshot": "screenshot_step8.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step8.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 9,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The time picker dialog is now open on the screen, currently displaying 3:34 PM. The overall instruction requires setting the expense time to 7:30 PM. Looking at the dialog, the hour selection is currently active, as indicated by the highlighted '3' on the circular clock face. The AM/PM toggle is already set to PM, which matches the requirement. To begin adjusting the time to 7:30 PM, my first step is to change the hour. I will click on the number '7' on the clock face to set the hour to 7. After selecting the hour, the dialog should automatically transition to the minute selection phase, allowing me to complete the time adjustment.",
+            "action": "I clicked on the number '7' on the clock face in the time picker to set the hour.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        385,
+                        625
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    356,
+                    601
+                ],
+                [
+                    414,
+                    650
+                ]
+            ],
+            "screenshot": "screenshot_step9.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step9.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 10,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "In the previous step, I successfully selected the hour '7' on the time picker. The interface has now automatically transitioned to the minute selection mode, displaying a circular dial with minute increments. The current time is shown as 7:34 PM, and my goal is to set it to 7:30 PM. To achieve this, I need to adjust the minutes to '30'. Looking at the dial, the number '30' is located at the very bottom, corresponding to the 6 o'clock position. I will click directly on the '30' to set the correct minutes for the expense entry.",
+            "action": "I clicked on the number '30' on the clock face to set the minutes to 30 for the time 7:30 PM.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        500,
+                        643
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    477,
+                    634
+                ],
+                [
+                    523,
+                    652
+                ]
+            ],
+            "screenshot": "screenshot_step10.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step10.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 11,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The user's instruction requires setting the expense time to 7:30 PM. Reviewing the step history, I previously opened the time picker and attempted to select the hour and minute. However, looking at the current screen, the time displayed under \"Expense Entry\" is still 3:34 PM. This indicates that the previous time selection was not saved, likely because the \"OK\" button was missed or the dialog was accidentally dismissed. To fulfill the instruction, I need to restart the process of setting the time. I will click on the clock icon located in the top right corner of the screen, next to the calendar icon, to reopen the time picker dialog. Once it's open, I can correctly select 7:30 PM and ensure I confirm the selection this time.",
+            "action": "I noticed the time was not saved from the previous steps, so I clicked the clock icon in the top right corner to reopen the time picker.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        823,
+                        84
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    776,
+                    54
+                ],
+                [
+                    870,
+                    114
+                ]
+            ],
+            "screenshot": "screenshot_step11.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step11.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 12,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The time picker has been successfully reopened and is currently in hour selection mode, displaying the default time of 3:34 PM. The instruction requires setting the time to 7:30 PM. Since the \"PM\" option is already highlighted, I do not need to change the AM/PM toggle. My immediate task is to change the hour from 3 to 7. To do this, I need to interact with the circular clock face provided in the dialog. I will locate the number '7' on the dial and click on it to set the hour. After selecting the hour, the picker should automatically transition to the minute selection mode, allowing me to set the minutes to 30 in the subsequent step.",
+            "action": "I clicked on the number '7' on the clock face in the time picker to set the hour for the expense entry.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        380,
+                        630
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    356,
+                    606
+                ],
+                [
+                    404,
+                    654
+                ]
+            ],
+            "screenshot": "screenshot_step12.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step12.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 14,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The user instruction requires setting the expense time to 7:30 PM. Looking at the current screen, the time picker is in minute selection mode, and the time is currently displayed as 7:34 PM. In the previous step, I attempted to set the minutes to 30, but the minute hand is still pointing near 35 (specifically at 34), indicating that the previous click was slightly off target or did not register correctly. To fix this and achieve the target time of 7:30 PM, I need to click precisely on the number '30' located at the bottom of the clock face, which corresponds to the 6 o'clock position. After successfully setting the minute hand to 30, I will be able to confirm the time selection.",
+            "action": "I clicked on the '30' position at the bottom of the clock face to set the minutes to 30.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        500,
+                        644
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    477,
+                    634
+                ],
+                [
+                    523,
+                    654
+                ]
+            ],
+            "screenshot": "screenshot_step14.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step14.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 15,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The user's instruction requires setting the time for the expense entry to 7:30 PM. Looking at the current screen, the time picker is open in minute selection mode, currently displaying 7:34 PM. The previous attempt to set the minutes to 30 appears to have been slightly inaccurate, as the selector is hovering around the 34/35 minute mark. To correct this and fulfill the requirement, I need to precisely select the '30' minute mark. On this circular dial, '30' is located exactly at the bottom, in the 6 o'clock position. I will click directly on the '30' label to adjust the minute hand accordingly, which should change the digital display at the top to 7:30 PM. Once the correct time is set, the next step will be to confirm it.",
+            "action": "I clicked on the number '30' on the clock face to set the minutes to 30.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        500,
+                        642
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    478,
+                    632
+                ],
+                [
+                    522,
+                    653
+                ]
+            ],
+            "screenshot": "screenshot_step15.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step15.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 16,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The user instruction requires setting the expense time to 7:30 PM. Looking at the current screenshot, the time picker dialog is open and finally displays the correct time of \"7:30 PM\" after the previous adjustments to the hour and minute hands. To apply this time to the expense entry and close the dialog, I must confirm the selection. I will click the \"OK\" button located at the bottom right corner of the time picker dialog. Once this is done, all the required details (name, amount, category, note, and time) will be filled out, and I can proceed to save the entry.",
+            "action": "I clicked the \\\"OK\\\" button to confirm the selected time of 7:30 PM.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        714,
+                        700
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    640,
+                    670
+                ],
+                [
+                    788,
+                    730
+                ]
+            ],
+            "screenshot": "screenshot_step16.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step16.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 17,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The user instruction requires logging an expense in the Pro Expense app with specific details: a 'Social' category, an amount of 125, the name 'Team Dinner', a time of 7:30 PM, and a note saying 'Quarterly review', followed by saving the entry. Reviewing the current screen, I can verify that all these fields have been successfully filled out based on the previous steps. The Name field shows 'Team Dinner', the Amount is '125', the 'Social' category button is highlighted, the Note contains 'Quarterly review', and the time at the top under \"Expense Entry\" correctly reflects '7:30 PM' after confirming the time picker in the last step. Since all the required information is accurately entered, the final step is to save this expense record. I will click the prominent blue \"SAVE\" button located at the bottom of the form to complete the task.",
+            "action": "With all the required fields filled out correctly, I clicked the \\\"SAVE\\\" button at the bottom of the screen to save the expense entry.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "click",
+                    "coordinate": [
+                        419,
+                        542
+                    ]
+                }
+            },
+            "bbox": [
+                [
+                    58,
+                    518
+                ],
+                [
+                    781,
+                    566
+                ]
+            ],
+            "screenshot": "screenshot_step17.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step17.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        },
+        {
+            "step": 18,
+            "query": "In Pro Expense, log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry.",
+            "thought": "The user's instruction was to log a 'Social' expense of 125 named 'Team Dinner', set the time to 7:30 PM, add 'Quarterly review' as a note, and save the entry in the Pro Expense app. In the previous step, I clicked the \"SAVE\" button after filling in all the required details. Looking at the current screenshot, the app has returned to the \"Home\" screen. Under the \"Recent\" section, I can clearly see the newly created entry: it is named \"Team Dinner\", the amount is \"125 USD\", the time is listed as \"Today 7:30 PM\", and it features the icon corresponding to the 'Social' category. This confirms that the expense has been successfully logged and saved exactly as requested. Since all parts of the instruction have been fulfilled, I will now terminate the task and mark it as successful.",
+            "action": "I verified that the 'Team Dinner' expense entry appears in the \\\"Recent\\\" list on the Home screen, confirming the task is complete, and terminated the process.",
+            "pixel": [
+                1080,
+                2400
+            ],
+            "plan": {
+                "name": "mobile_use",
+                "arguments": {
+                    "action": "terminate",
+                    "status": "success"
+                }
+            },
+            "bbox": [],
+            "screenshot": "screenshot_step18.png",
+            "screenshot_fds": "http://ak-cloudml-starfs.api.xiaomi.net/xiaoai-vision-share/GUI-MOPD/data/android_world/OpenMobile/pro expense/split1_1004_ExpenseAddMultipleFromGallery/screenshot_step18.png",
+            "is_use": true,
+            "is_reviewed": true,
+            "is_delete": false,
+            "train_test": "train"
+        }
+    ]
+}

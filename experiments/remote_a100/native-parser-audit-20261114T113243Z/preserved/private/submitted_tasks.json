@@ -1,0 +1,1300 @@
+[
+  {
+    "id": 58,
+    "predictions": [],
+    "annotations": [
+      {
+        "id": 47,
+        "result": [
+          {
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0,
+            "value": {
+              "x": 89.32941752325011,
+              "y": 59.140969162995596,
+              "width": 10.523739598629476,
+              "height": 4.625550660792953,
+              "rotation": 0,
+              "rectanglelabels": [
+                "target"
+              ]
+            },
+            "id": "0_WvyCihK-",
+            "from_name": "target",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "approved"
+              ]
+            },
+            "id": "O-4h1kmGzK",
+            "from_name": "decision",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "function"
+              ]
+            },
+            "id": "-fa_lGoILI",
+            "from_name": "contrast",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "The right-chevron button beside the \"Similar Products\" heading serves as a carousel navigation control for browsing additional similar products. The target is visually identifiable from the screenshot. Its navigation behavior is inferred from the UI affordance and has not been independently executed."
+              ]
+            },
+            "id": "yrbEdzVmVx",
+            "from_name": "notes",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "created_username": " annotator@localhost.local, 1",
+        "created_ago": "17\u00a0minutes",
+        "completed_by": {
+          "id": 1,
+          "first_name": "",
+          "last_name": "",
+          "avatar": null,
+          "email": "annotator@localhost.local",
+          "initials": "an"
+        },
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-14T11:07:24.865092Z",
+        "updated_at": "2026-11-14T11:07:24.865108Z",
+        "draft_created_at": "2026-11-14T11:03:28.874124Z",
+        "lead_time": 263.071,
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 58,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "annotators": [
+      1
+    ],
+    "inner_id": 1,
+    "cancelled_annotations": 0,
+    "total_annotations": 1,
+    "total_predictions": 0,
+    "completed_at": "2026-11-14T11:07:24.865092Z",
+    "annotations_results": "",
+    "predictions_results": "",
+    "predictions_score": null,
+    "file_upload": null,
+    "storage_filename": null,
+    "annotations_ids": "47",
+    "predictions_model_versions": "",
+    "avg_lead_time": 263.071,
+    "draft_exists": false,
+    "updated_by": [
+      {
+        "user_id": 1
+      }
+    ],
+    "data": {
+      "example_id": "ac-0299abda112efe53265e33cb",
+      "image": "/data/local-files/?d=images/b10aec79bcf2396fc521cce9372674e0a1609fb6233cd3fb65556cf88eff3e71.png",
+      "instruction": "click on similar product",
+      "image_sha256": "b10aec79bcf2396fc521cce9372674e0a1609fb6233cd3fb65556cf88eff3e71"
+    },
+    "meta": {},
+    "created_at": "2026-11-14T10:34:05.845435Z",
+    "updated_at": "2026-11-14T11:07:24.957287Z",
+    "is_labeled": true,
+    "overlap": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "comment_authors": []
+  },
+  {
+    "id": 59,
+    "predictions": [],
+    "annotations": [
+      {
+        "id": 48,
+        "result": [
+          {
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0,
+            "value": {
+              "x": 7.192460317460317,
+              "y": 32.36607142857143,
+              "width": 15.873015873015873,
+              "height": 7.3660714285714235,
+              "rotation": 0,
+              "rectanglelabels": [
+                "target"
+              ]
+            },
+            "id": "WiyCbrItx9",
+            "from_name": "target",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "approved"
+              ]
+            },
+            "id": "dU3P2UaEiu",
+            "from_name": "decision",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "object"
+              ]
+            },
+            "id": "boHVpYsqlu",
+            "from_name": "contrast",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "Target can be coginized by the object \"Cruises\""
+              ]
+            },
+            "id": "ncfmEvTH4l",
+            "from_name": "notes",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "created_username": " annotator@localhost.local, 1",
+        "created_ago": "14\u00a0minutes",
+        "completed_by": {
+          "id": 1,
+          "first_name": "",
+          "last_name": "",
+          "avatar": null,
+          "email": "annotator@localhost.local",
+          "initials": "an"
+        },
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-14T11:09:41.461125Z",
+        "updated_at": "2026-11-14T11:09:41.461142Z",
+        "draft_created_at": "2026-11-14T11:07:59.596111Z",
+        "lead_time": 121.787,
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 59,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "annotators": [
+      1
+    ],
+    "inner_id": 2,
+    "cancelled_annotations": 0,
+    "total_annotations": 1,
+    "total_predictions": 0,
+    "completed_at": "2026-11-14T11:09:41.461125Z",
+    "annotations_results": "",
+    "predictions_results": "",
+    "predictions_score": null,
+    "file_upload": null,
+    "storage_filename": null,
+    "annotations_ids": "48",
+    "predictions_model_versions": "",
+    "avg_lead_time": 121.787,
+    "draft_exists": false,
+    "updated_by": [
+      {
+        "user_id": 1
+      }
+    ],
+    "data": {
+      "example_id": "ac-10ccf5e92358f6c5607dbfb0",
+      "image": "/data/local-files/?d=images/25af41b0f71eee1a5a5b71f6b75eb571d742e4660f1d02d95d47e5ce2554a2d0.png",
+      "instruction": "Click on the Cruises section",
+      "image_sha256": "25af41b0f71eee1a5a5b71f6b75eb571d742e4660f1d02d95d47e5ce2554a2d0"
+    },
+    "meta": {},
+    "created_at": "2026-11-14T10:34:05.845481Z",
+    "updated_at": "2026-11-14T11:09:41.531053Z",
+    "is_labeled": true,
+    "overlap": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "comment_authors": []
+  },
+  {
+    "id": 60,
+    "predictions": [],
+    "annotations": [
+      {
+        "id": 49,
+        "result": [
+          {
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0,
+            "value": {
+              "x": 4.46428571428571,
+              "y": 86.94196428571432,
+              "width": 16.369047619047628,
+              "height": 7.142833787364087,
+              "rotation": 0,
+              "rectanglelabels": [
+                "target"
+              ]
+            },
+            "id": "pO2b-jB5eL",
+            "from_name": "target",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "approved"
+              ]
+            },
+            "id": "RZ-9cPY_gV",
+            "from_name": "decision",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "object"
+              ]
+            },
+            "id": "lHk7XWzNy7",
+            "from_name": "contrast",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "Click on the icon, not the conntent \"Gmail\""
+              ]
+            },
+            "id": "optNQ1T2wX",
+            "from_name": "notes",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "created_username": " annotator@localhost.local, 1",
+        "created_ago": "12\u00a0minutes",
+        "completed_by": {
+          "id": 1,
+          "first_name": "",
+          "last_name": "",
+          "avatar": null,
+          "email": "annotator@localhost.local",
+          "initials": "an"
+        },
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-14T11:11:58.503236Z",
+        "updated_at": "2026-11-14T11:11:58.503253Z",
+        "draft_created_at": "2026-11-14T11:10:12.889668Z",
+        "lead_time": 133.57,
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 60,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "annotators": [
+      1
+    ],
+    "inner_id": 3,
+    "cancelled_annotations": 0,
+    "total_annotations": 1,
+    "total_predictions": 0,
+    "completed_at": "2026-11-14T11:11:58.503236Z",
+    "annotations_results": "",
+    "predictions_results": "",
+    "predictions_score": null,
+    "file_upload": null,
+    "storage_filename": null,
+    "annotations_ids": "49",
+    "predictions_model_versions": "",
+    "avg_lead_time": 133.57,
+    "draft_exists": false,
+    "updated_by": [
+      {
+        "user_id": 1
+      }
+    ],
+    "data": {
+      "example_id": "ac-183f94e6059387a69c4f17e6",
+      "image": "/data/local-files/?d=images/0f2a0f37d559521ac4a50f4fecf3ff12c9588ce93c2e270e3d54c361c0c337cb.png",
+      "instruction": "Click on the Gmail icon on the bottom left corner of the screen.",
+      "image_sha256": "0f2a0f37d559521ac4a50f4fecf3ff12c9588ce93c2e270e3d54c361c0c337cb"
+    },
+    "meta": {},
+    "created_at": "2026-11-14T10:34:05.845508Z",
+    "updated_at": "2026-11-14T11:11:58.575196Z",
+    "is_labeled": true,
+    "overlap": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "comment_authors": []
+  },
+  {
+    "id": 61,
+    "predictions": [],
+    "annotations": [
+      {
+        "id": 50,
+        "result": [
+          {
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0,
+            "value": {
+              "x": 2.976190476190476,
+              "y": 13.727678571428573,
+              "width": 7.44047619047619,
+              "height": 3.2366071428571423,
+              "rotation": 0,
+              "rectanglelabels": [
+                "target"
+              ]
+            },
+            "id": "-pAggkgXt2",
+            "from_name": "target",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "approved"
+              ]
+            },
+            "id": "ru__sqoCVI",
+            "from_name": "decision",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "object"
+              ]
+            },
+            "id": "_xieO1Rype",
+            "from_name": "contrast",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "More icon is an object"
+              ]
+            },
+            "id": "cFFo-F2qpg",
+            "from_name": "notes",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "created_username": " annotator@localhost.local, 1",
+        "created_ago": "11\u00a0minutes",
+        "completed_by": {
+          "id": 1,
+          "first_name": "",
+          "last_name": "",
+          "avatar": null,
+          "email": "annotator@localhost.local",
+          "initials": "an"
+        },
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-14T11:13:16.934946Z",
+        "updated_at": "2026-11-14T11:13:16.934962Z",
+        "draft_created_at": "2026-11-14T11:12:22.418410Z",
+        "lead_time": 77.202,
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 61,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "annotators": [
+      1
+    ],
+    "inner_id": 4,
+    "cancelled_annotations": 0,
+    "total_annotations": 1,
+    "total_predictions": 0,
+    "completed_at": "2026-11-14T11:13:16.934946Z",
+    "annotations_results": "",
+    "predictions_results": "",
+    "predictions_score": null,
+    "file_upload": null,
+    "storage_filename": null,
+    "annotations_ids": "50",
+    "predictions_model_versions": "",
+    "avg_lead_time": 77.202,
+    "draft_exists": false,
+    "updated_by": [
+      {
+        "user_id": 1
+      }
+    ],
+    "data": {
+      "example_id": "ac-199a63e49dc33d80cf4e2876",
+      "image": "/data/local-files/?d=images/c287baf5c4fedd0001f74d5ac75a6ec95df6cec85404b777dfa7810f893c0a96.png",
+      "instruction": "Click on the more icon at the top left corner of the screen.",
+      "image_sha256": "c287baf5c4fedd0001f74d5ac75a6ec95df6cec85404b777dfa7810f893c0a96"
+    },
+    "meta": {},
+    "created_at": "2026-11-14T10:34:05.845533Z",
+    "updated_at": "2026-11-14T11:13:17.003307Z",
+    "is_labeled": true,
+    "overlap": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "comment_authors": []
+  },
+  {
+    "id": 62,
+    "predictions": [],
+    "annotations": [
+      {
+        "id": 51,
+        "result": [
+          {
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0,
+            "value": {
+              "x": 84.57341269841268,
+              "y": 38.28125,
+              "width": 12.152777777777786,
+              "height": 4.6875,
+              "rotation": 0,
+              "rectanglelabels": [
+                "target"
+              ]
+            },
+            "id": "O4kM6kBlVc",
+            "from_name": "target",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "approved"
+              ]
+            },
+            "id": "_ar2_QusQ8",
+            "from_name": "decision",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "attribute"
+              ]
+            },
+            "id": "7UciWKveKs",
+            "from_name": "contrast",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "The target is to set the attribute"
+              ]
+            },
+            "id": "Ybik5lwxHN",
+            "from_name": "notes",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "created_username": " annotator@localhost.local, 1",
+        "created_ago": "9\u00a0minutes",
+        "completed_by": {
+          "id": 1,
+          "first_name": "",
+          "last_name": "",
+          "avatar": null,
+          "email": "annotator@localhost.local",
+          "initials": "an"
+        },
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-14T11:15:26.752693Z",
+        "updated_at": "2026-11-14T11:15:26.752708Z",
+        "draft_created_at": "2026-11-14T11:13:38.606025Z",
+        "lead_time": 128.67,
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 62,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "annotators": [
+      1
+    ],
+    "inner_id": 5,
+    "cancelled_annotations": 0,
+    "total_annotations": 1,
+    "total_predictions": 0,
+    "completed_at": "2026-11-14T11:15:26.752693Z",
+    "annotations_results": "",
+    "predictions_results": "",
+    "predictions_score": null,
+    "file_upload": null,
+    "storage_filename": null,
+    "annotations_ids": "51",
+    "predictions_model_versions": "",
+    "avg_lead_time": 128.67,
+    "draft_exists": false,
+    "updated_by": [
+      {
+        "user_id": 1
+      }
+    ],
+    "data": {
+      "example_id": "ac-19e11bc7396e132ff6fc5adb",
+      "image": "/data/local-files/?d=images/31f1152ea499011c2e432f9b5b7c99b136f960cf380c4fa59ff3c61649b36048.png",
+      "instruction": "Select the Difficulty level as Easy",
+      "image_sha256": "31f1152ea499011c2e432f9b5b7c99b136f960cf380c4fa59ff3c61649b36048"
+    },
+    "meta": {},
+    "created_at": "2026-11-14T10:34:05.845557Z",
+    "updated_at": "2026-11-14T11:15:26.822393Z",
+    "is_labeled": true,
+    "overlap": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "comment_authors": []
+  },
+  {
+    "id": 63,
+    "predictions": [],
+    "annotations": [
+      {
+        "id": 52,
+        "result": [
+          {
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0,
+            "value": {
+              "x": 3.224206349206349,
+              "y": 24.441964285714285,
+              "width": 81.34920634920633,
+              "height": 6.696428571428569,
+              "rotation": 0,
+              "rectanglelabels": [
+                "target"
+              ]
+            },
+            "id": "PldEXfxtsR",
+            "from_name": "target",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "approved"
+              ]
+            },
+            "id": "kCbNfpHOQs",
+            "from_name": "decision",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "object"
+              ]
+            },
+            "id": "TbfdJEiYtq",
+            "from_name": "contrast",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "The target is the autocomplete email suggestion displayed below the recipient input field. The entire suggestion item, including its avatar and email text, is selected."
+              ]
+            },
+            "id": "s1iphXkCvk",
+            "from_name": "notes",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "created_username": " annotator@localhost.local, 1",
+        "created_ago": "7\u00a0minutes",
+        "completed_by": {
+          "id": 1,
+          "first_name": "",
+          "last_name": "",
+          "avatar": null,
+          "email": "annotator@localhost.local",
+          "initials": "an"
+        },
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-14T11:16:52.910107Z",
+        "updated_at": "2026-11-14T11:16:52.910123Z",
+        "draft_created_at": "2026-11-14T11:15:56.867242Z",
+        "lead_time": 77.62,
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 63,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "annotators": [
+      1
+    ],
+    "inner_id": 6,
+    "cancelled_annotations": 0,
+    "total_annotations": 1,
+    "total_predictions": 0,
+    "completed_at": "2026-11-14T11:16:52.910107Z",
+    "annotations_results": "",
+    "predictions_results": "",
+    "predictions_score": null,
+    "file_upload": null,
+    "storage_filename": null,
+    "annotations_ids": "52",
+    "predictions_model_versions": "",
+    "avg_lead_time": 77.62,
+    "draft_exists": false,
+    "updated_by": [
+      {
+        "user_id": 1
+      }
+    ],
+    "data": {
+      "example_id": "ac-1b505a6af5ddea31bb2fdca4",
+      "image": "/data/local-files/?d=images/9531fbc43f6f46cd193a5d2aecfac1c61e42b3cc70432c999cd575a4c8c6d2f5.png",
+      "instruction": "Click on suggestion email.",
+      "image_sha256": "9531fbc43f6f46cd193a5d2aecfac1c61e42b3cc70432c999cd575a4c8c6d2f5"
+    },
+    "meta": {},
+    "created_at": "2026-11-14T10:34:05.845581Z",
+    "updated_at": "2026-11-14T11:16:52.984485Z",
+    "is_labeled": true,
+    "overlap": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "comment_authors": []
+  },
+  {
+    "id": 64,
+    "predictions": [],
+    "annotations": [
+      {
+        "id": 53,
+        "result": [
+          {
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0,
+            "value": {
+              "x": 15.128968253968253,
+              "y": 7.142857142857142,
+              "width": 54.56349206349206,
+              "height": 3.571428571428571,
+              "rotation": 0,
+              "rectanglelabels": [
+                "target"
+              ]
+            },
+            "id": "PuupKSkNJg",
+            "from_name": "target",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "approved"
+              ]
+            },
+            "id": "3r-XALmOj_",
+            "from_name": "decision",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "object"
+              ]
+            },
+            "id": "O6JAI79CPM",
+            "from_name": "contrast",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "The target is the All Lists navigation control, including its home icon, label, and associated count indicator."
+              ]
+            },
+            "id": "CkJtdyjUfA",
+            "from_name": "notes",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "created_username": " annotator@localhost.local, 1",
+        "created_ago": "6\u00a0minutes",
+        "completed_by": {
+          "id": 1,
+          "first_name": "",
+          "last_name": "",
+          "avatar": null,
+          "email": "annotator@localhost.local",
+          "initials": "an"
+        },
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-14T11:18:11.366586Z",
+        "updated_at": "2026-11-14T11:18:11.366603Z",
+        "draft_created_at": "2026-11-14T11:17:25.711956Z",
+        "lead_time": 71.348,
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 64,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "annotators": [
+      1
+    ],
+    "inner_id": 7,
+    "cancelled_annotations": 0,
+    "total_annotations": 1,
+    "total_predictions": 0,
+    "completed_at": "2026-11-14T11:18:11.366586Z",
+    "annotations_results": "",
+    "predictions_results": "",
+    "predictions_score": null,
+    "file_upload": null,
+    "storage_filename": null,
+    "annotations_ids": "53",
+    "predictions_model_versions": "",
+    "avg_lead_time": 71.348,
+    "draft_exists": false,
+    "updated_by": [
+      {
+        "user_id": 1
+      }
+    ],
+    "data": {
+      "example_id": "ac-1d1eaefb29c60a222185ca8a",
+      "image": "/data/local-files/?d=images/a85b0c620e53fd5b883621619740ca5bb0b8c31cc82ed9134772ac0c52d15b54.png",
+      "instruction": "Click on All lists at the top of the screen",
+      "image_sha256": "a85b0c620e53fd5b883621619740ca5bb0b8c31cc82ed9134772ac0c52d15b54"
+    },
+    "meta": {},
+    "created_at": "2026-11-14T10:34:05.845604Z",
+    "updated_at": "2026-11-14T11:18:11.439403Z",
+    "is_labeled": true,
+    "overlap": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "comment_authors": []
+  },
+  {
+    "id": 65,
+    "predictions": [],
+    "annotations": [
+      {
+        "id": 54,
+        "result": [
+          {
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0,
+            "value": {
+              "x": 5.208333333333333,
+              "y": 34.70982142857143,
+              "width": 90.77380952380952,
+              "height": 6.919642857142854,
+              "rotation": 0,
+              "rectanglelabels": [
+                "target"
+              ]
+            },
+            "id": "CRtu_0p8Ed",
+            "from_name": "target",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "approved"
+              ]
+            },
+            "id": "usMwOrJFGs",
+            "from_name": "decision",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "object"
+              ]
+            },
+            "id": "9uAPTzm-Ym",
+            "from_name": "contrast",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "The target is the first train result in the list, including its train type, travel duration, departure time, status, and route information."
+              ]
+            },
+            "id": "h-ys2yNwNB",
+            "from_name": "notes",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "created_username": " annotator@localhost.local, 1",
+        "created_ago": "4\u00a0minutes",
+        "completed_by": {
+          "id": 1,
+          "first_name": "",
+          "last_name": "",
+          "avatar": null,
+          "email": "annotator@localhost.local",
+          "initials": "an"
+        },
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-14T11:19:30.695117Z",
+        "updated_at": "2026-11-14T11:19:30.695134Z",
+        "draft_created_at": "2026-11-14T11:18:33.807478Z",
+        "lead_time": 77.769,
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 65,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "annotators": [
+      1
+    ],
+    "inner_id": 8,
+    "cancelled_annotations": 0,
+    "total_annotations": 1,
+    "total_predictions": 0,
+    "completed_at": "2026-11-14T11:19:30.695117Z",
+    "annotations_results": "",
+    "predictions_results": "",
+    "predictions_score": null,
+    "file_upload": null,
+    "storage_filename": null,
+    "annotations_ids": "54",
+    "predictions_model_versions": "",
+    "avg_lead_time": 77.769,
+    "draft_exists": false,
+    "updated_by": [
+      {
+        "user_id": 1
+      }
+    ],
+    "data": {
+      "example_id": "ac-1e016ddb1faafacc7e1699ea",
+      "image": "/data/local-files/?d=images/44206fdabaa625d17b97546ff566cd6f9a9d15ff33a0efec7ff350b6fd778316.png",
+      "instruction": "Click on the first train.",
+      "image_sha256": "44206fdabaa625d17b97546ff566cd6f9a9d15ff33a0efec7ff350b6fd778316"
+    },
+    "meta": {},
+    "created_at": "2026-11-14T10:34:05.845628Z",
+    "updated_at": "2026-11-14T11:19:30.771714Z",
+    "is_labeled": true,
+    "overlap": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "comment_authors": []
+  },
+  {
+    "id": 66,
+    "predictions": [],
+    "annotations": [
+      {
+        "id": 55,
+        "result": [
+          {
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0,
+            "value": {
+              "x": 67.46031746031746,
+              "y": 6.361607142857142,
+              "width": 20.585317460317455,
+              "height": 4.1294642857142865,
+              "rotation": 0,
+              "rectanglelabels": [
+                "target"
+              ]
+            },
+            "id": "8wSSEUjKx2",
+            "from_name": "target",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "approved"
+              ]
+            },
+            "id": "Qxtk74Ccxm",
+            "from_name": "decision",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "function"
+              ]
+            },
+            "id": "RY9scoQ2Xe",
+            "from_name": "contrast",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "The target is the Set goal button, which provides access to the goal-setting functionality."
+              ]
+            },
+            "id": "WtZyenltwn",
+            "from_name": "notes",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "created_username": " annotator@localhost.local, 1",
+        "created_ago": "4\u00a0minutes",
+        "completed_by": {
+          "id": 1,
+          "first_name": "",
+          "last_name": "",
+          "avatar": null,
+          "email": "annotator@localhost.local",
+          "initials": "an"
+        },
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-14T11:20:19.166215Z",
+        "updated_at": "2026-11-14T11:20:19.166231Z",
+        "draft_created_at": "2026-11-14T11:19:48.103629Z",
+        "lead_time": 47.354,
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 66,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "annotators": [
+      1
+    ],
+    "inner_id": 9,
+    "cancelled_annotations": 0,
+    "total_annotations": 1,
+    "total_predictions": 0,
+    "completed_at": "2026-11-14T11:20:19.166215Z",
+    "annotations_results": "",
+    "predictions_results": "",
+    "predictions_score": null,
+    "file_upload": null,
+    "storage_filename": null,
+    "annotations_ids": "55",
+    "predictions_model_versions": "",
+    "avg_lead_time": 47.354,
+    "draft_exists": false,
+    "updated_by": [
+      {
+        "user_id": 1
+      }
+    ],
+    "data": {
+      "example_id": "ac-2fc82dfffb380caafde0bc74",
+      "image": "/data/local-files/?d=images/b542095553a2c5e2b3a9ced6e3526b193a03265ee6b635700d084d82df763711.png",
+      "instruction": "click on the set goal option",
+      "image_sha256": "b542095553a2c5e2b3a9ced6e3526b193a03265ee6b635700d084d82df763711"
+    },
+    "meta": {},
+    "created_at": "2026-11-14T10:34:05.845658Z",
+    "updated_at": "2026-11-14T11:20:19.260127Z",
+    "is_labeled": true,
+    "overlap": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "comment_authors": []
+  },
+  {
+    "id": 67,
+    "predictions": [],
+    "annotations": [
+      {
+        "id": 56,
+        "result": [
+          {
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0,
+            "value": {
+              "x": 53.075396825396815,
+              "y": 57.70089285714286,
+              "width": 40.17857142857142,
+              "height": 4.352678571428569,
+              "rotation": 0,
+              "rectanglelabels": [
+                "target"
+              ]
+            },
+            "id": "P6YtGYVcMa",
+            "from_name": "target",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "approved"
+              ]
+            },
+            "id": "BkSK4vsLin",
+            "from_name": "decision",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "choices": [
+                "object"
+              ]
+            },
+            "id": "WgDKYGHfVY",
+            "from_name": "contrast",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "created_username": " annotator@localhost.local, 1",
+        "created_ago": "2\u00a0minutes",
+        "completed_by": {
+          "id": 1,
+          "first_name": "",
+          "last_name": "",
+          "avatar": null,
+          "email": "annotator@localhost.local",
+          "initials": "an"
+        },
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-11-14T11:21:53.601379Z",
+        "updated_at": "2026-11-14T11:21:53.601395Z",
+        "draft_created_at": "2026-11-14T11:20:45.798270Z",
+        "lead_time": 93.095,
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 67,
+        "project": 7,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "annotators": [
+      1
+    ],
+    "inner_id": 10,
+    "cancelled_annotations": 0,
+    "total_annotations": 1,
+    "total_predictions": 0,
+    "completed_at": "2026-11-14T11:21:53.601379Z",
+    "annotations_results": "",
+    "predictions_results": "",
+    "predictions_score": null,
+    "file_upload": null,
+    "storage_filename": null,
+    "annotations_ids": "56",
+    "predictions_model_versions": "",
+    "avg_lead_time": 93.095,
+    "draft_exists": false,
+    "updated_by": [
+      {
+        "user_id": 1
+      }
+    ],
+    "data": {
+      "example_id": "ac-32ea906595089c450f877aee",
+      "image": "/data/local-files/?d=images/eab662ed1d1d93a59987eb8b0f31906fde8f6a25eadf50ef60b7e2fda090caad.png",
+      "instruction": "Click on the done button.",
+      "image_sha256": "eab662ed1d1d93a59987eb8b0f31906fde8f6a25eadf50ef60b7e2fda090caad"
+    },
+    "meta": {},
+    "created_at": "2026-11-14T10:34:05.845682Z",
+    "updated_at": "2026-11-14T11:21:53.673006Z",
+    "is_labeled": true,
+    "overlap": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 7,
+    "comment_authors": []
+  }
+]

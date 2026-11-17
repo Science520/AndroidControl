@@ -1,0 +1,64 @@
+# Prospective Qwen grounding protocol — v1
+
+Status: preregistered preparation; human review pending; no inference authorized or performed. This is a fresh development validation, not the sealed pilot or a model comparison. The immutable candidate manifest selects 20 real source examples, 9 episodes, 9 source-tree application packages. All prior development and pilot episodes and their canonical duplicate clusters are excluded. Target planning range was 20–30 (target 25); local eligible pool supplies 20. No replacement selection after seeing predictions.
+
+## Frozen inference contract
+
+`freeze_receipt.json` and `frozen/` bind the model revision, previous weight verification, prompt, processor and parser. Qwen2.5-VL-3B-Instruct revision is `66285546d2b821cf421d4f5eb2576359d3770cd3`. V2 parser SHA256 is `c2d3567f499dde0fd1df88e5f6f138fa88b73ae09550536eee07193579a7b0ee`. Prompt SHA256 is `5b752130ccfb276aff29a759b2290f37dd78ea04caf9d49fb81b47c2db581cd3`.
+
+Use the exact saved native prompt and chat template with the original instruction verbatim. No explanation, target, source action, tree, evidence, contrast or review note enters model inputs. Retain Transformers 4.51.3, slow processor (`use_fast=False`), min_pixels 200704, max_pixels 1003520, patch_size 14, temporal_patch_size 2, merge_size 2; use the saved processor normalization/resize settings. Future inference retains bfloat16, SDPA, seed 13, greedy generation (`do_sample=False`, `num_beams=1`, max_new_tokens 128). Actual processed dimensions must come from each image's processor grid, not be assumed from past examples. Reverify weight hashes and freeze the new input manifest before any future inference. No old-example regeneration.
+
+Strict valid output means the unmodified saved V2 parser accepts the whole response: one JSON object with exactly `point_2d`, containing two finite nonboolean numbers, duplicate keys rejected, no additional fields, prose, extra objects or nested/multiple fences. Bare JSON or exactly one outer lowercase `json` Markdown fence with LF/CRLF and surrounding ASCII whitespace is accepted. Coordinates must satisfy `0 <= x < processed_width`, `0 <= y < processed_height`. The adapter may remove the one fence only; no extraction, rounding, clamping, repair, retry or target-based selection. Save every raw output including invalid ones.
+
+Convert with independent axis factors: `x_original=x*original_width/processed_width`, `y_original=y*original_height/processed_height`. Regions use original-image continuous pixels, half-open `[left,right) × [top,bottom)`. Convert human percentage rectangles without rounding. No tolerance, dilation, snapping or enclosing union rectangle.
+
+## Separate annotation concepts and human gate
+
+`clickable_region_schema.json` defines `visual_target_region`, `verified_action_region`, `interaction_evidence`, `region_status`, decisions and provenance. A blue visual region is exactly one tight rectangle around the intended visible control. It is not automatically a functional region. Green rectangles are independently justified action regions, with separate per-region evidence and control identity. Multiple green regions are permitted only with evidence for every region; a bounding rectangle across gaps or separate child controls is prohibited.
+
+Statuses: `visually_identified` means visible identity is established but behavior is not verified; `interaction_verified` requires at least one verified action region; `ambiguous` means identity or action extent is uncertain (state which); `not_testable` means no suitable matching replay/implementation evidence is available. A clear visual target may still be approved with action status ambiguous/not_testable. If visual identity itself is unclear, use needs_context or rejected and do not guess.
+
+`functional_coverage` is not_assessed, partial, or complete. Partial means a verified subset of the intended control's valid click regions; a point outside it is unknown, not proof of functional failure. Complete requires evidence that covers all admissible intended-control click regions in this exact state, with exclusions for independently active child controls. No green regions means not_assessed and no functional score.
+
+Evidence must identify the exact capture/state, app version/build where available (unknown explicitly recorded), source screenshot hash, artifacts and their hashes, reviewer, observed intended result, and a justification for the full claimed geometric extent. A single recorded source tap establishes that point's behavior, not the entire accessibility bounding box. Metadata `clickable=true`, shared parent, proximity, Android conventions, current-version documentation, or the model location alone cannot validate a region. Region-wide evidence requires systematic exact-state replay or a version-linked hit-test/handler mapping; evidence must also rule out conflicting nested actions. A recorded transition may support either only a point or an extent when independently combined with a valid mapping. Independent here means independent of model predictions, not an assertion of a second human reviewer.
+
+All candidates start unannotated. No source actions/trees or predictions are imported into the fresh review UI. The old-case evidence package is separate and not mixed into this project. Submit all 20 decisions with the normal human identity and native timestamps; draft-only and cancelled submissions are ineligible. Full JSON exports must pass `validate_review.py`: exact task/image/instruction bindings, one visual rectangle for approvals, geometry, evidence references/hash verification, single unambiguous submitted revision, and schema checks. A human additionally assesses whether evidence actually proves the stated effect and extent; software cannot infer that from an evidence description. Freeze the accepted export, eligibility list, all region/evidence hashes, coverage and this protocol before generating any predictions. Stop on invalid/missing review; never fabricate approvals.
+
+## Metrics and denominators
+
+Let N be the number of prospectively approved, validated examples, fixed before inference. All N remain in the denominator, including malformed outputs. Report counts and rates, per-example outcomes and raw strings.
+
+1. **Strict output validity:** accepted V2 outputs / N. Invalid output is a visual miss and, where functional eligibility exists, a functional miss. An infrastructure failure is not silently excluded or retried: report an incomplete run and hold; any rerun requires a separately documented protocol before it occurs.
+2. **Exact visual-target hit (primary):** valid point inside the exact approved blue box / N. A hit elsewhere in a clickable parent never rescues this metric. Also report valid-only accuracy as secondary, clearly naming its denominator.
+3. **Verified functional-region hit:** point falls within the union of individually evidenced green rectangles. Report separately for complete-coverage eligible cases (N_complete) and partial-coverage cases (N_partial), fixed before predictions. Invalid outputs count as misses within both denominators. On complete cases, membership/N_complete is the verified functional-region hit rate; actual end-to-end action success still requires execution and is not claimed from geometry. On partial cases, report supported hits, invalid failures, and valid points outside verified subsets as unknown; membership/N_partial is a lower bound on supported functional success, not full functional accuracy. If either denominator is zero, show N/A, not 0% or a substituted visual score.
+4. **Ambiguity:** report counts of ambiguous/not_testable/not_assessed examples, unknown functional outcomes and rejected/needs_context decisions separately. No point-dependent retroactive region expansion or eligibility change. No alternative corrected historical accuracy.
+
+## Exclusions, coverage and uncertainty
+
+Before inference exclude rejected/needs_context, no valid human submission, unresolvable visual identity, corrupted image/source bindings, non-click instructions, source-split conflict, pilot/prior-development episode or duplicate overlap, and human-identified near-duplicate overlap. Record every exclusion and reason. Annotation errors needing correction return to human review before any prediction; no automatic fixes. No post-prediction deletion of hard examples, duplicates or ambiguous cases from the preregistered denominator; report newly discovered problems as protocol deviations and hold the decision.
+
+Application packages are derived from source-verified accessibility trees; contrasts are human-coded with other_or_not_applicable allowed. Report actual counts by package, episode, contrast, decision and region status; report all sampling limitations in coverage_report.md. Candidate pool is a retained shard prefix, not a random benchmark. Canonical duplicate clusters are exact-image hashes; near-duplicate families are unavailable and require human screening before inference. Review repeated episode states as dependent observations.
+
+Report 95% Wilson intervals on item-level proportions as descriptive intervals only (they assume independence). Primary uncertainty report additionally resamples whole episodes with replacement, 10,000 draws, seed 20261114, preserving all examples in sampled episodes; use NumPy's Generator and percentile quantiles, with episode-macro mean and item-weighted mean both shown. Report the number of episodes contributing to every functional denominator. Nine clusters imply unstable intervals and limited generalization; no claim of population reliability or improvement over the retrospective ten. Do not change gates based on favorable interval choice. Code for any future statistical analysis must be frozen before reading predictions.
+
+## Prospective go/no-go policy
+
+These are operational development acceptance criteria chosen now, before new labels or predictions; they are not learned thresholds or proof of generalization.
+
+For eligibility to consider a one-shot **exact-visual-target** sealed pilot, all of these must hold:
+
+- At least 18 approved examples, at least 8 independent episodes, at least 7 source-tree application packages; no episode exceeds 3 examples; at least 2 human contrast categories, each with at least 2 approved examples (other_or_not_applicable does not count toward this minimum).
+- All provenance, exclusion, human-review and freeze checks pass; zero prediction exposure before annotation freezing; no unresolved visual identity in the approved set.
+- Strict validity is 100% (N/N).
+- Exact visual-target accuracy is at least 85% (`hits >= ceil(0.85*N)`); episode-macro exact accuracy is at least 80%.
+- All errors are reported, with no protocol violations or annotation revision based on outputs. Uncertainty and coverage limitations accompany the decision.
+
+Failure of any requirement means HOLD/NO-GO; do not lower thresholds, add easy replacements, revise the prompt or replay the same sample until it passes. If fewer than 18 survive review, report the shortfall and preregister an independent extension before any predictions. Current import alone grants no inference authorization.
+
+Functional pilot scoring is a separate decision. It may be enabled only if, before inference, at least 10 complete-coverage cases from at least 5 episodes have independently evidenced action regions, and the resulting verified functional-region hit rate is at least 90% with 100% output validity. Partial/unverified regions cannot rescue this gate or the visual gate. Without this evidence, functional results remain exploratory/N/A and any later approved pilot is explicitly exact-visual-target only. Existing sealed pilot labels must not be silently reinterpreted as action regions; any future functional annotation requires its own prospectively frozen evidence protocol. Passing development gates permits consideration, not automatic launch, of a sealed pilot.
+
+## Immutable historical findings and stop point
+
+The prior ten stay 10/10 V2-valid and 7/10 approved-box hits. Task 58 has source row/transition evidence but no exact model-point replay. Task 61 keeps foreground More and background toolbar distinct. Task 62's label-tap effect remains unresolved. Neither old boxes nor old reports change.
+
+This preparation ends after importing the separate project and validating unchanged existing project contents. Wait for human submissions. No inference, model download, training, GPU allocation, holder modification or Pancancer interruption. Reuse the existing tmux-hosted Label Studio service; do not restart it. Freeze this protocol's SHA256 in artifact_manifest.json and the import receipt before annotation begins; subsequent amendments require a new version with dates and reasons before predictions.

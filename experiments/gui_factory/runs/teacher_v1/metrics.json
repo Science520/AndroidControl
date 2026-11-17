@@ -1,0 +1,9 @@
+{
+  "candidates": 8,
+  "valid": 8,
+  "invalid": 0,
+  "seconds": 13.604642823338509,
+  "grounding_accuracy": null,
+  "functional_accuracy": null,
+  "human_approvals": 0
+}

@@ -1,0 +1,375 @@
+[
+  {
+    "group_id": "ac-7f4ab17f8de19be2afbb7ced",
+    "task_id": 4,
+    "annotation_id": 6,
+    "old_fingerprint": "3239bedf2bee5b8e49643e02921843b32f31818724ee22e2f9a324c54dc08bd1",
+    "current_fingerprint": "39df49bd12e8249c1e2e7dd2cd2faa36c2e9e07799fcb02349b9cb36eff8c537",
+    "old_content_hash": "3297af8fc5a62dbf5f729a158eb2c1f2badd0f95b14e26f1125f1d7132d85246",
+    "current_content_hash": "3d00de84d03cf1c8921c35f839f2dcf2143de6485eca05570d12f25b0a95c684",
+    "changed_fields": {
+      "notes": {
+        "saved": null,
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "A1 reproduces the original step instruction exactly; A2 is a paraphrase. B1 and B2 introduce a new counterfactual intent grounded in the visible Decompress folder. The B action was not executed."
+              ]
+            }
+          }
+        ]
+      },
+      "status": {
+        "saved": [
+          {
+            "to_name": "screen",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "draft"
+              ]
+            }
+          }
+        ],
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "submitted"
+              ]
+            }
+          }
+        ]
+      },
+      "target_boxes": {
+        "saved": [
+          {
+            "to_name": "screen",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.944287063267233,
+              "y": 43.05949008498583,
+              "width": 99.05571293673276,
+              "height": 8.498583569405106,
+              "rotation": 0,
+              "rectanglelabels": [
+                "B_target"
+              ]
+            },
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0
+          },
+          {
+            "to_name": "screen",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 1.259049417689644,
+              "y": 34.56090651558073,
+              "width": 98.20585457979224,
+              "height": 7.365439093484426,
+              "rotation": 0,
+              "rectanglelabels": [
+                "A_target"
+              ]
+            },
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0
+          }
+        ],
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0,
+              "y": 42.716632942128676,
+              "width": 56.00809388911371,
+              "height": 7.984297855119394,
+              "rotation": 0,
+              "rectanglelabels": [
+                "B_target"
+              ]
+            },
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0
+          },
+          {
+            "to_name": "screen",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 1.2590494176896418,
+              "y": 34.818049372723586,
+              "width": 55.15823553217318,
+              "height": 7.108296236341608,
+              "rotation": 0,
+              "rectanglelabels": [
+                "A_target"
+              ]
+            },
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0
+          }
+        ]
+      }
+    },
+    "frozen_draft_ids": [
+      25
+    ],
+    "current_draft_ids": []
+  },
+  {
+    "group_id": "ac-61d0585c61f114c25c6adced",
+    "task_id": 5,
+    "annotation_id": 7,
+    "old_fingerprint": "423b704ad57f22c2bccfad22aadd9cc7407ade64d3e726702a22048356045a65",
+    "current_fingerprint": "b8c208a959aeb5ad7febcf77617ad9e3042015f8cd349b9e439cb0ca7640cd66",
+    "old_content_hash": "706030e089bfe40b083d30ce72df1b3fd79c90b1780f3a997ffa5fabe119cc51",
+    "current_content_hash": "8696db1295ed26588e2e1ac91f165070eff9c1bc57675aaf7a4b7003c812e77c",
+    "changed_fields": {
+      "notes": {
+        "saved": null,
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "A1 reproduces the original step instruction exactly. A2 is a paraphrase of the observed APPLY action. B1 and B2 describe a visually grounded counterfactual action targeting RESET. The B action was not executed."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "frozen_draft_ids": [
+      24
+    ],
+    "current_draft_ids": []
+  },
+  {
+    "group_id": "ac-5f7557052ab5e72106c154a3",
+    "task_id": 6,
+    "annotation_id": 8,
+    "old_fingerprint": "e27ee13caaefa61dd530c5a9dc52bd3d9f60165f713f54ea11a6ebf08c92f9e7",
+    "current_fingerprint": "08dd76ff7e996dd4a4e51fc52ee1da75d8ab16258a1b1eead967fdae76e79ebd",
+    "old_content_hash": "be4b232f79969903565beb447f9bb25427797d4d64dd194f272186792a7dbad0",
+    "current_content_hash": "50cef7506fb077a5846ea7a43970b348b193a50e42753176ac3429945e87aca9",
+    "changed_fields": {
+      "confidence": {
+        "saved": null,
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "high"
+              ]
+            }
+          }
+        ]
+      },
+      "semantics": {
+        "saved": null,
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "a_paraphrases_equivalent",
+                "b_paraphrases_equivalent",
+                "action_sets_distinct",
+                "screen_sufficient",
+                "targets_checked"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "frozen_draft_ids": [],
+    "current_draft_ids": []
+  },
+  {
+    "group_id": "ac-98c93bfba46bb71feaa72b70",
+    "task_id": 9,
+    "annotation_id": 11,
+    "old_fingerprint": "6f661781be4286b7fa50d35b6d476f71f6cdf5568c620b59b26b85e3c4d5ae85",
+    "current_fingerprint": "f3f6fc70b3e1719473820d1fec7e6f14b163bcd44529d04f20c876cff65964e6",
+    "old_content_hash": "3902ed7c1e9def1c488f0ebe41646a590a9ca3710d91808125f43a52b7f3c134",
+    "current_content_hash": "e968840066ad1f8016167ce7f0466c09f3462587df6c8040b399149e85768350",
+    "changed_fields": {
+      "status": {
+        "saved": [
+          {
+            "to_name": "screen",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "draft"
+              ]
+            }
+          }
+        ],
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "submitted"
+              ]
+            }
+          }
+        ]
+      },
+      "target_boxes": {
+        "saved": [
+          {
+            "to_name": "screen",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.3382377811601556,
+              "y": 91.47640791476408,
+              "width": 99.44190766108575,
+              "height": 6.088280060882795,
+              "rotation": 0,
+              "rectanglelabels": [
+                "A_target"
+              ]
+            },
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0
+          },
+          {
+            "to_name": "screen",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 1.014713343480467,
+              "y": 6.392694063926941,
+              "width": 30.103162523253854,
+              "height": 4.71841704718417,
+              "rotation": 0,
+              "rectanglelabels": [
+                "B_target"
+              ]
+            },
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0
+          }
+        ],
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 0.3382377811601556,
+              "y": 91.476407914764,
+              "width": 99.44190766108572,
+              "height": 5.745422918025727,
+              "rotation": 0,
+              "rectanglelabels": [
+                "A_target"
+              ]
+            },
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0
+          },
+          {
+            "to_name": "screen",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 1.014713343480467,
+              "y": 6.392694063926941,
+              "width": 30.103162523253854,
+              "height": 4.71841704718417,
+              "rotation": 0,
+              "rectanglelabels": [
+                "B_target"
+              ]
+            },
+            "original_width": 1080,
+            "original_height": 2400,
+            "image_rotation": 0
+          }
+        ]
+      }
+    },
+    "frozen_draft_ids": [],
+    "current_draft_ids": []
+  },
+  {
+    "group_id": "ac-7a52f012f26d0c8c07476d39",
+    "task_id": 13,
+    "annotation_id": 15,
+    "old_fingerprint": "459550f2e2085e732a80d102e595f555bbf3275e2b87aa714d2f735fa50de744",
+    "current_fingerprint": "2867ee270e1d3d9b1dec824cc2bc4c2b3ef8e4a6e5a76169ed27b29b4395b931",
+    "old_content_hash": "f90cdc8cee44eb170e0196ba0062d264f61f0544881d0c5d542c481559724758",
+    "current_content_hash": "eb5cb1c4e34f91eb26d74aabdda806fafbaa58eb5dbc0da1442bf28505f4d870",
+    "changed_fields": {
+      "confidence": {
+        "saved": null,
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "high"
+              ]
+            }
+          }
+        ]
+      },
+      "notes": {
+        "saved": null,
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "Both intents are newly constructed counterfactual actions grounded in the visible filter navigation. Intent A targets the Price category, while Intent B targets the Customer Rating category. Neither action was executed in the source trajectory. The original Apply Filter action is retained for source reference only and is not used as either target."
+              ]
+            }
+          }
+        ]
+      },
+      "semantics": {
+        "saved": null,
+        "draft": [
+          {
+            "to_name": "screen",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "a_paraphrases_equivalent",
+                "b_paraphrases_equivalent",
+                "action_sets_distinct",
+                "screen_sufficient",
+                "targets_checked"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "frozen_draft_ids": [
+      44
+    ],
+    "current_draft_ids": []
+  }
+]

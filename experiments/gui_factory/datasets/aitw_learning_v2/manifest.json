@@ -1,0 +1,24 @@
+{
+  "kind": "aitw-eligible-common-schema-v2",
+  "source_frozen_inputs_sha256": "63d0795d7d7c47905f6467af3ba082f5163e07db04c61a5d3f38ea036c992390",
+  "schema_sha256": "bfb7cb64ac630528829cd03af7171496d711b4d08d271b3c8b2e70c57bc6311c",
+  "record_count": 527,
+  "files": [
+    {
+      "path": "adapter.py",
+      "bytes": 3079,
+      "sha256": "649647b8c23dae489b176c3ce302db6a92f230a350e5f21d93c3ceb620d369de"
+    },
+    {
+      "path": "coverage.json",
+      "bytes": 245,
+      "sha256": "0405be205191a52d30f1580333af946560ada3ad315d7d555f4fa649e87009a1"
+    },
+    {
+      "path": "records.jsonl",
+      "bytes": 1131996,
+      "sha256": "1342b9beffd3e7e73948cbf697e7cd6b4df0f1ae5cefeb92737ae0695de21480"
+    }
+  ],
+  "manifest_id": "a43f69c1af12551dd0c5aae5ef5271d15374aa0af604731a247fe5e164bcd38f"
+}

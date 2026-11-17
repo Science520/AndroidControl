@@ -1,0 +1,28 @@
+{
+  "reason": "Smoke training completed; initial GPU-idle verification failed transiently; independent watchdog verified idle at08:19:50Z. Preserve logs, do not repeat smoke. Controller v2 adds two consecutive idle observations, immutable per-check receipts and serialized restoration. No model/data/prompt/optimizer/budget changes.",
+  "smoke_result": {
+    "completed": true,
+    "optimizer_steps": 2,
+    "best_validation_loss": 1.1956457303780499,
+    "selected_checkpoint": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/runs/smoke/checkpoint-0002",
+    "validation_metrics": null,
+    "elapsed_training_and_final_eval_seconds": 2.9895435497164726,
+    "image_exposures": 4,
+    "nonpadding_tokens": 1522,
+    "supervised_tokens": 102,
+    "peak_gpu_memory_bytes": 8343869952,
+    "test_evaluation": false,
+    "base_weights_modified": false
+  },
+  "controller_files": {
+    "experiments/gui_factory/resource_manager/v2/capture_original_state.py": "68e78c02794c44aef805bdbaff7f47629504ca4c85c8d5f95ddef2f692283980",
+    "experiments/gui_factory/resource_manager/v2/release_gpu_lease.py": "6e154a3273e30a3ff0fde54bbe60d3577285425f4331f9b31e241db5609a55a2",
+    "experiments/gui_factory/resource_manager/v2/verify_restoration.py": "80a9da6035f653c9690b5f252e4646eded199738e90db9192d2f1f61016eb360",
+    "experiments/gui_factory/resource_manager/v2/restore_original_tasks.py": "6e154a3273e30a3ff0fde54bbe60d3577285425f4331f9b31e241db5609a55a2",
+    "experiments/gui_factory/resource_manager/v2/acquire_gpu_lease.py": "1c0575ff12bf334de20926fc6571b5b9458b41359e5b48d5638cd97a08affeab",
+    "experiments/gui_factory/resource_manager/v2/registered_exec.py": "b61172d95ced265f53007cf5b1aeeae9956d1d874c12a835d04e689e51bc1b58",
+    "experiments/gui_factory/resource_manager/v2/lease.py": "8a9f706524b51b4986ac122966d25599739a34b43b4f276284358a966d439631",
+    "experiments/gui_factory/resource_manager/v2/test_lease.py": "b75a24280ecfbef9426c1cb8cd2a5b3b7dc95a2107b979fbd52a86301a6e0f7d"
+  },
+  "continuation_sha256": "b41b9b2af2c0a76c87e5a0bdfcf984fb4730d2b2316b855b27dacd6b5d1a014c"
+}

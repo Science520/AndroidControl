@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "examples": 10,
+  "episodes": 10,
+  "json_valid_count": 0,
+  "json_validity_rate": 0.0,
+  "coordinate_valid_count": 0,
+  "coordinate_validity_rate": 0.0,
+  "target_hits": 0,
+  "target_hit_rate": 0.0,
+  "invalid_output_rate": 1.0,
+  "mean_distance_pixels_valid_only": null,
+  "mean_latency_seconds": 1.376685506105423,
+  "peak_allocated_bytes": 8044371456,
+  "full_pilot_ready": false,
+  "manual_prediction_review": "pending user inspection",
+  "generalization": "not established: ten examples, selected development sample",
+  "per_contrast": {
+    "attribute": {
+      "n": 1,
+      "hits": 0
+    },
+    "function": {
+      "n": 2,
+      "hits": 0
+    },
+    "object": {
+      "n": 7,
+      "hits": 0
+    }
+  }
+}

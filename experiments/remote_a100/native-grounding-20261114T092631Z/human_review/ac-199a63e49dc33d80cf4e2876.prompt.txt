@@ -1,0 +1,6 @@
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+<|vision_start|><|image_pad|><|vision_end|>Locate the target for this instruction in the image: Click on the more icon at the top left corner of the screen.
+Return only a JSON object with exactly one key, point_2d, containing [x, y]. Use absolute pixel coordinates in the processed image, whose width is 672 and height is 1484. The origin is the top-left corner; x increases rightward and y increases downward. Do not normalize coordinates. Do not include explanations.<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,1247 @@
+{
+  "_id": "66f3907ead897b1a4512d93b",
+  "id": "mllmTeam/MobileViews",
+  "author": "mllmTeam",
+  "sha": "c734715eb90a8f3ac0c80973f93ee63950e5a8c8",
+  "lastModified": "2024-12-16T03:55:15.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:question-answering",
+    "task_categories:image-to-text",
+    "task_ids:task-planning",
+    "task_ids:visual-question-answering",
+    "language:en",
+    "license:mit",
+    "arxiv:2409.14337",
+    "region:us",
+    "mobile-ui",
+    "user-interfaces",
+    "view-hierarchy",
+    "android-apps",
+    "screenshots"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\t🚀 MobileViews: A Large-Scale Mobile GUI Dataset\n\t\n\nMobileViews is a large-scale dataset designed to support research on mobile agents and mobile user interface (UI) analysis. The first release, MobileViews-600K, includes over 600,000 mobile UI screenshot-view hierarchy (VH) pairs collected from over 20,000 apps on the Google Play Store. This dataset is based on the DroidBot, which we have optimized for large-scale data collection, capturing more comprehensive interaction details… See the full description on the dataset page: https://huggingface.co/datasets/mllmTeam/MobileViews.",
+  "downloads": 3525,
+  "likes": 45,
+  "cardData": {
+    "language": [
+      "en"
+    ],
+    "license": "mit",
+    "datasets": [
+      "MobileViews"
+    ],
+    "pretty_name": "MobileViews: A Large-Scale Mobile GUI Dataset",
+    "tags": [
+      "mobile-ui",
+      "user-interfaces",
+      "view-hierarchy",
+      "android-apps",
+      "screenshots"
+    ],
+    "task_categories": [
+      "question-answering",
+      "image-to-text"
+    ],
+    "task_ids": [
+      "task-planning",
+      "visual-question-answering"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "b221ef57aafca329be9fe617cd41bd33c9e02e38",
+      "size": 9282
+    },
+    {
+      "rfilename": "AppMetadata.csv",
+      "blobId": "35e54c9ed5f2695011c4f45c7116655efa0ed9cc",
+      "size": 4782983
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Index_CSV.zip",
+      "blobId": "2a806ba870e207aa0250a88342a67ea820f85e16",
+      "size": 304504
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/OneExample.zip",
+      "blobId": "0dc92e6bee887f6f827483a63794a033993fbf5f",
+      "size": 45330097,
+      "lfs": {
+        "sha256": "aeb8ce6d468316dbfb8662cc7d8928438c89535105ac5faa8d58c78d67af43a0",
+        "size": 45330097,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/001_8348.zip",
+      "blobId": "26544b8511a5458d327346cffdae79ec41c29c4b",
+      "size": 2698927677,
+      "lfs": {
+        "sha256": "82334f488b7309b17832a53b3e2ad0fb4365d41b408a8dd7af92344d84d0a808",
+        "size": 2698927677,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/002_5990.zip",
+      "blobId": "b8ad2826041bade94673053acf88a5ee0312a6ca",
+      "size": 1976333015,
+      "lfs": {
+        "sha256": "0bac80e227099767d7b61723543d0af37790d58f3103cd648271eca31a6177b5",
+        "size": 1976333015,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/003_11909.zip",
+      "blobId": "c9ac7210ef4a155ad6d7abe97ab0944e395afbab",
+      "size": 4143262054,
+      "lfs": {
+        "sha256": "584bf3204aae99363de281b5a0a00d646406d4bc19d9b9de2a200e8813225ad7",
+        "size": 4143262054,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/004_5072.zip",
+      "blobId": "f7662066d8454a914574a392c8476f99ad63612d",
+      "size": 1945728982,
+      "lfs": {
+        "sha256": "5d16968a26244c75cc39815c7aba96c7f4c1443d622a9b6b8773f8dd82cb85f7",
+        "size": 1945728982,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/005_6716.zip",
+      "blobId": "ee9d551cb4bdfcbc11e5cc312c252f9a5d80c5f4",
+      "size": 2602459314,
+      "lfs": {
+        "sha256": "aa7b8d6af1372fce3b83066204482b5554c43da51eb1ac3b7b004fa001ad3852",
+        "size": 2602459314,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/006_7714.zip",
+      "blobId": "c90fbf0f5e755583f69c286bc58593764414dde0",
+      "size": 3272740687,
+      "lfs": {
+        "sha256": "6234acd39cf5d9ce6d8956c7364df17966ca07fee76249fcca9e0244f7ec8a8e",
+        "size": 3272740687,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/007_5969.zip",
+      "blobId": "7ebd4f812cfaa9b871cc9d67422f9aa711d47421",
+      "size": 2142009532,
+      "lfs": {
+        "sha256": "161ba37cbef9870e3011754604415887f8901e5cde0a01974c27acdba678e380",
+        "size": 2142009532,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/008_8541.zip",
+      "blobId": "0b71e807a757de8be6b9bf89ef26de3e4016beb2",
+      "size": 3378980386,
+      "lfs": {
+        "sha256": "a4db0a41b6f55d52952195da033084b31f26d40778285873123dba059e3b6613",
+        "size": 3378980386,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/009_1666.zip",
+      "blobId": "f06d9f192c6b9f75f7b1153b1410f39fdc0ac3cd",
+      "size": 530051222,
+      "lfs": {
+        "sha256": "ca8abf078475216a5f2826e78440803773de700a68fef8b9760ab7f08a9850d5",
+        "size": 530051222,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/010_748.zip",
+      "blobId": "dc7205651a592e9206b4e801e247bfc693a95af4",
+      "size": 330156917,
+      "lfs": {
+        "sha256": "66284e3d4ccdbed6b675800b94a736d26fee647145523a34a926e80cf9f192ab",
+        "size": 330156917,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/011_1152.zip",
+      "blobId": "8a297554ab98352e6726e795610981dfe4b1bda6",
+      "size": 397259655,
+      "lfs": {
+        "sha256": "cb6773dc2f8e1461f2e840c64ff93b7425cda19caaefd7ed77ac053f9ce8ca99",
+        "size": 397259655,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/012_1138.zip",
+      "blobId": "a98d01efd3a2384cd531483c3a91f0d991f2b7a1",
+      "size": 433642763,
+      "lfs": {
+        "sha256": "cb93141ad7d844884d6b5ec2ca07f531f6d4b8ac1d8e8cbd0a249743f9190933",
+        "size": 433642763,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/013_1460.zip",
+      "blobId": "d983d4db2cb51c1160716d75ff17ebd7947297ba",
+      "size": 506674152,
+      "lfs": {
+        "sha256": "efce48530e5807251e5cdf96b2a53418ef551b68851988a66449e16d57e905b1",
+        "size": 506674152,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/014_822.zip",
+      "blobId": "337226b78d9d8b73991cab7249cf55ac1a6f99c1",
+      "size": 352563104,
+      "lfs": {
+        "sha256": "65b9b86a5640d4a8fb731633c2ff6684148f0d0f05e34e8171a20b3ff7ae56e1",
+        "size": 352563104,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/015_2286.zip",
+      "blobId": "6cfe449d609a109a915bd5de363a642c81646a9c",
+      "size": 798680416,
+      "lfs": {
+        "sha256": "9ad43b1e69544f885e03d51a7c888f005763db800294108590e5907c6585cba7",
+        "size": 798680416,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/016_870.zip",
+      "blobId": "3498ff8d094bf00b56e0faa14805ee11b082b580",
+      "size": 375319609,
+      "lfs": {
+        "sha256": "4f46075f3a2efe7ea355ed768aa70b2c00ce1dbf098b4095890fd8b4b3432ba6",
+        "size": 375319609,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/017_1416.zip",
+      "blobId": "6e09406d88a0a48c716ce7cc944148ed6ae89e25",
+      "size": 514941944,
+      "lfs": {
+        "sha256": "385d3fc4e45d0e7ad926b369445a5fbf80afadd0c3708fc3232d4bee5ba1792c",
+        "size": 514941944,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/018_734.zip",
+      "blobId": "e9bc0bef4bacac793fda3d910097eedd19ad6266",
+      "size": 357938926,
+      "lfs": {
+        "sha256": "35c7155c1b4d0e619a48a88c58f242ca36a15310b1f801082b813ee01e32ae71",
+        "size": 357938926,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/019_1216.zip",
+      "blobId": "3aa03435212249e00d88d87f3f3d8e3bc120a2dc",
+      "size": 567255920,
+      "lfs": {
+        "sha256": "9e108b633624d3f6f97193defff580763f434976743df91b28c34e0406489678",
+        "size": 567255920,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/020_1579.zip",
+      "blobId": "a7932fa035b743285dfbcea8b02c120452033a96",
+      "size": 708917584,
+      "lfs": {
+        "sha256": "8c3d9680bdfe49c9f21e09cb381170068fbc9c2e58cff3c38bd8d54c98fc521d",
+        "size": 708917584,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/021_7069.zip",
+      "blobId": "361789dcee0e2792a5fdd778eacbdb1d3281282c",
+      "size": 2883792369,
+      "lfs": {
+        "sha256": "cc258c580e168337931a0017142b013c7dcef7b38a84f2b4b8f06d2fe73a37a5",
+        "size": 2883792369,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/022_9139.zip",
+      "blobId": "a26394e0ff4d56336477531ef5a298433626bf39",
+      "size": 3742464048,
+      "lfs": {
+        "sha256": "92dcf845a1e6796f8ffb33e1c354c44da6740b4358a119a74056a3cd90c61dd2",
+        "size": 3742464048,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/023_5487.zip",
+      "blobId": "2eab8a19a94b074ead1e377732c76f4bc3dc345e",
+      "size": 2381657021,
+      "lfs": {
+        "sha256": "4042e8baf1862c7b1a41dc3c5e00beeba4ba968bf95cb5c673c48d3e8136aad7",
+        "size": 2381657021,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/024_3958.zip",
+      "blobId": "b9aabbcb49faeaa8346ea2c7d8f43694b4c6bf59",
+      "size": 1561820006,
+      "lfs": {
+        "sha256": "337a4102effe22a47a0ff61b5046e41be6d2216658c2eb154e2ccb631cdb1311",
+        "size": 1561820006,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/025_5306.zip",
+      "blobId": "4cfa934ecb976c37bd158da34181171fa7d2903c",
+      "size": 2262512287,
+      "lfs": {
+        "sha256": "7df7fc09d72987d8cb3270c7b6c1642b478fef67d19043233b5aa305119914e3",
+        "size": 2262512287,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/026_6338.zip",
+      "blobId": "807c9766449070a38d62cf6cfee0aaaf35f82d58",
+      "size": 2290749573,
+      "lfs": {
+        "sha256": "7ae4cdd87958f9cd324fda54208421dc33644d5736d5a5f822daa4314d25559e",
+        "size": 2290749573,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/027_4634.zip",
+      "blobId": "8eeecfcc2e86997514dd5468fe47c5ceabca27ed",
+      "size": 1866554160,
+      "lfs": {
+        "sha256": "57247b3fa0b8bf3480786e21fd4757218df7453682ee9eeb52211813062e4cad",
+        "size": 1866554160,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/028_6803.zip",
+      "blobId": "3beaf3f78e1cdd575ca49aa5e1e364a74f5c2e4d",
+      "size": 2548156212,
+      "lfs": {
+        "sha256": "de54f8d8afbb7db7d7b783fe0030e49b93d13ca1ceda48ea2f1ac71e14f394ba",
+        "size": 2548156212,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/029_7625.zip",
+      "blobId": "c810fa02ca63b8e1dc4c1a6af93d538be683d823",
+      "size": 2776780203,
+      "lfs": {
+        "sha256": "504cccfe3c80387a76d70ab3a59de2a2e4a827733fa0a4f57fef0e975f12f2cf",
+        "size": 2776780203,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/030_5667.zip",
+      "blobId": "258057c94d5b0cffb4014d23179a41320426147a",
+      "size": 2318009118,
+      "lfs": {
+        "sha256": "bf8073f6f265a21d87ef9e60a11851dc76b0ada168c20eb2b40224dc6830e19d",
+        "size": 2318009118,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/031_5513.zip",
+      "blobId": "2780c1821a3b85b12f8bb82bc60ecb01dbf0bcf4",
+      "size": 2440455536,
+      "lfs": {
+        "sha256": "caa56643b33c7cc8919ae57ae465b0a186d3af691f9d14c7da78f9fc913d807a",
+        "size": 2440455536,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/032_4255.zip",
+      "blobId": "7af1c77d31e4aa1e486eb80f78c3c0dca675a69e",
+      "size": 2120907385,
+      "lfs": {
+        "sha256": "4e7c2c4d5a05d4b1841127d71d1669567c81ae8be6321539003919b12564756b",
+        "size": 2120907385,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/033_5180.zip",
+      "blobId": "fcc4b3e4f13978d09f41fce3f23b4f8f78a7c2a1",
+      "size": 1932488803,
+      "lfs": {
+        "sha256": "2872967875ab6ab5a33252e78a2f3c70011bcd46c82ebe767ba5cb7d4184cc29",
+        "size": 1932488803,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/034_6440.zip",
+      "blobId": "dc36ccae1e2f5c47079d39c3c39c64a0f4d00d7a",
+      "size": 2244845228,
+      "lfs": {
+        "sha256": "f4e1df52d7b191745cdb389254e7d279b16c5c3811d8602efad490ed36d43390",
+        "size": 2244845228,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/035_6374.zip",
+      "blobId": "a54cbf52f37c7c6f583457fa9ceb378ec633a84d",
+      "size": 2162841823,
+      "lfs": {
+        "sha256": "c76474c3a5220965f087f7e536ff6481d3a9528cbf09873feabaff2e09dab6f3",
+        "size": 2162841823,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/036_4209.zip",
+      "blobId": "02cf8c488b588d7b59860371d1688778b06941a2",
+      "size": 1600985159,
+      "lfs": {
+        "sha256": "f52073d9d24175191bb7f5d797579ab7b57113f3cafd5afc965092bd09935424",
+        "size": 1600985159,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/037_5898.zip",
+      "blobId": "c12ea37f2d474619e509faaa37d3092e825e2825",
+      "size": 2876070964,
+      "lfs": {
+        "sha256": "51a9ebdca0a0e49ff24367905428f9c61cc782344e46f371f7e91a3d6338a33b",
+        "size": 2876070964,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/038_7787.zip",
+      "blobId": "781ae86672a58788a129856a40efbc08b340fb80",
+      "size": 3927909116,
+      "lfs": {
+        "sha256": "a3653c41537a4704cfc44920b1d9e53555ec8d0dcc6832ed0db841c198c70b9f",
+        "size": 3927909116,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/039_9114.zip",
+      "blobId": "f0c8c60d9b881ac285ae8be55634c6420a119bdf",
+      "size": 3152994439,
+      "lfs": {
+        "sha256": "68d9c9d0f50af085864c2708524a241612a6e8c6ead9e3f6dee5c41a358ae6bd",
+        "size": 3152994439,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/040_3868.zip",
+      "blobId": "ae18ca80de423c8e5eddc90d4f8d61dc5d034184",
+      "size": 1633159189,
+      "lfs": {
+        "sha256": "262617295f5c963878082a8697968819402dd0d79ac6c7b1cf0519d021f722fe",
+        "size": 1633159189,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/041_5698.zip",
+      "blobId": "6b3cd85392c1354c2ed7899bc176f07f1a5a4389",
+      "size": 2738118704,
+      "lfs": {
+        "sha256": "f769f8c845c0251da1e8049bd016f7d978986230ec53996d313e275f06e1f264",
+        "size": 2738118704,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/042_4792.zip",
+      "blobId": "7cc1bce766f3f91c109fb8a97329ade9a1730746",
+      "size": 2117522088,
+      "lfs": {
+        "sha256": "bdc3e549c668d4ddc416ccb49ff4b2095f38c5379a470e57f34988a81713b52d",
+        "size": 2117522088,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/043_4656.zip",
+      "blobId": "d8de43b824578352016efd8702bd4ec0763292a0",
+      "size": 2021175510,
+      "lfs": {
+        "sha256": "34686c9c7e43acc2696bf5356038d35014b87e522208342ebaeba08170672181",
+        "size": 2021175510,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/044_5059.zip",
+      "blobId": "76aec6a36112504ffc5a3a7e6b896fd7fe9fcf70",
+      "size": 2339810910,
+      "lfs": {
+        "sha256": "65e310df93a79bc63219fadc72c63669ddc817210fd5f9e0227dbb70a118e10c",
+        "size": 2339810910,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/045_5469.zip",
+      "blobId": "7b7712411adb7e860e1e0c15f43593a587511a38",
+      "size": 2104361804,
+      "lfs": {
+        "sha256": "035d7dd4753ea74ece03e3a309b15fb685780f8f889545c91b574f27647db9c6",
+        "size": 2104361804,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/046_3751.zip",
+      "blobId": "f8cc65926f080eddafdadc669d469bae85ff421f",
+      "size": 1770389322,
+      "lfs": {
+        "sha256": "9a90311126685901a58174bbea6cdf6e077d71c9ae4c44b783a87d4ada047cbb",
+        "size": 1770389322,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/047_3795.zip",
+      "blobId": "4e2b7bf4126a7d882a4c451267405eedb18935fa",
+      "size": 1972750123,
+      "lfs": {
+        "sha256": "69006bd7e01c9b81ed8b4c57d80e09b842a0695b20665ba542f0eee10f7f7f4c",
+        "size": 1972750123,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/048_4653.zip",
+      "blobId": "d28056fca19c42bfa1026a5a95d270bd0461ed6d",
+      "size": 2351446643,
+      "lfs": {
+        "sha256": "bf4ff41c25532b5e19f3eb661c2b963efceefcf91b3674798f106111fc01fd51",
+        "size": 2351446643,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/049_6901.zip",
+      "blobId": "3af8576d5316bb5b0a9a7d65daaf38ebd7d87c4d",
+      "size": 3423090311,
+      "lfs": {
+        "sha256": "f0bb7d23a3dfa7fe893fa8368467fc837927ba820735c3940882219644b6f52f",
+        "size": 3423090311,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/050_4115.zip",
+      "blobId": "7b30dfcb50ef9416264fd5d0006db93692657307",
+      "size": 2301663602,
+      "lfs": {
+        "sha256": "d5c57d1c7656f0a98aaa88a0b2b6b633adaa2997a6fe8cc6294aa6c1c103e783",
+        "size": 2301663602,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/051_4207.zip",
+      "blobId": "c6a14ba7ede855995e2fd672fb37bf1756edc425",
+      "size": 2678079275,
+      "lfs": {
+        "sha256": "dcabecd33a516b29c0db7c34e7cc6a523ad4668a1473ca6ca039ce743a8ff15d",
+        "size": 2678079275,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/052_2957.zip",
+      "blobId": "a4357afc4011aecf7c7d2a869cef20feb5d3f3d3",
+      "size": 1414629296,
+      "lfs": {
+        "sha256": "46d3ee8086bd8db34c69d9e874a7a2e3bd226e84f50ac391537919e4ca4653d5",
+        "size": 1414629296,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/053_4770.zip",
+      "blobId": "3d4dc59fc8ae0cc98b664b4be1da454604dbe65e",
+      "size": 2487619832,
+      "lfs": {
+        "sha256": "925965a641309cd9973bdf2f49d997f0c8677c68dec8af349e7fc2d1648a1036",
+        "size": 2487619832,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/054_4485.zip",
+      "blobId": "8539d3a10e64b28c68f4cc5a1adb580eb5a6ebcb",
+      "size": 2055828820,
+      "lfs": {
+        "sha256": "dc15956ce85f6efe77dd2965494de3fcd2ad24e81755d5787638c3f99b22cdc3",
+        "size": 2055828820,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/055_3678.zip",
+      "blobId": "3cb83517f9dd25421a1b2623d7fe074466d221c2",
+      "size": 1734927950,
+      "lfs": {
+        "sha256": "258565141d35113f0dcfaafd079db8fe1c523326e7fcc736a2cb5db559f82f81",
+        "size": 1734927950,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/056_1775.zip",
+      "blobId": "3c6258f8839249410c11ee66bc396bd0e6536220",
+      "size": 904081602,
+      "lfs": {
+        "sha256": "41f4cc53d21ec9274243cec25426f6bbeba0d205cec8758912bbbb1ef9b52f22",
+        "size": 904081602,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/057_2931.zip",
+      "blobId": "5f99c264045fa1a7ae7cb40863ac45ef84f2139a",
+      "size": 1535255519,
+      "lfs": {
+        "sha256": "efb08000f2ba4a64c49714a6ff4e099e31eec4c00e04a3c430075ffa75160903",
+        "size": 1535255519,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/058_3415.zip",
+      "blobId": "5bb286fa94deb526f79be62cec9a5047d23a2a0c",
+      "size": 1525231126,
+      "lfs": {
+        "sha256": "7f6b4927d29f397119f01d0cc7a1ba0d9dbb7c16acf202cf853aa2753a18bc93",
+        "size": 1525231126,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/059_3504.zip",
+      "blobId": "d9ceee607edb9ae575d6d3ee06629c79dddda90c",
+      "size": 1703363231,
+      "lfs": {
+        "sha256": "b88be6c53e4b3fb52819e77bf51b250076358cbcdb2e8625b5f060b27d202472",
+        "size": 1703363231,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/060_3011.zip",
+      "blobId": "9b1064e2c2af018c78a2e373c7c516e2e11d4e90",
+      "size": 1431975518,
+      "lfs": {
+        "sha256": "a7db065089ad5f12beb11624d5de555ca763b5a6e0a9c64d23765cb553a1776b",
+        "size": 1431975518,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/061_3129.zip",
+      "blobId": "bc52fef68934907f40901ba1398c9bfe89667ab9",
+      "size": 1559789699,
+      "lfs": {
+        "sha256": "01c7ba895e409fb6a7757aa0e393fffa054e513e5cb43d2ffbb77580b5fbce24",
+        "size": 1559789699,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/062_3618.zip",
+      "blobId": "4c82e06d116f50b1d4ed674208aa17c786cc7b90",
+      "size": 1811699909,
+      "lfs": {
+        "sha256": "83613f672610f4371bca60708f950b32bac8d7c61e8fecf495fc4c055c9872a4",
+        "size": 1811699909,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/063_4926.zip",
+      "blobId": "e772e6812dc5da56b298bde0e31ec45a2eea0f5a",
+      "size": 2205776439,
+      "lfs": {
+        "sha256": "dc903af964097423f7ecb211388efcdc570efb413a29b4534399b64b1cb249fb",
+        "size": 2205776439,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/064_4494.zip",
+      "blobId": "8e5cc643bd2612f16e7c176616a103daca03fb90",
+      "size": 2477636993,
+      "lfs": {
+        "sha256": "af84777d756092a134d8522968e92108e9bf81241403bbe34a038779adc4c3b3",
+        "size": 2477636993,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/065_3630.zip",
+      "blobId": "eeb35e2c18fc07cf87b2d3cc2fe700b2d487e488",
+      "size": 1834349207,
+      "lfs": {
+        "sha256": "0a03a1bbfe6c9d757bf4b4a5b1de7f8a208075d729f1baf35fb096dda7209ca1",
+        "size": 1834349207,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/066_3596.zip",
+      "blobId": "b5fc628c2371ad752bfe0dc8d0cc5a62a1d637e1",
+      "size": 1658612662,
+      "lfs": {
+        "sha256": "f066efa59645d7500464cf3d9f142db859bd2bedcb81884faa5fe43c269763cd",
+        "size": 1658612662,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/067_3139.zip",
+      "blobId": "0537c391fd326607b1c35c1784d055797da4c788",
+      "size": 1969651932,
+      "lfs": {
+        "sha256": "afdd6aba7648288d7fbeb6306370ea11e20b3010105e33c695d8ddef23198a9a",
+        "size": 1969651932,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/068_1678.zip",
+      "blobId": "ecdde726ac3539865c743d7a5b840af4eb20691e",
+      "size": 735019242,
+      "lfs": {
+        "sha256": "f0c9f6a998d9d6ce9308b815262557ddf5ea817f4cef8c3558281f1fc6102aa9",
+        "size": 735019242,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/069_2155.zip",
+      "blobId": "3a82705d010d3975e2cce341381455dc456e65be",
+      "size": 1202477653,
+      "lfs": {
+        "sha256": "7c71361843c12c5868db8ce74df1eb1cb7954e6cb67897cbfc13f100a7f066d7",
+        "size": 1202477653,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/070_7666.zip",
+      "blobId": "652caf063a332d46ff5baab5caf7a2f3045c50ef",
+      "size": 3093648841,
+      "lfs": {
+        "sha256": "922c7e9918b713599b7863198a283ffd4fbc918b572e140ee61dfe72bdaf82c5",
+        "size": 3093648841,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/071_7453.zip",
+      "blobId": "544bd0b148dbc9907f60a858fb9bb0281a6d2583",
+      "size": 2712724926,
+      "lfs": {
+        "sha256": "4716429b509d1805b645eb712237208595fceda160483187050ccb1926675f11",
+        "size": 2712724926,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/072_6500.zip",
+      "blobId": "cdcb50d4501e24fca55c02c39a1d03bc60ce202d",
+      "size": 2295250622,
+      "lfs": {
+        "sha256": "5385324caa9f19898cee4850f61408b9da0b2b47121dafa5b09d263265aa7c17",
+        "size": 2295250622,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/073_5754.zip",
+      "blobId": "f1245368ae47a7ba167e9c129fff8d44c15a1e4b",
+      "size": 2195597051,
+      "lfs": {
+        "sha256": "db94e4b5ac52a333cf71dce50a82d6a4bb430a696f26a9ad633a37cb2a541490",
+        "size": 2195597051,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/074_7647.zip",
+      "blobId": "849f55235c45ffabc9388a500e03c0eae5080474",
+      "size": 4120069532,
+      "lfs": {
+        "sha256": "3a07f00d09b97ddefd5b6f3c5ee453db46ec8eb61eea0744ae7aaea3bec569d6",
+        "size": 4120069532,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/075_6600.zip",
+      "blobId": "89fbe4b9978015ce08c472426214ba375fd701d7",
+      "size": 2276286551,
+      "lfs": {
+        "sha256": "8240d90bd270ca7689f43185bc3c89e9221f87391c6f86eeacc20fbf661f5ad9",
+        "size": 2276286551,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/076_7252.zip",
+      "blobId": "93d9622f0f48ac5a8ed30b13bee9e07d8cf28d87",
+      "size": 3461350296,
+      "lfs": {
+        "sha256": "dd7e7b77be7c6987003e88fe69b292ceb5bc66931b3eda6b6e85e865b6f040e2",
+        "size": 3461350296,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/077_18936.zip",
+      "blobId": "380040ca671af42a9083cecd0c6af3143410ddeb",
+      "size": 7299166089,
+      "lfs": {
+        "sha256": "b2b77b9a8fcc961f1037143d709af84a5b99c7e5a5fabb225a25f015808b92c3",
+        "size": 7299166089,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/078_20903.zip",
+      "blobId": "8ff4efb73e3fdf623fea257085868ccf2bd194f8",
+      "size": 7262535145,
+      "lfs": {
+        "sha256": "6c7121fb0d4debdfbb295aea192cf7120382cdb6b120d577930b88ceaf33aaff",
+        "size": 7262535145,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/079_22835.zip",
+      "blobId": "4005dc544c251da782ca7bd3f4b693072a08bd5d",
+      "size": 9393051010,
+      "lfs": {
+        "sha256": "0bc277cf9421d0082e7872ff645c4485212981400713b90fbd67eee6ac1a73a9",
+        "size": 9393051010,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/080_15288.zip",
+      "blobId": "6e40564b02ee9481ec61548d5ba91bfdfdfc3fa4",
+      "size": 5509621461,
+      "lfs": {
+        "sha256": "78ba8071fd4c94b36698b84bbdad97a1acf7f3e7a913b08632cd2f30195382a0",
+        "size": 5509621461,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/081_17734.zip",
+      "blobId": "1b327a647a9f911335f30b9e70c9afa382916699",
+      "size": 5980367184,
+      "lfs": {
+        "sha256": "90cacd31e23e57086f1fa8cd909d0e313dab7b0dfb46410af8169dbfbcb41635",
+        "size": 5980367184,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/082_18326.zip",
+      "blobId": "98bfaca0e216a2705ad151d8013b4aa78fad5e60",
+      "size": 8110193287,
+      "lfs": {
+        "sha256": "5ef63f3f0ee766b2a36e38a49bfc93291a8026ebb7989e8457998514ec8cb358",
+        "size": 8110193287,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/083_18970.zip",
+      "blobId": "534a40c93090802ff3db373dc8fe59d24b29a5a3",
+      "size": 6877939079,
+      "lfs": {
+        "sha256": "cae38b127aa6aba6c4a5badab8150b3931c4b019d1b85aa9bca8839d30c27085",
+        "size": 6877939079,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/084_17563.zip",
+      "blobId": "5881153526a35d5e51d0a8d156c9405375d27210",
+      "size": 7522611527,
+      "lfs": {
+        "sha256": "04955d7890cd1630cdd16cd8478ceed62433182dbbd789b3430d5966b2c543aa",
+        "size": 7522611527,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/085_10123.zip",
+      "blobId": "0d2eb53b395087c3036692f7ad60b9ff60811f7b",
+      "size": 4662285573,
+      "lfs": {
+        "sha256": "8f71b3626dbc09365250233604ba56d609ca0e9b3051cfff3856182150c29cf8",
+        "size": 4662285573,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/086_9115.zip",
+      "blobId": "93020c7d0736f44886c10a0d364500beb5c2fc4e",
+      "size": 3765974849,
+      "lfs": {
+        "sha256": "3a9152d319451ee8db35fa9409560056b4b46635f69527c424f65295f0e6d3a0",
+        "size": 3765974849,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/087_8435.zip",
+      "blobId": "334e53d495ce19355365e1b959021a5b658b60cd",
+      "size": 3285325172,
+      "lfs": {
+        "sha256": "028d30edb017150990a226689fff8c777f2f9f723c97e219a28f48cb53020b39",
+        "size": 3285325172,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/088_8252.zip",
+      "blobId": "b3fdf482853be5527d949f0e5a529355a2f089af",
+      "size": 3121111636,
+      "lfs": {
+        "sha256": "76ba066ac2a8eef2d25855c0530528f0b38738ced50ef83cee36b8e9ee028962",
+        "size": 3121111636,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/089_10444.zip",
+      "blobId": "b88a90fd464e432e1169949e3b0cc63781867925",
+      "size": 3910427967,
+      "lfs": {
+        "sha256": "f680ed2623d6761571704db2fb535195ad7283187db6dcd57849a45de9905112",
+        "size": 3910427967,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/090_8686.zip",
+      "blobId": "1348140578093ffc54630f6afde862416ef34163",
+      "size": 3097762881,
+      "lfs": {
+        "sha256": "5cde5f7842b87d0225d6332823f48a2d1d6805d87d40cf7feab85c8f689a16ae",
+        "size": 3097762881,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/091_10060.zip",
+      "blobId": "d3506de817aeb07f478356489ff3bbed6158d05a",
+      "size": 7565531403,
+      "lfs": {
+        "sha256": "dd32a46457ad036c8ed332b6086a0c02ffa50a68949b20a4671547e35dbf9bad",
+        "size": 7565531403,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/092_7328.zip",
+      "blobId": "dd42db2541157dcbc79a6e5c755476c1aa9b32bd",
+      "size": 3079476006,
+      "lfs": {
+        "sha256": "40e189cfa7cac669747755f96d975aa1e35b17c3cf877a23e4435a9bb132bdbf",
+        "size": 3079476006,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/093_7654.zip",
+      "blobId": "4aecfb329c89286b1df59eea8e81a73b0f8c5d48",
+      "size": 2618443957,
+      "lfs": {
+        "sha256": "7bd3ac4c9ee894d67502ba3051200bc5b3a724022725ebeebff26005098ac376",
+        "size": 2618443957,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/094_9440.zip",
+      "blobId": "416e768a17e6f5e2513c9eb54b2a61d266f62565",
+      "size": 4848124798,
+      "lfs": {
+        "sha256": "b8e392a0e6ac3c38f1d0fbb26e3406f4a61e0c89a46faaded9d7c6ba7f49db3e",
+        "size": 4848124798,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/095_4853.zip",
+      "blobId": "1a6d4f5c1caa3030522cc6fea19a85ab7ff9c6f1",
+      "size": 2852660283,
+      "lfs": {
+        "sha256": "72251e46ca5346ef12c22cb86397a9bb4141182ed451913f36aa62f5ec67a575",
+        "size": 2852660283,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/096_2845.zip",
+      "blobId": "d176028989c5951813f3d81a413f0034f641d041",
+      "size": 1428790133,
+      "lfs": {
+        "sha256": "162f8bb1b9e1372f5af630c7ad2be71632ccdcfcffbc2c828950ba44e24f12c7",
+        "size": 1428790133,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/097_5667.zip",
+      "blobId": "aad8095a211aab15383ffce2845f1d2858dadb21",
+      "size": 2648618930,
+      "lfs": {
+        "sha256": "aae11b73645cb6de615c9b6089999fdcdb3b7f5c497c676315f4b5908e2f8ea6",
+        "size": 2648618930,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/098_7157.zip",
+      "blobId": "fa9b6e3110a69428927ab15814bd8ff173df4f29",
+      "size": 2612042951,
+      "lfs": {
+        "sha256": "3a4736a9c04ee057222b6999dcd2be81704110a6ffbfa2ae84fad2c3bd1ee194",
+        "size": 2612042951,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/099_3830.zip",
+      "blobId": "bad25456e6bc6588c423aa714e7113082109e9de",
+      "size": 2667040137,
+      "lfs": {
+        "sha256": "d50560d5abc69fe8f6cb078d40b7d5292d73e69a7903dff59b9e5b0f40540433",
+        "size": 2667040137,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/100_2776.zip",
+      "blobId": "610be6071a3c5b9cdf68300eb4757830b621f312",
+      "size": 1363631562,
+      "lfs": {
+        "sha256": "811b00476514664e6f60f1fa742e44182f912799c370bbc477f7c8bcc218cf4d",
+        "size": 1363631562,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/Zip_Files/101_2566.zip",
+      "blobId": "ccf2145f0d5fc47a93061922eed835963c400ed9",
+      "size": 889371116,
+      "lfs": {
+        "sha256": "676880e49665c6b7d70d6a1e41c785c7a31353877e54a0d0ccc2a46cfcde4c63",
+        "size": 889371116,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "MobileViews_Apps_CompleteTraces/screenshot_state_mapping.py",
+      "blobId": "a73930ab5adddac41cda37bb9e8f37a38e7e23a2",
+      "size": 5216
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Index_CSV/MobileViews_index_0-150000.csv",
+      "blobId": "305e105b04fc3f80f062522f01d3e6c05d657789",
+      "size": 3377826,
+      "lfs": {
+        "sha256": "25dd33757d4f86532a1c466a6067b126adab43fe57692eb92d45848f8fd94a03",
+        "size": 3377826,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Index_CSV/MobileViews_index_150001-291197.csv",
+      "blobId": "756dfb91e2e21e1fa90be9c63c7ee4bb6c666a3b",
+      "size": 3388750,
+      "lfs": {
+        "sha256": "b34d0de97aaca997793fc733ec1a408da344514f6fc96319c68c743f4c234e91",
+        "size": 3388750,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Index_CSV/MobileViews_index_300000-400000.csv",
+      "blobId": "f414d5645720fa38afcbbcc84930fc37f3228390",
+      "size": 2400046,
+      "lfs": {
+        "sha256": "8fceac8e0b1990833b3cac16f1dc8067816a4f9e3b001d3f531cab43911f35a9",
+        "size": 2400046,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Index_CSV/MobileViews_index_400001-522301.csv",
+      "blobId": "074298f098a36cb4cf33c3a0f378aa59d619e166",
+      "size": 2935246,
+      "lfs": {
+        "sha256": "62b8d3437d417edd8dea0b418ffc1841e55ce1fcc23df2e6aff904ea5a110b28",
+        "size": 2935246,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Parquets/MobileViews_0-150000.parquet",
+      "blobId": "1b65199172a9c6f9874bb9dd52baa2bf8c1dfe7d",
+      "size": 25922626062,
+      "lfs": {
+        "sha256": "440ceb895a4819de6e929fb39f7b8b6f869068f24c2862a92f876ddb687cca42",
+        "size": 25922626062,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Parquets/MobileViews_150001-291197.parquet",
+      "blobId": "61aa99cf9c0755971dd0e7529dd22247b8a9fdf4",
+      "size": 40898042337,
+      "lfs": {
+        "sha256": "509e20a596d1e2a369ce7d817dc9d663b0a80b453719d45fb6772b148bf96dd2",
+        "size": 40898042337,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Parquets/MobileViews_300000-400000.parquet",
+      "blobId": "0d10bed34e3aecdadf20754d3655834ea33648ef",
+      "size": 26589459410,
+      "lfs": {
+        "sha256": "052ee921a007f97bb381f97cea2e4dab39bc3ff0606f295ee3b5ec5cc7f643d0",
+        "size": 26589459410,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Parquets/MobileViews_400000-522301.parquet",
+      "blobId": "c1426d77243a7b4790d923b7e64c971fa3a27d28",
+      "size": 15851644287,
+      "lfs": {
+        "sha256": "4c5f707aa949b9039e2f59e80bd4590ecfa56d16389ddc7d272d5463ad2da595",
+        "size": 15851644287,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Parquets/useparquet.py",
+      "blobId": "6a0a0f9032137b96d12ff7b9f2d8bf8cba70753d",
+      "size": 5572
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Zip_Files/MobileViews_0-150000.zip",
+      "blobId": "3cff06803ef75050d8620d308cd5aa97f2b631fb",
+      "size": 23659805458,
+      "lfs": {
+        "sha256": "d90dfee7a377681bc7aa08a79795d6266c27c1fa6559578ec03c8e84b73d66fd",
+        "size": 23659805458,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Zip_Files/MobileViews_0-150000.zip.sha256",
+      "blobId": "59f2ef57cc71e0ee0984193f29ee124da5380a84",
+      "size": 91
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Zip_Files/MobileViews_150001-291197.zip",
+      "blobId": "6e58bc23a63fe0fca2457808bc32e88ad4eb7c62",
+      "size": 38434930691,
+      "lfs": {
+        "sha256": "2363ca2445ed93e6e5c9de8994ea32cc1420eb5c44bb6d48e2cd44265abf9b25",
+        "size": 38434930691,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Zip_Files/MobileViews_150001-291197.zip.sha256",
+      "blobId": "0f640fd3c47c8c3b76139e19da35daac1b0b555b",
+      "size": 96
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Zip_Files/MobileViews_300000-400000.zip",
+      "blobId": "10c859a5ef6125984e21279d4e49fc4f79ebf716",
+      "size": 24783722376,
+      "lfs": {
+        "sha256": "cc6876421efa8ab15fb399b58cca34b71410b935446ecf99391bbcded037efc4",
+        "size": 24783722376,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Zip_Files/MobileViews_300000-400000.zip.sha256",
+      "blobId": "e223bd055042da3f1805d50b905820c358fb8af3",
+      "size": 96
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Zip_Files/MobileViews_400001-522301.zip",
+      "blobId": "c2b51188c67b64f2abbaf03c9d9335ea6814720b",
+      "size": 13916432470,
+      "lfs": {
+        "sha256": "78196dbc196c038317e1d793c4c1c8edf54f60bd6855ab4dbc9bbe7fec0d1604",
+        "size": 13916432470,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "MobileViews_Screenshots_ViewHierarchies/Zip_Files/MobileViews_400001-522301.zip.sha256",
+      "blobId": "a731d281c22dfc2c04cadcc2699d4aa2e98a554f",
+      "size": 96
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "ec13d23608483748b8a183b1d6b1ea5ec67bf2fd",
+      "size": 17912
+    }
+  ],
+  "createdAt": "2024-09-25T04:24:30.000Z",
+  "usedStorage": 498318151167
+}

@@ -1,0 +1,49 @@
+{
+  "at": "2026-11-17T06:33:19.287662+00:00",
+  "workspace": {
+    "argv": [
+      "du",
+      "-sx",
+      "-B1",
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science"
+    ],
+    "code": 0,
+    "stdout": "27484066816\t/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science\n",
+    "stderr": ""
+  },
+  "data": {
+    "argv": [
+      "du",
+      "-sx",
+      "-B1",
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/data"
+    ],
+    "code": 0,
+    "stdout": "633605120\t/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/data\n",
+    "stderr": ""
+  },
+  "models": {
+    "argv": [
+      "du",
+      "-sx",
+      "-B1",
+      "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3"
+    ],
+    "code": 0,
+    "stdout": "7520956416\t/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3\n",
+    "stderr": ""
+  },
+  "other_local_roots": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/brainstem_all",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/node_modules",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/HCCImmuneResponse",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/pancancer_decoder",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/TIG_review",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/VirtualEC",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/DISCO",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/__pycache__",
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science"
+  ],
+  "scope": "workspace fully inventoried; other project trees listed only, not exhaustively scanned for data or weights",
+  "large_download_gate": "blocked until personal quota verified; pilot bounded to 128 MiB new remote source data, 2 GiB derived artifacts"
+}
