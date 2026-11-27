@@ -262,3 +262,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **What changed / was done:** Prepared a local Git snapshot of current GUI factory code, experiment artifacts, training checkpoints and remote evaluation records, respecting existing ignore rules.
 - **Why:** User requested committing the current project contents.
 - **Validation:** Reviewed repository status, file sizes and common credential patterns. No code behavior changed or experiments rerun for this snapshot.
+
+## 2026-11-27 — non-data source snapshot
+- **What changed / was done:** Selected 110 new source scripts, tests, research documents and JSON/XML experiment configurations for a local Git commit; included this project record.
+- **Files:** experiments/data_engine/, experiments/gui_factory/resource_manager/v4_multigpu/, PROJECT.md.
+- **Why:** User requested committing the non-data project files.
+- **Scope / validation:** Excluded raw datasets, annotations, predictions, checkpoints, generated figures, run artifacts, leases and modified runtime status/log files. Reviewed the explicit file list and scanned for common credential patterns; no experiment or training run launched. Existing tracked data and Git history remain unchanged.

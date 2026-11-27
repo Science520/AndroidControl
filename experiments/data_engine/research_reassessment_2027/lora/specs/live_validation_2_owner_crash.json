@@ -1,0 +1,89 @@
+{
+ "sample_seconds": 5,
+ "jobs": [
+  {
+   "name": "cuda_sleep_0",
+   "gpu_index": 0,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-c",
+    "import torch,time,os,sys; assert torch.cuda.device_count()==1, torch.cuda.device_count(); x=torch.zeros(256,1024,1024,device='cuda'); print('visible',os.environ['CUDA_VISIBLE_DEVICES'],'count',torch.cuda.device_count(),torch.cuda.get_device_name(0),flush=True); time.sleep(float(sys.argv[1]))",
+    "600"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 8,
+   "timeout_seconds": 900
+  },
+  {
+   "name": "cuda_sleep_1",
+   "gpu_index": 1,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-c",
+    "import torch,time,os,sys; assert torch.cuda.device_count()==1, torch.cuda.device_count(); x=torch.zeros(256,1024,1024,device='cuda'); print('visible',os.environ['CUDA_VISIBLE_DEVICES'],'count',torch.cuda.device_count(),torch.cuda.get_device_name(0),flush=True); time.sleep(float(sys.argv[1]))",
+    "600"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 8,
+   "timeout_seconds": 900
+  },
+  {
+   "name": "cuda_sleep_2",
+   "gpu_index": 2,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-c",
+    "import torch,time,os,sys; assert torch.cuda.device_count()==1, torch.cuda.device_count(); x=torch.zeros(256,1024,1024,device='cuda'); print('visible',os.environ['CUDA_VISIBLE_DEVICES'],'count',torch.cuda.device_count(),torch.cuda.get_device_name(0),flush=True); time.sleep(float(sys.argv[1]))",
+    "600"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 8,
+   "timeout_seconds": 900
+  },
+  {
+   "name": "cuda_sleep_3",
+   "gpu_index": 3,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-c",
+    "import torch,time,os,sys; assert torch.cuda.device_count()==1, torch.cuda.device_count(); x=torch.zeros(256,1024,1024,device='cuda'); print('visible',os.environ['CUDA_VISIBLE_DEVICES'],'count',torch.cuda.device_count(),torch.cuda.get_device_name(0),flush=True); time.sleep(float(sys.argv[1]))",
+    "600"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 8,
+   "timeout_seconds": 900
+  }
+ ]
+}

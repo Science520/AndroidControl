@@ -1,0 +1,257 @@
+{
+ "sample_seconds": 30,
+ "jobs": [
+  {
+   "name": "screen_seed20261126",
+   "gpu_index": 0,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/lora/train_masked.py",
+    "--condition",
+    "screen",
+    "--mode",
+    "run",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/screen_seed20261126",
+    "--seed",
+    "20261126"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "screen_seed20261127",
+   "gpu_index": 0,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/lora/train_masked.py",
+    "--condition",
+    "screen",
+    "--mode",
+    "run",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/screen_seed20261127",
+    "--seed",
+    "20261127"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "goal_history_seed20261126",
+   "gpu_index": 1,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/lora/train_masked.py",
+    "--condition",
+    "goal_history",
+    "--mode",
+    "run",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/goal_history_seed20261126",
+    "--seed",
+    "20261126"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "goal_history_seed20261127",
+   "gpu_index": 1,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/lora/train_masked.py",
+    "--condition",
+    "goal_history",
+    "--mode",
+    "run",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/goal_history_seed20261127",
+    "--seed",
+    "20261127"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "step_seed20261126",
+   "gpu_index": 2,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/lora/train_masked.py",
+    "--condition",
+    "step",
+    "--mode",
+    "run",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/step_seed20261126",
+    "--seed",
+    "20261126"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "step_seed20261127",
+   "gpu_index": 2,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/lora/train_masked.py",
+    "--condition",
+    "step",
+    "--mode",
+    "run",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/step_seed20261127",
+    "--seed",
+    "20261127"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "smoke_goal",
+   "gpu_index": 3,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/lora/train_masked.py",
+    "--condition",
+    "goal",
+    "--mode",
+    "smoke",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/smoke_goal",
+    "--seed",
+    "20261125"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 1200
+  },
+  {
+   "name": "goal_seed20261125",
+   "gpu_index": 3,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/lora/train_masked.py",
+    "--condition",
+    "goal",
+    "--mode",
+    "run",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/goal_seed20261125",
+    "--seed",
+    "20261125"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "goal_seed20261126",
+   "gpu_index": 3,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/lora/train_masked.py",
+    "--condition",
+    "goal",
+    "--mode",
+    "run",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/goal_seed20261126",
+    "--seed",
+    "20261126"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  }
+ ]
+}

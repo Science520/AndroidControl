@@ -1,0 +1,417 @@
+{
+ "out_root": "predictions",
+ "native_regenerated": false,
+ "jobs": {
+  "T3_screen_seed20261125": {
+   "checkpoint": "screen_seed20261125",
+   "cells": [
+    {
+     "inference": "I1",
+     "eval": "validation"
+    },
+    {
+     "inference": "I2",
+     "eval": "validation"
+    },
+    {
+     "inference": "I3",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T4_screen_seed20261125": {
+   "checkpoint": "screen_seed20261125",
+   "cells": [
+    {
+     "inference": "I0",
+     "eval": "validation",
+     "image_swap": true
+    }
+   ]
+  },
+  "T3_screen_seed20261126": {
+   "checkpoint": "screen_seed20261126",
+   "cells": [
+    {
+     "inference": "I1",
+     "eval": "validation"
+    },
+    {
+     "inference": "I2",
+     "eval": "validation"
+    },
+    {
+     "inference": "I3",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T4_screen_seed20261126": {
+   "checkpoint": "screen_seed20261126",
+   "cells": [
+    {
+     "inference": "I0",
+     "eval": "validation",
+     "image_swap": true
+    }
+   ]
+  },
+  "T3_screen_seed20261127": {
+   "checkpoint": "screen_seed20261127",
+   "cells": [
+    {
+     "inference": "I1",
+     "eval": "validation"
+    },
+    {
+     "inference": "I2",
+     "eval": "validation"
+    },
+    {
+     "inference": "I3",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T4_screen_seed20261127": {
+   "checkpoint": "screen_seed20261127",
+   "cells": [
+    {
+     "inference": "I0",
+     "eval": "validation",
+     "image_swap": true
+    }
+   ]
+  },
+  "T1_goal_history_seed20261125": {
+   "checkpoint": "goal_history_seed20261125",
+   "cells": [
+    {
+     "inference": "I0_Bm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I1_Bm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I0",
+     "eval": "validation"
+    },
+    {
+     "inference": "I1",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T2_goal_history_seed20261125": {
+   "checkpoint": "goal_history_seed20261125",
+   "cells": [
+    {
+     "inference": "I0_Bm",
+     "eval": "probe_labelled"
+    },
+    {
+     "inference": "I1_Bm",
+     "eval": "probe_labelled"
+    }
+   ]
+  },
+  "T3_goal_history_seed20261125": {
+   "checkpoint": "goal_history_seed20261125",
+   "cells": [
+    {
+     "inference": "IH_Bm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I3",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T4_goal_history_seed20261125": {
+   "checkpoint": "goal_history_seed20261125",
+   "cells": [
+    {
+     "inference": "I2",
+     "eval": "validation",
+     "image_swap": true
+    }
+   ]
+  },
+  "T1_goal_history_seed20261126": {
+   "checkpoint": "goal_history_seed20261126",
+   "cells": [
+    {
+     "inference": "I0_Bm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I1_Bm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I0",
+     "eval": "validation"
+    },
+    {
+     "inference": "I1",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T2_goal_history_seed20261126": {
+   "checkpoint": "goal_history_seed20261126",
+   "cells": [
+    {
+     "inference": "I0_Bm",
+     "eval": "probe_labelled"
+    },
+    {
+     "inference": "I1_Bm",
+     "eval": "probe_labelled"
+    }
+   ]
+  },
+  "T3_goal_history_seed20261126": {
+   "checkpoint": "goal_history_seed20261126",
+   "cells": [
+    {
+     "inference": "IH_Bm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I3",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T4_goal_history_seed20261126": {
+   "checkpoint": "goal_history_seed20261126",
+   "cells": [
+    {
+     "inference": "I2",
+     "eval": "validation",
+     "image_swap": true
+    }
+   ]
+  },
+  "T1_goal_history_seed20261127": {
+   "checkpoint": "goal_history_seed20261127",
+   "cells": [
+    {
+     "inference": "I0_Bm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I1_Bm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I0",
+     "eval": "validation"
+    },
+    {
+     "inference": "I1",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T2_goal_history_seed20261127": {
+   "checkpoint": "goal_history_seed20261127",
+   "cells": [
+    {
+     "inference": "I0_Bm",
+     "eval": "probe_labelled"
+    },
+    {
+     "inference": "I1_Bm",
+     "eval": "probe_labelled"
+    }
+   ]
+  },
+  "T3_goal_history_seed20261127": {
+   "checkpoint": "goal_history_seed20261127",
+   "cells": [
+    {
+     "inference": "IH_Bm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I3",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T4_goal_history_seed20261127": {
+   "checkpoint": "goal_history_seed20261127",
+   "cells": [
+    {
+     "inference": "I2",
+     "eval": "validation",
+     "image_swap": true
+    }
+   ]
+  },
+  "T1_step_seed20261125": {
+   "checkpoint": "step_seed20261125",
+   "cells": [
+    {
+     "inference": "I0_Cm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I0",
+     "eval": "validation"
+    },
+    {
+     "inference": "I2",
+     "eval": "validation"
+    },
+    {
+     "inference": "I1",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T2_step_seed20261125": {
+   "checkpoint": "step_seed20261125",
+   "cells": [
+    {
+     "inference": "I0_Cm",
+     "eval": "probe_labelled"
+    },
+    {
+     "inference": "I2",
+     "eval": "probe_labelled"
+    }
+   ]
+  },
+  "T3_step_seed20261125": {
+   "checkpoint": "step_seed20261125",
+   "cells": [
+    {
+     "inference": "I1_Cs",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T4_step_seed20261125": {
+   "checkpoint": "step_seed20261125",
+   "cells": [
+    {
+     "inference": "I3",
+     "eval": "validation",
+     "image_swap": true
+    }
+   ]
+  },
+  "T1_step_seed20261126": {
+   "checkpoint": "step_seed20261126",
+   "cells": [
+    {
+     "inference": "I0_Cm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I0",
+     "eval": "validation"
+    },
+    {
+     "inference": "I2",
+     "eval": "validation"
+    },
+    {
+     "inference": "I1",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T2_step_seed20261126": {
+   "checkpoint": "step_seed20261126",
+   "cells": [
+    {
+     "inference": "I0_Cm",
+     "eval": "probe_labelled"
+    },
+    {
+     "inference": "I2",
+     "eval": "probe_labelled"
+    }
+   ]
+  },
+  "T3_step_seed20261126": {
+   "checkpoint": "step_seed20261126",
+   "cells": [
+    {
+     "inference": "I1_Cs",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T4_step_seed20261126": {
+   "checkpoint": "step_seed20261126",
+   "cells": [
+    {
+     "inference": "I3",
+     "eval": "validation",
+     "image_swap": true
+    }
+   ]
+  },
+  "T1_step_seed20261127": {
+   "checkpoint": "step_seed20261127",
+   "cells": [
+    {
+     "inference": "I0_Cm",
+     "eval": "validation"
+    },
+    {
+     "inference": "I0",
+     "eval": "validation"
+    },
+    {
+     "inference": "I2",
+     "eval": "validation"
+    },
+    {
+     "inference": "I1",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T2_step_seed20261127": {
+   "checkpoint": "step_seed20261127",
+   "cells": [
+    {
+     "inference": "I0_Cm",
+     "eval": "probe_labelled"
+    },
+    {
+     "inference": "I2",
+     "eval": "probe_labelled"
+    }
+   ]
+  },
+  "T3_step_seed20261127": {
+   "checkpoint": "step_seed20261127",
+   "cells": [
+    {
+     "inference": "I1_Cs",
+     "eval": "validation"
+    }
+   ]
+  },
+  "T4_step_seed20261127": {
+   "checkpoint": "step_seed20261127",
+   "cells": [
+    {
+     "inference": "I3",
+     "eval": "validation",
+     "image_swap": true
+    }
+   ]
+  }
+ }
+}

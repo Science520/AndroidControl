@@ -1,0 +1,179 @@
+{
+ "out_root": "smoke/predictions",
+ "jobs": {
+  "smoke_screen_seed20261125": {
+   "checkpoint": "screen_seed20261125",
+   "cells": [
+    {
+     "inference": "I0",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json"
+    },
+    {
+     "inference": "I1",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "I2",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "I3",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    }
+   ]
+  },
+  "smoke_screen_seed20261126": {
+   "checkpoint": "screen_seed20261126",
+   "cells": [
+    {
+     "inference": "I0",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json"
+    }
+   ]
+  },
+  "smoke_screen_seed20261127": {
+   "checkpoint": "screen_seed20261127",
+   "cells": [
+    {
+     "inference": "I0",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json"
+    }
+   ]
+  },
+  "smoke_goal_history_seed20261125": {
+   "checkpoint": "goal_history_seed20261125",
+   "cells": [
+    {
+     "inference": "I2",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json"
+    },
+    {
+     "inference": "I0_Bm",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "I1_Bm",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "I0",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "I1",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "IH_Bm",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "I3",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    }
+   ]
+  },
+  "smoke_goal_history_seed20261126": {
+   "checkpoint": "goal_history_seed20261126",
+   "cells": [
+    {
+     "inference": "I2",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json"
+    }
+   ]
+  },
+  "smoke_goal_history_seed20261127": {
+   "checkpoint": "goal_history_seed20261127",
+   "cells": [
+    {
+     "inference": "I2",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json"
+    }
+   ]
+  },
+  "smoke_step_seed20261125": {
+   "checkpoint": "step_seed20261125",
+   "cells": [
+    {
+     "inference": "I3",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json"
+    },
+    {
+     "inference": "I0_Cm",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "I0",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "I2",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "I1",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    },
+    {
+     "inference": "I1_Cs",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json",
+     "first": 40
+    }
+   ]
+  },
+  "smoke_step_seed20261126": {
+   "checkpoint": "step_seed20261126",
+   "cells": [
+    {
+     "inference": "I3",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json"
+    }
+   ]
+  },
+  "smoke_step_seed20261127": {
+   "checkpoint": "step_seed20261127",
+   "cells": [
+    {
+     "inference": "I3",
+     "eval": "validation",
+     "limit_ids": "smoke_ids.json"
+    }
+   ]
+  }
+ }
+}
