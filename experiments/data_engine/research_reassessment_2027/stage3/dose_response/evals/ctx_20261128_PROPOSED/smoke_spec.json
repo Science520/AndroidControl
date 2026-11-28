@@ -1,0 +1,61 @@
+{
+ "sample_seconds": 30,
+ "jobs": [
+  {
+   "name": "smoke_mix50_seed20261125",
+   "gpu_index": 0,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/train_ctx.py",
+    "--ctx",
+    "mix50",
+    "--mode",
+    "smoke",
+    "--seed",
+    "20261125",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/smoke_mix50"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 1500
+  },
+  {
+   "name": "smoke_lowlevel_seed20261125",
+   "gpu_index": 1,
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/train_ctx.py",
+    "--ctx",
+    "lowlevel",
+    "--mode",
+    "smoke",
+    "--seed",
+    "20261125",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/smoke_lowlevel"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 1500
+  }
+ ]
+}

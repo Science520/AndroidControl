@@ -274,3 +274,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **Files:** experiments/data_engine/research_reassessment_2027/, experiments/data_engine/second_dataset/gui_odyssey/{scripts,train}/, PROJECT.md.
 - **Why:** User requested committing the current non-data project files.
 - **Scope / validation:** Reviewed an explicit file list and scanned source/document files for common credential patterns. Excluded raw data, dataset manifests/splits, annotations, screenshots, checkpoints, predictions, generated outputs, downloaded tools, leases and runtime status/log changes. No code behavior changed or experiments rerun.
+
+## 2026-11-28 — stage3 non-data project snapshot
+- **What changed / was done:** Prepared a local Git commit of 22 new stage3 source scripts, research documents and proposed dose-response experiment configurations, plus this record.
+- **Files:** experiments/data_engine/research_reassessment_2027/stage3/, PROJECT.md.
+- **Why:** User requested committing current non-data project changes.
+- **Scope / validation:** Reviewed the explicit file list and configuration structure; excluded datasets, checkpoints, generated results, run artifacts, leases and runtime status/log changes. No code behavior changed or training/evaluation launched.
