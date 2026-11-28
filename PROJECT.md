@@ -268,3 +268,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **Files:** experiments/data_engine/, experiments/gui_factory/resource_manager/v4_multigpu/, PROJECT.md.
 - **Why:** User requested committing the non-data project files.
 - **Scope / validation:** Excluded raw datasets, annotations, predictions, checkpoints, generated figures, run artifacts, leases and modified runtime status/log files. Reviewed the explicit file list and scanned for common credential patterns; no experiment or training run launched. Existing tracked data and Git history remain unchanged.
+
+## 2026-11-28 — non-data source and research documentation snapshot
+- **What changed / was done:** Prepared a local Git commit of wrong-instruction evaluation scripts, GUIOdyssey acquisition/processing/training scripts, next-stage research documents and two research comparison tables (37 new files plus this record).
+- **Files:** experiments/data_engine/research_reassessment_2027/, experiments/data_engine/second_dataset/gui_odyssey/{scripts,train}/, PROJECT.md.
+- **Why:** User requested committing the current non-data project files.
+- **Scope / validation:** Reviewed an explicit file list and scanned source/document files for common credential patterns. Excluded raw data, dataset manifests/splits, annotations, screenshots, checkpoints, predictions, generated outputs, downloaded tools, leases and runtime status/log changes. No code behavior changed or experiments rerun.

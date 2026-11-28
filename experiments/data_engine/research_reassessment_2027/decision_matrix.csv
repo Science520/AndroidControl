@@ -1,0 +1,8 @@
+direction,novelty_1to5,existing_evidence_1to5,feasibility_by_jan4_1to5,low_annotation_need_1to5,robust_to_negative_result_1to5,acl_fit_1to5,total_of_30,closest_prior_work,key_evidence,decision
+A_alignment_as_valuation,2,1,5,3,1,2,14,"GUI-Libra; HATS; CLIP-score filtering","Selection by alignment within noise of random at all budgets; AUC 0.47-0.52",reject
+B_context_aware_selection,4,3,4,5,2,3,21,"HiconAgent; keyframe-focused imitation","History-enriched mix +2.9 to +4.8 over random under goals but not above plain decisive mix; no history effect under step instructions",fold_into_recommended
+C_instruction_dependence_selection,4,4,4,5,2,4,23,"LangForce; GUI-Libra; partial-input debiasing","Decisive selector +2.0 to +3.7 (step) and +4.9 to +7.9 (goal+history) over random on 15k held-out steps; agreement-only control missing",method_half_of_recommended
+D_relational_utility,3,1,2,2,1,3,12,"Interaction-aware influence 2605.15675; GRASP; D2 Pruning","7-12 points below random at 2-10%; 40 two-by-two groups; 80% of natural contrast pairs are launcher screens",reject_as_centre
+E_cross_dataset_generalisation,3,1,2,4,1,3,14,"OS-Atlas; AGUVIS; GUI-Libra","No in-domain signal for the alignment selector; needs 94-175 GB downloads",reject_for_deadline
+F_input_sufficiency_profiling,4,5,5,5,4,4,27,"LangForce; LIBERO-Plus; hypothesis-only baselines","24.5% of steps screen-sufficient; validation 22.3 / 29.0 / 37.0 / 60.4 across inputs; no GUI precedent found",measurement_half_of_recommended
+RECOMMENDED_F_plus_C,4,4,4,5,4,5,26,"Weasel; GUI-Libra; LangForce","All of F and C; F stands alone if C fails",primary
