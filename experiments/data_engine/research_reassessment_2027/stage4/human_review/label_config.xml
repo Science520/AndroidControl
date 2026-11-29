@@ -1,0 +1,15 @@
+<View>
+  <Header value="Stage 4 independent context review — no automatic approval"/>
+  <Text name="review_mode" value="$review_mode"/>
+  <Image name="screen" value="$image"/>
+  <Text name="visible_context" value="$visible_context"/>
+  <Choices name="sufficiency" toName="screen" choice="single" required="true">
+    <Choice value="unique_action_identifiable"/><Choice value="multiple_valid_actions"/><Choice value="insufficient_information"/><Choice value="uncertain"/>
+  </Choices>
+  <TextArea name="independent_action" toName="screen" required="true" placeholder="State the next action and argument from only what is shown; write unknown if needed."/>
+  <Choices name="alternative_status" toName="screen" choice="single" required="true">
+    <Choice value="not_shown_masked_review"/><Choice value="not_visible"/><Choice value="visible_executable_task_inconsistent"/><Choice value="visible_valid_alternative"/><Choice value="visible_execution_unverified"/><Choice value="uncertain"/>
+  </Choices>
+  <Choices name="confidence" toName="screen" choice="single" required="true"><Choice value="high"/><Choice value="medium"/><Choice value="low"/></Choices>
+  <TextArea name="justification" toName="screen" required="true" placeholder="Cite visible or historical evidence; do not infer functionality from appearance alone."/>
+</View>

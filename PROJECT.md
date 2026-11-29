@@ -286,3 +286,22 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **Files:** experiments/data_engine/research_reassessment_2027/stage3/, experiments/gui_factory/resource_manager/, PROJECT.md.
 - **Why:** User requested committing the current non-data project files.
 - **Scope / validation:** Reviewed the explicit file list and scanned common credential patterns. Excluded datasets, downloaded paper HTML, model weights, predictions/results, private allocation state, leases and runtime logs/status. Source changes were already present; no training, GPU operations or behavioral tests were run for this Git snapshot.
+
+## 2026-11-29 — Stage 4 audit and counterfactual engine preparation
+- **What changed / was done:** Read the five authoritative Stage 3 reports and all GUIOdyssey extraction, split, schema, training and evaluation scripts; added logged, CPU-only source/image audits, conservative counterfactual construction, independent validation, redundancy probes and research-design documents.
+- **Files:** experiments/data_engine/research_reassessment_2027/stage4/.
+- **Why:** Audit scientific validity and construct a provenance-preserving pilot before any further training.
+- **Initial result:** Verified 4,102 eligible GUIOdyssey episodes / 62,079 records against raw eligible annotations; reproduced 114 validation typing steps (48 argument-in-goal, 66 absent), spanning 97 episodes. Found a precedence flaw in the historical training-data builder's sealed-episode assertion; historical scripts and data remain unchanged. Full image audit and pilot release are recorded in the subsequent completion entry.
+
+## 2026-11-29 — Stage 4 audited pilot and research design completed
+- **What changed / was done:** Completed all ten requested deliverables plus evaluation preregistration, reproducible CPU scripts, source/image/duplicate audits, masked human-review materials and an explicit internal-review hold decision.
+- **Files:** experiments/data_engine/research_reassessment_2027/stage4/; counterfactual_manifest.json seals the release.
+- **Results:** 800 episode groups, 11,966 total records, 600 train/200 validation groups. Audited 12,393 screenshots. GUIOdyssey has 11 exact train/validation RGB pairs and 485 near-matched validation-episode screens; excluded 420 connected train episodes. AndroidControl quarantine covers 27 episodes, including a source/image dimension mismatch at ac:2853:7. The selected pilot has zero exact/near cross-split image pairs, including cross-dataset checks. Eleven integrity/negative tests pass.
+- **Evaluation / interpretation:** Reused 1,800 exact-prompt predictions from six existing checkpoints on 100 AndroidControl pilot episodes; these are retrospective, not new inference or confirmation. Two selected anchors are near original-checkpoint training screens. Independent history-type probes are weak, especially GUIOdyssey (63.9% versus 63.8% majority baseline). H4 remains unestablished.
+- **Review / scope:** Prepared 24 masked tasks and 25 adjudication candidates locally, not uploaded; no verified near-miss semantic-conflict labels claimed. Training is held for decontamination, safe pipeline guards and independent sufficiency/semantic review. No sealed labels read, new model training/inference, model downloads, GPU leases, holder changes or Label Studio modifications.
+
+## 2026-11-29 — stage4 non-data source and documentation snapshot
+- **What changed / was done:** Prepared a local Git commit of 30 new stage4 scripts, research/report documents and human-review configurations, together with existing project-record updates and this entry.
+- **Files:** experiments/data_engine/research_reassessment_2027/stage4/, PROJECT.md.
+- **Why:** User requested committing current non-data project files.
+- **Scope / validation:** Reviewed the explicit file list, configuration and common credential patterns. Excluded raw/generated datasets, review task payloads, private adjudication mappings, audit JSON outputs, release manifests, predictions, model weights and runtime logs/status. No code behavior changed or experiments launched for this snapshot.

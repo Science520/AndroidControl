@@ -1,0 +1,15 @@
+# GUIOdyssey evaluation protocol v1
+
+29 November 2026; prospective, no GUIOdyssey model training run. Companion: [gui_odyssey_audit.md](gui_odyssey_audit.md), [h4_reassessment.md](h4_reassessment.md).
+
+Use only the intersection of official train IDs across random/task/device/app splits. Official test ID lists can be read for exclusion; test annotations and examples stay sealed. Keep the existing dev-v1 assignment as a historical record. Any decontaminated train subset is a new version, never silently substituted into the old manifest. Quarantine the entire train episode when an exact or threshold-near screenshot connects it to validation. Do not fill back to 4,000 steps until the replacement pool has the same audit.
+
+Primary matched-action subset: click, scroll, type, back, home, long_press. Report unsupported/absent strata explicitly. GUIOdyssey recent_apps/complete/incomplete are separate native-schema results; AndroidControl open_app/wait have no direct match. Do not map complete or incomplete to wait. A GUIOdyssey-specific system prompt changes the schema: cross-dataset evaluations using it are schema-adapted transfer, not an identical-prompt comparison.
+
+Freeze pointer normalization from original 0–1000 coordinates, scroll direction, typed-string normalization, parser and output budget. The inherited 0.14 normalized Euclidean pointer criterion is a research metric, not functional success. Also report 0.07 sensitivity and exact argument accuracy with case-sensitive typing as secondary. No target boxes or SAM2 masks are inputs. Dynamic scene functions require replay; offline step matches must not be called native task success.
+
+Context cells: all G/H/I; S only; S+G; S+H; S+G+H; S+I; missing markers; formatting-only controls; verified wrong I with and without sufficient G/H; wrong G/H only where their status is observable; legitimate changed-intent controls. Preserve the same original episode and screenshot across cells. Log every exact prompt and image hash. Exclude original labels/provenance/transformation IDs from the model-side file. Join targets only in a CPU scorer.
+
+Primary performance tables use seed-averaged episode-macro step accuracy; add step-weighted results, type/argument metrics, invalid outputs, and false wait/termination/clarification separately. Show worst context-stratum accuracy and regret to prespecified specialists, retaining all failed outputs as wrong. Repeated variants are paired interventions, not extra samples. Use the H4 bootstrap and multiple-testing plan. Small action groups are descriptive.
+
+Select a final checkpoint by a fixed update budget, not by the reporting holdout. For future matched training, compare three seeds, equal source groups and exposure budgets, and track actual tokens/time. No full matrix is authorized. Preregister any refreshed clean split, source supply and power before generating model outcomes. This protocol is frozen in counterfactual_manifest.json; amendments must retain its previous hash and explain whether outcomes were already observed.

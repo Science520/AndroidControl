@@ -1,0 +1,11 @@
+{
+  "title": "Stage 4 independent context sufficiency \u2014 masked pilot",
+  "status": "prepared_not_uploaded",
+  "tasks_file": "human_review/masked_tasks.json",
+  "task_count": 24,
+  "config_file": "human_review/label_config.xml",
+  "reviewers_required": 2,
+  "separate_adjudication_candidates": 25,
+  "existing_projects_to_modify": [],
+  "authorization_needed": "User explicitly instructed to ask before uploading a new human-review project."
+}
