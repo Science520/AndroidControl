@@ -1,0 +1,116 @@
+{
+ "run_id": "ctx_20261128a",
+ "protocol_version": "ctx-v1.1",
+ "out_root": "evals/ctx_20261128a",
+ "frozen_sha256": {
+  "ctx_common.py": "ec09b1304d733d5414fa1da1817fc4eb59900e7e5edd96321246241ebb03b8ec",
+  "ctx_eval.py": "ddbb4dd119fd31044698e2eaa9a1439ffa8be05618df17e98a0bed0ac379c2ac",
+  "train_ctx.py": "0078eae7879749e0d41ea5732d175cc8484ba1a0bce0cc96763c73acea90e1aa",
+  "data/manifest.json": "e417cbaef6315a403a610eda94b0234d28beae083a86df0a166e732ff290b62a",
+  "../../cross_condition/interventions.py": "a2cce362cc1cd0dad8ce824fdfdd1b48d7d5acd8132edfd24f797388cab91cc7",
+  "../../lora/train_masked.py": "c0c4cdde7a4d93ef73a224f57d1e634bbd21ac1e2196ccc0661872b75d604827"
+ },
+ "pairing_sha256": "5a273140724d7d6455f4a9912f7bdf6d23002b2eafe47a6fc2443a63194213ac",
+ "wait_minutes": 5,
+ "jobs": {
+  "eval_mix50_seed20261125_a": {
+   "checkpoint": "mix50_seed20261125",
+   "cells": [
+    "I0",
+    "I0_Cm",
+    "I1"
+   ]
+  },
+  "eval_mix50_seed20261125_b": {
+   "checkpoint": "mix50_seed20261125",
+   "cells": [
+    "I2",
+    "I3_wrongstep_mismatched"
+   ]
+  },
+  "eval_mix50_seed20261126_a": {
+   "checkpoint": "mix50_seed20261126",
+   "cells": [
+    "I0",
+    "I0_Cm",
+    "I1"
+   ]
+  },
+  "eval_mix50_seed20261126_b": {
+   "checkpoint": "mix50_seed20261126",
+   "cells": [
+    "I2",
+    "I3_wrongstep_mismatched"
+   ]
+  },
+  "eval_mix50_seed20261127_a": {
+   "checkpoint": "mix50_seed20261127",
+   "cells": [
+    "I0",
+    "I0_Cm",
+    "I1"
+   ]
+  },
+  "eval_mix50_seed20261127_b": {
+   "checkpoint": "mix50_seed20261127",
+   "cells": [
+    "I2",
+    "I3_wrongstep_mismatched"
+   ]
+  },
+  "eval_lowlevel_seed20261125_a": {
+   "checkpoint": "lowlevel_seed20261125",
+   "cells": [
+    "I2",
+    "I4_step_none",
+    "I3",
+    "I4_goalhist_none"
+   ]
+  },
+  "eval_lowlevel_seed20261125_b": {
+   "checkpoint": "lowlevel_seed20261125",
+   "cells": [
+    "I0",
+    "I4_wrongstep_mismatched",
+    "I1",
+    "I3_wrongstep_mismatched"
+   ]
+  },
+  "eval_lowlevel_seed20261126_a": {
+   "checkpoint": "lowlevel_seed20261126",
+   "cells": [
+    "I2",
+    "I4_step_none",
+    "I3",
+    "I4_goalhist_none"
+   ]
+  },
+  "eval_lowlevel_seed20261126_b": {
+   "checkpoint": "lowlevel_seed20261126",
+   "cells": [
+    "I0",
+    "I4_wrongstep_mismatched",
+    "I1",
+    "I3_wrongstep_mismatched"
+   ]
+  },
+  "eval_lowlevel_seed20261127_a": {
+   "checkpoint": "lowlevel_seed20261127",
+   "cells": [
+    "I2",
+    "I4_step_none",
+    "I3",
+    "I4_goalhist_none"
+   ]
+  },
+  "eval_lowlevel_seed20261127_b": {
+   "checkpoint": "lowlevel_seed20261127",
+   "cells": [
+    "I0",
+    "I4_wrongstep_mismatched",
+    "I1",
+    "I3_wrongstep_mismatched"
+   ]
+  }
+ }
+}

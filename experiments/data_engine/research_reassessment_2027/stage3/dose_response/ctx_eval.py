@@ -50,7 +50,7 @@ def main():
                 except (ValueError, TypeError, KeyError) as err: e.update(valid=False, error=str(err)[:200])
                 f.write(json.dumps(e, ensure_ascii=False) + '\n'); f.flush(); n += 1
         os.replace(tmp, pf)
-        T.save(mf, {'run_id': plan['run_id'], 'protocol_version': 'ctx-v1', 'checkpoint': job['checkpoint'], 'true_condition': wrap['true_condition'], 'seed': conf['seed'], 'cell': cell, 'n': n, 'valid_outputs': nvalid,
+        T.save(mf, {'run_id': plan['run_id'], 'protocol_version': plan.get('protocol_version', 'ctx-v1'), 'checkpoint': job['checkpoint'], 'true_condition': wrap['true_condition'], 'seed': conf['seed'], 'cell': cell, 'n': n, 'valid_outputs': nvalid,
                     'adapter_sha256': man['files']['adapter_model.safetensors'], 'frozen_sha256': plan['frozen_sha256'], 'predictions_sha256': T.sha(pf), 'wall_seconds': round(time.monotonic() - t0, 1), 'generate_seconds_mean': round(lat / n, 4),
                     'peak_gpu_memory_bytes': torch.cuda.max_memory_allocated(), 'visible_gpu': os.environ.get('CUDA_VISIBLE_DEVICES'), 'lease': os.environ.get('GUI_GPU_LEASE'), 'targets_held_by_this_process': False, 'test_split_read': False})
         T.log(f'cell {job["checkpoint"]}/{cell} n={n} valid={nvalid}')

@@ -86,3 +86,15 @@ If mix25 and mix75 are later approved: 6 more runs, about 19–27 GPU-hours more
 1. Smoke lease: `dose_response/evals/ctx_20261128_PROPOSED/smoke_spec.json` (2 updates each of mix50 and lowlevel).
 2. Main lease: `dose_response/evals/ctx_20261128_PROPOSED/spec.json` (6 training runs, 12 evaluation jobs; the smoke jobs are no longer in it).
 3. Holder verified after each lease, as always.
+
+## Amendment ctx-v1.1 (28 November, 09:25 UTC, before any training or evaluation run)
+
+Made after the execution directive of 28 November and before any model existed. Training is unchanged.
+
+1. **Two evaluation cells added for lowlevel**, because the directive lists them and the second is its main new test:
+   - goal only (history and step instruction deleted);
+   - wrong step instruction with goal and history deleted. Together with the prepared "wrong step instruction with the true goal and history kept" cell, this gives a within-model contrast: does a correct goal and history reduce how often the wrong instruction is followed?
+   The evaluation is now 39 cells and 26,910 generations (was 33 and 22,770), about 1.2–1.7 GPU-hours more.
+2. **GPU leasing changed** from the whole-service v3/v4 lease to the v5 selective per-GPU lease (`experiments/gui_factory/resource_manager/v5_selective/`). Jobs are no longer pinned to GPUs; evaluation jobs start when their training job has exited successfully. A GPU with no ready job goes back to its ECHO holder worker at once.
+3. Plan and specifications rebuilt as `dose_response/evals/ctx_20261128a/` with new frozen hashes. The earlier `ctx_20261128_PROPOSED/` is kept and was never run. The pre-amendment code is kept as `ctx_common.v1_before_amendment.py` and `ctx_eval.v1_before_amendment.py`.
+4. All 10,350 evaluation prompts (15 cell types × 690 steps, native cells included) were rebuilt on CPU and checked: 0 violations (`dose_response/check_ctx_prompts.json`).

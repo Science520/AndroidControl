@@ -1,4 +1,4 @@
-"""Shared definitions for the stage-3 training conditions (version ctx-v1). lora/train_masked.py and cross_condition/interventions.py
+"""Shared definitions for the stage-3 training conditions (version ctx-v1.1). lora/train_masked.py and cross_condition/interventions.py
 are imported, never edited.
   mixNN      step instruction present in NN% of training examples (others: screenshot only), same 4,000 steps and order as A/B/C
   lowlevel   goal + previous actions + step instruction (the usual "low-level" setting)"""
@@ -18,7 +18,8 @@ CELLS = {
     'I4_wrongstep_mismatched': (('goal', 'history'), 'step_instruction', lambda v, d: LOWLEVEL({**v, 'step_instruction': d})),
 }
 DESIGN = {'mix': ['I0', 'I0_Cm', 'I1', 'I2', 'I3_wrongstep_mismatched'],            # native-with-instruction (I3) is generated at the end of training
-          'lowlevel': ['I2', 'I4_step_none', 'I3', 'I4_goalhist_none', 'I0', 'I4_wrongstep_mismatched']}  # native (I4) likewise
+          # native (I4) likewise. ctx-v1.1 (28 Nov, before any run): I1 and I3_wrongstep_mismatched added for lowlevel, see training_experiments_design.md
+          'lowlevel': ['I2', 'I4_step_none', 'I3', 'I4_goalhist_none', 'I0', 'I4_wrongstep_mismatched', 'I1', 'I3_wrongstep_mismatched']}
 INPUT_FIELDS = ('source_id', 'episode_id', 'screenshot', 'screenshot_sha256', 'goal', 'step_instruction', 'history')
 
 

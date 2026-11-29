@@ -1,0 +1,1 @@
+superseded before any full run: train_ctx.py gained a prompt log; see ctx_20261128b

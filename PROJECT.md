@@ -280,3 +280,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **Files:** experiments/data_engine/research_reassessment_2027/stage3/, PROJECT.md.
 - **Why:** User requested committing current non-data project changes.
 - **Scope / validation:** Reviewed the explicit file list and configuration structure; excluded datasets, checkpoints, generated results, run artifacts, leases and runtime status/log changes. No code behavior changed or training/evaluation launched.
+
+## 2026-11-29 — stage3 updates and selective GPU manager source snapshot
+- **What changed / was done:** Prepared a local Git snapshot of 38 new/modified non-data files: stage3 analysis and prompt-verification scripts, amended training/evaluation code, experiment configurations, research reports, and v5 selective GPU manager source/tests; included this record.
+- **Files:** experiments/data_engine/research_reassessment_2027/stage3/, experiments/gui_factory/resource_manager/, PROJECT.md.
+- **Why:** User requested committing the current non-data project files.
+- **Scope / validation:** Reviewed the explicit file list and scanned common credential patterns. Excluded datasets, downloaded paper HTML, model weights, predictions/results, private allocation state, leases and runtime logs/status. Source changes were already present; no training, GPU operations or behavioral tests were run for this Git snapshot.

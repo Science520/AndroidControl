@@ -1,0 +1,463 @@
+{
+ "allowed_gpu_indices": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "sample_seconds": 5,
+ "max_parallel": 4,
+ "lease_timeout_seconds": 57600,
+ "jobs": [
+  {
+   "name": "train_mix50_seed20261125",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/train_ctx.py",
+    "--ctx",
+    "mix50",
+    "--mode",
+    "run",
+    "--seed",
+    "20261125",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/mix50_seed20261125"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "train_mix50_seed20261126",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/train_ctx.py",
+    "--ctx",
+    "mix50",
+    "--mode",
+    "run",
+    "--seed",
+    "20261126",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/mix50_seed20261126"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "train_mix50_seed20261127",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/train_ctx.py",
+    "--ctx",
+    "mix50",
+    "--mode",
+    "run",
+    "--seed",
+    "20261127",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/mix50_seed20261127"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "train_lowlevel_seed20261125",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/train_ctx.py",
+    "--ctx",
+    "lowlevel",
+    "--mode",
+    "run",
+    "--seed",
+    "20261125",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/lowlevel_seed20261125"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "train_lowlevel_seed20261126",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/train_ctx.py",
+    "--ctx",
+    "lowlevel",
+    "--mode",
+    "run",
+    "--seed",
+    "20261126",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/lowlevel_seed20261126"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "train_lowlevel_seed20261127",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/train_ctx.py",
+    "--ctx",
+    "lowlevel",
+    "--mode",
+    "run",
+    "--seed",
+    "20261127",
+    "--out",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/lowlevel_seed20261127"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200
+  },
+  {
+   "name": "eval_mix50_seed20261125_a",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_mix50_seed20261125_a"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_mix50_seed20261125"
+   ]
+  },
+  {
+   "name": "eval_mix50_seed20261125_b",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_mix50_seed20261125_b"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_mix50_seed20261125"
+   ]
+  },
+  {
+   "name": "eval_mix50_seed20261126_a",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_mix50_seed20261126_a"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_mix50_seed20261126"
+   ]
+  },
+  {
+   "name": "eval_mix50_seed20261126_b",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_mix50_seed20261126_b"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_mix50_seed20261126"
+   ]
+  },
+  {
+   "name": "eval_mix50_seed20261127_a",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_mix50_seed20261127_a"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_mix50_seed20261127"
+   ]
+  },
+  {
+   "name": "eval_mix50_seed20261127_b",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_mix50_seed20261127_b"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_mix50_seed20261127"
+   ]
+  },
+  {
+   "name": "eval_lowlevel_seed20261125_a",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_lowlevel_seed20261125_a"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_lowlevel_seed20261125"
+   ]
+  },
+  {
+   "name": "eval_lowlevel_seed20261125_b",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_lowlevel_seed20261125_b"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_lowlevel_seed20261125"
+   ]
+  },
+  {
+   "name": "eval_lowlevel_seed20261126_a",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_lowlevel_seed20261126_a"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_lowlevel_seed20261126"
+   ]
+  },
+  {
+   "name": "eval_lowlevel_seed20261126_b",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_lowlevel_seed20261126_b"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_lowlevel_seed20261126"
+   ]
+  },
+  {
+   "name": "eval_lowlevel_seed20261127_a",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_lowlevel_seed20261127_a"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_lowlevel_seed20261127"
+   ]
+  },
+  {
+   "name": "eval_lowlevel_seed20261127_b",
+   "argv": [
+    "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/remote_a100/qwen-env-20261114T075906Z/venv/bin/python",
+    "-u",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_eval.py",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/evals/ctx_20261128b/plan.json",
+    "eval_lowlevel_seed20261127_b"
+   ],
+   "env": {
+    "PYTHONPATH": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/gui_factory/learning-20261117-v2/deps:/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl/experiments/data_engine/research_reassessment_2027/stage3/dose_response",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false"
+   },
+   "cwd": "/cpfs01/projects-HDD/cfff-a2c078b2901c_HDD/shuhan/chuangyi/science/AndroidControl",
+   "memory_gib": 40,
+   "timeout_seconds": 16200,
+   "after": [
+    "train_lowlevel_seed20261127"
+   ]
+  }
+ ]
+}
