@@ -305,3 +305,19 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **Files:** experiments/data_engine/research_reassessment_2027/stage4/, PROJECT.md.
 - **Why:** User requested committing current non-data project files.
 - **Scope / validation:** Reviewed the explicit file list, configuration and common credential patterns. Excluded raw/generated datasets, review task payloads, private adjudication mappings, audit JSON outputs, release manifests, predictions, model weights and runtime logs/status. No code behavior changed or experiments launched for this snapshot.
+
+## 2026-12-01 — download history inspection
+- **What was done:** Inspected download/acquisition logs, shell history and recursive file modification times for November 29–30 UTC.
+- **Findings:** November 29 stage4/logs/dependencies_uv.log records downloads starting for scikit-learn (8.7 MiB) and scipy (33.7 MiB); complete success and transferred bytes are not established. No November 30 last-modified files or explicit downloads were found. GUIOdyssey acquisition report dates the 86.3 GiB archive acquisition to November 27; saved stage3 paper HTML has November 28 modification times.
+- **Limits:** Modification dates are not download audit records; shell history lacks timestamps. These checks cannot exclude unlogged, deleted or timestamp-preserving downloads. No datasets, code or running workloads changed.
+
+## 2026-12-01 — independent Human–AI review preparation and project absence verified
+- **Completed:** Verified Claude Code 2.1.325, authenticated session, noninteractive JSON/schema support and authenticated catalog entry claude-opus-5-5; no model generation. Prepared 24 randomized blind inputs with byte-identical screenshots, exact requested instruction, response schema and protocol in stage4/human_review/ai_blind_review/.
+- **Gate:** Live Label Studio GET returned all 13 projects (IDs 1–13), no Stage 4 project and no additional page. Per user steering, reported absence; no project created or modified. Human completion, AI review, agreement and final adjudication remain pending; zero samples admitted by this review workflow.
+- **Preservation:** All 75 historical Stage 4 artifact hashes verified before preparation. No human annotation decisions used, historical tasks/configuration changed, GPU operations, training or sealed-data access. Execution/export/comparison automation is not yet implemented; actual project and human-completion gate are required.
+
+## 2026-12-01 — blind-review non-data source snapshot
+- **What changed / was done:** Prepared a local Git commit of the blind-review preparation script, reviewer instruction, response schema and two review documents, including existing project-record updates and this entry (six files total).
+- **Files:** experiments/data_engine/research_reassessment_2027/stage4/human_review/ai_blind_review/, PROJECT.md.
+- **Why:** User requested committing current non-data project files.
+- **Scope / validation:** Reviewed the explicit file list and scanned common credential patterns. Excluded screenshots, task payloads, generated manifests/model metadata/project-discovery records, datasets, model weights and runtime logs/status. No model calls, review execution, uploads or experiments were performed.

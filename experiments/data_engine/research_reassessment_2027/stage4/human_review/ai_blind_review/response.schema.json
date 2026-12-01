@@ -1,0 +1,61 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "review_id": {
+      "type": "string"
+    },
+    "proposed_sufficiency_label": {
+      "enum": [
+        "sufficient",
+        "partially_sufficient",
+        "insufficient",
+        "ambiguous",
+        "not_assessable"
+      ]
+    },
+    "plausible_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "preferred_action_description": {
+      "type": "string"
+    },
+    "evidence_from_screenshot": {
+      "type": "string"
+    },
+    "evidence_from_goal": {
+      "type": "string"
+    },
+    "evidence_from_history": {
+      "type": "string"
+    },
+    "ambiguity_reason": {
+      "type": "string"
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "explanation": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "review_id",
+    "proposed_sufficiency_label",
+    "plausible_actions",
+    "preferred_action_description",
+    "evidence_from_screenshot",
+    "evidence_from_goal",
+    "evidence_from_history",
+    "ambiguity_reason",
+    "confidence",
+    "explanation"
+  ]
+}
