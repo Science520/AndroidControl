@@ -355,3 +355,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **Files:** experiments/data_engine/research_reassessment_2027/stage4/human_review/{codex_assisted_review,live_upload,opus_review_20261202}/, PROJECT.md.
 - **Why:** User requested committing current non-data project files.
 - **Scope / validation:** Reviewed the explicit file list and scanned common credential patterns. Excluded annotation/review payloads, task inventories, statistics/comparison data, generated manifests/receipts, model metadata, raw outputs, screenshots, weights and runtime logs/status. No scripts executed, model calls, uploads or experiments performed for this snapshot.
+
+## 2026-12-02 — stage5 non-data source and research snapshot
+- **What changed / was done:** Prepared a local Git commit of two stage5 audit scripts and seven research/design documents, plus this project record (ten files total).
+- **Files:** experiments/data_engine/research_reassessment_2027/stage5/, PROJECT.md.
+- **Why:** User requested committing current non-data project files.
+- **Scope / validation:** Reviewed the explicit file list and scanned common credential patterns. Excluded downloaded paper HTML, generated audit JSON, datasets, annotations, model weights, experiment outputs and runtime logs/status. No source behavior changed or scripts/experiments executed for this snapshot.
