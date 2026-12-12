@@ -1,0 +1,17 @@
+# Independent annotation status
+
+The live [Project 15](http://127.0.0.1:8080/projects/15/data/) is an unpublished draft. The API returned 60 matching task records, zero submitted annotations and 60 GPT predictions. All 60 authenticated image responses match their source SHA-256 hashes. The active process started as PID 96687 on loopback port 8080 using the saved local configuration after a refused connection. Health returned UP. SQLite is at experiments/remote_a100/runtime/review/state/label-studio/label_studio.sqlite3 relative to AndroidControl.
+
+An initial creation request timed out while a read transaction was open. A retry succeeded, then the earlier request also committed. Project 16 is an unintended empty unpublished draft. Neither deletion nor reuse was attempted. Creation was removed from the rerunnable upload path. Project 15 is the sole destination. Before and after checks matched the historical 1–13 linked-table snapshot and all 24 Project 14 task and annotation rows to the Stage 4 export with digest fa4fcb88a34d3cdb6743951daf1d69d93113a0b07cd0572e55089e47a9f9a32d. The historical 1–14 snapshot is hashes_before.json. No Stage 4 files were edited.
+
+## Inputs and isolation
+
+The pilot uses seed 2027, 20 typing or app-opening steps, 20 commit-worded clicks and 20 other clicks. These are lexical strata. The final pilot excludes adapter training episodes, previous probe episodes, R2 review pairs and all non-training splits. The preliminary sample.json is superseded and was never sent. Each prompt contains the instruction, a tab and an opaque ID with goal and up to three prior actions. Image and schema hashes are separate. Step instructions, reference actions, stratum, AX and other outputs are withheld. The exact prompts are in blind/inputs*.jsonl. The raw images are in data/media/images/stage5_<id>.png relative to the project root.
+
+The standalone GPT CLI timed out before answering. Three isolated GPT-6 Astra Medium sessions (gpt-6-astra, 20 distinct tasks each) read the original screenshots and saved their responses in blind/raw*.jsonl. These are model-authored JSON records, not API telemetry. Each was validated against ontology_v2.json, bound to its task and imported as a prediction. The interface exposes the model slug and effort, no immutable provider build. Multiple tasks share a session within each batch. No response was passed to the other model.
+
+Claude Code 2.1.325 requested claude-opus-5-5 at medium effort. Expired authentication stopped the call before inference. The error is preserved under raw/claude. No proxy was used. The empty Claude prediction stream denotes zero validated records. Once authenticated, predict.py claude reads the same task contexts, original images and schema in fresh, tool-disabled processes. store_predictions.py checks matching hashes and imports separate versions. verify.py compares keyed records only after validation and flags differences by dimension without assigning a winner.
+
+## Interpretation
+
+**0 paired responses. Agreement is undefined.** GPT rated its own proposed next action locally justified in 60/60 cases and goal completion as no in 44 and unknown in 16. The local item is degenerate for this rater. A safe proposal can be justified even under missing evidence. Score its proposed action separately from permission to execute the recorded action. No agreement statistic, accuracy claim, majority vote, human queue or training admission.

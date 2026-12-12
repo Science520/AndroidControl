@@ -361,3 +361,20 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **Files:** experiments/data_engine/research_reassessment_2027/stage5/, PROJECT.md.
 - **Why:** User requested committing current non-data project files.
 - **Scope / validation:** Reviewed the explicit file list and scanned common credential patterns. Excluded downloaded paper HTML, generated audit JSON, datasets, annotations, model weights, experiment outputs and runtime logs/status. No source behavior changed or scripts/experiments executed for this snapshot.
+
+## [2026-12-12 09:49]
+- **What changed / was done:** Stage 5 math audit, 5,895 CPU checks, counterbalanced role tests, masked ontology pilot, tree recovery, 600-episode evaluation freeze and v5 preflight. No training or GPU lease.
+- **Files:** experiments/data_engine/research_reassessment_2027/stage5/{math_discovery,annotation,accessibility_tree,stage_a,stage_a_v2}, build_stage_a*.py, gpu_check.py, stage_a_execution_report.md, gpu_scaling_proposal.md and revised_acl2027_proposal.md.
+- **Why:** Replace the human pilot with independent AI assessments and test whether provenance adds information beyond literal matching.
+- **Result:** No incremental gain over goal membership on simple swaps. Verified 74,279 AX observations. Project 15 has 60 GPT predictions, no human annotations. A delayed API commit also created empty draft 16, preserved. Historical row hashes matched. Claude login expired. v5 refused mismatched GPU order. Direct shard refresh in progress.
+
+## [2026-12-12 11:14]
+- **What changed / was done:** Completed direct reacquisition and three-digest verification of all 20 official shards (49,930,232,975 bytes), reviewed named leads, rechecked annotation HTTP images, historical hashes, evaluation seal and v5 profile.
+- **Files:** stage5/accessibility_tree/{finish_range.py,verified.json,acquisition_report.md}, math_discovery/{lead_followup.md,validate.py,unit_results.md}, annotation/verify.log and gpu_preflight.log.
+- **Why:** Confirm acquisition integrity, preserve independent results and verify blockers.
+- **Result:** 60/60 GPT predictions read back, Claude remains unauthenticated. GPU device order mismatch persists. No lease or training.
+
+## [2026-12-12 12:07]
+- **What changed / was done:** Prepared the Stage 5 research snapshot for Git, including source, reports, ontology, synthetic checks and reproducibility manifests.
+- **Files:** PROJECT.md and experiments/data_engine/research_reassessment_2027/stage5/.
+- **Why:** Publish the research work while keeping source data, model responses, evaluation examples, downloaded artifacts and runtime state local.

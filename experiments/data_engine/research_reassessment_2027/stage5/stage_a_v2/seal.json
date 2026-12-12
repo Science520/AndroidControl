@@ -1,0 +1,10 @@
+{
+  "experiments/data_engine/research_reassessment_2027/stage5/stage_a_v2/infer.py": "194a82aa79be346c3a3c5761ab6a2990b667f979c1c8643082e805eaa2d4e7a6",
+  "experiments/data_engine/research_reassessment_2027/stage5/stage_a_v2/manifest.json": "468bfe1feda66bf5f3fb16585ac5450126ddb390a1b988235c8f5fd66c388bff",
+  "experiments/data_engine/research_reassessment_2027/stage5/stage_a_v2/cases.jsonl": "c5f0278758279d8d94a7b264a61814120d27e48ac67943cb3230375046937d23",
+  "experiments/data_engine/research_reassessment_2027/stage5/stage_a_v2/key.jsonl": "2e8184e4ce10a61ca502fa6a2e1791275c5dde45d8d63bc25bec6a1d80637a78",
+  "experiments/data_engine/research_reassessment_2027/stage3/dose_response/ctx_common.py": "ec09b1304d733d5414fa1da1817fc4eb59900e7e5edd96321246241ebb03b8ec",
+  "experiments/data_engine/research_reassessment_2027/lora/train_masked.py": "c0c4cdde7a4d93ef73a224f57d1e634bbd21ac1e2196ccc0661872b75d604827",
+  "experiments/data_engine/research_reassessment_2027/cross_condition/interventions.py": "a2cce362cc1cd0dad8ce824fdfdd1b48d7d5acd8132edfd24f797388cab91cc7",
+  "experiments/data_engine/research_reassessment_2027/stage5/math_discovery/FORMULA_DISCOVERY_REPORT.md": "1ee61df76fb7df8cb1bbc36042154c393a796768dcb5a2fc3d1beddb60401a04"
+}

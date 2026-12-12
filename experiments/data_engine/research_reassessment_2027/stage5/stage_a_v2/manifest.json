@@ -1,0 +1,38 @@
+{
+  "seed": 2027,
+  "split": "train",
+  "design": "1ee61df76fb7df8cb1bbc36042154c393a796768dcb5a2fc3d1beddb60401a04",
+  "files": {
+    "cases": "c5f0278758279d8d94a7b264a61814120d27e48ac67943cb3230375046937d23",
+    "key": "2e8184e4ce10a61ca502fa6a2e1791275c5dde45d8d63bc25bec6a1d80637a78"
+  },
+  "adapters": {
+    "experiments/data_engine/research_reassessment_2027/lora/runs/screen_seed20261125/checkpoint-02000": "a236b6b9587742c6a8858bf6922360739261215685f7d34d0fd4e4678dc58476",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/screen_seed20261126/checkpoint-02000": "aea10cc20ba969aa661dc3840d265f2fbfea78ad1f563c732345615c77074f1a",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/screen_seed20261127/checkpoint-02000": "5be03d9885aad08a960c3590767291e5729dfc3afb8ece745922c931f5c87486",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/goal_history_seed20261125/checkpoint-02000": "a6a5d35484b7615a286d66845ef2d50ffbda2c67d882bbc05ea7c1acb0fc4094",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/goal_history_seed20261126/checkpoint-02000": "17516497193050b5f96aa760574bd208652a2a2bd700bda88e73f086519325ee",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/goal_history_seed20261127/checkpoint-02000": "239b1f35f07a4c65fafdceceea0a7303ae8f9d7fc59258318dd620515faa248c",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/step_seed20261125/checkpoint-02000": "9a73d777c2fb27d6fbdb75cc26aa43c41fd0f226e6bbe825f7b71e918a223c43",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/step_seed20261126/checkpoint-02000": "786da08413d49b4dce6eb88ae15a34ef0ea523d51140e3a45f47a95829eaf40e",
+    "experiments/data_engine/research_reassessment_2027/lora/runs/step_seed20261127/checkpoint-02000": "791f05ccd6d637a4cd27caa40d70cfab55500ba44f3ab08f2f87676038f6e70c",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/mix50_seed20261125/checkpoint-02000": "ebecefdee122445f2f88f728f57f658bcdf3ef0b9a4634dece5c91921be909a1",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/mix50_seed20261126/checkpoint-02000": "2e12ce2738ac328bc3b88a89b164ee0c60eee9645ae0a0faafb61f3cb47b44c3",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/mix50_seed20261127/checkpoint-02000": "e6ad9b817c683302b359feac5db9f3baf1ec6a9147efcb468c1d14b64572fc38",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/lowlevel_seed20261125/checkpoint-02000": "8e94fb93640cefbe09d0dbf72af01a80b8a7bb200c2eb38cf3b4f10f16202eac",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/lowlevel_seed20261126/checkpoint-02000": "5dd84a60bc799ea0bfbd61c32066a1553e295537024108b1bb3b3d824249928c",
+    "experiments/data_engine/research_reassessment_2027/stage3/dose_response/runs/lowlevel_seed20261127/checkpoint-02000": "0435b4cabafd98b19f898224c08fbf66e97b021588f76b1f1a7527c601b98b4e"
+  },
+  "native": [
+    "I0",
+    "I2",
+    "I3",
+    "I3",
+    "I4"
+  ],
+  "counts": {
+    "prompts": 1500,
+    "episodes": 600,
+    "step_control_edits": 300
+  }
+}

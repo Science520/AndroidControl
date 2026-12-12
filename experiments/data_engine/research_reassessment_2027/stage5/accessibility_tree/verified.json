@@ -1,0 +1,142 @@
+{
+  "android_control-00000-of-00020": {
+    "size": 2492987829,
+    "generation": "1717537205165914",
+    "sha256": "f10735f88e6e4b607fef1b1748ca3fc9c1b8e223be5a22ec1c18d78b12ed343b",
+    "md5": "QuhP+X5aiP+iD5amlNM6tA==",
+    "crc32c": "ZUFzIw=="
+  },
+  "android_control-00001-of-00020": {
+    "size": 2381590403,
+    "generation": "1717537500637737",
+    "sha256": "91dddfaf3dcb7da568135acb3e13631934fc578bb437d19efc5cc0b2e55ed9eb",
+    "md5": "YEgUqLKmkb3Myu+sn8w9Hw==",
+    "crc32c": "HQE1NQ=="
+  },
+  "android_control-00002-of-00020": {
+    "size": 2524501320,
+    "generation": "1717537877247114",
+    "sha256": "d2ccae3d5547290d73377a1f80a532fb11c5c091166152c68559ee2855a0d994",
+    "md5": "mRohMITXMgOv5lW9uKZJzg==",
+    "crc32c": "urt9RA=="
+  },
+  "android_control-00003-of-00020": {
+    "size": 2521787571,
+    "generation": "1717538172092003",
+    "sha256": "94766b9910568dd6047fc49a94dcd623ab85f3ce794152458459af3daef6c05f",
+    "md5": "1iHt5nD8mJDebNXfbj+J9A==",
+    "crc32c": "xcce7g=="
+  },
+  "android_control-00004-of-00020": {
+    "size": 2492154967,
+    "generation": "1717538447138615",
+    "sha256": "0bc6b0edd38aa17abb1f879aff56fa58257ea93a6e5ac7c9fa16d74722d646ba",
+    "md5": "ZSFUhsEdL1vVQJFe2LqxHQ==",
+    "crc32c": "723heA=="
+  },
+  "android_control-00005-of-00020": {
+    "size": 2494079253,
+    "generation": "1717538744465503",
+    "sha256": "a5d78d036bbdbca6782be22aee5c391ba964107524bd5f0c902bef09afd053d3",
+    "md5": "cYA4TqdZfFsjB7W4EG0mGQ==",
+    "crc32c": "a8N/Hw=="
+  },
+  "android_control-00006-of-00020": {
+    "size": 2581962545,
+    "generation": "1717539074311832",
+    "sha256": "ef427af1ef6b217b61d4e24def4ed7f7ee2f1146b87d161ea262b74b19537246",
+    "md5": "7JbtvucLhWuXtqBbzgHMlQ==",
+    "crc32c": "Gy63ig=="
+  },
+  "android_control-00007-of-00020": {
+    "size": 2676941243,
+    "generation": "1717539507177189",
+    "sha256": "66abd515ebb32c74da5c5cfe5eed3a17868cc072e321bed63d5f6014fe9d3250",
+    "md5": "2HNcLWRLKhv0UThR5794aA==",
+    "crc32c": "z4sLnw=="
+  },
+  "android_control-00008-of-00020": {
+    "size": 2483337369,
+    "generation": "1717539815868564",
+    "sha256": "c237e32c40a88d4517323174572882353e53bf3007247a205a9a809be65342ff",
+    "md5": "yZOE6/Ovq/pmw5LKS1YlLg==",
+    "crc32c": "4Jug6g=="
+  },
+  "android_control-00009-of-00020": {
+    "size": 2630264084,
+    "generation": "1717540230695334",
+    "sha256": "24872ff6a2424b8f2b77d2889911a741efa5deb7ba1a327530d1cdb2dfc45602",
+    "md5": "e18whCgrcbQPau+20rST7Q==",
+    "crc32c": "gQ8vsg=="
+  },
+  "android_control-00010-of-00020": {
+    "size": 2495033402,
+    "generation": "1717540606015314",
+    "sha256": "9d5c5230651976f7a7f4f3d8ec4f966cc62f541ec458b5d4c336588916739cd1",
+    "md5": "bYj0TvfhuOWPEMDn5rebZw==",
+    "crc32c": "XGAQhQ=="
+  },
+  "android_control-00011-of-00020": {
+    "size": 2418884116,
+    "generation": "1717540936822111",
+    "sha256": "747e86d59f2020cf3c7ad46a7a0f60ed64a9ef134ab9943359f613f00af0496f",
+    "md5": "WTUWA7Mb43BC136dE1dtbQ==",
+    "crc32c": "UxvAlg=="
+  },
+  "android_control-00012-of-00020": {
+    "size": 2503753753,
+    "generation": "1717541240506712",
+    "sha256": "332b8c249110ea34b4785c67f35d003f8c9a7efb62b710c38eb81f776af0a237",
+    "md5": "WHKZpHKm7J2TPT1KcGViuA==",
+    "crc32c": "nKliGg=="
+  },
+  "android_control-00013-of-00020": {
+    "size": 2516494995,
+    "generation": "1717541655245559",
+    "sha256": "d630c9c4cb76bc0fa6da14067653826f9894fa315bd611e96523f394902985e5",
+    "md5": "XJsXkpP/+XuN+tSu/tbBAQ==",
+    "crc32c": "9Pftmg=="
+  },
+  "android_control-00014-of-00020": {
+    "size": 2453866804,
+    "generation": "1717541918186796",
+    "sha256": "df20ec19d18a80993ad4916a2473877fe4c8de0fa5915f7022676855dd681302",
+    "md5": "7mIiIt7gp06xBCaBESPb6Q==",
+    "crc32c": "olw2qA=="
+  },
+  "android_control-00015-of-00020": {
+    "size": 2345501105,
+    "generation": "1717542237746755",
+    "sha256": "7a166cce165064979e8d2352cb2e17b78a3826bcbd2da211b54703aade06f8e0",
+    "md5": "fpY5ZABCLM6bNS6m3Yi3uA==",
+    "crc32c": "CNt3Xw=="
+  },
+  "android_control-00016-of-00020": {
+    "size": 2398778868,
+    "generation": "1717542722987392",
+    "sha256": "8ddbac3732fb10a2acc27de3fed8a52c615988e134d1ce579cbd5b2bdb7b52ab",
+    "md5": "B5GCzf12qeGXgWEf0Adu1w==",
+    "crc32c": "ZeGVgA=="
+  },
+  "android_control-00017-of-00020": {
+    "size": 2421224827,
+    "generation": "1717543085141265",
+    "sha256": "94340f12ec1130f9e950cac54b44784ac53a02d24604bcad171d51ea29de9d55",
+    "md5": "4WtwF/Tx1c48pKyH/SGF5Q==",
+    "crc32c": "nrE9Xg=="
+  },
+  "android_control-00018-of-00020": {
+    "size": 2538585489,
+    "generation": "1717543461446530",
+    "sha256": "13a009ca9103d45e1ef9c834d513217355d409c0cf09dc0d7a7bd7afc6be16ae",
+    "md5": "Q8JvIFjosrJjLUKu9fgxgg==",
+    "crc32c": "tim9dA=="
+  },
+  "android_control-00019-of-00020": {
+    "size": 2558503032,
+    "generation": "1717543885076524",
+    "sha256": "d89b9ab2627a8758586ed5fa01a54c0f713144ed5ead40a7915ab02c9e9881df",
+    "md5": "xuJJrmWvdUT1zlKYsKN0pg==",
+    "crc32c": "Kc7hmw=="
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "P",
+    "name": "root provenance",
+    "tier": 1,
+    "novelty": "unestablished",
+    "specification": "FORMULA_DISCOVERY_REPORT.md section 1",
+    "synthetic_tests": 19
+  },
+  {
+    "id": "C",
+    "name": "paired sensitivity",
+    "tier": 1,
+    "novelty": "unestablished",
+    "specification": "FORMULA_DISCOVERY_REPORT.md section 2",
+    "synthetic_tests": 12
+  },
+  {
+    "id": "V",
+    "name": "inspection",
+    "tier": 2,
+    "novelty": "unestablished",
+    "specification": "FORMULA_DISCOVERY_REPORT.md section 3",
+    "synthetic_tests": 4
+  },
+  {
+    "id": "F",
+    "name": "Markov filter",
+    "tier": 2,
+    "novelty": "unestablished",
+    "specification": "FORMULA_DISCOVERY_REPORT.md section 4",
+    "synthetic_tests": 4
+  },
+  {
+    "id": "G",
+    "name": "temporal guard",
+    "tier": 2,
+    "novelty": "unestablished",
+    "specification": "FORMULA_DISCOVERY_REPORT.md section 5",
+    "synthetic_tests": 5832
+  },
+  {
+    "id": "R",
+    "name": "robust loss",
+    "tier": 2,
+    "novelty": "unestablished",
+    "specification": "FORMULA_DISCOVERY_REPORT.md section 6",
+    "synthetic_tests": 24
+  }
+]

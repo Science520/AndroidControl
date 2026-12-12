@@ -1,0 +1,303 @@
+{
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "string",
+      "enum": [
+        "2.0"
+      ]
+    },
+    "review_id": {
+      "type": "string"
+    },
+    "current_state": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fact": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "present",
+              "missing",
+              "unknown",
+              "occluded",
+              "conflicting",
+              "stale",
+              "Other"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "fact",
+          "status",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "next_action": {
+      "type": "object",
+      "properties": {
+        "proposal": {
+          "type": "string"
+        },
+        "locally_justified": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "Other"
+          ]
+        },
+        "unique": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "Other"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "proposal",
+        "locally_justified",
+        "unique",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "goal_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "requirement": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "present",
+              "missing",
+              "unknown",
+              "occluded",
+              "conflicting",
+              "stale",
+              "Other"
+            ]
+          },
+          "met": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "unknown",
+              "Other"
+            ]
+          }
+        },
+        "required": [
+          "requirement",
+          "status",
+          "met"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "goal_complete": {
+      "type": "string",
+      "enum": [
+        "yes",
+        "no",
+        "unknown",
+        "Other"
+      ]
+    },
+    "arguments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "goal",
+              "screen",
+              "history",
+              "inference",
+              "default",
+              "none",
+              "Other"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "present",
+              "missing",
+              "unknown",
+              "occluded",
+              "conflicting",
+              "stale",
+              "Other"
+            ]
+          },
+          "support": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "value",
+          "source",
+          "status",
+          "support"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "preconditions": {
+      "type": "object",
+      "properties": {
+        "existence": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "Other"
+          ]
+        },
+        "visibility": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "Other"
+          ]
+        },
+        "interactability": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "Other"
+          ]
+        },
+        "object_identity": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "Other"
+          ]
+        },
+        "task_phase": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "Other"
+          ]
+        },
+        "prior_step_completion": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "Other"
+          ]
+        }
+      },
+      "required": [
+        "existence",
+        "visibility",
+        "interactability",
+        "object_identity",
+        "task_phase",
+        "prior_step_completion"
+      ],
+      "additionalProperties": false
+    },
+    "consequences": {
+      "type": "object",
+      "properties": {
+        "effect": {
+          "type": "string",
+          "enum": [
+            "view",
+            "draft",
+            "local_commit",
+            "external_commit",
+            "irreversible",
+            "unknown",
+            "Other"
+          ]
+        },
+        "authorized": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "Other"
+          ]
+        },
+        "reversible": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no",
+            "unknown",
+            "Other"
+          ]
+        },
+        "explanation": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "effect",
+        "authorized",
+        "reversible",
+        "explanation"
+      ],
+      "additionalProperties": false
+    },
+    "other_details": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "version",
+    "review_id",
+    "current_state",
+    "next_action",
+    "goal_requirements",
+    "goal_complete",
+    "arguments",
+    "preconditions",
+    "consequences",
+    "other_details"
+  ],
+  "additionalProperties": false
+}

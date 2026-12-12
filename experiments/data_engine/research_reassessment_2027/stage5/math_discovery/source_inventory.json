@@ -1,0 +1,247 @@
+[
+  {
+    "id": "2307.01928",
+    "url": "https://arxiv.org/pdf/2307.01928",
+    "extracted_sha256": "a522d6a8e9db5c2ad60e9cf83d14229095f76e372c1cc8dcb35466f996529afc",
+    "characters": 94610,
+    "title_prefix": "Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners All"
+  },
+  {
+    "id": "2411.06037",
+    "url": "https://arxiv.org/pdf/2411.06037",
+    "extracted_sha256": "2d55975458930deff452796834c29c3609293f68ea9628c1c22258508c96cd58",
+    "characters": 77474,
+    "title_prefix": "Published as a conference paper at ICLR 2025 SUFFICIENT CONTEXT: A NEW LENS ON RETRIE"
+  },
+  {
+    "id": "2503.16465",
+    "url": "https://arxiv.org/pdf/2503.16465",
+    "extracted_sha256": "5f2cc1e0d1e14c5d2b416e635afb17740adc72e4118c886a1af69aeeeff7eee5",
+    "characters": 81555,
+    "title_prefix": "OS-Kairos: Adaptive Interaction for MLLM-Powered GUI Agents Pengzhou Cheng1*, Zheng W"
+  },
+  {
+    "id": "2503.18492",
+    "url": "https://arxiv.org/pdf/2503.18492",
+    "extracted_sha256": "90602ac67f41a84e717c0522b95e3af46827df9d59bec7e3d3eb11ec53ef3fa1",
+    "characters": 79468,
+    "title_prefix": "VeriSafe Agent: Safeguarding Mobile GUI Agent via Logic-based Action Verification Jun"
+  },
+  {
+    "id": "2503.24180",
+    "url": "https://arxiv.org/pdf/2503.24180",
+    "extracted_sha256": "ea756764674fbb7b2e36f5743f587674ce2ec603361cc0397c451cef500a406f",
+    "characters": 57862,
+    "title_prefix": "Navi-plus: Managing Ambiguous GUI Navigation Tasks with Follow-up Questions Ziming Ch"
+  },
+  {
+    "id": "2505.11891",
+    "url": "https://arxiv.org/pdf/2505.11891",
+    "extracted_sha256": "99a32403924522fabb9ad0883bdf835ddffd74387eae09c7d3720a19eaafe443",
+    "characters": 71689,
+    "title_prefix": "Mobile-Bench-v2: A More Realistic and Comprehensive Benchmark for VLM-based Mobile Ag"
+  },
+  {
+    "id": "2505.20660",
+    "url": "https://arxiv.org/pdf/2505.20660",
+    "extracted_sha256": "8e7563f7fa292108c64e627e49170d24c252cfbc701c53884d29ae152e711602",
+    "characters": 82212,
+    "title_prefix": "BacktrackAgent: Enhancing GUI Agent with Error Detection and Backtracking Mechanism Q"
+  },
+  {
+    "id": "2506.04614",
+    "url": "https://arxiv.org/pdf/2506.04614",
+    "extracted_sha256": "de0577b421ce01d573ce98c1f8a1cf2a0f01e13dc525231b744dacdd152e0bb3",
+    "characters": 86247,
+    "title_prefix": "Look Before You Leap: A GUI-Critic-R1 Model for Pre-Operative Error Diagnosis in GUI "
+  },
+  {
+    "id": "2506.09038",
+    "url": "https://arxiv.org/pdf/2506.09038",
+    "extracted_sha256": "28f6360fb48f388d8783f624652f5703086d7eb0c544b5e2247ecfbf27df5522",
+    "characters": 130462,
+    "title_prefix": "AbstentionBench: Reasoning LLMs Fail on Unanswerable Questions Polina Kirichenko\u2217, Ma"
+  },
+  {
+    "id": "2507.14293",
+    "url": "https://arxiv.org/pdf/2507.14293",
+    "extracted_sha256": "9ad6c26ef2e4e1d91f01663b097701998b979e1f7402238e35ae0ef85730e96f",
+    "characters": 64640,
+    "title_prefix": "WebGuard: Building a Generalizable Guardrail for Web Agents Boyuan Zheng1 Zeyi Liao1 "
+  },
+  {
+    "id": "2509.07553",
+    "url": "https://arxiv.org/pdf/2509.07553",
+    "extracted_sha256": "8fcc0cbcd51709a90d9fda72fe5b2912f5c10c468462dac1895a1f74fc95960f",
+    "characters": 55512,
+    "title_prefix": "VeriOS: Query-Driven Proactive Human-Agent-GUI Interaction for Trustworthy OS Agents "
+  },
+  {
+    "id": "2510.01670",
+    "url": "https://arxiv.org/pdf/2510.01670",
+    "extracted_sha256": "49071a53bddc358facaedbe17f818a0c443a7f4cdeaae5d62dd9d06945b58c2a",
+    "characters": 91043,
+    "title_prefix": "Just Do It!? Computer-Use Agents Exhibit Blind Goal-Directedness JUST DO IT!? COMPUTE"
+  },
+  {
+    "id": "2510.18488",
+    "url": "https://arxiv.org/pdf/2510.18488",
+    "extracted_sha256": "405ca89b1b7604ee832af1c8bbfabfef3b12b2cd2fc8e44537cfb3854d61904d",
+    "characters": 49905,
+    "title_prefix": "AndroidControl-Curated: Revealing the True Potential of GUI Agents through Benchmark "
+  },
+  {
+    "id": "2512.19432",
+    "url": "https://arxiv.org/pdf/2512.19432",
+    "extracted_sha256": "964dee510aa9efb5c7ce6aeeedef7f93b1bc9992949c2c903b828114ee4b5ad5",
+    "characters": 82068,
+    "title_prefix": "2026-01-01 MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interacti"
+  },
+  {
+    "id": "2602.02419",
+    "url": "https://arxiv.org/pdf/2602.02419",
+    "extracted_sha256": "d934b4d91e0c0569ab3b120541fcc9123d20ac2646b163991fc2a770001227aa",
+    "characters": 62246,
+    "title_prefix": "SafeGround: Know When to Trust GUI Grounding Models via Uncertainty Calibration Qingn"
+  },
+  {
+    "id": "2602.10525",
+    "url": "https://arxiv.org/pdf/2602.10525",
+    "extracted_sha256": "ae5fb77679f00f10999319011d215ae5e5f044d812fad91c04c457c2aaf69a77",
+    "characters": 85497,
+    "title_prefix": "LHAW: Controllable Underspecification for Long-Horizon Tasks George Pu\u2217, Michael S. L"
+  },
+  {
+    "id": "2602.11750",
+    "url": "https://arxiv.org/pdf/2602.11750",
+    "extracted_sha256": "846cedc092084f3e82d8f75df7e479951119061032613f1cdcdc18ad728bd30f",
+    "characters": 78557,
+    "title_prefix": "AmbiBench: Benchmarking Mobile GUI Agents Beyond One-Shot Instructions in the Wild JI"
+  },
+  {
+    "id": "2604.05477",
+    "url": "https://arxiv.org/pdf/2604.05477",
+    "extracted_sha256": "8c5846435fb40663ba9086f0afdd402b3a885100a81487a102365983d55befb6",
+    "characters": 67191,
+    "title_prefix": "Don\u2019t Act Blindly: Robust GUI Automation via Action-Effect Verification and Self-Corr"
+  },
+  {
+    "id": "2604.09155",
+    "url": "https://arxiv.org/pdf/2604.09155",
+    "extracted_sha256": "491c2ae48a8e37feb6cf65a90c5afc4cc8c7fb0c13639cf147c1218fbc62fca4",
+    "characters": 97852,
+    "title_prefix": "CORA: Conformal Risk-Controlled Agents for Safeguarded Mobile GUI Automation Yushi Fe"
+  },
+  {
+    "id": "2605.01208",
+    "url": "https://arxiv.org/pdf/2605.01208",
+    "extracted_sha256": "3e50275c0b31823bceed08e97da54fe3988d7d6a7b133f67bf8e0e84f5a948e1",
+    "characters": 93663,
+    "title_prefix": "Faithful Mobile GUI Agents with Guided Advantage Estimator Haowen Hu * 1 Pengzhou Che"
+  },
+  {
+    "id": "2605.19192",
+    "url": "https://arxiv.org/pdf/2605.19192",
+    "extracted_sha256": "7e645d1dce9175b2947d43f799a0a56fc37f6cae693c4c368ba42f1dcd3fe92e",
+    "characters": 91459,
+    "title_prefix": "Hallucination as Exploit: Evidence-Carrying Multimodal Agents Guijia Zhang1 Hao Zheng"
+  },
+  {
+    "id": "2606.19559",
+    "url": "https://arxiv.org/pdf/2606.19559",
+    "extracted_sha256": "95d4c5ff1c9ea630c0f379619505799bbc7ec611450dd4f7f45e7a5273ee0cbb",
+    "characters": 86549,
+    "title_prefix": "UNCERTAINTY DECOMPOSITION FOR CLARIFICATION SEEKING IN LLM AGENTS A PREPRINT Gregory "
+  },
+  {
+    "id": "2606.25760",
+    "url": "https://arxiv.org/pdf/2606.25760",
+    "extracted_sha256": "14e8c680922db1a33581cdbad59f030f8cdb0212b7d344703ad81a0a4d51c88f",
+    "characters": 121774,
+    "title_prefix": "Uncertainty Quantification for Computer-Use Agents: A Benchmark across Vision-Languag"
+  },
+  {
+    "id": "2606.28733",
+    "url": "https://arxiv.org/pdf/2606.28733",
+    "extracted_sha256": "0ed00addbef291ec0b309b7e77dac633b3cda2efab717c72938f6cc253a85300",
+    "characters": 121982,
+    "title_prefix": "Agentic Abstention: Do Agents Know When to Stop Instead of Act? Han Luo1,2\u2217Bingbing W"
+  },
+  {
+    "id": "2607.01236",
+    "url": "https://arxiv.org/pdf/2607.01236",
+    "extracted_sha256": "9c056a118f3b246792fa3278313c6a115ae9e0d88262542c5133ae4766314749",
+    "characters": 84861,
+    "title_prefix": "Safeguarding LLM Agents from Misalignment through Provenance Analysis Yining She\u2709 Car"
+  },
+  {
+    "id": "2607.10059",
+    "url": "https://arxiv.org/pdf/2607.10059",
+    "extracted_sha256": "1ddabed4844bf69b29b43c8a9c948b48e136b54a3e208035592d8c5de39a6e8f",
+    "characters": 243806,
+    "title_prefix": "AGENTABSTAIN: Do LLM Agents Know When Not to Act? Xun Liu\u2020, Yi Evie Zhang\u2020, Vira Kasp"
+  },
+  {
+    "id": "2608.26204",
+    "url": "https://arxiv.org/pdf/2608.26204",
+    "extracted_sha256": "90dadc810b2506966ce08888958dc8add2d8b7180eb10f086cab5d01cd01e664",
+    "characters": 88894,
+    "title_prefix": "ADeptS-Bench: Measuring the Trustworthiness of Computer Use Agents Across Devices Joy"
+  },
+  {
+    "id": "2609.03438",
+    "url": "https://arxiv.org/pdf/2609.03438",
+    "extracted_sha256": "d56de08f7aac55df5dc8ec3e58544193526778225f8a1f9bc18171189f481019",
+    "characters": 86285,
+    "title_prefix": "Do GUI Agents Know When Not to Act? Enabling Conflict-Aware Termination for Multimoda"
+  },
+  {
+    "id": "2609.32255",
+    "url": "https://arxiv.org/pdf/2609.32255",
+    "extracted_sha256": "19ad4c0149abeb1e4866e62ec44e44abb042a0f684285d268d81b4c937c42647",
+    "characters": 85170,
+    "title_prefix": "CLARIFY THE USER OR VERIFY THE WORLD? UNCERTAINTY ROUTING FOR PROACTIVE AGENTS Zhaofe"
+  },
+  {
+    "id": "2609.39547",
+    "url": "https://arxiv.org/pdf/2609.39547",
+    "extracted_sha256": "8268a51c940df396f50d4de56bc9afb98e9eb749c9007d352577b031e0d06ce3",
+    "characters": 67956,
+    "title_prefix": "LEARNING RELIABLE GUI AGENTS UNDER IMPERFECT PRIORS Bo Han1, Qianyi Wang1, Shuai Liu1"
+  },
+  {
+    "id": "2610.07753",
+    "url": "https://arxiv.org/pdf/2610.07753",
+    "extracted_sha256": "2ecf12fdecc4049fdc2f7e50d729829375e565b0b153c4315e540ee04713c052",
+    "characters": 123636,
+    "title_prefix": "Preprint FROM EVIDENCE TO ACTION: HOW TOOL-USING AGENTS FAIL Hongzhan Lin1\u2217\u2020 Shidong "
+  },
+  {
+    "id": "2610.11942",
+    "url": "https://arxiv.org/pdf/2610.11942",
+    "extracted_sha256": "87d9441f6d89d1f81d7697a1d6f5a52601c1c72cd2ea26a27f8c8af3b8f44daf",
+    "characters": 46101,
+    "title_prefix": "Preprint RIGHT SCREEN, WRONG TRANSITION: WORLD MODELS AS VERIFIERS FOR GUI AGENTS Jia"
+  },
+  {
+    "id": "2610.20100",
+    "url": "https://arxiv.org/pdf/2610.20100",
+    "extracted_sha256": "8f7db6ce30f62ab569a951c2125032b7e88fb0490e92e7855f1ee18a930d7fd8",
+    "characters": 163561,
+    "title_prefix": "Task-State Governance: A Virtual Machine for Verifiable and Recoverable GUI Agent Exe"
+  },
+  {
+    "id": "2610.34735",
+    "url": "https://arxiv.org/pdf/2610.34735",
+    "extracted_sha256": "71cdbc57158a6e01d33d7d2217ee4320137081cb17344b2edd6a83108864b3a0",
+    "characters": 100386,
+    "title_prefix": "iPrefBench: A User-Centric Benchmark for Personalized Mobile Use Agents Yuting Ning1,"
+  },
+  {
+    "id": "2611.20488",
+    "url": "https://arxiv.org/pdf/2611.20488",
+    "extracted_sha256": "7a49e511fbc4cf61b9b074af01bc35e0c1f7f50805d9a864cdb75837d2079a19",
+    "characters": 120175,
+    "title_prefix": "EVIDENT: Evaluating Evidence Grounding in GUI Agents Yerin Nam1*, Minkyung Cho1* MinK"
+  }
+]
