@@ -378,3 +378,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **What changed / was done:** Prepared the Stage 5 research snapshot for Git, including source, reports, ontology, synthetic checks and reproducibility manifests.
 - **Files:** PROJECT.md and experiments/data_engine/research_reassessment_2027/stage5/.
 - **Why:** Publish the research work while keeping source data, model responses, evaluation examples, downloaded artifacts and runtime state local.
+
+## [2026-12-13] Claude independent Stage 5 math review
+- **What changed / was done:** Independent mathematical review by Claude (claude-opus-5-5): 23 full papers audited, Lemmas 1–2 (self-generated evidence; causal confusion from demonstrator histories), CPU analyses E1–E4, 20 exact counterexamples, 3,670 goal-only paired counterfactuals with automatic validators and an independent Claude audit of 100 items.
+- **Files:** stage5/math_discovery/{CLAUDE_INDEPENDENT_MATH_REVIEW.md, paper_by_paper_assumption_audit.md, candidate_algorithms.md, counterexample_suite.jsonl, novelty_matrix.md, claude_vs_codex_disagreements.md} and stage5/math_discovery/claude_independent/.
+- **Results:** 11.7% of typing targets unidentifiable from goal+history (E1); fabrications are not training replays (E2, refuted hypothesis); AX hard-precondition veto rejects 2.76% of demonstrated clicks and 5.08% of typing (E3); audit 80/100 valid, 22 validator–auditor disagreements preserved unresolved.
+- **Preservation:** Codex's 5,895-row counterexample_suite.jsonl copied byte-identically (SHA-256 e16809…f617) to claude_independent/codex_counterexample_suite_20261212_preserved.jsonl before the requested path was written. Stages 3/4, Codex scripts and Stage A seal untouched. No training, inference, GPU use, Label Studio writes or GPT calls.
