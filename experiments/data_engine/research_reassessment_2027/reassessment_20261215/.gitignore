@@ -1,0 +1,8 @@
+eligible.json
+gmail.json
+prompts.jsonl
+labels.jsonl
+template_controls.jsonl
+outputs/
+jobs.json
+*.log

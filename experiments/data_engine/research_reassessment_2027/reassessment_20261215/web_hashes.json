@@ -1,0 +1,93 @@
+[
+  {
+    "url": "https://github.com/google-research/google-research/blob/master/android_control/README.md",
+    "sha256": "a8eccdcf7f77952b88db3c738609c8697f419c9a693156775edf70d2c5269b8c"
+  },
+  {
+    "url": "https://github.com/IMNearth/CoAT",
+    "sha256": "d4dcb4791c77eb756685f8ac17e4774690067ce9347809db5f64b7ce463653cf"
+  },
+  {
+    "url": "https://github.com/Tongyi-MAI/MobileWorld",
+    "sha256": "81f2de8c413eb4a85c2d3e43e18f90a2b8ac25311541e6013bab96af80932eb0"
+  },
+  {
+    "url": "https://github.com/THUDM/Android-Lab",
+    "sha256": "5e5112c9d3c8878899b12eaa93d9b2543ae1486574dfdd78ee44e460bdc665ec"
+  },
+  {
+    "url": "https://github.com/google-research/android_world",
+    "sha256": "897e54c8d4a1ac8c1913411dc79f76c085a04b1ed46ebe2bf9dd7973ea78ae5d"
+  },
+  {
+    "url": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B/blob/main/README.md",
+    "sha256": "0cfdbaed97f502d9ab529ce50d5885e159d8dc915ded2f6ff5d79f9f8bc9fb65"
+  },
+  {
+    "url": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B/blob/main/model.safetensors.index.json",
+    "sha256": "b00db148765c1ac8b8e9fe7217e91521605d7621336468ea6cec243a7959f22c"
+  },
+  {
+    "url": "https://github.com/QwenLM/Qwen3-VL/blob/main/qwen-vl-finetune/README.md",
+    "sha256": "4a14eee365cab364329aef282778b897faa976d6708df5d5c7d87897ae38bec5"
+  },
+  {
+    "url": "https://aclanthology.org/2026.emnlp-main.1236.pdf",
+    "sha256": "b20852c1eaea74376b16b62e3bdf2f81c954764edb833de096fcd83278ff8965"
+  },
+  {
+    "url": "https://aclanthology.org/2026.acl-long.1487.pdf",
+    "sha256": "15a3e96750d6fde93d7789d65a5a1e22ef0e544e35d3e7ba6eab95f4f5955c14"
+  },
+  {
+    "url": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B/commits/main",
+    "sha256": "0050a00686be2cda09ad02a76e92a35efce94a26aa1df1262f25cb142ec3ee8f"
+  },
+  {
+    "url": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B/blob/main/config.json",
+    "sha256": "ca705779fe5099d2363b038fb96c513e6c3fba4c1295090f8cb44e90c4e5313e"
+  },
+  {
+    "url": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B",
+    "sha256": "1e6c77985129dacccb5a07cf2398f7e713db7d01ef220c14027a33682b1131c7"
+  },
+  {
+    "url": "https://arxiv.org/abs/2610.34735",
+    "sha256": "d6fbc72042c754360ba407e54d7730a59c6c20ea138a4bf7252fc46c6980acbb"
+  },
+  {
+    "url": "https://www.cs.ucdavis.edu/~green/papers/pods07.pdf",
+    "sha256": "f9bc28c2f59c1f5fcd2df89b85930519ec70629a3ff09e1dd908b41b917616af"
+  },
+  {
+    "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct",
+    "sha256": "b41a352359495d1b4fc83e8df13876a0d3a09785c3768f59a771a10ef4cdcb37"
+  },
+  {
+    "group": [
+      "https://huggingface.co/datasets/hflqf88888/GUIOdyssey"
+    ],
+    "sha256_json_string": "a7d1431a8146b2c52829286636694d042a29daa0024cf4350312dbc9e64afc06"
+  },
+  {
+    "group": [
+      "https://huggingface.co/api/models/Qwen/Qwen3-VL-8B-Instruct",
+      "https://huggingface.co/api/models/Qwen/Qwen3-VL-4B-Instruct"
+    ],
+    "sha256_json_string": "c6285ece68208130f5786bf42bef253936ca066b39d82aa8aacb6d9608c84f40"
+  },
+  {
+    "group": [
+      "https://arxiv.org/abs/2001.06782",
+      "https://arxiv.org/abs/1711.02257"
+    ],
+    "sha256_json_string": "25d0cd3435152969e918e2bff303ab986053f1ed1daf9d8fe70050f8fa8c2beb"
+  },
+  {
+    "group": [
+      "https://arxiv.org/abs/1705.07115",
+      "https://doi.org/10.1145/1265530.1265535"
+    ],
+    "sha256_json_string": "930924cc8379c16a89025610830b47212ac718e9ba8f3f7bb7d6816825857cde"
+  }
+]
