@@ -1,0 +1,108 @@
+{
+  "st": {
+    "web_text_sha256": "57642b6db8123e74f12823b305103e4734b70a01d5bff76ae75b42d4b7587cba",
+    "urls": [
+      "https://arxiv.org/pdf/2505.00416"
+    ]
+  },
+  "hicon2": {
+    "web_text_sha256": "15f7807e424c100f54d7c1d833ca001601dc249ffe8234078be87517aebeeb37",
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_HiconAgent_History_Context-aware_Policy_Optimization_for_GUI_Agents_CVPR_2026_paper.pdf",
+      "https://arxiv.org/abs/2512.01763"
+    ]
+  },
+  "hicfull": {
+    "web_text_sha256": "d8006c5a6076bdb5bf274fca5eeb0f13059ef015269fc28d561823897853b771",
+    "urls": [
+      "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhou_HiconAgent_History_Context-aware_CVPR_2026_supplemental.pdf#page=2",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_HiconAgent_History_Context-aware_Policy_Optimization_for_GUI_Agents_CVPR_2026_paper.pdf#page=1",
+      "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_HiconAgent_History_Context-aware_Policy_Optimization_for_GUI_Agents_CVPR_2026_paper.pdf#page=4",
+      "https://github.com/iLearn-Lab/CVPR26-HiconAgent",
+      "https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/5c/85/5c85d13cc5a30530b073a26e865f63c5f5b52e0a97755fc1bd62d4c6688eec3d.pdf#page=8",
+      "https://xieyuquanxx.github.io/publications"
+    ]
+  },
+  "mraw": {
+    "web_text_sha256": "74816c220a12c40fad59f8ee2e8f686af01631593aee32b75b3e6105f44e6f69",
+    "urls": [
+      "https://raw.githubusercontent.com/google-research/android_world/55ddaf5edc6f6c25673aed343907d5b9dca66f84/android_world/agents/m3a.py"
+    ]
+  },
+  "crash": {
+    "web_text_sha256": "c73ef4f2613da05df07a3adf2b0e4cdf91c62129d6979293fd0bb0d28ee0394c",
+    "urls": [
+      "https://arxiv.org/pdf/2612.00477"
+    ]
+  },
+  "memento": {
+    "web_text_sha256": "46a7fc9cec4c215c405a7e26e3730857080ed1bd9630eb5b6c0f80abec1775d7",
+    "urls": [
+      "https://arxiv.org/pdf/2605.18652"
+    ]
+  },
+  "grace": {
+    "web_text_sha256": "d57ddf6feb1f9f5b0d1fb61eeb92e6a2f598bcec7b8eb60637234677c1cdefe2",
+    "urls": [
+      "https://arxiv.org/pdf/2610.19900"
+    ]
+  },
+  "q35": {
+    "web_text_sha256": "51dfba5cc431c051f12144a8983e26cc688e47caa6144891476e6c6a732de38a",
+    "urls": [
+      "https://huggingface.co/api/models/Qwen/Qwen3.5-9B"
+    ]
+  },
+  "qrev": {
+    "web_text_sha256": "8fd5800514257351d38f7092ec973f1c4cc2e95f9f4297479e53d703a886d750",
+    "urls": [
+      "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "https://huggingface.co/Qwen/Qwen3.5-9B/commits/main"
+    ]
+  },
+  "qthink": {
+    "web_text_sha256": "dc287938ed0d13c90791c7a61d6d6a03bfb13484d458dc5fdba63ddbd43cda8b",
+    "urls": [
+      "https://huggingface.co/Qwen/Qwen3.5-9B"
+    ]
+  },
+  "qcard": {
+    "web_text_sha256": "744b0c1918bf1012897eb2c61f77f16f7208c298b13f5608d35578d2000893fc",
+    "urls": [
+      "https://huggingface.co/Qwen/Qwen3.5-9B"
+    ]
+  },
+  "qcoord": {
+    "web_text_sha256": "4d0e8a25ecf81bde917e1cf88d7a731ccc1bbee7f83e611186be4bf08e217cb7",
+    "urls": [
+      "https://huggingface.co/Qwen/Qwen3.5-9B/discussions/13",
+      "https://huggingface.co/Qwen/Qwen3.5-9B/tree/main",
+      "https://github.com/QwenLM/Qwen3.8-Flash-Next/issues/4",
+      "https://huggingface.co/Qwen/Qwen3.5-9B?local-app=vllm",
+      "https://huggingface.co/Qwen/Qwen3.5-9B?hardware=t40",
+      "https://huggingface.co/Qwen/Qwen3.5-9B/commits/28a1d5547fecc4172665ca0ee26ea6c6dc8d3127"
+    ]
+  },
+  "histpapers": {
+    "web_text_sha256": "10bbe3438dd5430c9bcfbd4800ee27a631a1dd7c94898b9ff1afc2996f7e61a8",
+    "urls": [
+      "https://arxiv.org/abs/2612.00477",
+      "https://arcxiv.org/abs/2612.00477",
+      "https://borowiecki.dev/pdf/2612.18011#page=10",
+      "https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md",
+      "https://zga-arxiv.unionpdf.com/pdf/2612.00477#page=1",
+      "https://arxiv.t3mt.com/html/2610.02994v1"
+    ]
+  },
+  "histpapers2": {
+    "web_text_sha256": "4f300fbb1483c11868d94d2d34b76b9729883a2b731417a609bd6cb7f17d71c0",
+    "urls": [
+      "https://arxiv.org/abs/2611.00191",
+      "https://tesseract.dev/blog/how-agent-tasks-survive-a-restart/",
+      "https://git.cosmolan.fr/mirrors/hermes-agent/commit/a8c862900b9c24a1706cbcb17c2b9968c88f277c",
+      "https://dev.meta.ai/docs/muse-code/changelog?team_id=9489284844486759",
+      "https://arxiv.org/abs/2610.19900",
+      "https://github.com/NousResearch/hermes-agent/issues/49201"
+    ]
+  }
+}

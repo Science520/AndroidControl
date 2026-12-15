@@ -1,0 +1,88 @@
+{
+  "deletion_reduction_fraction_of_native_gap": 0.630859375,
+  "launch_exits_by_episode": 58,
+  "launch_starts_by_episode": 58,
+  "net_share": {
+    "ci": [
+      54.45180456477013,
+      82.88295846181751
+    ],
+    "defined": 10000,
+    "percent": 68.73065015479874,
+    "seed_percent": [
+      67.05882352941177,
+      68.54838709677419,
+      70.17543859649123
+    ]
+  },
+  "other_switches": {
+    "both_click": {
+      "ci": [
+        -0.17363,
+        1.11703
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        0.0,
+        0.72333,
+        0.5425
+      ],
+      "pp": 0.42194,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 7
+    },
+    "same_type": {
+      "ci": [
+        -0.24112,
+        1.06667
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        0.0,
+        0.72333,
+        0.36166
+      ],
+      "pp": 0.36166,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 6
+    },
+    "type_changed": {
+      "ci": [
+        2.59736,
+        9.64916
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        5.06329,
+        6.32911,
+        5.78662
+      ],
+      "pp": 5.72634,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 95
+    }
+  },
+  "wrong_click_change": {
+    "ci": [
+      5.6584,
+      13.15968
+    ],
+    "defined_draws": 10000,
+    "episodes": 130,
+    "per_seed": [
+      9.04159,
+      9.04159,
+      9.76492
+    ],
+    "pp": 9.2827,
+    "seed_steps": 1659,
+    "states": 553,
+    "sum": 154
+  }
+}

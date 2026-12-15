@@ -1,0 +1,39 @@
+{
+  "cohort_sha256": "8c361e4d50aed106ff14b13c18351fa0861fd4b0895c1ac02f7788790cd1ce1f",
+  "confirm": {
+    "later": {
+      "back": 15,
+      "click": 651,
+      "long_press": 1,
+      "scroll": 149,
+      "type": 77,
+      "wait": 107
+    },
+    "max_cut": 21,
+    "start": {
+      "back": 127,
+      "click": 481,
+      "home": 3,
+      "long_press": 8,
+      "open_app": 296,
+      "scroll": 83,
+      "wait": 2
+    }
+  },
+  "dev": {
+    "later": {
+      "back": 2,
+      "click": 45,
+      "scroll": 8,
+      "type": 3,
+      "wait": 2
+    },
+    "max_cut": 11,
+    "start": {
+      "back": 3,
+      "click": 34,
+      "open_app": 19,
+      "scroll": 4
+    }
+  }
+}

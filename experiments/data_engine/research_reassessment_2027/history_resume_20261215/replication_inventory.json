@@ -1,0 +1,52 @@
+{
+  "androidcontrol": {
+    "cohort_sha256": "8c361e4d50aed106ff14b13c18351fa0861fd4b0895c1ac02f7788790cd1ce1f",
+    "confirm_pairs": 1000,
+    "dev_pairs": 60,
+    "excluded": {
+      "adapter": 3297,
+      "discovery": 137,
+      "pilot_inputs": 60,
+      "probe_train": 600,
+      "review_candidates": 248,
+      "stage4": 500,
+      "stageA_images": 726
+    },
+    "excluded_union": 5068,
+    "filters": {
+      "short_or_gap": 943,
+      "similar": 2765
+    },
+    "passed": 4750,
+    "train_candidates": 8458
+  },
+  "guiodyssey": {
+    "actions": {
+      "back": 239,
+      "click": 39954,
+      "complete": 3851,
+      "home": 4621,
+      "incomplete": 251,
+      "long_press": 191,
+      "recent_apps": 142,
+      "scroll": 6232,
+      "type": 6598
+    },
+    "affected_train_episodes": 420,
+    "dev": 2905,
+    "dev_byte_repeats": 25,
+    "eligible": 4102,
+    "identical_rgb_pairs": 11,
+    "near_dev": 485,
+    "raw_actions": {
+      "CLICK": 44956,
+      "COMPLETE": 3851,
+      "INCOMPLETE": 251,
+      "LONG_PRESS": 191,
+      "SCROLL": 6232,
+      "TEXT": 6598
+    },
+    "train": 4000,
+    "train_byte_repeats": 6
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "experiments/data_engine/research_reassessment_2027/lora/data/eval_probe_labelled.jsonl": "685b490d565f08c2e702f17895d3f87f42eaaa70b551ff5f27998c601340713f",
+  "experiments/data_engine/research_reassessment_2027/lora/data/eval_validation.jsonl": "5f43d446873822ec97d7d4d76ae9e9466ec1cc814649ade52a0a66bbf526e71c",
+  "experiments/data_engine/research_reassessment_2027/lora/data/manifest.json": "5b91517a35ef6c20eb32592947ff65442886fd6778c2e8515389f7c37ab9811f",
+  "experiments/data_engine/research_reassessment_2027/lora/data/train_subset.jsonl": "7704890b8fb98b666b79c4f6bcfa8360be5c046e52fa461ea83f7d31bb4dd9a9",
+  "experiments/data_engine/research_reassessment_2027/lora/train_masked.py": "c0c4cdde7a4d93ef73a224f57d1e634bbd21ac1e2196ccc0661872b75d604827",
+  "experiments/data_engine/research_reassessment_2027/reassessment_20261215/input_hashes.json": "535c725ef022532f6dfcee72aa46f0ce800b675feead25660e82ead97d80b28e",
+  "experiments/data_engine/research_reassessment_2027/stage3/dose_response/data/train_lowlevel.jsonl": "7704890b8fb98b666b79c4f6bcfa8360be5c046e52fa461ea83f7d31bb4dd9a9",
+  "experiments/data_engine/research_reassessment_2027/stage3/dose_response/data/train_mix50.jsonl": "ddceb5ab10dae7682e7679a42db98640401e7472b2881a3fbf6297f1f4dde5e3",
+  "experiments/data_engine/research_reassessment_2027/stage4/audit/image_cache.jsonl": "a2cb8af99b2c01829bb71e1c29685d2957345d189ed6011ec49e73ef9f217b01",
+  "experiments/data_engine/research_reassessment_2027/stage4/data/originals.jsonl": "0811f177852bb678e4462948c574f3ad04c121965f45cfeecc20a60629baadee",
+  "experiments/data_engine/research_reassessment_2027/stage5/annotation/pilot.json": "6cbef9d9770986edcbb3147b991517c2410406e52596b546fdeaf27c57a07fee",
+  "experiments/data_engine/research_reassessment_2027/stage5/stage_a/cases.jsonl": "6a98745c731d70887e91f324e5322b21532f869070ab5200723d797ec9bfc954",
+  "experiments/data_engine/research_reassessment_2027/stage5/stage_a_v2/cases.jsonl": "c5f0278758279d8d94a7b264a61814120d27e48ac67943cb3230375046937d23",
+  "experiments/data_engine/second_dataset/gui_odyssey/common/records_eligible.jsonl": "9d0ea4e3ae4f7a4dd05f8eb97a3eca2b0a15a948cec932f88c768a1d693a6e4f",
+  "experiments/data_engine/second_dataset/gui_odyssey/eligible_episode_ids.json": "078b825c7932224a3053dda37996e95af72e7215e3ec372d45252542df3867ac",
+  "experiments/data_engine/second_dataset/gui_odyssey/scripts/adapter.py": "d503733d566e24f4a48cbe06e88277859e026a034a59253db60db9b32729470b",
+  "experiments/data_engine/second_dataset/gui_odyssey/train/data/eval_validation.jsonl": "2eb107933d0a5227400d3f862cbd93ac922881d1b554d56571e0512f1c039596",
+  "experiments/data_engine/second_dataset/gui_odyssey/train/data/train_subset.jsonl": "33f87f0204bdb18fa67e25a3d03c163742c82c06fdf194e22339f431ef2e4acf",
+  "experiments/data_engine/v2/A/records.jsonl": "ad0f0bbe53f4ac0646bf67a4da287e4c6d64dd9c0cdeff76308faad791417e5f",
+  "experiments/data_engine/v2/R2/tasks_v2.json": "c05a9a27cc069d2c9509a4ce7e4891542dfc703b14260a96f5e79a617fb8f6cc",
+  "experiments/data_engine/v2/splits/dhash.npz": "e8b75047c5c30fb8bc70081b2dcca1fb93d50630f639aa31f013f6b9472ac864"
+}

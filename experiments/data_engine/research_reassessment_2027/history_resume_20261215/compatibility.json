@@ -1,0 +1,16 @@
+{
+  "checked_full_processor": 21,
+  "checked_token_counts": 6210,
+  "packages": {
+    "Pillow": "11.2.1",
+    "numpy": "2.2.5",
+    "peft": "0.15.2",
+    "tokenizers": "0.21.4",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.51.3"
+  },
+  "pilot_R_minus_U_tokens": {
+    "3": 553
+  },
+  "replication_equal_length_single_token_change": 2120
+}

@@ -1,0 +1,154 @@
+{
+  "app_name_change_on_both": 2,
+  "exit_with_known_initial": 373,
+  "history_gap_by_type": {
+    "back": {
+      "D": -6.89655,
+      "N": -8.04598
+    },
+    "click": {
+      "D": 4.20635,
+      "N": 18.33333
+    },
+    "long_press": {
+      "D": 0.0,
+      "N": 0.0
+    },
+    "open_app": {
+      "D": 34.07407,
+      "N": 0.0
+    },
+    "scroll": {
+      "D": 26.74419,
+      "N": 45.73643
+    },
+    "type": {
+      "D": 12.57862,
+      "N": 56.60377
+    },
+    "wait": {
+      "D": 28.57143,
+      "N": 47.61905
+    }
+  },
+  "later_only_draw_stream": {
+    "ci": [
+      14.83325,
+      24.35504
+    ],
+    "defined_draws": 10000,
+    "episodes": 130,
+    "per_seed": [
+      15.37071,
+      22.42315,
+      20.61483
+    ],
+    "pp": 19.46956,
+    "seed_steps": 1659,
+    "states": 553,
+    "sum": 323
+  },
+  "lost_launch_to_nonlaunch": 46,
+  "lost_launch_to_wrong_app": 0,
+  "recovered_gold_launch": 0,
+  "review": {
+    "launch_error / redundant": 4,
+    "match / plausible": 3,
+    "other_error / conflicting": 2,
+    "other_error / plausible": 1,
+    "other_error / uncertain": 2
+  },
+  "review_hashes": {
+    "judgments.json": "b3e60d4594fe7a534070dbf6af59bf0dfe9882b2b16346f6686e98ef1646fc5c",
+    "private/archive_blind.json": "aaefafba1ddd6f805c69c031d31849d1b06efdf6ca8ea765178b93111bf29a95",
+    "private/archive_mapping.json": "e9f8ecafa324529c3611d268c809038ba6931b0b8ac1161de9c0c26b5e886ca6"
+  },
+  "route_if_start_N_else_D": {
+    "I2_minus_rule": {
+      "ci": [
+        6.35416,
+        11.82468
+      ],
+      "defined_draws": 10000,
+      "episodes": 137,
+      "per_seed": [
+        11.73913,
+        8.11594,
+        7.53623
+      ],
+      "pp": 9.13043,
+      "seed_steps": 2070,
+      "states": 690,
+      "sum": 189
+    },
+    "agreement": {
+      "ci": [
+        48.1628,
+        58.00114
+      ],
+      "defined_draws": 10000,
+      "episodes": 137,
+      "per_seed": [
+        50.86957,
+        54.2029,
+        54.05797
+      ],
+      "pp": 53.04348,
+      "seed_steps": 2070,
+      "states": 690,
+      "sum": 1098
+    },
+    "minus_D": {
+      "ci": [
+        0.78484,
+        3.15522
+      ],
+      "defined_draws": 10000,
+      "episodes": 137,
+      "per_seed": [
+        1.88406,
+        2.17391,
+        1.88406
+      ],
+      "pp": 1.98068,
+      "seed_steps": 2070,
+      "states": 690,
+      "sum": 41
+    },
+    "minus_N": {
+      "ci": [
+        11.63853,
+        19.75153
+      ],
+      "defined_draws": 10000,
+      "episodes": 137,
+      "per_seed": [
+        12.31884,
+        17.97101,
+        16.52174
+      ],
+      "pp": 15.60386,
+      "seed_steps": 2070,
+      "states": 690,
+      "sum": 323
+    }
+  },
+  "same_as_initial_on_exit": 338,
+  "unknown_initial_change": {
+    "ci": [
+      8.36591,
+      21.9879
+    ],
+    "defined_draws": 10000,
+    "episodes": 86,
+    "per_seed": [
+      11.57556,
+      18.32797,
+      15.11254
+    ],
+    "pp": 15.00536,
+    "seed_steps": 933,
+    "states": 311,
+    "sum": 140
+  }
+}

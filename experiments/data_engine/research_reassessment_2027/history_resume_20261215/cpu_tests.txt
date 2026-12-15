@@ -1,0 +1,4 @@
+PASS ID alignment, missing/duplicate rejection, transitions, episode resampling and invalid retention
+PASS prompt isolation, truncation, parser, coordinates, result join and near matches
+PASS pilot replay and both log scopes using archived fixtures
+PASS cohort prompts, target isolation and synthetic flag-policy endpoints

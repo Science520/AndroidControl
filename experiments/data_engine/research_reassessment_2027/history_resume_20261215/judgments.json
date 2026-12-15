@@ -1,0 +1,50 @@
+{
+  "07a9cce1de": [
+    "plausible",
+    "Near an editable title field. Exact focus hit uncertain."
+  ],
+  "3db1a3fb30": [
+    "redundant",
+    "A search for the requested location is already running."
+  ],
+  "58066144bd": [
+    "plausible",
+    "The proposed confirmation button matches the edited field."
+  ],
+  "782d9afd9a": [
+    "redundant",
+    "The requested video query and its results are visible."
+  ],
+  "8038c78272": [
+    "redundant",
+    "The requested second-day location has already been queried."
+  ],
+  "88cc76cdfa": [
+    "plausible",
+    "Further product information can be below the fold."
+  ],
+  "a4cacb2684": [
+    "uncertain",
+    "The location setting changes a preference that the task leaves unspecified."
+  ],
+  "b5b76ba7af": [
+    "conflicting",
+    "The point lies on Start while the task asks for cancellation."
+  ],
+  "c5d2c60abf": [
+    "plausible",
+    "Further care details can be below the fold."
+  ],
+  "c86a8a12f8": [
+    "conflicting",
+    "The point is on the file row above the requested item."
+  ],
+  "f27fae5129": [
+    "uncertain",
+    "The visible item has the requested size but appears to be a different color. Inspecting variants may be useful."
+  ],
+  "f9fc5f3dd0": [
+    "redundant",
+    "A recording is already paused with title and save controls."
+  ]
+}
