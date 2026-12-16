@@ -1,0 +1,65 @@
+{
+  "20261125": {
+    "allocated_mib": 14391.193359375,
+    "batch_sizes": [
+      28
+    ],
+    "generation_batch_median_p95_s": [
+      2.036404872313142,
+      2.111555226147175
+    ],
+    "hit_limit": 0,
+    "output_tokens_median_p95": [
+      21.0,
+      24.0
+    ],
+    "reserved_mib": 39236.0,
+    "rows": 7000,
+    "total_batch_median_p95_s": [
+      2.3161329608410597,
+      2.547951355576515
+    ]
+  },
+  "20261126": {
+    "allocated_mib": 14391.193359375,
+    "batch_sizes": [
+      28
+    ],
+    "generation_batch_median_p95_s": [
+      1.9415398743003607,
+      2.107342518866062
+    ],
+    "hit_limit": 0,
+    "output_tokens_median_p95": [
+      21.0,
+      24.0
+    ],
+    "reserved_mib": 39236.0,
+    "rows": 7000,
+    "total_batch_median_p95_s": [
+      2.3105259016156197,
+      2.56415231525898
+    ]
+  },
+  "20261127": {
+    "allocated_mib": 14391.193359375,
+    "batch_sizes": [
+      28
+    ],
+    "generation_batch_median_p95_s": [
+      1.9238540176302195,
+      1.9871770218014717
+    ],
+    "hit_limit": 0,
+    "output_tokens_median_p95": [
+      21.0,
+      24.0
+    ],
+    "reserved_mib": 39236.0,
+    "rows": 7000,
+    "total_batch_median_p95_s": [
+      2.309083377942443,
+      2.5243090391159058
+    ]
+  }
+}

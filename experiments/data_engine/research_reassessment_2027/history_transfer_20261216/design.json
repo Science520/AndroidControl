@@ -1,0 +1,37 @@
+{
+  "arms": [
+    "D",
+    "U2",
+    "R2",
+    "H",
+    "T",
+    "HR",
+    "TR"
+  ],
+  "decode": {
+    "do_sample": false,
+    "max_new_tokens": 96,
+    "use_cache": true
+  },
+  "native_dev": "You control an Android device. Given one screenshot and the information below, return only one JSON action. Supported schemas: {\"action\":\"click\",\"x\":x,\"y\":y} and {\"action\":\"long_press\",\"x\":x,\"y\":y} with integer coordinates from 0 to 1000 relative to the image width and height, origin at top left; {\"action\":\"scroll\",\"direction\":\"up\"} with direction up, down, left or right; {\"action\":\"type\",\"text\":\"...\"}; {\"action\":\"open_app\",\"app_name\":\"...\"}; {\"action\":\"back\"}; {\"action\":\"home\"}; {\"action\":\"wait\"}. Do not include explanations.",
+  "pin": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "pixels": {
+    "max_pixels": 351232,
+    "min_pixels": 50176
+  },
+  "seeds": [
+    20261125,
+    20261126,
+    20261127
+  ],
+  "system": "You control an Android device. Given one screenshot and the information below, return only one JSON action. Supported schemas: {\"action\":\"click\",\"x\":x,\"y\":y} and {\"action\":\"long_press\",\"x\":x,\"y\":y} with coordinates normalized from 0 to 1; {\"action\":\"scroll\",\"direction\":\"up\"} with direction up, down, left or right; {\"action\":\"type\",\"text\":\"...\"}; {\"action\":\"open_app\",\"app_name\":\"...\"}; {\"action\":\"back\"}; {\"action\":\"home\"}; {\"action\":\"wait\"}. Do not include explanations.",
+  "templates": {
+    "D": "Goal: EXAMPLE\nChoose the next action.",
+    "H": "Goal: EXAMPLE\nPrevious actions:\n1. {\"action\":\"click\",\"x\":0.1,\"y\":0.3}\n2. {\"action\":\"back\"}\nChoose the next action.",
+    "HR": "Goal: EXAMPLE\nPrevious actions:\n1. {\"action\":\"back\"}\n2. {\"action\":\"click\",\"x\":0.1,\"y\":0.3}\nChoose the next action.",
+    "R2": "Goal: EXAMPLE\nPrevious actions:\nTask status: ongoing. Action details are unavailable.\nChoose the next action.",
+    "T": "Goal: EXAMPLE\nPrevious actions:\n1. {\"action\":\"click\"}\n2. {\"action\":\"back\"}\nChoose the next action.",
+    "TR": "Goal: EXAMPLE\nPrevious actions:\n1. {\"action\":\"back\"}\n2. {\"action\":\"click\"}\nChoose the next action.",
+    "U2": "Goal: EXAMPLE\nPrevious actions:\nTask status: unknown. Action details are unavailable.\nChoose the next action."
+  }
+}

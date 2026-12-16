@@ -1,0 +1,6 @@
+{
+  "available": 45372030320640,
+  "file_limit": -1,
+  "method": "posix_fallocate",
+  "verified_bytes": 26843545600
+}

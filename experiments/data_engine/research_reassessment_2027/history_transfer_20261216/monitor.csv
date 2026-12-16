@@ -1,0 +1,9 @@
+phase,gpu,uuid,unreserved,verified,holder_faults,unassigned_stops,loading_zeros,during_zeros,release_zeros,last_state,last_util
+A,0,GPU-9d2c57ef…,2,2,0,0,13,26,11,restored,92
+dev,0,GPU-9d2c57ef…,3,3,0,0,111,35,3,restored,91
+A,1,GPU-03872b04…,6,6,0,0,10,39,3,restored,89
+dev,1,GPU-03872b04…,163,163,0,0,0,0,0,holder_running,88
+A,2,GPU-8fcec188…,6,6,0,0,8,53,6,restored,89
+dev,2,GPU-8fcec188…,163,163,0,0,0,0,0,holder_running,88
+A,3,GPU-19330757…,156,156,0,0,0,0,0,holder_running,88
+dev,3,GPU-19330757…,163,163,0,0,0,0,0,holder_running,88

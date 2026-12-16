@@ -1,0 +1,412 @@
+{
+  "cells": {
+    "D": {
+      "accuracy": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 603,
+        "hi": 54.4,
+        "lo": 48.766666666666666,
+        "losses": 0,
+        "n": 1000,
+        "net": 1548,
+        "pp": 51.6,
+        "seeds": [
+          49.4,
+          52.3,
+          53.1
+        ],
+        "ties": 1452,
+        "wins": 1548
+      },
+      "clicks": 2074,
+      "invalid": 4,
+      "launches": 22,
+      "waits": 87,
+      "wrong_click": 968,
+      "wrong_launch": 22,
+      "wrong_wait": 16
+    },
+    "H": {
+      "accuracy": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 680,
+        "hi": 63.1,
+        "lo": 57.56666666666667,
+        "losses": 0,
+        "n": 1000,
+        "net": 1811,
+        "pp": 60.36666666666667,
+        "seeds": [
+          60.2,
+          60.3,
+          60.6
+        ],
+        "ties": 1189,
+        "wins": 1811
+      },
+      "clicks": 1874,
+      "invalid": 3,
+      "launches": 0,
+      "waits": 204,
+      "wrong_click": 764,
+      "wrong_launch": 0,
+      "wrong_wait": 83
+    },
+    "HR": {
+      "accuracy": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 649,
+        "hi": 59.833333333333336,
+        "lo": 54.233333333333334,
+        "losses": 0,
+        "n": 1000,
+        "net": 1711,
+        "pp": 57.03333333333333,
+        "seeds": [
+          57.4,
+          55.9,
+          57.8
+        ],
+        "ties": 1289,
+        "wins": 1711
+      },
+      "clicks": 1839,
+      "invalid": 3,
+      "launches": 0,
+      "waits": 232,
+      "wrong_click": 775,
+      "wrong_launch": 0,
+      "wrong_wait": 112
+    },
+    "R2": {
+      "accuracy": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 622,
+        "hi": 56.43333333333333,
+        "lo": 50.8325,
+        "losses": 0,
+        "n": 1000,
+        "net": 1610,
+        "pp": 53.666666666666664,
+        "seeds": [
+          51.7,
+          54.5,
+          54.8
+        ],
+        "ties": 1390,
+        "wins": 1610
+      },
+      "clicks": 1949,
+      "invalid": 0,
+      "launches": 18,
+      "waits": 107,
+      "wrong_click": 870,
+      "wrong_launch": 18,
+      "wrong_wait": 25
+    },
+    "T": {
+      "accuracy": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 585,
+        "hi": 49.13416666666666,
+        "lo": 43.7,
+        "losses": 0,
+        "n": 1000,
+        "net": 1392,
+        "pp": 46.4,
+        "seeds": [
+          43.7,
+          41.7,
+          53.8
+        ],
+        "ties": 1608,
+        "wins": 1392
+      },
+      "clicks": 1471,
+      "invalid": 661,
+      "launches": 2,
+      "waits": 134,
+      "wrong_click": 588,
+      "wrong_launch": 2,
+      "wrong_wait": 37
+    },
+    "TR": {
+      "accuracy": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 560,
+        "hi": 46.46666666666667,
+        "lo": 41.06666666666667,
+        "losses": 0,
+        "n": 1000,
+        "net": 1313,
+        "pp": 43.766666666666666,
+        "seeds": [
+          40.4,
+          39.2,
+          51.7
+        ],
+        "ties": 1687,
+        "wins": 1313
+      },
+      "clicks": 1410,
+      "invalid": 738,
+      "launches": 1,
+      "waits": 139,
+      "wrong_click": 576,
+      "wrong_launch": 1,
+      "wrong_wait": 42
+    },
+    "U2": {
+      "accuracy": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 613,
+        "hi": 55.63333333333333,
+        "lo": 49.96666666666667,
+        "losses": 0,
+        "n": 1000,
+        "net": 1585,
+        "pp": 52.833333333333336,
+        "seeds": [
+          51.1,
+          53.2,
+          54.2
+        ],
+        "ties": 1415,
+        "wins": 1585
+      },
+      "clicks": 1946,
+      "invalid": 1,
+      "launches": 25,
+      "waits": 100,
+      "wrong_click": 884,
+      "wrong_launch": 25,
+      "wrong_wait": 21
+    }
+  },
+  "overall": {
+    "H-D": {
+      "draws": 10000,
+      "episode_losses": 111,
+      "episode_wins": 229,
+      "hi": 11.133333333333333,
+      "lo": 6.433333333333334,
+      "losses": 196,
+      "n": 1000,
+      "net": 263,
+      "pp": 8.766666666666667,
+      "seeds": [
+        10.8,
+        8.0,
+        7.5
+      ],
+      "ties": 2345,
+      "wins": 459
+    },
+    "H-HR": {
+      "draws": 10000,
+      "episode_losses": 40,
+      "episode_wins": 86,
+      "hi": 4.733333333333333,
+      "lo": 2.0,
+      "losses": 62,
+      "n": 1000,
+      "net": 100,
+      "pp": 3.3333333333333335,
+      "seeds": [
+        2.8,
+        4.4,
+        2.8
+      ],
+      "ties": 2776,
+      "wins": 162
+    },
+    "H-R2": {
+      "draws": 10000,
+      "episode_losses": 96,
+      "episode_wins": 202,
+      "hi": 8.833333333333334,
+      "lo": 4.565833333333334,
+      "losses": 173,
+      "n": 1000,
+      "net": 201,
+      "pp": 6.7,
+      "seeds": [
+        8.5,
+        5.8,
+        5.8
+      ],
+      "ties": 2453,
+      "wins": 374
+    },
+    "H-T": {
+      "draws": 10000,
+      "episode_losses": 58,
+      "episode_wins": 285,
+      "hi": 16.0,
+      "lo": 12.0,
+      "losses": 80,
+      "n": 1000,
+      "net": 419,
+      "pp": 13.966666666666667,
+      "seeds": [
+        16.5,
+        18.6,
+        6.8
+      ],
+      "ties": 2421,
+      "wins": 499
+    },
+    "H-U2": {
+      "draws": 10000,
+      "episode_losses": 96,
+      "episode_wins": 208,
+      "hi": 9.733333333333333,
+      "lo": 5.333333333333333,
+      "losses": 168,
+      "n": 1000,
+      "net": 226,
+      "pp": 7.533333333333333,
+      "seeds": [
+        9.1,
+        7.1,
+        6.4
+      ],
+      "ties": 2438,
+      "wins": 394
+    },
+    "T-D": {
+      "draws": 10000,
+      "episode_losses": 216,
+      "episode_wins": 123,
+      "hi": -3.1,
+      "lo": -7.3,
+      "losses": 373,
+      "n": 1000,
+      "net": -156,
+      "pp": -5.2,
+      "seeds": [
+        -5.7,
+        -10.6,
+        0.7
+      ],
+      "ties": 2410,
+      "wins": 217
+    },
+    "T-TR": {
+      "draws": 10000,
+      "episode_losses": 22,
+      "episode_wins": 79,
+      "hi": 3.533333333333333,
+      "lo": 1.7666666666666666,
+      "losses": 26,
+      "n": 1000,
+      "net": 79,
+      "pp": 2.6333333333333333,
+      "seeds": [
+        3.3,
+        2.5,
+        2.1
+      ],
+      "ties": 2869,
+      "wins": 105
+    },
+    "interaction": {
+      "draws": 10000,
+      "episode_losses": 83,
+      "episode_wins": 85,
+      "hi": 2.1,
+      "lo": -0.7,
+      "losses": 126,
+      "n": 1000,
+      "net": 21,
+      "pp": 0.7,
+      "seeds": [
+        -0.5,
+        1.9,
+        0.7
+      ],
+      "ties": 2727,
+      "wins": 147
+    }
+  },
+  "phase": "A",
+  "proof": {
+    "aligned": true,
+    "binding": "dd1afa22190df52de3134a008def649e4888e0045ec877c3555ed10c2d39cc1c",
+    "gold": "b92cc1f007c1256f8acd53c41f314196c1665e02624d787aa7684052a54909e7",
+    "gpu": "ebc07495215b4496f6b731504f9f022c3e2573f0405f7cd8f6eee327a125434b",
+    "independent_replay": true,
+    "outputs": {
+      "20261125": "3491e1d1b0f7a94e601ff11946e9c2147430d7a019e6fcc6126ac968e9cb48fc",
+      "20261126": "a49399d1dade9c02eca23727b94696aa7235bdcb9c0961bf93f0175295d536d3",
+      "20261127": "f56d6a6ea21151c5a81cc05317abbf9d0206fdcff062a47b0f4a6d738ffbbd36"
+    },
+    "requests": "43e3f3c944c53b9a16c42785e26eca1c7757840e833475b6c23754e603c0f4b0",
+    "rows": 21000,
+    "spec": "4e6888937931eb97fbe91032fc5e948380b413f8bdba67db8127c472946da3ad"
+  },
+  "subset": {
+    "H-HR": {
+      "draws": 10000,
+      "episode_losses": 25,
+      "episode_wins": 64,
+      "hi": 11.884057971014492,
+      "lo": 4.927536231884058,
+      "losses": 40,
+      "n": 345,
+      "net": 86,
+      "pp": 8.309178743961352,
+      "seeds": [
+        6.666666666666667,
+        10.144927536231885,
+        8.115942028985508
+      ],
+      "ties": 869,
+      "wins": 126
+    },
+    "T-TR": {
+      "draws": 10000,
+      "episode_losses": 22,
+      "episode_wins": 79,
+      "hi": 10.144927536231885,
+      "lo": 5.120772946859903,
+      "losses": 26,
+      "n": 345,
+      "net": 79,
+      "pp": 7.632850241545894,
+      "seeds": [
+        9.565217391304348,
+        7.246376811594203,
+        6.086956521739131
+      ],
+      "ties": 904,
+      "wins": 105
+    },
+    "interaction": {
+      "draws": 10000,
+      "episode_losses": 68,
+      "episode_wins": 63,
+      "hi": 4.251207729468599,
+      "lo": -2.898550724637681,
+      "losses": 104,
+      "n": 345,
+      "net": 7,
+      "pp": 0.6763285024154589,
+      "seeds": [
+        -2.898550724637681,
+        2.898550724637681,
+        2.028985507246377
+      ],
+      "ties": 820,
+      "wins": 111
+    }
+  },
+  "subset_n": 345
+}

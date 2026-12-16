@@ -1,0 +1,23 @@
+{
+  "0": {
+    "allocated_mib": 18183.61474609375,
+    "batch_sizes": [
+      1
+    ],
+    "generation_batch_median_p95_s": [
+      0.8520201034843922,
+      1.4929392056539654
+    ],
+    "hit_limit": 22,
+    "output_tokens_median_p95": [
+      18.0,
+      36.0
+    ],
+    "reserved_mib": 18266.0,
+    "rows": 480,
+    "total_batch_median_p95_s": [
+      0.8751211669296026,
+      1.5207605466246574
+    ]
+  }
+}

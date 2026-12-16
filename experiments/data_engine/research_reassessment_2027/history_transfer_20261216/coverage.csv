@@ -1,0 +1,5 @@
+gpu,uuid,samples,unassigned,unassigned_zeros,min_unassigned,v5_unreserved,v5_ok,receipts,jobs,assigned_zero_samples,longest_zero_samples,max_gap_s
+0,GPU-9d2c57ef…,12253,10948,0,85,5,5,2,transfer_A_20261125 | transfer_dev_0,199,111,4.965
+1,GPU-03872b04…,12253,11623,0,70,169,169,1,transfer_A_20261126,52,10,4.965
+2,GPU-8fcec188…,12253,11621,0,70,169,169,1,transfer_A_20261127,67,10,4.965
+3,GPU-19330757…,12253,12253,0,69,319,319,0,holder,0,0,4.965

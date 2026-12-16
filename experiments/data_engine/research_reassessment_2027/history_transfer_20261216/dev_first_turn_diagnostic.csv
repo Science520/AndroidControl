@@ -1,0 +1,5 @@
+interface,arm,n,chat_stop,model_stop,reached_cap,standard_tail,extra_turn,reasoning_before_stop,first_turn_valid,invalid_json,invalid_coord,other_schema,x_list_missing_y,integers_outside_unit,click_match,click_far,click_other_type,click_invalid,named_match,wrong_pointer,wrong_launch,wrong_wait
+common,U2,120,120,114,6,113,7,0,25,40,46,9,30,16,0,0,4,75,12,0,9,0
+common,flag,120,120,117,3,116,4,0,24,47,43,6,29,14,0,0,2,77,12,0,5,0
+native,U2,120,120,114,6,113,7,0,40,54,18,8,18,0,9,3,5,62,13,4,10,0
+native,flag,120,120,113,7,111,9,0,36,56,19,9,19,0,7,4,1,67,13,5,6,0

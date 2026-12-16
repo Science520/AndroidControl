@@ -1,0 +1,3 @@
+phase,begin,last,monitor,witness,max_v5_gap,max_witness_gap,max_heartbeat_age,intents,verified,outstanding,final_samples,supervisor_unchanged,strict
+A,2026-12-16T07:21:49.075370+00:00,2026-12-16T07:32:41.799870+00:00,156,649,7.756,4.965,9.0,3,3,0,3,True,True
+dev,2026-12-16T10:21:32.297656+00:00,2026-12-16T10:32:42.270142+00:00,163,670,4.364,1.02,5.0,1,1,0,3,True,True

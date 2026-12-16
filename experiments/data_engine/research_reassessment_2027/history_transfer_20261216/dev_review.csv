@@ -1,0 +1,5 @@
+interface,arm,n,valid,correct,clicks,named,ref_click_bad_schema,ref_click_other_action,ref_click_far,wrong_pointer_proposals,wrong_launches,wrong_waits,invalid_bad_json,invalid_coordinate,invalid_other,limit_hits
+common,U2,120,0,0,0,0,79,0,0,0,0,0,120,0,0,6
+common,flag,120,0,0,0,0,79,0,0,0,0,0,120,0,0,3
+native,U2,120,0,0,0,0,79,0,0,0,0,0,120,0,0,6
+native,flag,120,0,0,0,0,79,0,0,0,0,0,120,0,0,7

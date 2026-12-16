@@ -1,0 +1,102 @@
+{
+  "utc": "2026-12-16T10:32:50.103410+00:00",
+  "pass": false,
+  "common": {
+    "U2": {
+      "valid": 0,
+      "correct": 0,
+      "clicks": 0,
+      "named": 0,
+      "n": 120
+    },
+    "flag": {
+      "valid": 0,
+      "correct": 0,
+      "clicks": 0,
+      "named": 0,
+      "n": 120
+    },
+    "checks": {
+      "valid_U2": false,
+      "valid_flag": false,
+      "reference_clicks": false,
+      "named_launches": false,
+      "headroom": true,
+      "no_oom": true
+    },
+    "latency": {
+      "seconds": [
+        0.8506107944995165,
+        0.9808141160756345
+      ],
+      "e2e": [
+        0.8902094289660454,
+        1.0491957060992707
+      ],
+      "tokens": [
+        18.0,
+        21.0
+      ]
+    }
+  },
+  "native": {
+    "U2": {
+      "valid": 0,
+      "correct": 0,
+      "clicks": 0,
+      "named": 0,
+      "n": 120
+    },
+    "flag": {
+      "valid": 0,
+      "correct": 0,
+      "clicks": 0,
+      "named": 0,
+      "n": 120
+    },
+    "checks": {
+      "valid_U2": false,
+      "valid_flag": false,
+      "reference_clicks": false,
+      "named_launches": false,
+      "headroom": true,
+      "no_oom": true
+    },
+    "latency": {
+      "seconds": [
+        0.8528696969151497,
+        3.438463018834591
+      ],
+      "e2e": [
+        0.865656079724431,
+        3.451581459864974
+      ],
+      "tokens": [
+        18.0,
+        96.0
+      ]
+    }
+  },
+  "peak_mib": 19328,
+  "proof": {
+    "outputs": {
+      "0": "0ea352b07762b6de06cf10d2671ceddbbbfad4275177bbdc90de4d34be169ac6"
+    },
+    "rows": 480,
+    "gpu": "2afe53599e9774bd83fefd2af42523f8197ed169c6eb8ba80465e41709b2d13d",
+    "binding": "b676daf6b7ea42c35afcc4a5e9515f0098045aae5790de16a15c56c3aef8a976",
+    "requests": "45b87b88e19f92b77133153d47739f49feda34ee0b753ccf5d5b6594eada844a",
+    "gold": "fdf98935a12cc7ac3b85f6aee11ce52c7f441dbe9200c200576240fc39ceb8ec",
+    "spec": "c758157bc4e818ec595ae50a13ff73e9fd08f1cb2ae2d723265c835b68cff88a"
+  },
+  "warm": {
+    "load_s": 156.86925354227424,
+    "warmup_s": [
+      10.9779407158494,
+      0.8693750724196434,
+      0.883549228310585,
+      0.8989078365266323,
+      0.8530786745250225
+    ]
+  }
+}

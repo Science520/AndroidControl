@@ -1,0 +1,64 @@
+{
+  "utc": "2026-12-16T07:32:58.332813+00:00",
+  "checks": {
+    "verified": true,
+    "estimate_at_least_5": true,
+    "lower_positive": true,
+    "every_seed_positive": true,
+    "vs_R2_lower_positive": true
+  },
+  "pass": true,
+  "H_D": {
+    "pp": 8.766666666666667,
+    "lo": 6.433333333333334,
+    "hi": 11.133333333333333,
+    "n": 1000,
+    "seeds": [
+      10.8,
+      8.0,
+      7.5
+    ],
+    "wins": 459,
+    "losses": 196,
+    "ties": 2345,
+    "episode_wins": 229,
+    "episode_losses": 111,
+    "net": 263,
+    "draws": 10000
+  },
+  "H_R2": {
+    "pp": 6.7,
+    "lo": 4.565833333333334,
+    "hi": 8.833333333333334,
+    "n": 1000,
+    "seeds": [
+      8.5,
+      5.8,
+      5.8
+    ],
+    "wins": 374,
+    "losses": 173,
+    "ties": 2453,
+    "episode_wins": 202,
+    "episode_losses": 96,
+    "net": 201,
+    "draws": 10000
+  },
+  "proof": {
+    "outputs": {
+      "20261125": "3491e1d1b0f7a94e601ff11946e9c2147430d7a019e6fcc6126ac968e9cb48fc",
+      "20261126": "a49399d1dade9c02eca23727b94696aa7235bdcb9c0961bf93f0175295d536d3",
+      "20261127": "f56d6a6ea21151c5a81cc05317abbf9d0206fdcff062a47b0f4a6d738ffbbd36"
+    },
+    "rows": 21000,
+    "gpu": "ebc07495215b4496f6b731504f9f022c3e2573f0405f7cd8f6eee327a125434b",
+    "binding": "dd1afa22190df52de3134a008def649e4888e0045ec877c3555ed10c2d39cc1c",
+    "requests": "43e3f3c944c53b9a16c42785e26eca1c7757840e833475b6c23754e603c0f4b0",
+    "gold": "b92cc1f007c1256f8acd53c41f314196c1665e02624d787aa7684052a54909e7",
+    "spec": "4e6888937931eb97fbe91032fc5e948380b413f8bdba67db8127c472946da3ad",
+    "independent_replay": true,
+    "aligned": true
+  },
+  "score_sha": "8e81c75731640a60f47505ebfa80cd34338bd2f13f1eb303f21f868d6c9c9b7e",
+  "freeze": "9e44386c4a252e770b1a94f516934ca5241ba6e5c70cd13418aff4ddf5eb8515"
+}

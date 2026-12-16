@@ -1,0 +1,18 @@
+Wed Dec 16 10:39:52 UTC 2026
+Preceding full checks on 2026-12-16 UTC passed at 10:36:47, including pinned weight digests.
+45 FREEZE.sha256
+29 adapter.sha256
+3 direct.sha256
+41 dev.sha256
+118 total
+PASS plan, runtime, transfer scripts, private closing records
+2026-12-16T07:26:20Z PASS fully synthetic 21000-row paired replay and interaction
+CPU only, strict first-turn diagnostic. Gate unchanged. 88edca73007db093fd5ba2233e5366cb3b1fcaf76abc5b9bbfcc2e5b901be00c
+PASS dev floors, native and normalized coordinates, duplicate keys, visible reasoning
+PASS 480 dev decisions and error ledger
+PASS A 21000 rows, 7 arms, 8 contrasts, 3 subset contrasts, all paired CIs, CSVs and errors
+PASS dev 480 outputs sealed, B unopened, A and dev leases verified, final three four-card checks
+PASS local report references excluding self-generated inventory
+gate_A a8d930e61b938ddbdad8c5ece5f65581bb586767458d2c855275dce60b35db6e
+gate_dev 88edca73007db093fd5ba2233e5366cb3b1fcaf76abc5b9bbfcc2e5b901be00c
+PASS public file checks for full GPU UUIDs, known token patterns, Gmail addresses and symlinks

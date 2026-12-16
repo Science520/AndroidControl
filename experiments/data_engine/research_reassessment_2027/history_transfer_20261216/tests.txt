@@ -1,0 +1,5 @@
+PASS launcher refusal, equality +5, zero lower bounds, missing verification, nonpositive seeds, development floors and paired bootstrap
+PASS duplicate IDs, bad image/text/seed, strict malformed outputs and coordinate fixtures
+PASS A 7000 bindings, prefix-only inputs, serializer, reversal, shard pairing, common 345
+PASS B3 7000 bindings, prefix-only inputs, serializer, reversal, shard pairing, common 325
+PASS live witness before lease

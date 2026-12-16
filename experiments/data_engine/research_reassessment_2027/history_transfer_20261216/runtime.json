@@ -1,0 +1,26 @@
+{
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]",
+  "records": {
+    "accelerate": "6a4697b4803ecf00b6b63f7d5bec4c5046232b1993cd8fb532213ffd906ee4f1",
+    "huggingface-hub": "36dbb54d9a4b88e3e1369936ca2b11171e0aa91f10cfff2096c6b345565e745d",
+    "regex": "7015db14b71ea39be1e5d2300da3569709ae27504918a5f669c40a1c66ee31ae",
+    "tokenizers": "4246b99cf0a0d057b62b424ec722f5dcfae9af1b102758324e8be3dcbc6a24b0",
+    "torch": "5634a09344f87f50f2c766efa7ec01a9b27ce6a65464ab88b460df009146f45d",
+    "torchvision": "8fae95a944cfc654c2cc13bd0056033bc18eeb2694440dd984ecbef02712a4d9",
+    "transformers": "ea76faffb06f1a199a8d229af7ce819733399b3c6dddad3a827f53b017f6b6b6"
+  },
+  "versions": {
+    "Pillow": "12.0.0",
+    "accelerate": "1.13.0",
+    "huggingface-hub": "1.33.0",
+    "numpy": "2.3.5",
+    "nvidia-cuda-runtime-cu12": "12.6.77",
+    "regex": "2026.1.15",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.22.2",
+    "torch": "2.13.0+cu126",
+    "torchvision": "0.28.0+cu126",
+    "transformers": "5.4.0",
+    "triton": "3.7.1"
+  }
+}

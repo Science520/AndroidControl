@@ -1,0 +1,124 @@
+--- worker.py
++++ worker9.py
+@@ -1,5 +1,5 @@
+ """Leased decoder. Read only frozen token IDs, checked pixels and model files."""
+-from design import *
++from design9 import *
+ import numpy as np
+ def groups(ph,s,bound):
+     if ph=='dev':
+@@ -18,7 +18,7 @@
+     assert cfg['spec_sha256']==sha(json.dumps(spec(ph),sort_keys=True))
+     assert os.environ['CUDA_VISIBLE_DEVICES'] in [g['uuid'] for g in cfg['gpus'] if g['allowed']]
+     assert digest(J/f'{ph}.bound')==get(N/f'{ph}_tokens.json')['binding']
+-    assert get(J/f'{ph}.spec')==spec(ph)
++    assert get(jobfile(ph))==spec(ph)
+     if ph!='A':assert get(N/'gate_A.json')['pass']
+     if ph.startswith('B'):assert get(N/'gate_dev.json')['pass']
+ def run(ph,s):
+@@ -83,6 +83,11 @@
+         mask=torch.tensor([[0]*(width-x['tokens'])+[1]*x['tokens'] for x in group],device='cuda')
+         batch=dict(input_ids=ids,attention_mask=mask,image_grid_thw=torch.tensor([x['grid'] for x in group],device='cuda'),
+                    pixel_values=torch.cat([pix[x['index']] for x in group]).to('cuda'))
++        if nine:
++            # Match the image positions returned by the pinned processor, including left padding.
++            mm=proc.create_mm_token_type_ids(ids.tolist())
++            batch['mm_token_type_ids']=torch.tensor(mm,dtype=torch.int32,device='cuda')
++            assert torch.equal(batch['mm_token_type_ids'].bool(),ids==model.config.image_token_id)
+         torch.cuda.synchronize()
+         begin=time.monotonic()
+         out=model.generate(**batch,**DECODE,pad_token_id=pad)
+--- audit_gpu.py
++++ audit_gpu9.py
+@@ -1,9 +1,9 @@
+ """Release evidence independent from scoring."""
+-from design import *
++from design9 import *
+ from monitor import inspect,records
+ def check(ph,after):
+     a=J/ph
+-    assert get(J/f'{ph}.spec')==spec(ph)
++    assert get(jobfile(ph))==spec(ph)
+     if ph!='A':
+         assert get(N/'gate_A.json')['pass'] and digest(N/'gate_A.json')==get(N/'gate_A_digest.json')['sha256']
+     if ph.startswith('B'):
+--- launch.sh
++++ launch9.sh
+@@ -11,7 +11,7 @@
+ D=$E/$R/reassessment_20261215
+ PY=experiments/remote_a100/runtime/review-env/bin/python
+ ph=$1
+-case "$ph" in A|dev|B3|B9) ;; *) exit 2;; esac
++case "$ph" in dev|B9) ;; *) exit 2;; esac
+ test "$2" = "$ph"
+ for item in SELECTIVE_FAKE_DIR SELECTIVE_FAST SELECTIVE_GRACE PYTHONOPTIMIZE CUDA_VISIBLE_DEVICES NVIDIA_VISIBLE_DEVICES GUI_GPU_LEASE; do
+     if [[ -v $item ]]; then echo "unexpected $item"; exit 2; fi
+@@ -25,12 +25,12 @@
+ if [[ "$ph" != A ]]; then sha256sum --quiet -c "$A/$ph.sha256"; fi
+ python -B -c "import sys;sys.path.insert(0,'$A');from design import check_old;check_old()"
+ "$PY" -Bu "$D/preflight.py" > "$a/before.log" 2>&1
+-python -Bu "$A/audit_gpu.py" "$ph" pre
++python -Bu "$A/audit_gpu9.py" "$ph" pre
+ lease=experiments/gui_factory/leases/transfer-"$ph"-"$(date -u +%Y%m%dT%H%M%SZ)"-$$
+ printf 'v5 lease %s\n' "$lease"
+ echo "$lease" > "$a/lease"
+ set +e
+-"$PY" -Bu "$V/selective.py" run --directory "$lease" "$J/$ph.spec"
++"$PY" -Bu "$V/selective.py" run --directory "$lease" "$J/$ph.mm.spec"
+ rc=$?
+ echo "$rc" > "$a/v5.exit"
+ set -e
+@@ -38,6 +38,6 @@
+ "$PY" -Bu "$D/preflight.py" > "$a/after.log" 2>&1
+ "$PY" -Bu "$V/selective.py" verify "$lease" > "$a/fresh.json"
+ python -Bu "$N/snapshot.py" > "$a/after.json"
+-python -Bu "$A/audit_gpu.py" "$ph" post
++python -Bu "$A/audit_gpu9.py" "$ph" post
+ test "$rc" = 0
+ date -u
+--- stats.py
++++ stats9.py
+@@ -1,5 +1,5 @@
+ """Frozen paired inference. Operate on an entire verified cohort only."""
+-from design import *
++from design9 import *
+ from worker import groups
+ from score import align
+ import numpy as np
+@@ -66,7 +66,7 @@
+                 v=q[r['id'],s,native]
+                 assert v['sha']==r['sha'] and v['text_hash']==sha(r['text'])
+     return q,dict(outputs=hashes,rows=len(allout),gpu=digest(N/f'{ph}_gpu.json'),binding=digest(J/f'{ph}.bound'),
+-                  requests=digest(J/f'{c}.req'),gold=digest(J/f'{c}.gold'),spec=digest(J/f'{ph}.spec'))
++                  requests=digest(J/f'{c}.req'),gold=digest(J/f'{c}.gold'),spec=digest(jobfile(ph)))
+ def draws(n):
+     return np.random.default_rng(20261216).integers(0,n,size=(10000,n))
+ def estimate(x,idx):
+--- development.py
++++ development9.py
+@@ -1,4 +1,4 @@
+-from stats import *
++from stats9 import *
+ def dev_gate(valid_u,valid_f,clicks,apps,peak,clean):
+     return dict(valid_U2=valid_u>=114,valid_flag=valid_f>=114,reference_clicks=clicks*100>=30*79,
+                 named_launches=apps>=5,headroom=peak<=.8*40*1024,no_oom=clean)
+--- recheck.py
++++ recheck9.py
+@@ -1,6 +1,6 @@
+ """Additional CPU audit on completed phases. Never open predictions of an incomplete cohort."""
+ from design import *
+-from stats import validated
++from stats9 import validated
+ import numpy as np
+ def recheck(ph):
+     assert os.getenv('CUDA_VISIBLE_DEVICES')==''
+@@ -11,7 +11,8 @@
+     is3=ph in ('A','B3')
+     base=BASE if is3 else BASE9
+     tok=AutoTokenizer.from_pretrained(base,local_files_only=True)
+-    eos=GenerationConfig.from_pretrained(base,local_files_only=True).eos_token_id
++    from transformers import AutoConfig
++    eos=AutoConfig.from_pretrained(base,local_files_only=True).text_config.eos_token_id
+     stops=set(eos if type(eos)==list else [eos])
+     q,proof=validated(ph)
+     assert proof=={k:v for k,v in get(N/('gate_dev.json' if ph=='dev' else ph+'_scores.json'))['proof'].items() if k in proof}
