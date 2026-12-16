@@ -1,0 +1,53 @@
+{
+  "full_minus_r": {
+    "ci": [
+      7.45529,
+      13.87933
+    ],
+    "defined_draws": 10000,
+    "episodes": 130,
+    "per_seed": [
+      13.38156,
+      10.30741,
+      8.4991
+    ],
+    "pp": 10.72936,
+    "seed_steps": 1659,
+    "states": 553,
+    "sum": 178
+  },
+  "full_minus_u": {
+    "ci": [
+      10.33587,
+      17.26292
+    ],
+    "defined_draws": 10000,
+    "episodes": 130,
+    "per_seed": [
+      16.27486,
+      12.83906,
+      12.4774
+    ],
+    "pp": 13.86377,
+    "seed_steps": 1659,
+    "states": 553,
+    "sum": 230
+  },
+  "r_minus_u": {
+    "ci": [
+      1.60365,
+      4.77878
+    ],
+    "defined_draws": 10000,
+    "episodes": 130,
+    "per_seed": [
+      2.89331,
+      2.53165,
+      3.9783
+    ],
+    "pp": 3.13442,
+    "seed_steps": 1659,
+    "states": 553,
+    "sum": 52
+  }
+}

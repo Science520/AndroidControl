@@ -1,0 +1,191 @@
+{
+  "Full-R": {
+    "agreement_delta": {
+      "ci": [
+        7.45529,
+        13.87933
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        13.38156,
+        10.30741,
+        8.4991
+      ],
+      "pp": 10.72936,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 178
+    },
+    "both_correct": 740,
+    "both_wrong": 531,
+    "fraction_of_baseline_matches_retained": 0.8757396449704142,
+    "gains": 283,
+    "gains_by_gold": {
+      "back": 5,
+      "click": 164,
+      "scroll": 36,
+      "type": 27,
+      "wait": 51
+    },
+    "gains_by_transition": {
+      "back -> click": 62,
+      "back -> scroll": 13,
+      "back -> type": 2,
+      "back -> wait": 9,
+      "click -> back": 4,
+      "click -> click": 78,
+      "click -> scroll": 10,
+      "click -> type": 18,
+      "click -> wait": 29,
+      "invalid -> click": 1,
+      "open_app -> click": 6,
+      "open_app -> wait": 12,
+      "scroll -> back": 1,
+      "scroll -> click": 14,
+      "scroll -> scroll": 13,
+      "scroll -> wait": 1,
+      "type -> type": 7,
+      "wait -> click": 3
+    },
+    "losses": 105,
+    "losses_by_gold": {
+      "back": 9,
+      "click": 84,
+      "scroll": 11,
+      "type": 1
+    },
+    "losses_by_transition": {
+      "back -> click": 1,
+      "back -> scroll": 7,
+      "back -> wait": 1,
+      "click -> back": 5,
+      "click -> click": 43,
+      "click -> scroll": 12,
+      "click -> type": 4,
+      "click -> wait": 20,
+      "scroll -> back": 4,
+      "scroll -> click": 2,
+      "scroll -> wait": 5,
+      "type -> click": 1
+    },
+    "type_changes": 395
+  },
+  "Full-U": {
+    "agreement_delta": {
+      "ci": [
+        10.33587,
+        17.26292
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        16.27486,
+        12.83906,
+        12.4774
+      ],
+      "pp": 13.86377,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 230
+    },
+    "both_correct": 692,
+    "both_wrong": 535,
+    "fraction_of_baseline_matches_retained": 0.8726355611601513,
+    "gains": 331,
+    "gains_by_gold": {
+      "back": 2,
+      "click": 184,
+      "scroll": 56,
+      "type": 34,
+      "wait": 55
+    },
+    "gains_by_transition": {
+      "back -> click": 85,
+      "back -> scroll": 31,
+      "back -> type": 4,
+      "back -> wait": 12,
+      "click -> back": 2,
+      "click -> click": 69,
+      "click -> scroll": 12,
+      "click -> type": 19,
+      "click -> wait": 29,
+      "invalid -> click": 1,
+      "open_app -> click": 16,
+      "open_app -> type": 4,
+      "open_app -> wait": 13,
+      "scroll -> click": 12,
+      "scroll -> scroll": 13,
+      "scroll -> wait": 1,
+      "type -> type": 7,
+      "wait -> click": 1
+    },
+    "losses": 101,
+    "losses_by_gold": {
+      "back": 13,
+      "click": 77,
+      "scroll": 10,
+      "type": 1
+    },
+    "losses_by_transition": {
+      "back -> click": 1,
+      "back -> scroll": 11,
+      "back -> wait": 1,
+      "click -> back": 4,
+      "click -> click": 43,
+      "click -> scroll": 9,
+      "click -> type": 3,
+      "click -> wait": 18,
+      "scroll -> back": 4,
+      "scroll -> click": 2,
+      "scroll -> wait": 4,
+      "type -> click": 1
+    },
+    "type_changes": 472
+  },
+  "exploratory_by_prefix_length": {
+    "over_three": {
+      "ci": [
+        9.987,
+        21.6107
+      ],
+      "defined_draws": 10000,
+      "episodes": 64,
+      "per_seed": [
+        18.34061,
+        14.41048,
+        13.53712
+      ],
+      "pp": 15.4294,
+      "seed_steps": 687,
+      "states": 229,
+      "sum": 106
+    },
+    "up_to_three": {
+      "ci": [
+        2.95359,
+        11.77662
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        9.87654,
+        7.40741,
+        4.93827
+      ],
+      "pp": 7.40741,
+      "seed_steps": 972,
+      "states": 324,
+      "sum": 72
+    }
+  },
+  "fraction_of_Full_U_remaining": {
+    "draws": 10000,
+    "nonpositive_denominators": 0,
+    "percentile_ci": [
+      0.657653224090232,
+      0.8793986674443645
+    ],
+    "ratio": 0.7739130434782611
+  }
+}

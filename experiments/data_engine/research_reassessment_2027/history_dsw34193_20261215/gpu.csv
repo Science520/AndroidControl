@@ -1,0 +1,13 @@
+phase,first_active_after_exit_s,foreign,index,inference_zero,inference_zero_run,jobs,last_state,last_util,loading_zero,release_zero,unreserved,unreserved_min_pct,unreserved_stopped,unreserved_witness,unreserved_zero,uuid,v5_identity_context_faults,verified_after_exit_s,verified_running,witness_faults
+pilot,0.626,0,0,6,4,pilot_20261125,restored,89,73,9,5,89,0,23,0,GPU-9d2c57ef…,0,4.46,5,0
+pilot,0.94,0,1,8,7,pilot_20261126,restored,90,70,1,3,88,0,9,0,GPU-03872b04…,0,4.438,3,0
+pilot,1.163,0,2,8,7,pilot_20261127,restored,89,67,12,5,87,0,23,0,GPU-8fcec188…,0,4.329,5,0
+pilot,,0,3,0,0,,holder_running,88,0,0,197,80,0,1011,0,GPU-19330757…,0,,197,0
+full,0.36,0,0,0,0,full_20261125,restored,90,11,0,4,90,0,11,0,GPU-9d2c57ef…,0,4.49,4,0
+full,0.867,0,1,0,0,full_20261126,restored,91,8,0,4,88,0,10,0,GPU-03872b04…,0,4.343,4,0
+full,0.412,0,2,0,0,full_20261127,restored,89,7,1,7,74,0,25,0,GPU-8fcec188…,0,4.469,7,0
+full,,0,3,0,0,,holder_running,88,0,0,96,72,0,485,0,GPU-19330757…,0,,96,0
+confirm,1.247,0,0,0,0,confirm_20261125,restored,88,14,1,33,87,0,166,0,GPU-9d2c57ef…,0,4.436,33,0
+confirm,1.162,0,1,0,0,confirm_20261126,restored,91,11,2,3,91,0,9,0,GPU-03872b04…,0,4.316,3,0
+confirm,0.807,0,2,0,0,confirm_20261127,restored,88,10,5,33,85,0,168,0,GPU-8fcec188…,0,4.378,33,0
+confirm,,0,3,0,0,,holder_running,90,0,0,1579,69,0,8128,0,GPU-19330757…,0,,1579,0

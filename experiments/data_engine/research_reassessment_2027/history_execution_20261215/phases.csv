@@ -1,0 +1,4 @@
+phase,requests_per_seed,planned,generated,status,lease,suspensions,restoration,scores,seconds,peak_mib
+pilot,1106,3318,0,device identity mismatch,none,0,not applicable,unavailable,NA,NA
+full,553,1659,0,no valid pilot,none,0,not applicable,unavailable,NA,NA
+confirm,10000,30000,0,no pilot estimate or completed Full,none,0,not applicable,unavailable,NA,NA

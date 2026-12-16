@@ -1,0 +1,246 @@
+{
+  "flag-D": {
+    "agreement_delta": {
+      "ci": [
+        -1.16667,
+        1.13333
+      ],
+      "defined_draws": 10000,
+      "episodes": 1000,
+      "per_seed": [
+        -0.5,
+        0.1,
+        0.3
+      ],
+      "pp": -0.03333,
+      "seed_steps": 3000,
+      "states": 1000,
+      "sum": -1
+    },
+    "both_correct": 1480,
+    "both_wrong": 1311,
+    "fraction_of_baseline_matches_retained": 0.9337539432176656,
+    "gains": 104,
+    "gains_by_gold": {
+      "back": 1,
+      "click": 48,
+      "scroll": 44,
+      "type": 4,
+      "wait": 7
+    },
+    "gains_by_transition": {
+      "back -> click": 4,
+      "back -> scroll": 22,
+      "back -> wait": 2,
+      "click -> back": 1,
+      "click -> click": 42,
+      "click -> scroll": 22,
+      "click -> wait": 3,
+      "open_app -> click": 1,
+      "open_app -> wait": 1,
+      "scroll -> wait": 1,
+      "type -> click": 1,
+      "type -> type": 4
+    },
+    "losses": 105,
+    "losses_by_gold": {
+      "back": 4,
+      "click": 93,
+      "scroll": 1,
+      "type": 6,
+      "wait": 1
+    },
+    "losses_by_transition": {
+      "back -> click": 2,
+      "back -> scroll": 2,
+      "click -> back": 8,
+      "click -> click": 45,
+      "click -> scroll": 34,
+      "click -> type": 3,
+      "click -> wait": 3,
+      "scroll -> scroll": 1,
+      "type -> click": 2,
+      "type -> type": 4,
+      "wait -> scroll": 1
+    },
+    "type_changes": 228
+  },
+  "flag-N": {
+    "agreement_delta": {
+      "ci": [
+        11.0,
+        15.16667
+      ],
+      "defined_draws": 10000,
+      "episodes": 1000,
+      "per_seed": [
+        11.3,
+        14.3,
+        13.7
+      ],
+      "pp": 13.1,
+      "seed_steps": 3000,
+      "states": 1000,
+      "sum": 393
+    },
+    "both_correct": 1123,
+    "both_wrong": 1348,
+    "fraction_of_baseline_matches_retained": 0.9429051217464316,
+    "gains": 461,
+    "gains_by_gold": {
+      "back": 8,
+      "click": 252,
+      "scroll": 70,
+      "type": 73,
+      "wait": 58
+    },
+    "gains_by_transition": {
+      "back -> click": 37,
+      "back -> scroll": 46,
+      "back -> wait": 8,
+      "click -> click": 26,
+      "click -> scroll": 15,
+      "click -> type": 4,
+      "click -> wait": 10,
+      "invalid -> click": 1,
+      "open_app -> back": 8,
+      "open_app -> click": 187,
+      "open_app -> scroll": 9,
+      "open_app -> type": 69,
+      "open_app -> wait": 34,
+      "scroll -> click": 1,
+      "scroll -> wait": 6
+    },
+    "losses": 68,
+    "losses_by_gold": {
+      "back": 11,
+      "click": 57
+    },
+    "losses_by_transition": {
+      "back -> click": 5,
+      "back -> scroll": 6,
+      "click -> back": 4,
+      "click -> click": 28,
+      "click -> scroll": 21,
+      "click -> type": 2,
+      "click -> wait": 2
+    },
+    "type_changes": 917
+  },
+  "flag-U": {
+    "agreement_delta": {
+      "ci": [
+        1.76667,
+        3.53333
+      ],
+      "defined_draws": 10000,
+      "episodes": 1000,
+      "per_seed": [
+        3.1,
+        1.7,
+        3.1
+      ],
+      "pp": 2.63333,
+      "seed_steps": 3000,
+      "states": 1000,
+      "sum": 79
+    },
+    "both_correct": 1473,
+    "both_wrong": 1384,
+    "fraction_of_baseline_matches_retained": 0.9787375415282392,
+    "gains": 111,
+    "gains_by_gold": {
+      "back": 3,
+      "click": 83,
+      "scroll": 14,
+      "type": 4,
+      "wait": 7
+    },
+    "gains_by_transition": {
+      "back -> click": 27,
+      "back -> scroll": 11,
+      "back -> wait": 1,
+      "click -> click": 31,
+      "click -> scroll": 3,
+      "click -> type": 2,
+      "open_app -> back": 3,
+      "open_app -> click": 9,
+      "open_app -> wait": 3,
+      "scroll -> click": 15,
+      "scroll -> wait": 3,
+      "type -> click": 1,
+      "type -> type": 2
+    },
+    "losses": 32,
+    "losses_by_gold": {
+      "back": 4,
+      "click": 19,
+      "scroll": 9
+    },
+    "losses_by_transition": {
+      "back -> click": 3,
+      "back -> scroll": 1,
+      "click -> click": 15,
+      "click -> wait": 4,
+      "scroll -> click": 9
+    },
+    "type_changes": 215
+  },
+  "flag-U2": {
+    "agreement_delta": {
+      "ci": [
+        -0.43333,
+        0.43333
+      ],
+      "defined_draws": 10000,
+      "episodes": 1000,
+      "per_seed": [
+        -0.5,
+        0.1,
+        0.4
+      ],
+      "pp": 0.0,
+      "seed_steps": 3000,
+      "states": 1000,
+      "sum": 0
+    },
+    "both_correct": 1562,
+    "both_wrong": 1394,
+    "fraction_of_baseline_matches_retained": 0.9861111111111112,
+    "gains": 22,
+    "gains_by_gold": {
+      "back": 1,
+      "click": 11,
+      "scroll": 4,
+      "type": 2,
+      "wait": 4
+    },
+    "gains_by_transition": {
+      "back -> click": 4,
+      "back -> scroll": 3,
+      "click -> click": 4,
+      "click -> scroll": 1,
+      "click -> wait": 1,
+      "open_app -> back": 1,
+      "open_app -> click": 2,
+      "open_app -> wait": 1,
+      "scroll -> click": 1,
+      "scroll -> wait": 2,
+      "type -> type": 2
+    },
+    "losses": 22,
+    "losses_by_gold": {
+      "click": 19,
+      "scroll": 3
+    },
+    "losses_by_transition": {
+      "click -> back": 3,
+      "click -> click": 14,
+      "click -> scroll": 1,
+      "click -> wait": 1,
+      "scroll -> back": 2,
+      "scroll -> click": 1
+    },
+    "type_changes": 63
+  }
+}

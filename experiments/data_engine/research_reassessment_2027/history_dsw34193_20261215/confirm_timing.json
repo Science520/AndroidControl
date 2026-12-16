@@ -1,0 +1,38 @@
+[
+  {
+    "allocated_peak_mib": 7754.88,
+    "device_peak_mib": 8934,
+    "generation_s": 7055.51,
+    "gpu": 0,
+    "mean_utilization": 38.8,
+    "p50_s": 0.8417,
+    "p95_s": 0.9683,
+    "predictions": 10000,
+    "runtime_s": 7959.4,
+    "seed": 20261125
+  },
+  {
+    "allocated_peak_mib": 7754.88,
+    "device_peak_mib": 8934,
+    "generation_s": 7246.14,
+    "gpu": 1,
+    "mean_utilization": 37.8,
+    "p50_s": 0.8551,
+    "p95_s": 0.9997,
+    "predictions": 10000,
+    "runtime_s": 8117.2,
+    "seed": 20261126
+  },
+  {
+    "allocated_peak_mib": 7754.88,
+    "device_peak_mib": 8934,
+    "generation_s": 7047.71,
+    "gpu": 2,
+    "mean_utilization": 38.4,
+    "p50_s": 0.8446,
+    "p95_s": 0.968,
+    "predictions": 10000,
+    "runtime_s": 7958.6,
+    "seed": 20261127
+  }
+]

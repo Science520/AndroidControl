@@ -1,0 +1,190 @@
+{
+  "after": "R",
+  "back": {
+    "after": {
+      "ci": [
+        7.03482,
+        17.42567
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        15.55154,
+        11.57324,
+        8.13743
+      ],
+      "pp": 11.75407,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 195
+    },
+    "before": {
+      "ci": [
+        10.76919,
+        23.2572
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        21.51899,
+        15.00904,
+        13.92405
+      ],
+      "pp": 16.81736,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 279
+    },
+    "change": {
+      "ci": [
+        -8.12632,
+        -2.41353
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        -5.96745,
+        -3.4358,
+        -5.78662
+      ],
+      "pp": -5.06329,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": -84
+    }
+  },
+  "before": "U",
+  "gold_back_agreement_delta": {
+    "ci": [
+      -41.66667,
+      0.0
+    ],
+    "defined_draws": 9998,
+    "episodes": 7,
+    "per_seed": [
+      -16.66667,
+      -16.66667,
+      -25.0
+    ],
+    "pp": -19.44444,
+    "seed_steps": 36,
+    "states": 12,
+    "sum": -7
+  },
+  "launch": {
+    "after": {
+      "ci": [
+        0.4093,
+        3.27872
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        1.80832,
+        1.44665,
+        1.80832
+      ],
+      "pp": 1.68776,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 28
+    },
+    "before": {
+      "ci": [
+        1.0889,
+        4.88403
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        2.89331,
+        2.89331,
+        2.71248
+      ],
+      "pp": 2.83303,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 47
+    },
+    "change": {
+      "ci": [
+        -2.03837,
+        -0.39289
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        -1.08499,
+        -1.44665,
+        -0.90416
+      ],
+      "pp": -1.14527,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": -19
+    }
+  },
+  "launch_pairs": {
+    "gains": 9,
+    "losses": 0,
+    "net": {
+      "ci": [
+        0.05757,
+        1.23229
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        0.5425,
+        0.72333,
+        0.36166
+      ],
+      "pp": 0.5425,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 9
+    }
+  },
+  "nonlaunch_back_pairs": {
+    "gains": 46,
+    "losses": 8,
+    "net": {
+      "ci": [
+        0.94651,
+        3.82704
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        2.71248,
+        1.98915,
+        2.16998
+      ],
+      "pp": 2.29054,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 38
+    }
+  },
+  "remainder": {
+    "gains": 18,
+    "losses": 13,
+    "net": {
+      "ci": [
+        -0.29241,
+        0.92992
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        -0.36166,
+        -0.18083,
+        1.44665
+      ],
+      "pp": 0.30139,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 5
+    }
+  }
+}

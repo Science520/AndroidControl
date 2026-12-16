@@ -1,0 +1,5 @@
+index,registered,observed,jobs,samples,min_pct,median_pct,max_pct,zeros,telemetry_gaps,registered_worker_verified,context_mib,final_worker,restoration
+0,GPU-85ad0f3d…,GPU-9d2c57ef…,0,13,69,77,78,0,0,0,73578,registered worker not visible,no suspension or lease
+1,GPU-2c2a579c…,GPU-03872b04…,0,13,67,78,78,0,0,0,73578,registered worker not visible,no suspension or lease
+2,GPU-f88cf351…,GPU-8fcec188…,0,13,68,78,78,0,0,0,73578,registered worker not visible,no suspension or lease
+3,GPU-ba0fee6a…,GPU-19330757…,0,13,68,75,79,0,0,0,73578,registered worker not visible,no suspension or lease

@@ -1,0 +1,64 @@
+{
+  "begin": "2026-12-15T15:26:51.393+00:00",
+  "end": "2026-12-15T18:10:14.687+00:00",
+  "count": 9798,
+  "max_sample_gap_s": 2.132,
+  "max_heartbeat_age_s": 5.01,
+  "transition_count": 61,
+  "gate": "2026-12-15T15:53:07.723+00:00",
+  "cards": [
+    {
+      "index": 0,
+      "free": 374,
+      "free_min": 75,
+      "transition_zero": 0,
+      "zero_free": 0,
+      "zero_total": 114,
+      "longest_zero_samples": 73
+    },
+    {
+      "index": 1,
+      "free": 202,
+      "free_min": 73,
+      "transition_zero": 0,
+      "zero_free": 0,
+      "zero_total": 100,
+      "longest_zero_samples": 70
+    },
+    {
+      "index": 2,
+      "free": 390,
+      "free_min": 74,
+      "transition_zero": 0,
+      "zero_free": 0,
+      "zero_total": 110,
+      "longest_zero_samples": 67
+    },
+    {
+      "index": 3,
+      "free": 9798,
+      "free_min": 69,
+      "transition_zero": 0,
+      "zero_free": 0,
+      "zero_total": 0,
+      "longest_zero_samples": 0
+    }
+  ],
+  "phases": {
+    "pilot": {
+      "checks_passed": 27,
+      "validated": "2026-12-15T15:44:39.368+00:00",
+      "jobs": 3
+    },
+    "full": {
+      "checks_passed": 25,
+      "validated": "2026-12-15T15:53:07.665+00:00",
+      "jobs": 3
+    },
+    "confirm": {
+      "checks_passed": 25,
+      "validated": "2026-12-15T18:09:45.471+00:00",
+      "jobs": 3
+    }
+  }
+}

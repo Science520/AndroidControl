@@ -1,0 +1,1376 @@
+{
+  "groups": {
+    "interrupted": {
+      "cells": {
+        "D": {
+          "accuracy": {
+            "ci": [
+              44.83983,
+              56.45712
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              47.92043,
+              51.89873,
+              52.07957
+            ],
+            "pp": 50.63291,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 840
+          },
+          "invalid": {
+            "ci": [
+              0.0,
+              0.40793
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.18083,
+              0.36166,
+              0.0
+            ],
+            "pp": 0.18083,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 3
+          },
+          "launch": {
+            "ci": [
+              0.3121,
+              3.06181
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              1.26582,
+              1.44665,
+              1.80832
+            ],
+            "pp": 1.50693,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 25
+          },
+          "other_errors": {
+            "ci": [
+              41.65113,
+              53.26342
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              50.45208,
+              45.93128,
+              45.75045
+            ],
+            "pp": 47.37794,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 786
+          },
+          "suppressed_gold_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wait": {
+            "ci": [
+              2.38095,
+              6.0495
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              3.9783,
+              4.15913,
+              4.15913
+            ],
+            "pp": 4.09885,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 68
+          },
+          "wrong_click": {
+            "ci": [
+              25.38065,
+              35.01249
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              31.10307,
+              29.65642,
+              29.11392
+            ],
+            "pp": 29.95781,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 497
+          },
+          "wrong_launch": {
+            "ci": [
+              0.3121,
+              3.06181
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              1.26582,
+              1.44665,
+              1.80832
+            ],
+            "pp": 1.50693,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 25
+          },
+          "wrong_wait": {
+            "ci": [
+              0.0,
+              0.7589
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.18083,
+              0.36166,
+              0.36166
+            ],
+            "pp": 0.30139,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 5
+          }
+        },
+        "Full": {
+          "accuracy": {
+            "ci": [
+              57.10123,
+              66.004
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              61.66365,
+              61.84448,
+              61.48282
+            ],
+            "pp": 61.66365,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 1023
+          },
+          "invalid": {
+            "ci": [
+              0.0,
+              0.31328
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.36166,
+              0.0,
+              0.0
+            ],
+            "pp": 0.12055,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 2
+          },
+          "launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "other_errors": {
+            "ci": [
+              29.76844,
+              39.18131
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              34.53888,
+              33.99638,
+              34.53888
+            ],
+            "pp": 34.35805,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 570
+          },
+          "suppressed_gold_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wait": {
+            "ci": [
+              8.08066,
+              14.17282
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              10.30741,
+              11.39241,
+              11.21157
+            ],
+            "pp": 10.97046,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 182
+          },
+          "wrong_click": {
+            "ci": [
+              17.3771,
+              26.3125
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              23.14647,
+              21.51899,
+              20.25316
+            ],
+            "pp": 21.63954,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 359
+          },
+          "wrong_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wrong_wait": {
+            "ci": [
+              2.34833,
+              5.58694
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              3.4358,
+              4.15913,
+              3.9783
+            ],
+            "pp": 3.85775,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 64
+          }
+        },
+        "I2": {
+          "accuracy": {
+            "ci": [
+              57.27857,
+              66.66667
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              62.56781,
+              62.02532,
+              61.48282
+            ],
+            "pp": 62.02532,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 1029
+          },
+          "invalid": {
+            "ci": [
+              0.0,
+              0.19569
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.18083,
+              0.0,
+              0.0
+            ],
+            "pp": 0.06028,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 1
+          },
+          "launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "other_errors": {
+            "ci": [
+              29.91755,
+              39.25601
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              34.35805,
+              34.35805,
+              34.71971
+            ],
+            "pp": 34.4786,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 572
+          },
+          "suppressed_gold_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wait": {
+            "ci": [
+              7.53258,
+              13.01592
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              9.22242,
+              10.84991,
+              10.30741
+            ],
+            "pp": 10.12658,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 168
+          },
+          "wrong_click": {
+            "ci": [
+              18.41446,
+              26.64265
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              24.05063,
+              22.24231,
+              20.79566
+            ],
+            "pp": 22.36287,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 371
+          },
+          "wrong_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wrong_wait": {
+            "ci": [
+              2.11638,
+              4.93607
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              2.89331,
+              3.61664,
+              3.79747
+            ],
+            "pp": 3.4358,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 57
+          }
+        },
+        "N": {
+          "accuracy": {
+            "ci": [
+              25.38256,
+              37.39929
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              32.54973,
+              29.47559,
+              31.46474
+            ],
+            "pp": 31.16335,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 517
+          },
+          "invalid": {
+            "ci": [
+              0.0,
+              0.39841
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.18083,
+              0.18083
+            ],
+            "pp": 0.12055,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 2
+          },
+          "launch": {
+            "ci": [
+              24.12885,
+              40.14898
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              27.66727,
+              36.52803,
+              32.3689
+            ],
+            "pp": 32.18807,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 534
+          },
+          "other_errors": {
+            "ci": [
+              30.59356,
+              42.45349
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              39.60217,
+              33.63472,
+              35.8047
+            ],
+            "pp": 36.3472,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 603
+          },
+          "suppressed_gold_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wait": {
+            "ci": [
+              0.89766,
+              3.39184
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              2.35081,
+              1.80832,
+              1.98915
+            ],
+            "pp": 2.04943,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 34
+          },
+          "wrong_click": {
+            "ci": [
+              16.33216,
+              25.61347
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              22.06148,
+              20.61483,
+              19.34901
+            ],
+            "pp": 20.67511,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 343
+          },
+          "wrong_launch": {
+            "ci": [
+              24.12885,
+              40.14898
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              27.66727,
+              36.52803,
+              32.3689
+            ],
+            "pp": 32.18807,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 534
+          },
+          "wrong_wait": {
+            "ci": [
+              0.0,
+              0.58597
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.18083,
+              0.18083,
+              0.18083
+            ],
+            "pp": 0.18083,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 3
+          }
+        },
+        "R": {
+          "accuracy": {
+            "ci": [
+              45.15456,
+              56.66715
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              48.2821,
+              51.53707,
+              52.98373
+            ],
+            "pp": 50.9343,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 845
+          },
+          "invalid": {
+            "ci": [
+              0.0,
+              0.31212
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.18083,
+              0.18083,
+              0.0
+            ],
+            "pp": 0.12055,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 2
+          },
+          "launch": {
+            "ci": [
+              0.4093,
+              3.27872
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              1.80832,
+              1.44665,
+              1.80832
+            ],
+            "pp": 1.68776,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 28
+          },
+          "other_errors": {
+            "ci": [
+              41.15308,
+              52.61189
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              49.36709,
+              46.29295,
+              44.66546
+            ],
+            "pp": 46.77517,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 776
+          },
+          "suppressed_gold_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wait": {
+            "ci": [
+              2.71385,
+              6.57373
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              4.33996,
+              4.5208,
+              4.70163
+            ],
+            "pp": 4.5208,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 75
+          },
+          "wrong_click": {
+            "ci": [
+              21.95718,
+              31.35205
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              28.20976,
+              26.94394,
+              24.05063
+            ],
+            "pp": 26.40145,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 438
+          },
+          "wrong_launch": {
+            "ci": [
+              0.4093,
+              3.27872
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              1.80832,
+              1.44665,
+              1.80832
+            ],
+            "pp": 1.68776,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 28
+          },
+          "wrong_wait": {
+            "ci": [
+              0.10036,
+              1.01181
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.36166,
+              0.5425,
+              0.5425
+            ],
+            "pp": 0.48222,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 8
+          }
+        },
+        "U": {
+          "accuracy": {
+            "ci": [
+              41.93342,
+              53.76365
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              45.38879,
+              49.00542,
+              49.00542
+            ],
+            "pp": 47.79988,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 793
+          },
+          "invalid": {
+            "ci": [
+              0.0,
+              0.31212
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.18083,
+              0.18083,
+              0.0
+            ],
+            "pp": 0.12055,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 2
+          },
+          "launch": {
+            "ci": [
+              1.0889,
+              4.88403
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              2.89331,
+              2.89331,
+              2.71248
+            ],
+            "pp": 2.83303,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 47
+          },
+          "other_errors": {
+            "ci": [
+              42.98371,
+              54.77066
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              51.17541,
+              47.7396,
+              47.7396
+            ],
+            "pp": 48.88487,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 811
+          },
+          "suppressed_gold_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wait": {
+            "ci": [
+              2.47372,
+              6.05537
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              4.15913,
+              3.9783,
+              4.33996
+            ],
+            "pp": 4.15913,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 69
+          },
+          "wrong_click": {
+            "ci": [
+              20.52125,
+              30.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              24.95479,
+              25.67812,
+              24.4123
+            ],
+            "pp": 25.01507,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 415
+          },
+          "wrong_launch": {
+            "ci": [
+              1.0889,
+              4.88403
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              2.89331,
+              2.89331,
+              2.71248
+            ],
+            "pp": 2.83303,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 47
+          },
+          "wrong_wait": {
+            "ci": [
+              0.0,
+              0.8678
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.36166,
+              0.18083,
+              0.5425
+            ],
+            "pp": 0.36166,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 6
+          }
+        }
+      },
+      "contrasts": {
+        "Full-I2": {
+          "accuracy": {
+            "ci": [
+              -1.5426,
+              0.8304
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              -0.90416,
+              -0.18083,
+              0.0
+            ],
+            "pp": -0.36166,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": -6
+          },
+          "invalid": {
+            "ci": [
+              0.0,
+              0.19763
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.18083,
+              0.0,
+              0.0
+            ],
+            "pp": 0.06028,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 1
+          },
+          "launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "other_errors": {
+            "ci": [
+              -1.3715,
+              1.07531
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.18083,
+              -0.36166,
+              -0.18083
+            ],
+            "pp": -0.12055,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": -2
+          },
+          "suppressed_gold_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wait": {
+            "ci": [
+              -0.12797,
+              1.92984
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              1.08499,
+              0.5425,
+              0.90416
+            ],
+            "pp": 0.84388,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 14
+          },
+          "wrong_click": {
+            "ci": [
+              -2.11838,
+              0.76254
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              -0.90416,
+              -0.72333,
+              -0.5425
+            ],
+            "pp": -0.72333,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": -12
+          },
+          "wrong_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wrong_wait": {
+            "ci": [
+              -0.51546,
+              1.49945
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.5425,
+              0.5425,
+              0.18083
+            ],
+            "pp": 0.42194,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 7
+          }
+        },
+        "Full-R": {
+          "accuracy": {
+            "ci": [
+              7.45529,
+              13.87933
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              13.38156,
+              10.30741,
+              8.4991
+            ],
+            "pp": 10.72936,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 178
+          },
+          "invalid": {
+            "ci": [
+              -0.18018,
+              0.1789
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.18083,
+              -0.18083,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "launch": {
+            "ci": [
+              -3.27872,
+              -0.4093
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              -1.80832,
+              -1.44665,
+              -1.80832
+            ],
+            "pp": -1.68776,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": -28
+          },
+          "other_errors": {
+            "ci": [
+              -15.49817,
+              -9.46019
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              -14.82821,
+              -12.29656,
+              -10.12658
+            ],
+            "pp": -12.41712,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": -206
+          },
+          "suppressed_gold_launch": {
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pp": 0.0,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 0
+          },
+          "wait": {
+            "ci": [
+              4.23009,
+              9.08497
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              5.96745,
+              6.87161,
+              6.50995
+            ],
+            "pp": 6.44967,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 107
+          },
+          "wrong_click": {
+            "ci": [
+              -8.86733,
+              -0.17389
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              -5.06329,
+              -5.42495,
+              -3.79747
+            ],
+            "pp": -4.7619,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": -79
+          },
+          "wrong_launch": {
+            "ci": [
+              -3.27872,
+              -0.4093
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              -1.80832,
+              -1.44665,
+              -1.80832
+            ],
+            "pp": -1.68776,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": -28
+          },
+          "wrong_wait": {
+            "ci": [
+              1.94233,
+              5.01802
+            ],
+            "defined_draws": 10000,
+            "episodes": 130,
+            "per_seed": [
+              3.07414,
+              3.61664,
+              3.4358
+            ],
+            "pp": 3.37553,
+            "seed_steps": 1659,
+            "states": 553,
+            "sum": 56
+          }
+        }
+      }
+    }
+  },
+  "phase": "full",
+  "primary": "Full-R",
+  "primary_partition": {
+    "any_launch": {
+      "ci": [
+        0.29446,
+        2.02791
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        1.08499,
+        0.90416,
+        1.26582
+      ],
+      "pp": 1.08499,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 18
+    },
+    "both_launch": {
+      "count": 0,
+      "gains": 0,
+      "losses": 0,
+      "net": {
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 10000,
+        "episodes": 130,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pp": 0.0,
+        "seed_steps": 1659,
+        "states": 553,
+        "sum": 0
+      }
+    },
+    "enter_launch": {
+      "count": 0,
+      "gains": 0,
+      "losses": 0,
+      "net": {
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "defined_draws": 10000,
+        "episodes": 130,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pp": 0.0,
+        "seed_steps": 1659,
+        "states": 553,
+        "sum": 0
+      }
+    },
+    "exit_launch": {
+      "count": 28,
+      "gains": 18,
+      "losses": 0,
+      "net": {
+        "ci": [
+          0.29446,
+          2.02791
+        ],
+        "defined_draws": 10000,
+        "episodes": 130,
+        "per_seed": [
+          1.08499,
+          0.90416,
+          1.26582
+        ],
+        "pp": 1.08499,
+        "seed_steps": 1659,
+        "states": 553,
+        "sum": 18
+      }
+    },
+    "neither_launch": {
+      "count": 1631,
+      "gains": 265,
+      "losses": 105,
+      "net": {
+        "ci": [
+          6.57447,
+          12.64612
+        ],
+        "defined_draws": 10000,
+        "episodes": 130,
+        "per_seed": [
+          12.29656,
+          9.40325,
+          7.23327
+        ],
+        "pp": 9.64436,
+        "seed_steps": 1659,
+        "states": 553,
+        "sum": 160
+      }
+    },
+    "total": {
+      "ci": [
+        7.45529,
+        13.87933
+      ],
+      "defined_draws": 10000,
+      "episodes": 130,
+      "per_seed": [
+        13.38156,
+        10.30741,
+        8.4991
+      ],
+      "pp": 10.72936,
+      "seed_steps": 1659,
+      "states": 553,
+      "sum": 178
+    }
+  }
+}

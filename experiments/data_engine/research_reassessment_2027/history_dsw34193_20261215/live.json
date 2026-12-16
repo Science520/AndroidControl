@@ -1,0 +1,115 @@
+{
+  "watch_uuid_match": true,
+  "watch_next": "2026-12-15T19:11:27+00:00",
+  "sent": 0,
+  "delivery_errors": 0,
+  "samples": [
+    {
+      "utc": "2026-12-15T18:16:12+00:00",
+      "heartbeat_age_s": 4.98,
+      "cards": [
+        {
+          "gpu": 0,
+          "uuid": "GPU-9d2c57ef\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        },
+        {
+          "gpu": 1,
+          "uuid": "GPU-03872b04\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        },
+        {
+          "gpu": 2,
+          "uuid": "GPU-8fcec188\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        },
+        {
+          "gpu": 3,
+          "uuid": "GPU-19330757\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        }
+      ]
+    },
+    {
+      "utc": "2026-12-15T18:16:14+00:00",
+      "heartbeat_age_s": 2.12,
+      "cards": [
+        {
+          "gpu": 0,
+          "uuid": "GPU-9d2c57ef\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        },
+        {
+          "gpu": 1,
+          "uuid": "GPU-03872b04\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        },
+        {
+          "gpu": 2,
+          "uuid": "GPU-8fcec188\u2026",
+          "state": "S",
+          "util_pct": 88,
+          "context_mib": 536
+        },
+        {
+          "gpu": 3,
+          "uuid": "GPU-19330757\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        }
+      ]
+    },
+    {
+      "utc": "2026-12-15T18:16:17+00:00",
+      "heartbeat_age_s": 4.24,
+      "cards": [
+        {
+          "gpu": 0,
+          "uuid": "GPU-9d2c57ef\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        },
+        {
+          "gpu": 1,
+          "uuid": "GPU-03872b04\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        },
+        {
+          "gpu": 2,
+          "uuid": "GPU-8fcec188\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        },
+        {
+          "gpu": 3,
+          "uuid": "GPU-19330757\u2026",
+          "state": "R",
+          "util_pct": 88,
+          "context_mib": 536
+        }
+      ]
+    }
+  ],
+  "no_remaining_leases": true,
+  "supervisor_unchanged": true,
+  "all_workers_supervised": true,
+  "one_context_per_gpu": true,
+  "foreign": false
+}

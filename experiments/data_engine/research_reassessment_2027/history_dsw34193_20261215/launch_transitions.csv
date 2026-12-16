@@ -1,0 +1,29 @@
+phase,contrast,transition,pairs,gains,losses,count,states,episodes,predictions,pct_or_points,low,high,seed_20261125,seed_20261126,seed_20261127,draws
+pilot,R-U,both_launch,28,0,0,0,553,130,1659,0.0,0.0,0.0,0.0,0.0,0.0,10000
+pilot,R-U,enter_launch,0,0,0,0,553,130,1659,0.0,0.0,0.0,0.0,0.0,0.0,10000
+pilot,R-U,exit_launch,19,9,0,9,553,130,1659,0.5425,0.05757,1.23229,0.5425,0.72333,0.36166,10000
+pilot,R-U,neither_launch,1612,64,21,43,553,130,1659,2.59192,1.11808,4.15925,2.35081,1.80832,3.61664,10000
+full,Full-R,both_launch,0,0,0,0,553,130,1659,0.0,0.0,0.0,0.0,0.0,0.0,10000
+full,Full-R,enter_launch,0,0,0,0,553,130,1659,0.0,0.0,0.0,0.0,0.0,0.0,10000
+full,Full-R,exit_launch,28,18,0,18,553,130,1659,1.08499,0.29446,2.02791,1.08499,0.90416,1.26582,10000
+full,Full-R,neither_launch,1631,265,105,160,553,130,1659,9.64436,6.57447,12.64612,12.29656,9.40325,7.23327,10000
+confirm,flag-U2,both_launch,21,0,0,0,1000,1000,3000,0.0,0.0,0.0,0.0,0.0,0.0,10000
+confirm,flag-U2,enter_launch,0,0,0,0,1000,1000,3000,0.0,0.0,0.0,0.0,0.0,0.0,10000
+confirm,flag-U2,exit_launch,10,4,0,4,1000,1000,3000,0.13333,0.03333,0.26667,0.1,0.1,0.2,10000
+confirm,flag-U2,neither_launch,2969,18,22,-4,1000,1000,3000,-0.13333,-0.53333,0.26667,-0.6,0.0,0.2,10000
+confirm,flag-D (launch starts),both_launch,400,2,3,-1,296,296,888,-0.11261,-0.77519,0.4329,0.33784,-0.33784,-0.33784,10000
+confirm,flag-D (launch starts),enter_launch,42,37,0,37,296,296,888,4.16667,2.58046,5.95247,4.72973,1.68919,6.08108,10000
+confirm,flag-D (launch starts),exit_launch,14,0,10,-10,296,296,888,-1.12613,-2.00669,-0.42463,-0.67568,-1.35135,-1.35135,10000
+confirm,flag-D (launch starts),neither_launch,432,0,0,0,296,296,888,0.0,0.0,0.0,0.0,0.0,0.0,10000
+confirm,flag-N (launch starts),both_launch,442,3,1,2,296,296,888,0.22523,0.0,0.57476,0.33784,-0.33784,0.67568,10000
+confirm,flag-N (launch starts),enter_launch,0,0,0,0,296,296,888,0.0,0.0,0.0,0.0,0.0,0.0,10000
+confirm,flag-N (launch starts),exit_launch,331,0,308,-308,296,296,888,-34.68468,-39.75651,-29.82456,-32.09459,-37.5,-34.45946,10000
+confirm,flag-N (launch starts),neither_launch,115,0,0,0,296,296,888,0.0,0.0,0.0,0.0,0.0,0.0,10000
+confirm,flag-U (launch starts),both_launch,429,0,1,-1,296,296,888,-0.11261,-0.35842,0.0,0.0,-0.33784,0.0,10000
+confirm,flag-U (launch starts),enter_launch,13,9,0,9,296,296,888,1.01351,0.24152,1.93943,0.33784,1.01351,1.68919,10000
+confirm,flag-U (launch starts),exit_launch,43,0,41,-41,296,296,888,-4.61712,-6.31808,-3.00842,-3.04054,-4.05405,-6.75676,10000
+confirm,flag-U (launch starts),neither_launch,403,0,0,0,296,296,888,0.0,0.0,0.0,0.0,0.0,0.0,10000
+confirm,flag-U2 (launch starts),both_launch,436,0,0,0,296,296,888,0.0,0.0,0.0,0.0,0.0,0.0,10000
+confirm,flag-U2 (launch starts),enter_launch,6,6,0,6,296,296,888,0.67568,0.21716,1.25396,0.0,0.33784,1.68919,10000
+confirm,flag-U2 (launch starts),exit_launch,6,0,5,-5,296,296,888,-0.56306,-1.10296,-0.11534,-1.01351,-0.67568,0.0,10000
+confirm,flag-U2 (launch starts),neither_launch,440,0,0,0,296,296,888,0.0,0.0,0.0,0.0,0.0,0.0,10000
