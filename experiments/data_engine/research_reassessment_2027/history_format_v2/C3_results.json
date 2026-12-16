@@ -1,0 +1,1335 @@
+{
+  "C3": {
+    "all": {
+      "I_H-H_event": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "losses": 0,
+        "n": 1000,
+        "net": 0,
+        "pp": 0.0,
+        "seeds": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ties": 3000,
+        "wins": 0
+      },
+      "I_H-H_kind": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "losses": 0,
+        "n": 1000,
+        "net": 0,
+        "pp": 0.0,
+        "seeds": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ties": 3000,
+        "wins": 0
+      },
+      "I_T-T_event": {
+        "draws": 10000,
+        "episode_losses": 37,
+        "episode_wins": 204,
+        "hi": 8.233333333333333,
+        "lo": 5.766666666666667,
+        "losses": 48,
+        "n": 1000,
+        "net": 209,
+        "pp": 6.966666666666667,
+        "seeds": [
+          2.7,
+          11.3,
+          6.9
+        ],
+        "ties": 2695,
+        "wins": 257
+      },
+      "I_T-T_kind": {
+        "draws": 10000,
+        "episode_losses": 3,
+        "episode_wins": 371,
+        "hi": 21.633333333333333,
+        "lo": 17.966666666666665,
+        "losses": 4,
+        "n": 1000,
+        "net": 593,
+        "pp": 19.766666666666666,
+        "seeds": [
+          22.6,
+          26.4,
+          10.3
+        ],
+        "ties": 2399,
+        "wins": 597
+      },
+      "I_event": {
+        "draws": 10000,
+        "episode_losses": 37,
+        "episode_wins": 204,
+        "hi": 8.233333333333333,
+        "lo": 5.766666666666667,
+        "losses": 48,
+        "n": 1000,
+        "net": 209,
+        "pp": 6.966666666666667,
+        "seeds": [
+          2.7,
+          11.3,
+          6.9
+        ],
+        "ties": 2695,
+        "wins": 257
+      },
+      "I_kind": {
+        "draws": 10000,
+        "episode_losses": 3,
+        "episode_wins": 371,
+        "hi": 21.633333333333333,
+        "lo": 17.966666666666665,
+        "losses": 4,
+        "n": 1000,
+        "net": 593,
+        "pp": 19.766666666666666,
+        "seeds": [
+          22.6,
+          26.4,
+          10.3
+        ],
+        "ties": 2399,
+        "wins": 597
+      },
+      "Y_H-D": {
+        "draws": 10000,
+        "episode_losses": 107,
+        "episode_wins": 214,
+        "hi": 9.7,
+        "lo": 5.266666666666667,
+        "losses": 186,
+        "n": 1000,
+        "net": 224,
+        "pp": 7.466666666666667,
+        "seeds": [
+          8.9,
+          7.6,
+          5.9
+        ],
+        "ties": 2404,
+        "wins": 410
+      },
+      "Y_H-T": {
+        "draws": 10000,
+        "episode_losses": 52,
+        "episode_wins": 295,
+        "hi": 16.233333333333334,
+        "lo": 12.233333333333333,
+        "losses": 90,
+        "n": 1000,
+        "net": 426,
+        "pp": 14.2,
+        "seeds": [
+          16.7,
+          20.4,
+          5.5
+        ],
+        "ties": 2394,
+        "wins": 516
+      },
+      "Y_H_event-H": {
+        "draws": 10000,
+        "episode_losses": 40,
+        "episode_wins": 44,
+        "hi": 0.8666666666666667,
+        "lo": -0.5333333333333333,
+        "losses": 45,
+        "n": 1000,
+        "net": 5,
+        "pp": 0.16666666666666666,
+        "seeds": [
+          -0.5,
+          0.6,
+          0.4
+        ],
+        "ties": 2905,
+        "wins": 50
+      },
+      "Y_H_kind-H": {
+        "draws": 10000,
+        "episode_losses": 45,
+        "episode_wins": 55,
+        "hi": 1.4666666666666666,
+        "lo": -0.2,
+        "losses": 53,
+        "n": 1000,
+        "net": 19,
+        "pp": 0.6333333333333333,
+        "seeds": [
+          0.1,
+          0.7,
+          1.1
+        ],
+        "ties": 2875,
+        "wins": 72
+      },
+      "Y_T-D": {
+        "draws": 10000,
+        "episode_losses": 234,
+        "episode_wins": 112,
+        "hi": -4.666666666666667,
+        "lo": -8.8,
+        "losses": 389,
+        "n": 1000,
+        "net": -202,
+        "pp": -6.733333333333333,
+        "seeds": [
+          -7.8,
+          -12.8,
+          0.4
+        ],
+        "ties": 2424,
+        "wins": 187
+      },
+      "Y_T_event-D": {
+        "draws": 10000,
+        "episode_losses": 185,
+        "episode_wins": 122,
+        "hi": -1.0666666666666667,
+        "lo": -5.033333333333333,
+        "losses": 306,
+        "n": 1000,
+        "net": -92,
+        "pp": -3.066666666666667,
+        "seeds": [
+          -7.4,
+          -4.9,
+          3.1
+        ],
+        "ties": 2480,
+        "wins": 214
+      },
+      "Y_T_event-T": {
+        "draws": 10000,
+        "episode_losses": 45,
+        "episode_wins": 136,
+        "hi": 4.7,
+        "lo": 2.665833333333334,
+        "losses": 58,
+        "n": 1000,
+        "net": 110,
+        "pp": 3.6666666666666665,
+        "seeds": [
+          0.4,
+          7.9,
+          2.7
+        ],
+        "ties": 2774,
+        "wins": 168
+      },
+      "Y_T_kind-D": {
+        "draws": 10000,
+        "episode_losses": 80,
+        "episode_wins": 145,
+        "hi": 5.8,
+        "lo": 2.3333333333333335,
+        "losses": 121,
+        "n": 1000,
+        "net": 122,
+        "pp": 4.066666666666666,
+        "seeds": [
+          3.6,
+          3.7,
+          4.9
+        ],
+        "ties": 2636,
+        "wins": 243
+      },
+      "Y_T_kind-T": {
+        "draws": 10000,
+        "episode_losses": 27,
+        "episode_wins": 235,
+        "hi": 12.333333333333334,
+        "lo": 9.333333333333334,
+        "losses": 36,
+        "n": 1000,
+        "net": 324,
+        "pp": 10.8,
+        "seeds": [
+          11.4,
+          16.5,
+          4.5
+        ],
+        "ties": 2604,
+        "wins": 360
+      },
+      "action_only_event": {
+        "draws": 10000,
+        "episode_losses": 37,
+        "episode_wins": 202,
+        "hi": 8.133333333333333,
+        "lo": 5.7,
+        "losses": 48,
+        "n": 1000,
+        "net": 206,
+        "pp": 6.866666666666666,
+        "seeds": [
+          2.7,
+          11.3,
+          6.6
+        ],
+        "ties": 2698,
+        "wins": 254
+      },
+      "action_only_kind": {
+        "draws": 10000,
+        "episode_losses": 3,
+        "episode_wins": 369,
+        "hi": 21.533333333333335,
+        "lo": 17.866666666666667,
+        "losses": 4,
+        "n": 1000,
+        "net": 590,
+        "pp": 19.666666666666668,
+        "seeds": [
+          22.6,
+          26.4,
+          10.0
+        ],
+        "ties": 2402,
+        "wins": 594
+      },
+      "omission_event": {
+        "draws": 10000,
+        "episode_losses": 37,
+        "episode_wins": 202,
+        "hi": 8.133333333333333,
+        "lo": 5.7,
+        "losses": 48,
+        "n": 1000,
+        "net": 206,
+        "pp": 6.866666666666666,
+        "seeds": [
+          2.7,
+          11.3,
+          6.6
+        ],
+        "ties": 2698,
+        "wins": 254
+      },
+      "omission_kind": {
+        "draws": 10000,
+        "episode_losses": 3,
+        "episode_wins": 369,
+        "hi": 21.533333333333335,
+        "lo": 17.866666666666667,
+        "losses": 4,
+        "n": 1000,
+        "net": 590,
+        "pp": 19.666666666666668,
+        "seeds": [
+          22.6,
+          26.4,
+          10.0
+        ],
+        "ties": 2402,
+        "wins": 594
+      }
+    },
+    "arms": {
+      "D": {
+        "I": 0,
+        "I_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 0,
+          "hi": 0.0,
+          "lo": 0.0,
+          "losses": 0,
+          "n": 1000,
+          "net": 0,
+          "pp": 0.0,
+          "seeds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ties": 3000,
+          "wins": 0
+        },
+        "Y": 1575,
+        "Y_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 592,
+          "hi": 55.36666666666667,
+          "lo": 49.6,
+          "losses": 0,
+          "n": 1000,
+          "net": 1575,
+          "pp": 52.5,
+          "seeds": [
+            51.1,
+            52.5,
+            53.9
+          ],
+          "ties": 1425,
+          "wins": 1575
+        },
+        "action_only_error": 0,
+        "alias": 0,
+        "declared_type_match": 2289,
+        "event_key": 0,
+        "far": 563,
+        "kind_key": 0,
+        "n": 3000,
+        "no_arg_valid": 377,
+        "omission": 0,
+        "type_match": 2289,
+        "wrong_click": 870,
+        "wrong_launch": 33,
+        "wrong_pointer": 871,
+        "wrong_wait": 31
+      },
+      "H": {
+        "I": 0,
+        "I_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 0,
+          "hi": 0.0,
+          "lo": 0.0,
+          "losses": 0,
+          "n": 1000,
+          "net": 0,
+          "pp": 0.0,
+          "seeds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ties": 3000,
+          "wins": 0
+        },
+        "Y": 1799,
+        "Y_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 672,
+          "hi": 62.73416666666666,
+          "lo": 57.2,
+          "losses": 0,
+          "n": 1000,
+          "net": 1799,
+          "pp": 59.96666666666667,
+          "seeds": [
+            60.0,
+            60.1,
+            59.8
+          ],
+          "ties": 1201,
+          "wins": 1799
+        },
+        "action_only_error": 0,
+        "alias": 0,
+        "declared_type_match": 2387,
+        "event_key": 0,
+        "far": 460,
+        "kind_key": 0,
+        "n": 3000,
+        "no_arg_valid": 314,
+        "omission": 0,
+        "type_match": 2387,
+        "wrong_click": 658,
+        "wrong_launch": 0,
+        "wrong_pointer": 658,
+        "wrong_wait": 94
+      },
+      "H_event": {
+        "I": 0,
+        "I_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 0,
+          "hi": 0.0,
+          "lo": 0.0,
+          "losses": 0,
+          "n": 1000,
+          "net": 0,
+          "pp": 0.0,
+          "seeds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ties": 3000,
+          "wins": 0
+        },
+        "Y": 1804,
+        "Y_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 666,
+          "hi": 62.93333333333333,
+          "lo": 57.333333333333336,
+          "losses": 0,
+          "n": 1000,
+          "net": 1804,
+          "pp": 60.13333333333333,
+          "seeds": [
+            59.5,
+            60.7,
+            60.2
+          ],
+          "ties": 1196,
+          "wins": 1804
+        },
+        "action_only_error": 0,
+        "alias": 0,
+        "declared_type_match": 2399,
+        "event_key": 0,
+        "far": 461,
+        "kind_key": 0,
+        "n": 3000,
+        "no_arg_valid": 307,
+        "omission": 0,
+        "type_match": 2399,
+        "wrong_click": 654,
+        "wrong_launch": 0,
+        "wrong_pointer": 654,
+        "wrong_wait": 96
+      },
+      "H_kind": {
+        "I": 0,
+        "I_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 0,
+          "hi": 0.0,
+          "lo": 0.0,
+          "losses": 0,
+          "n": 1000,
+          "net": 0,
+          "pp": 0.0,
+          "seeds": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ties": 3000,
+          "wins": 0
+        },
+        "Y": 1818,
+        "Y_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 670,
+          "hi": 63.36749999999999,
+          "lo": 57.8,
+          "losses": 0,
+          "n": 1000,
+          "net": 1818,
+          "pp": 60.6,
+          "seeds": [
+            60.1,
+            60.8,
+            60.9
+          ],
+          "ties": 1182,
+          "wins": 1818
+        },
+        "action_only_error": 0,
+        "alias": 0,
+        "declared_type_match": 2413,
+        "event_key": 0,
+        "far": 462,
+        "kind_key": 0,
+        "n": 3000,
+        "no_arg_valid": 290,
+        "omission": 0,
+        "type_match": 2413,
+        "wrong_click": 658,
+        "wrong_launch": 1,
+        "wrong_pointer": 658,
+        "wrong_wait": 85
+      },
+      "T": {
+        "I": 684,
+        "I_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 384,
+          "hi": 24.866666666666667,
+          "lo": 20.8,
+          "losses": 0,
+          "n": 1000,
+          "net": 684,
+          "pp": 22.8,
+          "seeds": [
+            26.4,
+            31.5,
+            10.5
+          ],
+          "ties": 2316,
+          "wins": 684
+        },
+        "Y": 1373,
+        "Y_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 585,
+          "hi": 48.46666666666667,
+          "lo": 43.06666666666667,
+          "losses": 0,
+          "n": 1000,
+          "net": 1373,
+          "pp": 45.766666666666666,
+          "seeds": [
+            43.3,
+            39.7,
+            54.3
+          ],
+          "ties": 1627,
+          "wins": 1373
+        },
+        "action_only_error": 681,
+        "alias": 0,
+        "declared_type_match": 2400,
+        "event_key": 0,
+        "far": 344,
+        "kind_key": 0,
+        "n": 3000,
+        "no_arg_valid": 254,
+        "omission": 681,
+        "type_match": 1875,
+        "wrong_click": 487,
+        "wrong_launch": 0,
+        "wrong_pointer": 487,
+        "wrong_wait": 58
+      },
+      "T_event": {
+        "I": 475,
+        "I_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 296,
+          "hi": 17.566666666666666,
+          "lo": 14.199166666666667,
+          "losses": 0,
+          "n": 1000,
+          "net": 475,
+          "pp": 15.833333333333334,
+          "seeds": [
+            23.7,
+            20.2,
+            3.6
+          ],
+          "ties": 2525,
+          "wins": 475
+        },
+        "Y": 1483,
+        "Y_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 608,
+          "hi": 52.16749999999999,
+          "lo": 46.7,
+          "losses": 0,
+          "n": 1000,
+          "net": 1483,
+          "pp": 49.43333333333333,
+          "seeds": [
+            43.7,
+            47.6,
+            57.0
+          ],
+          "ties": 1517,
+          "wins": 1483
+        },
+        "action_only_error": 475,
+        "alias": 0,
+        "declared_type_match": 2422,
+        "event_key": 0,
+        "far": 363,
+        "kind_key": 0,
+        "n": 3000,
+        "no_arg_valid": 251,
+        "omission": 475,
+        "type_match": 2035,
+        "wrong_click": 514,
+        "wrong_launch": 1,
+        "wrong_pointer": 514,
+        "wrong_wait": 59
+      },
+      "T_kind": {
+        "I": 91,
+        "I_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 69,
+          "hi": 3.8,
+          "lo": 2.3333333333333335,
+          "losses": 0,
+          "n": 1000,
+          "net": 91,
+          "pp": 3.033333333333333,
+          "seeds": [
+            3.8,
+            5.1,
+            0.2
+          ],
+          "ties": 2909,
+          "wins": 91
+        },
+        "Y": 1697,
+        "Y_ci": {
+          "draws": 10000,
+          "episode_losses": 0,
+          "episode_wins": 632,
+          "hi": 59.4,
+          "lo": 53.7,
+          "losses": 0,
+          "n": 1000,
+          "net": 1697,
+          "pp": 56.56666666666667,
+          "seeds": [
+            54.7,
+            56.2,
+            58.8
+          ],
+          "ties": 1303,
+          "wins": 1697
+        },
+        "action_only_error": 91,
+        "alias": 0,
+        "declared_type_match": 2419,
+        "event_key": 0,
+        "far": 464,
+        "kind_key": 0,
+        "n": 3000,
+        "no_arg_valid": 245,
+        "omission": 91,
+        "type_match": 2350,
+        "wrong_click": 676,
+        "wrong_launch": 6,
+        "wrong_pointer": 676,
+        "wrong_wait": 62
+      }
+    },
+    "checks": {
+      "event_interaction": true,
+      "full_noninferiority": true,
+      "kind_positive": true,
+      "type_gain": true
+    },
+    "matched": {
+      "I_H-H_event": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "losses": 0,
+        "n": 1000,
+        "net": 0,
+        "pp": 0.0,
+        "seeds": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ties": 3000,
+        "wins": 0
+      },
+      "I_H-H_kind": {
+        "draws": 10000,
+        "episode_losses": 0,
+        "episode_wins": 0,
+        "hi": 0.0,
+        "lo": 0.0,
+        "losses": 0,
+        "n": 1000,
+        "net": 0,
+        "pp": 0.0,
+        "seeds": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "ties": 3000,
+        "wins": 0
+      },
+      "I_T-T_event": {
+        "draws": 10000,
+        "episode_losses": 37,
+        "episode_wins": 204,
+        "hi": 8.233333333333333,
+        "lo": 5.766666666666667,
+        "losses": 48,
+        "n": 1000,
+        "net": 209,
+        "pp": 6.966666666666667,
+        "seeds": [
+          2.7,
+          11.3,
+          6.9
+        ],
+        "ties": 2695,
+        "wins": 257
+      },
+      "I_T-T_kind": {
+        "draws": 10000,
+        "episode_losses": 3,
+        "episode_wins": 371,
+        "hi": 21.633333333333333,
+        "lo": 17.966666666666665,
+        "losses": 4,
+        "n": 1000,
+        "net": 593,
+        "pp": 19.766666666666666,
+        "seeds": [
+          22.6,
+          26.4,
+          10.3
+        ],
+        "ties": 2399,
+        "wins": 597
+      },
+      "I_event": {
+        "draws": 10000,
+        "episode_losses": 37,
+        "episode_wins": 204,
+        "hi": 8.233333333333333,
+        "lo": 5.766666666666667,
+        "losses": 48,
+        "n": 1000,
+        "net": 209,
+        "pp": 6.966666666666667,
+        "seeds": [
+          2.7,
+          11.3,
+          6.9
+        ],
+        "ties": 2695,
+        "wins": 257
+      },
+      "I_kind": {
+        "draws": 10000,
+        "episode_losses": 3,
+        "episode_wins": 371,
+        "hi": 21.633333333333333,
+        "lo": 17.966666666666665,
+        "losses": 4,
+        "n": 1000,
+        "net": 593,
+        "pp": 19.766666666666666,
+        "seeds": [
+          22.6,
+          26.4,
+          10.3
+        ],
+        "ties": 2399,
+        "wins": 597
+      },
+      "Y_H-D": {
+        "draws": 10000,
+        "episode_losses": 107,
+        "episode_wins": 214,
+        "hi": 9.7,
+        "lo": 5.266666666666667,
+        "losses": 186,
+        "n": 1000,
+        "net": 224,
+        "pp": 7.466666666666667,
+        "seeds": [
+          8.9,
+          7.6,
+          5.9
+        ],
+        "ties": 2404,
+        "wins": 410
+      },
+      "Y_H-T": {
+        "draws": 10000,
+        "episode_losses": 52,
+        "episode_wins": 295,
+        "hi": 16.233333333333334,
+        "lo": 12.233333333333333,
+        "losses": 90,
+        "n": 1000,
+        "net": 426,
+        "pp": 14.2,
+        "seeds": [
+          16.7,
+          20.4,
+          5.5
+        ],
+        "ties": 2394,
+        "wins": 516
+      },
+      "Y_H_event-H": {
+        "draws": 10000,
+        "episode_losses": 40,
+        "episode_wins": 44,
+        "hi": 0.8666666666666667,
+        "lo": -0.5333333333333333,
+        "losses": 45,
+        "n": 1000,
+        "net": 5,
+        "pp": 0.16666666666666666,
+        "seeds": [
+          -0.5,
+          0.6,
+          0.4
+        ],
+        "ties": 2905,
+        "wins": 50
+      },
+      "Y_H_kind-H": {
+        "draws": 10000,
+        "episode_losses": 45,
+        "episode_wins": 55,
+        "hi": 1.4666666666666666,
+        "lo": -0.2,
+        "losses": 53,
+        "n": 1000,
+        "net": 19,
+        "pp": 0.6333333333333333,
+        "seeds": [
+          0.1,
+          0.7,
+          1.1
+        ],
+        "ties": 2875,
+        "wins": 72
+      },
+      "Y_T-D": {
+        "draws": 10000,
+        "episode_losses": 234,
+        "episode_wins": 112,
+        "hi": -4.666666666666667,
+        "lo": -8.8,
+        "losses": 389,
+        "n": 1000,
+        "net": -202,
+        "pp": -6.733333333333333,
+        "seeds": [
+          -7.8,
+          -12.8,
+          0.4
+        ],
+        "ties": 2424,
+        "wins": 187
+      },
+      "Y_T_event-D": {
+        "draws": 10000,
+        "episode_losses": 185,
+        "episode_wins": 122,
+        "hi": -1.0666666666666667,
+        "lo": -5.033333333333333,
+        "losses": 306,
+        "n": 1000,
+        "net": -92,
+        "pp": -3.066666666666667,
+        "seeds": [
+          -7.4,
+          -4.9,
+          3.1
+        ],
+        "ties": 2480,
+        "wins": 214
+      },
+      "Y_T_event-T": {
+        "draws": 10000,
+        "episode_losses": 45,
+        "episode_wins": 136,
+        "hi": 4.7,
+        "lo": 2.665833333333334,
+        "losses": 58,
+        "n": 1000,
+        "net": 110,
+        "pp": 3.6666666666666665,
+        "seeds": [
+          0.4,
+          7.9,
+          2.7
+        ],
+        "ties": 2774,
+        "wins": 168
+      },
+      "Y_T_kind-D": {
+        "draws": 10000,
+        "episode_losses": 80,
+        "episode_wins": 145,
+        "hi": 5.8,
+        "lo": 2.3333333333333335,
+        "losses": 121,
+        "n": 1000,
+        "net": 122,
+        "pp": 4.066666666666666,
+        "seeds": [
+          3.6,
+          3.7,
+          4.9
+        ],
+        "ties": 2636,
+        "wins": 243
+      },
+      "Y_T_kind-T": {
+        "draws": 10000,
+        "episode_losses": 27,
+        "episode_wins": 235,
+        "hi": 12.333333333333334,
+        "lo": 9.333333333333334,
+        "losses": 36,
+        "n": 1000,
+        "net": 324,
+        "pp": 10.8,
+        "seeds": [
+          11.4,
+          16.5,
+          4.5
+        ],
+        "ties": 2604,
+        "wins": 360
+      },
+      "action_only_event": {
+        "draws": 10000,
+        "episode_losses": 37,
+        "episode_wins": 202,
+        "hi": 8.133333333333333,
+        "lo": 5.7,
+        "losses": 48,
+        "n": 1000,
+        "net": 206,
+        "pp": 6.866666666666666,
+        "seeds": [
+          2.7,
+          11.3,
+          6.6
+        ],
+        "ties": 2698,
+        "wins": 254
+      },
+      "action_only_kind": {
+        "draws": 10000,
+        "episode_losses": 3,
+        "episode_wins": 369,
+        "hi": 21.533333333333335,
+        "lo": 17.866666666666667,
+        "losses": 4,
+        "n": 1000,
+        "net": 590,
+        "pp": 19.666666666666668,
+        "seeds": [
+          22.6,
+          26.4,
+          10.0
+        ],
+        "ties": 2402,
+        "wins": 594
+      },
+      "omission_event": {
+        "draws": 10000,
+        "episode_losses": 37,
+        "episode_wins": 202,
+        "hi": 8.133333333333333,
+        "lo": 5.7,
+        "losses": 48,
+        "n": 1000,
+        "net": 206,
+        "pp": 6.866666666666666,
+        "seeds": [
+          2.7,
+          11.3,
+          6.6
+        ],
+        "ties": 2698,
+        "wins": 254
+      },
+      "omission_kind": {
+        "draws": 10000,
+        "episode_losses": 3,
+        "episode_wins": 369,
+        "hi": 21.533333333333335,
+        "lo": 17.866666666666667,
+        "losses": 4,
+        "n": 1000,
+        "net": 590,
+        "pp": 19.666666666666668,
+        "seeds": [
+          22.6,
+          26.4,
+          10.0
+        ],
+        "ties": 2402,
+        "wins": 594
+      }
+    },
+    "matched_n": 1000,
+    "passed": true,
+    "replay": "e8eae0e0c17cae6b211cdd62dac1890368fd505a687ffaad1ffba5daf423e044",
+    "transitions": [
+      {
+        "after": "T_event",
+        "before": "T",
+        "destination": "invalid",
+        "n": 427,
+        "source": "invalid"
+      },
+      {
+        "after": "T_event",
+        "before": "T",
+        "destination": "valid_wrong",
+        "n": 116,
+        "source": "invalid"
+      },
+      {
+        "after": "T_event",
+        "before": "T",
+        "destination": "correct",
+        "n": 141,
+        "source": "invalid"
+      },
+      {
+        "after": "T_event",
+        "before": "T",
+        "destination": "invalid",
+        "n": 16,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "T_event",
+        "before": "T",
+        "destination": "valid_wrong",
+        "n": 900,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "T_event",
+        "before": "T",
+        "destination": "correct",
+        "n": 27,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "T_event",
+        "before": "T",
+        "destination": "invalid",
+        "n": 32,
+        "source": "correct"
+      },
+      {
+        "after": "T_event",
+        "before": "T",
+        "destination": "valid_wrong",
+        "n": 26,
+        "source": "correct"
+      },
+      {
+        "after": "T_event",
+        "before": "T",
+        "destination": "correct",
+        "n": 1315,
+        "source": "correct"
+      },
+      {
+        "after": "T_kind",
+        "before": "T",
+        "destination": "invalid",
+        "n": 87,
+        "source": "invalid"
+      },
+      {
+        "after": "T_kind",
+        "before": "T",
+        "destination": "valid_wrong",
+        "n": 278,
+        "source": "invalid"
+      },
+      {
+        "after": "T_kind",
+        "before": "T",
+        "destination": "correct",
+        "n": 319,
+        "source": "invalid"
+      },
+      {
+        "after": "T_kind",
+        "before": "T",
+        "destination": "invalid",
+        "n": 1,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "T_kind",
+        "before": "T",
+        "destination": "valid_wrong",
+        "n": 901,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "T_kind",
+        "before": "T",
+        "destination": "correct",
+        "n": 41,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "T_kind",
+        "before": "T",
+        "destination": "invalid",
+        "n": 3,
+        "source": "correct"
+      },
+      {
+        "after": "T_kind",
+        "before": "T",
+        "destination": "valid_wrong",
+        "n": 33,
+        "source": "correct"
+      },
+      {
+        "after": "T_kind",
+        "before": "T",
+        "destination": "correct",
+        "n": 1337,
+        "source": "correct"
+      },
+      {
+        "after": "H_event",
+        "before": "H",
+        "destination": "invalid",
+        "n": 0,
+        "source": "invalid"
+      },
+      {
+        "after": "H_event",
+        "before": "H",
+        "destination": "valid_wrong",
+        "n": 0,
+        "source": "invalid"
+      },
+      {
+        "after": "H_event",
+        "before": "H",
+        "destination": "correct",
+        "n": 0,
+        "source": "invalid"
+      },
+      {
+        "after": "H_event",
+        "before": "H",
+        "destination": "invalid",
+        "n": 0,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "H_event",
+        "before": "H",
+        "destination": "valid_wrong",
+        "n": 1151,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "H_event",
+        "before": "H",
+        "destination": "correct",
+        "n": 50,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "H_event",
+        "before": "H",
+        "destination": "invalid",
+        "n": 0,
+        "source": "correct"
+      },
+      {
+        "after": "H_event",
+        "before": "H",
+        "destination": "valid_wrong",
+        "n": 45,
+        "source": "correct"
+      },
+      {
+        "after": "H_event",
+        "before": "H",
+        "destination": "correct",
+        "n": 1754,
+        "source": "correct"
+      },
+      {
+        "after": "H_kind",
+        "before": "H",
+        "destination": "invalid",
+        "n": 0,
+        "source": "invalid"
+      },
+      {
+        "after": "H_kind",
+        "before": "H",
+        "destination": "valid_wrong",
+        "n": 0,
+        "source": "invalid"
+      },
+      {
+        "after": "H_kind",
+        "before": "H",
+        "destination": "correct",
+        "n": 0,
+        "source": "invalid"
+      },
+      {
+        "after": "H_kind",
+        "before": "H",
+        "destination": "invalid",
+        "n": 0,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "H_kind",
+        "before": "H",
+        "destination": "valid_wrong",
+        "n": 1129,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "H_kind",
+        "before": "H",
+        "destination": "correct",
+        "n": 72,
+        "source": "valid_wrong"
+      },
+      {
+        "after": "H_kind",
+        "before": "H",
+        "destination": "invalid",
+        "n": 0,
+        "source": "correct"
+      },
+      {
+        "after": "H_kind",
+        "before": "H",
+        "destination": "valid_wrong",
+        "n": 53,
+        "source": "correct"
+      },
+      {
+        "after": "H_kind",
+        "before": "H",
+        "destination": "correct",
+        "n": 1746,
+        "source": "correct"
+      }
+    ]
+  }
+}

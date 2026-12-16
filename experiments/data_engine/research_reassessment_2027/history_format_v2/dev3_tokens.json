@@ -1,0 +1,28 @@
+{
+  "binding": "ee4c1abe834f3643fbf55787c7bb8cb3e16ff9b1ea4ea8cfc190e0ff4429b9c6",
+  "counts": {
+    "R2_equal": 60,
+    "S2_equal": 60
+  },
+  "mask": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "max": [
+    733,
+    733
+  ],
+  "mean": [
+    680.1333333333333,
+    680.1333333333333
+  ],
+  "min": [
+    665,
+    665
+  ],
+  "n": 120,
+  "order": [
+    "U2",
+    "flag"
+  ],
+  "phase": "dev3",
+  "sensitivity": 0,
+  "system": "82bfd971ab782ede716b333c1c52090fcb814f2bbb2c21f3fbac29fdf7829825"
+}

@@ -1,0 +1,56 @@
+{
+  "cohorts": {
+    "A": {
+      "begin": 1060,
+      "cases": "df2633d9bc93f60d6c79f90ed2b3b900e837203feb67aa2d4352e0b0d34a859b",
+      "end": 2060,
+      "episodes": 1000,
+      "gold": "b92cc1f007c1256f8acd53c41f314196c1665e02624d787aa7684052a54909e7"
+    },
+    "B": {
+      "begin": 2060,
+      "cases": "9b3ce3e5c5c2c3bfc1d47d9dbf7c6bacd2298d33cdb9f87c2a59f42c39123abc",
+      "end": 3060,
+      "episodes": 1000,
+      "gold": "bd745def2e077d56492be38ebf039e53c7bc965a34449257458000474e1bd2a8"
+    },
+    "C": {
+      "begin": 3060,
+      "cases": "91e29478fc8d0724819c94ea706eed7d2605d92810d82aa8b51d40c937ddd883",
+      "end": 4060,
+      "episodes": 1000,
+      "gold": "91ed64a7ef3a458fa8944323bb7ed2421e9e734f35a2f475d758184df19d1a19"
+    },
+    "V": {
+      "begin": 4060,
+      "cases": "2bbc2ad69d6eddf85c33545a27527efe36cadc2f32ba503a9a19466581a39524",
+      "end": 4260,
+      "episodes": 200,
+      "gold": "b27e91284047e68287c4d18ef3c2784d762c661629a5969a28c90b7bb7882628"
+    }
+  },
+  "ordered": "a02108020f35e43a6e724104d3caecaa4d9d105b5c59d9f5b531f655952fbe22",
+  "overlap": 0,
+  "reproduced_dev_confirm": true,
+  "stats": {
+    "cohort_sha256": "8c361e4d50aed106ff14b13c18351fa0861fd4b0895c1ac02f7788790cd1ce1f",
+    "confirm_pairs": 1000,
+    "dev_pairs": 60,
+    "excluded": {
+      "adapter": 3297,
+      "discovery": 137,
+      "pilot_inputs": 60,
+      "probe_train": 600,
+      "review_candidates": 248,
+      "stage4": 500,
+      "stageA_images": 726
+    },
+    "excluded_union": 5068,
+    "filters": {
+      "short_or_gap": 943,
+      "similar": 2765
+    },
+    "passed": 4750,
+    "train_candidates": 8458
+  }
+}

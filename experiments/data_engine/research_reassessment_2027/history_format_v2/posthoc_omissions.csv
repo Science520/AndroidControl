@@ -1,0 +1,4 @@
+arm,same_as_latest,earlier_only,not_in_history,history_arg_free,reference_matches_latest,declared_matches_latest,legitimate_no_arg,correct_no_arg,omission,omitted_but_declared_correct
+T,602,75,4,159,1467,1667,254,147,681,525
+T_event,398,72,5,159,1467,1593,251,149,475,387
+T_kind,76,15,0,159,1467,1599,245,145,91,69

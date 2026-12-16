@@ -1,0 +1,4 @@
+PASS independent dev error ledger, all attempted interfaces
+PASS C3 independent rejoin, 4 token substitutions per prior record, per-arm counts, alias contrasts, matched analysis and paired bootstrap
+PASS frozen inputs, versions and final receipts
+PASS original and v2 checksums, postflight, witness gaps, report links and privacy scan

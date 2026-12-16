@@ -1,0 +1,48 @@
+{
+  "U2": 32,
+  "cap": 0,
+  "checks": {
+    "U2": false,
+    "click": false,
+    "denominators": true,
+    "flag": false,
+    "headroom": true,
+    "launch": true,
+    "no_oom": true,
+    "restoration": true
+  },
+  "click": 4,
+  "fixture": {
+    "decisions_equal": 7,
+    "exact": 6,
+    "n": 7,
+    "validity_equal": 7
+  },
+  "flag": 27,
+  "launch": 19,
+  "metrics": "de9270fc575f85a3d14f8e7948ffd9ed5b51210a65c1d9cd03e95e8df4fdf00c",
+  "n": 240,
+  "named": 12,
+  "outputs": {
+    "0": "ae1bdbd388bbfa3730fce673c512fbf7dfdea7fab9f2d153e3594e7747690d59"
+  },
+  "pass": false,
+  "peak_mib": 20892,
+  "phase": "dev2",
+  "proof": "b53aee5e3af17e4326468d5e6b2de5c570969f61115ea27ccbb9d1b20f787988",
+  "ref": 79,
+  "replay": "0586358eaedee4622d77bd62493e24d5c4ab6dfd82fb4eee68aa68435f97743b",
+  "states": 120,
+  "timing_median_p95": [
+    [
+      0.7252900544553995,
+      0.760799203068018,
+      16.0
+    ],
+    [
+      0.8356971129775046,
+      0.8945855382829904,
+      19.0
+    ]
+  ]
+}

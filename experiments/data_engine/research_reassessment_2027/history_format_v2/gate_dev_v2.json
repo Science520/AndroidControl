@@ -1,0 +1,13 @@
+{
+  "V": null,
+  "attempts": {
+    "dev1": "90e2ece8e5c668a6b03c859e84e7773e8a904cc93440bead8137186916dfb35a",
+    "dev2": "f02f9ac945c6bb5ec98ed57bc20b156496762a3e0c90efdb88916d225cb8e869",
+    "dev3": "bf9d0a586c872093f07acdcf1a4dd676029bb314909ec1e05300cd258c0f4c62"
+  },
+  "manifest": "26cfaf764c4e4026bbb0073e306d06bb3ea67bf463f5e9da7661ca3d0efe07bc",
+  "original": "88edca73007db093fd5ba2233e5366cb3b1fcaf76abc5b9bbfcc2e5b901be00c",
+  "pass": false,
+  "utc": "2026-12-16T12:23:32.676541+00:00",
+  "winner": null
+}

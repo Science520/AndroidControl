@@ -1,0 +1,5 @@
+gpu,uuid,samples,unassigned,unassigned_zero,idle_min,assigned_zero,longest_zero,receipts,monitor_ok,monitor_total
+0,GPU-9d2c57ef…,2255,1001,0,86,104,20,4,12,12
+1,GPU-03872b04…,2255,1644,0,70,58,16,1,168,168
+2,GPU-8fcec188…,2255,1641,0,84,58,13,1,168,168
+3,GPU-19330757…,2255,2255,0,84,0,0,0,314,314
