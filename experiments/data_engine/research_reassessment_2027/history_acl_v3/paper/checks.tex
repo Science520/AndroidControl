@@ -1,0 +1,32 @@
+\section{Additional checks}
+\paragraph{Parsing and generation.}
+We redecoded 42,000 archived outputs across A and C and 23,450 new task proposals. The O response that reached 96 tokens was invalid and counted as an error. No E output used \evt{} or \kin{} as a top-level key in a uniquely parsed object. The E invalid rate fell from 333/1,470 to 55/1,470 on changing $T$ to $\Tk$. Incorrect pointer proposals, including type errors, increased from 244 to 333. The absolute increase in wrong pointers cannot establish that an individual invalid response became a wrong pointer.
+
+\paragraph{Accounting by fit.}
+Table~\ref{tab:delta} gives the paired changes in counts. The decomposition uses the full denominator for each fit. The change in valid errors includes incorrect action types. It need not equal the change in $V-Y$.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Fit & $A$ & $A{-}V$ & $V{-}Y$ & $Y$ & Valid errors\\
+\midrule
+C1 & $-4$ & $-177$ & 59 & 114 & 112\\
+C2 & 20 & $-207$ & 62 & 165 & 99\\
+C3 & 3 & $-72$ & 30 & 45 & 58\\
+\bottomrule
+\end{tabular}
+\caption{Changes from $T$ to $\Tk$ for 1,000 episodes in C per fit, in ascending seed order. The 324 net strict matches equal $19-(-456)-151$.}
+\label{tab:delta}
+\end{table}
+
+\paragraph{Sensitivity to context.}
+The original A data show a 9.86 pp loss for $T$ versus omission on 531 most-recent type repeats, versus a 0.07 pp gain on 469 non-repeats. In C, the direct rename gain was still 1.67 [0.42, 2.92] pp when the reference type was entirely absent from visible history. This last effect did not persist in E. Reference repetition and the presence of an extra occurrence of $p$ or $q$ in the probe are different variables.
+
+We grouped E goals using the first matching set of English words associated with communication, settings, lookup and creation, followed by an unmatched category. The direct estimates ranged from 3.70 pp in communication ($n=27$) to 12.61 pp in the unmatched group ($n=193$). These word-based bins are crude descriptions of task mix. They provide no reliable tests of differences between domains.
+
+\paragraph{Numerical audit.}
+For the two primary gains and their difference we checked the paired bootstrap with a second implementation. It directly gathers episode indices instead of computing a matrix of resampling weights. The four percentile endpoints agreed to within $10^{-8}$ pp per comparison in C, E, O and G. A histogram of the two signed sample sums with multiplicities allows recomputation of these intervals without retaining raw text. It cannot replace the paired records for new analyses.
+
+\paragraph{Boundary of the negative control.}
+The absent type is chosen deterministically by the smallest hash of the string \texttt{absent-3|} followed by the type, a vertical bar and the source ID. A positive absent-query shift in $H$ is possible even when the record fully specifies its arguments. The absent type occupies no slot, so it cannot rule out all interactions of type frequency, slot and key. Reported $L$ values describe preferences conditional on declaring a type. They do not include the probability of producing that declaration.

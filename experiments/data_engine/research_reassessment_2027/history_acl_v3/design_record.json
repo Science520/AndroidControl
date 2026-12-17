@@ -1,0 +1,231 @@
+{
+  "C": {
+    "cases": 1000,
+    "equal_token_count": 1000,
+    "out_of_range": 2,
+    "records": 1938
+  },
+  "E": {
+    "cases": 490,
+    "equal_token_count": 490,
+    "out_of_range": 0,
+    "records": 932
+  },
+  "O": {
+    "cases": 300,
+    "equal_token_count": 300,
+    "out_of_range": 0,
+    "records": 791
+  },
+  "arms": [
+    "D",
+    "H",
+    "T",
+    "H_event",
+    "T_event",
+    "H_kind",
+    "T_kind"
+  ],
+  "base": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "candidates": 8458,
+  "checkpoint": 2000,
+  "closed": [
+    "B",
+    "V",
+    "B3",
+    "B9",
+    "C9"
+  ],
+  "components": {
+    "training": 0,
+    "visible": "one current RGB screenshot, goal and assigned history only"
+  },
+  "decode": {
+    "do_sample": false,
+    "max_new_tokens": 96,
+    "use_cache": true
+  },
+  "dev9": {
+    "clicks": 24,
+    "clicks_out_of": 79,
+    "denominator": 120,
+    "launch": 5,
+    "launch_out_of": 19,
+    "valid": 114
+  },
+  "draws": 20000,
+  "eliminated": 5068,
+  "exposure_seeds": [
+    20261125,
+    20261126
+  ],
+  "filters": {
+    "short_or_gap": 943,
+    "similar": 2765
+  },
+  "fit_seeds": [
+    20261125,
+    20261126,
+    20261127
+  ],
+  "history_limit": 3,
+  "learning_rate": 0.0002,
+  "lo_ra": {
+    "alpha": 16,
+    "dropout": 0,
+    "r": 8,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ]
+  },
+  "negative_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "odyssey": {
+    "ac_images": 9500,
+    "cache": 12393,
+    "eligible": 4102,
+    "initial": {
+      "actions": {
+        "back": 239,
+        "click": 39954,
+        "complete": 3851,
+        "home": 4621,
+        "incomplete": 251,
+        "long_press": 191,
+        "recent_apps": 142,
+        "scroll": 6232,
+        "type": 6598
+      },
+      "affected_train_episodes": 420,
+      "dev": 2905,
+      "dev_byte_repeats": 25,
+      "eligible": 4102,
+      "identical_rgb_pairs": 11,
+      "near_dev": 485,
+      "raw_actions": {
+        "CLICK": 44956,
+        "COMPLETE": 3851,
+        "INCOMPLETE": 251,
+        "LONG_PRESS": 191,
+        "SCROLL": 6232,
+        "TEXT": 6598
+      },
+      "train": 4000,
+      "train_byte_repeats": 6
+    },
+    "sealed": 4232,
+    "selected": 300,
+    "stages": {
+      "after_cap": 566,
+      "comparable": 1097,
+      "complete": 125,
+      "eval_probe_labelled": 200,
+      "eval_validation": 200,
+      "exact": 3,
+      "excluded_episodes": 2861,
+      "history_unsupported": 7,
+      "incomplete": 11,
+      "near": 228,
+      "recent_apps": 1,
+      "train_subset": 2461
+    },
+    "surviving_exact": 0,
+    "surviving_near": 0
+  },
+  "ordered": 4750,
+  "pixels": {
+    "max_pixels": 351232,
+    "min_pixels": 50176
+  },
+  "points": [
+    {
+      "half_width": 3.4024582604145404,
+      "interval": 0.975,
+      "metric": "Y_T-D",
+      "n": 490,
+      "sd": 33.602450509386834,
+      "se": 1.5180039796106795,
+      "source": "C_effects.csv"
+    },
+    {
+      "half_width": 2.782850261021622,
+      "interval": 0.975,
+      "metric": "Y_T_kind-D",
+      "n": 490,
+      "sd": 27.483243294693747,
+      "se": 1.241566375711178,
+      "source": "C_effects.csv"
+    },
+    {
+      "half_width": 0.28760481170351265,
+      "interval": 0.95,
+      "metric": "deltaS",
+      "n": 127,
+      "sd": 1.6536740718109921,
+      "se": 0.1467398452074134,
+      "source": "P1_probe.csv"
+    },
+    {
+      "half_width": 0.1840946138897871,
+      "interval": 0.95,
+      "metric": "deltaNC",
+      "n": 127,
+      "sd": 1.0585097236253176,
+      "se": 0.09392754935391771,
+      "source": "P1_probe.csv"
+    }
+  ],
+  "policy_rule": {
+    "step_min": 0.4,
+    "valid_min": 0.95
+  },
+  "quantiles": [
+    0.0125,
+    0.025,
+    0.975,
+    0.9875
+  ],
+  "radius": 0.14,
+  "ranges": {
+    "A": [
+      1060,
+      2060
+    ],
+    "B": [
+      2060,
+      3060
+    ],
+    "C": [
+      3060,
+      4060
+    ],
+    "E": [
+      4260,
+      4750
+    ],
+    "V": [
+      4060,
+      4260
+    ],
+    "dev": [
+      0,
+      60
+    ],
+    "initial": [
+      60,
+      1060
+    ]
+  },
+  "sample_prompts": {
+    "D": "Goal: Example\nChoose the next action.",
+    "H": "Goal: Example\nPrevious actions:\n1. {\"action\":\"scroll\",\"direction\":\"down\"}\n2. {\"action\":\"click\",\"x\":0.2,\"y\":0.5}\nChoose the next action.",
+    "H_event": "Goal: Example\nPrevious actions:\n1. {\"event\":\"scroll\",\"direction\":\"down\"}\n2. {\"event\":\"click\",\"x\":0.2,\"y\":0.5}\nChoose the next action.",
+    "H_kind": "Goal: Example\nPrevious actions:\n1. {\"kind\":\"scroll\",\"direction\":\"down\"}\n2. {\"kind\":\"click\",\"x\":0.2,\"y\":0.5}\nChoose the next action.",
+    "T": "Goal: Example\nPrevious actions:\n1. {\"action\":\"scroll\"}\n2. {\"action\":\"click\"}\nChoose the next action.",
+    "T_event": "Goal: Example\nPrevious actions:\n1. {\"event\":\"scroll\"}\n2. {\"event\":\"click\"}\nChoose the next action.",
+    "T_kind": "Goal: Example\nPrevious actions:\n1. {\"kind\":\"scroll\"}\n2. {\"kind\":\"click\"}\nChoose the next action."
+  },
+  "seed": 20261217,
+  "system": "You control an Android device. Given one screenshot and the information below, return only one JSON action. Supported schemas: {\"action\":\"click\",\"x\":x,\"y\":y} and {\"action\":\"long_press\",\"x\":x,\"y\":y} with coordinates normalized from 0 to 1; {\"action\":\"scroll\",\"direction\":\"up\"} with direction up, down, left or right; {\"action\":\"type\",\"text\":\"...\"}; {\"action\":\"open_app\",\"app_name\":\"...\"}; {\"action\":\"back\"}; {\"action\":\"home\"}; {\"action\":\"wait\"}. Do not include explanations.",
+  "training_rows": 4000
+}

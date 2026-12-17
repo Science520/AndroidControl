@@ -1,0 +1,97 @@
+{
+  "earlier": 4260,
+  "gates_closed": true,
+  "latest_leases": 6,
+  "overlap": 0,
+  "policies": [
+    {
+      "agreement": 0.6260869565217392,
+      "exposures": 8000,
+      "n": 690,
+      "name": "goal_history_seed20261125",
+      "selected": false,
+      "valid": 0.9985507246376811
+    },
+    {
+      "agreement": 0.6231884057971014,
+      "exposures": 8000,
+      "n": 690,
+      "name": "goal_history_seed20261126",
+      "selected": false,
+      "valid": 1.0
+    },
+    {
+      "agreement": 0.6159420289855072,
+      "exposures": 8000,
+      "n": 690,
+      "name": "goal_history_seed20261127",
+      "selected": false,
+      "valid": 1.0
+    },
+    {
+      "agreement": 0.5739130434782609,
+      "exposures": 8000,
+      "n": 690,
+      "name": "goal_seed20261125",
+      "selected": true,
+      "valid": 0.9985507246376811
+    },
+    {
+      "agreement": 0.5594202898550724,
+      "exposures": 8000,
+      "n": 690,
+      "name": "goal_seed20261126",
+      "selected": true,
+      "valid": 1.0
+    },
+    {
+      "agreement": 0.32028985507246377,
+      "exposures": 8000,
+      "n": 690,
+      "name": "screen_seed20261125",
+      "selected": false,
+      "valid": 1.0
+    },
+    {
+      "agreement": 0.3130434782608696,
+      "exposures": 8000,
+      "n": 690,
+      "name": "screen_seed20261126",
+      "selected": false,
+      "valid": 1.0
+    },
+    {
+      "agreement": 0.3173913043478261,
+      "exposures": 8000,
+      "n": 690,
+      "name": "screen_seed20261127",
+      "selected": false,
+      "valid": 1.0
+    },
+    {
+      "agreement": 0.8507246376811595,
+      "exposures": 8000,
+      "n": 690,
+      "name": "step_seed20261125",
+      "selected": false,
+      "valid": 1.0
+    },
+    {
+      "agreement": 0.8594202898550725,
+      "exposures": 8000,
+      "n": 690,
+      "name": "step_seed20261126",
+      "selected": false,
+      "valid": 1.0
+    },
+    {
+      "agreement": 0.8521739130434782,
+      "exposures": 8000,
+      "n": 690,
+      "name": "step_seed20261127",
+      "selected": false,
+      "valid": 1.0
+    }
+  ],
+  "training_rows": 4000
+}

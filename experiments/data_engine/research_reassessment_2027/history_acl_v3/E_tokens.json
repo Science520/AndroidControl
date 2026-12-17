@@ -1,0 +1,54 @@
+{
+  "binding": "022c06a25d67824cf2f6f738838b358f0524f12af5272d4ea0196b556e3f5889",
+  "counts": {
+    "H_event_changed_token_positions": 932,
+    "H_event_equal": 490,
+    "H_kind_changed_token_positions": 932,
+    "H_kind_equal": 490,
+    "T_event_changed_token_positions": 932,
+    "T_event_equal": 490,
+    "T_kind_changed_token_positions": 932,
+    "T_kind_equal": 490
+  },
+  "mask": "d96b1a9d90b740c1263c9467e4cf8c46626ed5e56c06f7e7b63bb75673fc7bdd",
+  "max": [
+    674,
+    708,
+    684,
+    708,
+    684,
+    708,
+    684
+  ],
+  "mean": [
+    603.7897959183673,
+    642.0897959183674,
+    620.3244897959183,
+    642.0897959183674,
+    620.3244897959183,
+    642.0897959183674,
+    620.3244897959183
+  ],
+  "min": [
+    564,
+    581,
+    576,
+    581,
+    576,
+    581,
+    576
+  ],
+  "n": 490,
+  "order": [
+    "D",
+    "H",
+    "T",
+    "H_event",
+    "T_event",
+    "H_kind",
+    "T_kind"
+  ],
+  "phase": "E",
+  "sensitivity": 490,
+  "system": "687350b6561861c5024ff1b249df187d1bbb475bdded4847493b9d7fe694b4d4"
+}

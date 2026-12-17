@@ -1,0 +1,36 @@
+\section{What replicated?}
+\label{sec:results}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{benefits.pdf}
+\caption{Gain over omitting history with pointwise 95\% intervals. Thin extensions mark 97.5\% intervals for the two primary E contrasts. G reuses the E episodes.}
+\label{fig:gains}
+\end{figure}
+
+\paragraph{A large gap with an uncertain sign.}
+On E, strict agreement was 55.37\% for $D$, 47.82\% for $T$ and 57.48\% for $\Tk$. All three fitted policies moved from a negative to a positive point estimate. In C this held for only two, as the third already started at $+0.40$ pp. The adjusted interval for $g(T)$ was $-7.55$ [$-11.09$, $-3.95$] pp. For $g(\Tk)$ it was $+2.11$ [$-0.75$, $4.90$]. Thus our primary joint sign test failed. The corresponding ordinary 95\% intervals were [$-10.68$, $-4.42$] and [$-0.34$, $4.56$]. The direct gain from renaming was $+9.66$ [7.41, 11.97] pp, with individual estimates of $+10.20$, $+15.10$ and $+3.67$ (Figure~\ref{fig:gains}).
+
+\paragraph{Does the result extend to full logs?}
+Full records with the original key gained 10.07 [6.87, 13.33] pp over omission. Renaming those records to \kin{} reduced agreement by 1.36 [0.20, 2.52] pp. The direction of this exploratory comparison cautions against a general rewrite rule. For the alternative \evt{}, abbreviated logs still trailed omission by 5.03 pp. With $I$ denoting invalidity, the earlier prespecified C interaction
+\[
+ [I(T)-I(\Te)]-[I(H)-I(\He)]
+\]
+was $+6.97$ pp. The E estimate was $+6.80$ [5.10, 8.64]. Every full-log arm had zero invalid responses on both cohorts. This floor makes the interaction numerically equal to the abbreviated change.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{flows.pdf}
+\caption{Destinations of initially invalid $T$ outputs under $\Tk$. Numbers are counts among the invalid proposals in each row. Primary scores include all proposals.}
+\label{fig:flows}
+\end{figure}
+
+\paragraph{Where did the gains come from?}
+Among 1,470 E policy--episode pairs, 333 outputs under $T$ were invalid. All omitted required fields. Under $\Tk$, 155 of these became correct, 126 became valid errors and 52 remained invalid (Figure~\ref{fig:flows}). Another 16 valid errors became correct, while 29 correct answers became errors. Across all pairs the net change was 142 correct answers and 136 additional valid errors. Declaration matches actually fell by three. The accounting identity gives $142=-3-(-238)-93$. For pairs with the same declared type on both sides there were 160 wins and nine losses. This net of 151 exceeds the overall gain because other pairs lost nine. In C the corresponding net was 309 (321 wins, 12 losses) out of 324. Only 19 additional outputs declared the correct type in C. The net increase in valid errors was 269. A gain in executable responses can therefore coexist with a substantial increase in executable errors.
+
+\paragraph{Which histories?}
+When the next type repeated the last type, the gain on E was 15.60 [12.00, 19.33] pp over 250 episodes. If it appeared only earlier, the gain was 14.12 [6.78, 22.60] over 59. When absent, the net was 0.00 [$-2.21$, 2.03] over 181. The 48 cases requiring no arguments showed a loss of 9.03 [2.08, 17.36] pp. With arguments required, the gain was 11.69 [9.35, 14.10] pp over 442 episodes. Across one, two and three visible records the gains were 3.97, 10.17 and 16.67 pp. Length covaries with the opportunity to repeat types. These exploratory groups use the recorded next action, which is unavailable to an agent at decision time.
+
+\paragraph{Transport.}
+On O, omission yielded 226 matches in 900 proposals. $T$ and $\Tk$ both exceeded omission on average, by 4.67 and 8.89 pp. The direct gain was 4.22 [2.22, 6.33] pp. Of 137 invalid proposals, 41 became correct and 88 became valid errors. For G, validity under the native goal-only prompt was 100\%. Full history decreased agreement by 5.51 pp. Yet the direct abbreviated rename gained 3.57 [1.84, 5.41] pp, positive for both fits. Comparing the same two seeds on E, the history-trained policies gained 9.08 [6.12, 12.04] pp more from the rename. These fits exhibit sensitivity even without logs in this fine-tuning stage. Prior template exposure in the shared base is unknown.
+
+An archived Qwen3.5-9B interface failed its development checks. Even the third variant produced only 39 valid outputs in 120 unknown-status requests. We therefore have no free-generation comparison across base models.

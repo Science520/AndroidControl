@@ -1,0 +1,65 @@
+\appendix
+\section{Cohort construction and exclusions}
+\label{sec:cohorts}
+Each unit is one episode with one interruption. Before selecting outcomes we reproduced the previous ordered list, including its image and episode exclusions. We used the original training partition for a controlled holdout. Neither dataset contributes an official test example. The sample is conditional on the following deterministic screening rule.
+
+\paragraph{AndroidControl.}
+The source inventory contained 13,526 train and validation episodes. Remove 5,068 episodes in the union of adapter training, prior validation, probes, review candidates, pilot inputs and earlier screening sets. Sort the remaining 8,458 by the SHA-256 digest of \texttt{resume-v1|} followed by the episode identifier. Separately rank noninitial steps by the digest of \texttt{cut-v1|} and the source identifier. Use the lowest-ranked step without redrawing. Exclude 943 short or discontinuous episodes. The start and interruption must be visually distinct from each other, from screens associated with excluded episodes, and from previously retained pairs. Reject if the Hamming distance between 256-bit difference hashes is at most two. This removes 2,765 more episodes.
+
+The resulting 4,750 pairs exactly match the earlier inventory. In zero-based half-open notation, development and an earlier resumption study used $[0,1060)$, earlier action ablations used A $[1060,2060)$, and field-name discovery used C $[3060,4060)$. The intervening block $[2060,3060)$ and validation block $[4060,4260)$ remain closed for prediction. In A, type-only histories produced 657 omissions of required arguments in 3,000 proposals. This motivated studying the field itself. We use E $[4260,4750)$ once. We checked the earlier run inventory, fitted-policy exposure records, and the prior episode identifiers. This supports freshness within the audited project. It cannot certify all external uses of the source dataset.
+
+\paragraph{GUIOdyssey.}
+We intersected the training lists of the random, task, device and app splits and excluded the union of their test IDs. We checked all 4,102 eligible source annotations against their recorded Git blob hashes and independently recomputed targets, goals, order and history for 62,079 steps. We used the high-level goal and excluded generated low-level instructions. Pointers use the first point divided by 1,000. Scroll direction refers to content brought into view, opposite the dominant finger displacement. We retain typing, home and back as mapped. We never map a terminal marker to wait.
+
+A prior split contained 485 development screens near matched training screens, involving 420 training episodes and 11 identical RGB pairs. We reproduced those counts. We removed all 2,461 matched training episodes, 200 development episodes and 200 probe episodes. We sorted the remaining episodes by the digest of \texttt{acl3-go-order|} and episode ID and chose the noninitial step of minimum digest using \texttt{acl3-go-cut|} and source ID. Of 1,241 candidates, 125 completed, 11 incomplete, one recent-app reference and seven unsupported histories were excluded. Of 1,097 comparable interruptions, three were exact RGB matches and 228 further screens met the near criterion in our ordered scan. We retained the first 300 passing cases. Another 566 passed against the fixed selected set beyond the cap. No overlap was found for the retained interruptions against matched training, cached evaluation, the 9,500 retained AndroidControl start and interruption screens or each other. The check compares displayed images, not every unseen state of each trajectory. It cannot detect all semantically equivalent states.
+
+\section{Policy and scoring details}
+All adapters use the same 3B base revision, starting with \texttt{66285546d2b8}. The three history fits use seeds 20261125, 20261126 and 20261127. The two goal fits use the first two. Training used 4,000 examples, 8,000 image exposures per fit, 2,000 optimization steps, rank eight and learning rate $2\times 10^{-4}$. All checkpoints are final. No training or hyperparameter tuning occurred in this evaluation. For G we required at least 95\% validity and 40\% strict agreement on existing development results. The two fits had 99.86\% and 100\% validity, and 57.39\% and 55.94\% agreement on 690 examples. Screen-only and step-instruction fits lack the matched goal interface.
+
+\paragraph{Input.}
+The user block begins with \texttt{Goal:} and the goal text. $D$ ends with \texttt{Choose the next action.} on the next line. History conditions insert \texttt{Previous actions:} followed by one numbered compact JSON object per line before this final instruction. We keep the last three records, or all available records when fewer. We preserve the two earlier out-of-range click values in C. The output contract is unchanged across all arms. It requests one JSON object and forbids explanations. Its type field must be \act{}. The exact field sets appear in Table~\ref{tab:schema}.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}ll@{}}
+\toprule
+Type & Added to \act{}\\
+\midrule
+click, long\_press & x and y, numbers in $[0,1]$\\
+scroll & direction (one of four)\\
+type & text string\\
+open\_app & app\_name string\\
+back, home, wait & no other fields\\
+\bottomrule
+\end{tabular}
+\caption{A valid action has exactly the required fields. Duplicate keys and non-finite numbers are invalid.}
+\label{tab:schema}
+\end{table}
+
+\paragraph{Decoding and auditing.}
+We use Transformers 4.51.3, PyTorch 2.6.0, bfloat16, scaled dot product attention and left padding. Image pixel bounds are 50,176 and 351,232. With greedy decoding and a 96-token cap, we batch four images with seven conditions each when available. We reuse a vision encoding only within an exactly identical group. Matching requires the reference type plus the specified radius or exact direction. Text and app names use equality after trimming and case folding. We independently decode the saved suffix IDs and require agreement between two scoring implementations. We check IDs, termination, prompt and image bindings before aggregation. Missing rows invalidate the attempt. We never condition the primary analysis on parseability.
+
+\paragraph{Statistical details.}
+Percentiles use NumPy's default generator with seed 20261217, 20,000 samples of $n$ episode indices with replacement and linear quantiles. We average within episode before resampling. We use the same indices across contrasts in a cohort. For the family of two sign tests the relevant quantiles are 0.0125 and 0.9875. Discovery variance projected adjusted half-widths of 3.40 and 2.78 pp for E. Sensitivity tables stratify by log length, reference type, actual repetition, exact last action, argument requirement, coarse goal-word categories and fitted seed. These comparisons provide no additional confirmatory decisions.
+
+\section{Diagnostics and negative results}
+\paragraph{Forced paths.}
+We rank eligible episodes by SHA-256 of \texttt{acl3-crossover|} followed by the source ID. The selected occurrences stay in place. Additional occurrences retain their original keys. We choose the absent type by hash among click, long press, open app, type and scroll after removing present types. For each query we tokenize the full chat through the candidate continuation and verify a byte round trip. Let $c$ and $d$ denote closing and continuing response token sequences and $\ell$ their common prefix length. For context $u$ we use
+\begin{align*}
+B(v,u)&=\sum_{j=\ell+1}^{|v|}\log P(v_j\mid u,v_{<j}),\\
+L_t(u)&=B(c,u)-B(d,u).
+\end{align*}
+Only one token remained on each path for the fixed tokenizer. This was checked separately for every boundary. We score the final conditional position, with no EOS and no loss on the shared prefix. The paired logit difference gives an independent first-divergence check. For each policy and phase we also score three query pairs singly and compare multimodal positions and competing logits against the padded batch. The maximum E difference between singleton and batch log probabilities was 0.25 nats. The first-divergence difference agreed within $10^{-5}$ nats. These checks detect gross misalignment, while low-precision computation can still affect small differences.
+
+\paragraph{Pilot challenge.}
+We examined 68 of the 292 eligible C episodes. The compact contrast was 1.95 [1.56, 2.35] nats. Spacing decreased $S_T$ by 0.91 [0.75, 1.07] and increased $S_H$ by 1.01 [0.86, 1.17]. The spaced $S_T$ itself remained positive at 1.31 [1.05, 1.58]. The absent T minus H control moved to 0.29 [0.12, 0.47]. A single space preserved the data but changed the distribution over possible suffixes. This check cautions against attributing the interaction to a specific internal process.
+
+\paragraph{Failed cross-model interface.}
+An archived Qwen3.5-9B evaluation used the same 60 development episodes at two states. After correcting termination, three ordered variants tested the original instruction, explicit scalar coordinates, then additional valid examples. Valid counts in the unknown-status condition were 25, 32 and 39 of 120. The state-specific counts were 24, 27 and 31 of 120. Correct unknown-status clicks were 0, 4 and 7 of 79. At least 114 valid per condition and 24 correct clicks were required. This gate blocked downstream comparisons. We performed no additional 9B inference. The result concerns this interface and cannot establish relative model capability.
+
+
+\paragraph{Execution cost.}
+We ran 23,450 greedy generations and scored 18,990 token paths, including 54 additional single-example checks. All 42,440 requests were retained. One O response reached the decoding cap. No missing generations, retries or new training occurred. The new runs consumed 2,598.2 task GPU seconds (0.722 GPU hours) across at most three concurrent A100 80 GB devices. Peak per-device memory was 15,548 MiB. Costs include worker loading and exclude previous studies and CPU analysis.
+
+\input{checks}
+\input{tables}

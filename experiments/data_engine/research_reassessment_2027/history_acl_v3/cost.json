@@ -1,0 +1,14 @@
+{
+  "budget": 60000,
+  "charged": 42440,
+  "fixtures": 54,
+  "generations": 23450,
+  "gpu_hours": 0.721722,
+  "gpu_seconds": 2598.2,
+  "peak_MiB": 15548,
+  "prefix_total": 18990,
+  "receipts": 17,
+  "retries": 0,
+  "stored": 42440,
+  "training": 0
+}

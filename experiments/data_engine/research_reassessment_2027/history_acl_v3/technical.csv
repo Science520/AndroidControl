@@ -1,0 +1,6 @@
+cohort,decoded,missing,duplicates,cap,cap_invalid,scorers_equal,metrics_sha256
+A,21000,0,0,0,0,True,b9dfd5dc99dc00e6723c65ff2fe67dce40afa6986b35c513257813db8bdb6d3e
+C,21000,0,0,0,0,True,63a689470be5ca507fdfec37a4b0f37fa4091c5701ef63fa7ed06e9a0997b07c
+E,10290,0,0,0,0,True,7057c9407ad9c01b8a7bb7b5e8de5de8aaec97f1faf5dca246c6fa2beea2cc03
+O,6300,0,0,1,1,True,6d1a6002e5138fec57c49f34885bddbf1b08e794cbfdc3c26c3dcd8927519e42
+G,6860,0,0,0,0,True,49e035c8784df71db20c8beae7e16fa620b41921e01a6c08dd1260bf5d346780

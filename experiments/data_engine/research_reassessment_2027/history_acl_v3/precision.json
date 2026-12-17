@@ -1,0 +1,46 @@
+{
+  "normal_approximation": [
+    {
+      "half_width": 3.4024582604145404,
+      "interval": 0.975,
+      "metric": "Y_T-D",
+      "n": 490,
+      "sd": 33.602450509386834,
+      "se": 1.5180039796106795,
+      "source": "C_effects.csv"
+    },
+    {
+      "half_width": 2.782850261021622,
+      "interval": 0.975,
+      "metric": "Y_T_kind-D",
+      "n": 490,
+      "sd": 27.483243294693747,
+      "se": 1.241566375711178,
+      "source": "C_effects.csv"
+    },
+    {
+      "half_width": 0.28760481170351265,
+      "interval": 0.95,
+      "metric": "deltaS",
+      "n": 127,
+      "sd": 1.6536740718109921,
+      "se": 0.1467398452074134,
+      "source": "P1_probe.csv"
+    },
+    {
+      "half_width": 0.1840946138897871,
+      "interval": 0.95,
+      "metric": "deltaNC",
+      "n": 127,
+      "sd": 1.0585097236253176,
+      "se": 0.09392754935391771,
+      "source": "P1_probe.csv"
+    }
+  ],
+  "strata_sha": "592b13d68dfa8bbf38c08f9cf956142a463a42934070723a40ff43c4cf757aa4",
+  "support": {
+    "M": 127,
+    "P1": 292
+  },
+  "utc": "2026-12-16T16:54:48.447885+00:00"
+}

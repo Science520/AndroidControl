@@ -1,0 +1,32 @@
+\section{A history ablation has two roles}
+A user asks an agent to find a train. The last action was a click. A compact log can represent that fact as \texttt{\{"action":"click"\}}. This is an informative record of the past and an invalid answer for the future. A new click needs coordinates. If the model follows the shape of the log, deleting history removes both evidence about progress and an example of how to end a response.
+
+A common way to measure the value of history is to compare an agent with and without a log. We ask whether the \emph{sign} of this comparison depends on the name of one field. We hold the screenshot, natural-language goal, action values and required answer format fixed within each renaming. Our outcome is offline agreement with a demonstration.
+
+\paragraph{What is already known.}
+ScaleTrack compares training and testing with instructions or actions \citep[Table~5]{scale}. Harness Tax finds that replacing full histories with operation briefs hurts mean scores under a single screenshot \citep[Sec.~5]{harness}. GUICourse uses different action formats across models \citep{chen-etal-2025-guicourse}. Tool names and equivalent interfaces affect performance \citep{lee-etal-2026-dont,shaping}, and equivalent prompts can yield different evaluations \citep{sclar}. Our comparison keeps the requested response identical, varies a key \emph{inside past records}, and tests the resulting ablation against the same omitted-log baseline.
+
+\section{Paired evaluation}
+\paragraph{Conditions.}
+We use a current image and goal alone ($D$), add one to three chronological records including arguments ($H$), or project each record to its type ($T$). In each log we label the type \act{}, \evt{} or \kin{}. Subscripts e and k denote the aliases. Renamings change exactly one token per record. Every answer must still use \act{}. No parser repairs are allowed.
+
+\paragraph{Data and policies.}
+We reconstruct a pool from the training partition of AndroidControl \citep{android}. We remove prior training and evaluation episodes and screen overlaps before assigning samples. In a previously examined block C of 1,000 interruptions, the strict gain from abbreviated history over $D$ was $-6.73$, $-3.07$ and $+4.07$ percentage points (pp) for \act{}, \evt{} and \kin{}. The last comparison was a discovery. We locked the test on the remaining 490 episodes (E), one interruption each, before generating their responses. All conditions use the same three fixed Qwen2.5-VL-3B-Instruct policies \citep{qwen} fitted with low-rank adapters \citep{lora} on goals, images and recent histories.
+
+\paragraph{Outcome.}
+A unique-key JSON object can declare the correct type ($A$) yet omit a required argument. Let $V$ indicate a valid action of the correct type and $Y$ strict agreement. Pointers require normalized Euclidean distance at most 0.14. Back, home and wait require no arguments. We retain malformed answers as errors. In line with work separating compliance and performance \citep{long-etal-2025-llms,yuan-etal-2026-quantifying}, we report the identity
+\[
+ Y=A-(A-V)-(V-Y).
+\]
+It distinguishes loss at validation from incorrect arguments after validation. It gives no causal mediation estimate.
+
+\paragraph{Decision rule.}
+For $n$ episodes and $m$ fitted policies, the gain in pp is
+\[
+ g(b)=\frac{100}{n}\sum_i\frac{1}{m}\sum_s
+ [Y_{is}(b)-Y_{is}(D)] .
+\]
+We resample whole episodes 20,000 times, keeping all policies and arms together. For a joint reversal on E we require the upper limit for $g(T)$ below zero and the lower limit for $g(\Tk)$ above zero in separate two-sided 97.5\% percentile intervals (Bonferroni). A difference between log formats alone cannot establish a reversal. Other intervals are pointwise 95\%.
+
+\paragraph{Separate comparisons.}
+We transfer the fixed policies to 300 filtered GUIOdyssey interruptions (O) \citep{odyssey}. We also run two goal-only adapters (G) on E to probe sensitivity to training exposure. Their native input is $D$. Selection uses training records and development competence. Neither comparison selects the primary test.

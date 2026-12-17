@@ -1,0 +1,55 @@
+{
+  "assigned_zero": 316,
+  "charges": {
+    "budget": 60000,
+    "charged": 42440,
+    "fixtures": 54,
+    "generations": 23450,
+    "gpu_hours": 0.721722,
+    "gpu_seconds": 2598.2,
+    "peak_MiB": 15548,
+    "prefix_total": 18990,
+    "receipts": 17,
+    "retries": 0,
+    "stored": 42440,
+    "training": 0
+  },
+  "complete": true,
+  "confirmation": "04c13467901813afaaa0f86c41c872546a1d5c2960365a1edc3e275c375160d3",
+  "final_review_utc": "2026-12-16T17:21:22.197307+00:00",
+  "final_utilization": [
+    [
+      88,
+      88,
+      88,
+      88
+    ],
+    [
+      88,
+      87,
+      88,
+      88
+    ],
+    [
+      88,
+      88,
+      88,
+      88
+    ]
+  ],
+  "gaps_over_5s": 0,
+  "independent_samples": 3,
+  "leases": 6,
+  "max_exit_to_in_use": 1.288,
+  "max_holder_only_to_in_use": 11.002,
+  "max_to_receipt": 5.528,
+  "max_witness_gap": 1.6867,
+  "pdf": "4cf4dd1e4ed596461d0c9c652a406adbcb2c9060c5efd8a92fdaaccd978ad044",
+  "pending": 0,
+  "receipts": 17,
+  "study_wall_seconds_to_audit": 2708.14,
+  "supervisors_unchanged": true,
+  "uncovered_zero": 0,
+  "watch_preserved": true,
+  "witness_per_card": 2707
+}

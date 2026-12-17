@@ -1,0 +1,15 @@
+\section{Which type is followed by a stop?}
+Synonym substitution can reduce demonstration copying \citep{lyu-etal-2023-z}. Lexical overlap affects structural priming at individual tokens \citep{jumelet-etal-2024-language}, and sentence generation also depends on coherence \citep{pucci-etal-2026-patterns}. A uniform change from \act{} to \kin{} cannot separate a global word preference from a type-specific continuation.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{intervention.pdf}
+\caption{Within each history format, X and Z swap two keys. Values and order stay fixed. The schematic omits braces in the log. We score both responses for each queried type, including one absent from the log.}
+\label{fig:swap}
+\end{figure}
+
+We select the latest argument-bearing type $p$ and the latest earlier distinct such type $q$ from the history alone. In X, $p$ carries \act{} and $q$ carries \kin{}. Z swaps these assignments (Figure~\ref{fig:swap}). All other records are identical. X and Z have identical token multisets. We compute $L_t$ as log probability of the closing prefix minus that of continuing to an argument key after declaring $t$. We score the divergent token paths without EOS. Define
+\[
+ S=\tfrac12\{L_p(X)-L_p(Z)+L_q(Z)-L_q(X)\}.
+\]
+A common shift for both queries cancels. Our single secondary contrast is $S_T-S_H$, predicted positive if the matching key favors closure particularly in abbreviated records. We also measure the signed X minus Z shift for an absent type. This probes position effects, though the absent query has no matched record. These are forced prefixes, never task predictions.
