@@ -1,0 +1,12 @@
+work,source,version,pointer,change,fixed,stage,endpoint,overlap,discriminator
+ScaleTrack,https://arxiv.org/pdf/2505.00416,v1 2025-05-01,Table 5,instructions vs actions,AndroidControl,train and test,SR,representation,cross names within same action
+Harness Tax for GUI Agents,https://arxiv.org/pdf/2611.36377,v3 2026-12-01,Sec 5,operation briefs,other harness axes,test,desktop scores,compression,interaction at fixed task
+Action-Space Shaping for LLM Agents,https://arxiv.org/pdf/2609.34971,v2 2026-10-16,Table 1,tool schema,semantics,both,agent success,interface bias,change log independently of contract
+PA-Tool,https://aclanthology.org/2026.acl-long.948.pdf,ACL July 2026,Tables 1-2,tool and parameter terms,function,test,tool use scores,naming,change only records
+Z-ICL,https://aclanthology.org/2023.acl-long.129.pdf,ACL July 2023,Table 2 and sec 6.2,synonyms,classification task,test,copy and accuracy,label echo,keep values rename fields
+FormatSpread,https://arxiv.org/pdf/2310.11324,v2 2024-07-01,Fig 2 Appendix A,grammar,prompt meaning,test,accuracy spread,format variation,fix per-item exposure
+Jumelet et al.,https://aclanthology.org/2024.findings-acl.877.pdf,Findings ACL Aug 2024,Figs 2-3,word overlap,alternations,test,priming,lexical boost,cross compressed vs complete
+Liu et al. FormatMix,https://arxiv.org/pdf/2606.11643,v1 2026-06-10,p6 conditions 3-5 Tables 1-2,question format mixture,aligned item pool and size control,train,robust accuracy,format training,fix every answer on each pass
+Tajdini et al. One Task Many Interfaces,https://arxiv.org/pdf/2610.20576,v1 2026-10-14,Fig 2 and sec 3.3-4,canonical perturbation and KL,tool identities,train,interface accuracy,learned consistency,keep CE and alter pairing alone
+Le Schema-Key Wording,https://aclanthology.org/2026.aacl-long.116.pdf,AACL Nov 2026,Fig 1 Tables 1-2,key instruction placement,canonical object,test,constrained accuracy,key wording channel,free historical records with independent binding
+Yadla Syntactic Priming in Few-Shot Learning,https://aclanthology.org/2026.starsem-conference.2.pdf,*SEM July 2026,p13 Table 2,demonstration structure,task,test,performance,example syntax,compare trained joint schedule

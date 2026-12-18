@@ -1,0 +1,52 @@
+{
+  "ac_images": 9500,
+  "cache": 12393,
+  "eligible": 4102,
+  "initial": {
+    "actions": {
+      "back": 239,
+      "click": 39954,
+      "complete": 3851,
+      "home": 4621,
+      "incomplete": 251,
+      "long_press": 191,
+      "recent_apps": 142,
+      "scroll": 6232,
+      "type": 6598
+    },
+    "affected_train_episodes": 420,
+    "dev": 2905,
+    "dev_byte_repeats": 25,
+    "eligible": 4102,
+    "identical_rgb_pairs": 11,
+    "near_dev": 485,
+    "raw_actions": {
+      "CLICK": 44956,
+      "COMPLETE": 3851,
+      "INCOMPLETE": 251,
+      "LONG_PRESS": 191,
+      "SCROLL": 6232,
+      "TEXT": 6598
+    },
+    "train": 4000,
+    "train_byte_repeats": 6
+  },
+  "sealed": 4232,
+  "selected": 862,
+  "stages": {
+    "after_first_300": 562,
+    "comparable": 1097,
+    "complete": 125,
+    "eval_probe_labelled": 200,
+    "eval_validation": 200,
+    "exact": 3,
+    "excluded_episodes": 2861,
+    "history_unsupported": 7,
+    "incomplete": 11,
+    "near": 232,
+    "recent_apps": 1,
+    "train_subset": 2461
+  },
+  "surviving_exact": 0,
+  "surviving_near": 0
+}

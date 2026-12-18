@@ -1,0 +1,9 @@
+\section{Where the comparison differs}
+\paragraph{Records and interfaces.}
+ScaleTrack changes the representation of previous actions at training and test time \citep[Table~5]{scale}. Replacing interaction histories with operation briefs can lower desktop task scores \citep[Sec.~5]{harness}. These interventions change what the agent knows as well as how the record reads. We retain the same action values across renamings and measure how much a separate intervention, deleting arguments, changes the score.
+
+\paragraph{Instruction following.}
+Equivalent prompts can span a range of accuracies \citep{sclar}. Tool and parameter names affect model performance \citep{lee-etal-2026-dont}, as do equivalent action interfaces \citep{shaping}. Of particular relevance, \citet[Table~2]{lekey} crosses prompt instructions with schema wording under constrained decoding. Our historical keys label observations. They can affect what the model volunteers under free generation even when the response schema stays fixed.
+
+\paragraph{Learning from repeated forms.}
+Synonym labels can reduce copying from pseudo-demonstrations \citep{lyu-etal-2023-z}. Word overlap affects structural priming at individual tokens \citep{jumelet-etal-2024-language}. The analogy motivates a behavioral contrast. A shared JSON token is poor evidence of a syntactic mechanism. Training studies already mix question formats under size controls \citep{liuformat} and enforce consistency across agent interfaces \citep{cipr}. We vary which input goes with a given output while keeping even the sequence of supervised answers unchanged.

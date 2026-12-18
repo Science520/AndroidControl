@@ -1,0 +1,10 @@
+{
+  "assigned": 318,
+  "blocks": 159,
+  "eligible": 562,
+  "max_gap": 12,
+  "mean_log_token_gap": 1.069182389937107,
+  "no_op": 0,
+  "same_apps": 21,
+  "same_template": 63
+}

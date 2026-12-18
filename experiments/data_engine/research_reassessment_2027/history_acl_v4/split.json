@@ -1,0 +1,34 @@
+{
+  "E": {
+    "groups": [
+      1,
+      488,
+      488
+    ],
+    "lengths": {
+      "1": 210,
+      "2": 118,
+      "3": 162
+    },
+    "n": 490,
+    "overlap_goal_prior_go": 0,
+    "overlap_goal_train": 6,
+    "unknown": 490
+  },
+  "N": {
+    "groups": [
+      350,
+      68,
+      562
+    ],
+    "lengths": {
+      "1": 57,
+      "2": 61,
+      "3": 444
+    },
+    "n": 562,
+    "overlap_goal_prior_go": 1,
+    "overlap_goal_train": 0,
+    "unknown": 0
+  }
+}

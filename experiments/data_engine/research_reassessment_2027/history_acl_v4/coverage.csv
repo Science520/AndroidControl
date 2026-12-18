@@ -1,0 +1,5 @@
+gpu,samples,unassigned,unassigned_zero,idle_min,assigned_zero,longest_zero,receipts,monitor_ok,monitor_total
+0,76215,44222,0,39,255,17,15,59,59
+1,76215,45989,0,41,256,15,13,490,490
+2,76215,45980,0,62,252,12,13,494,494
+3,76215,76215,0,41,0,0,0,7764,7764

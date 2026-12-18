@@ -1,0 +1,4 @@
+{
+  "passed": true,
+  "tests": "incomplete lease, audited resume, stale heartbeat, lock, stop, limits, broken pairing, gate arithmetic, target and grid schedule"
+}

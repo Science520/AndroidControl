@@ -1,0 +1,32 @@
+{
+  "charged": 165960,
+  "exposures": 75214,
+  "final_checks": [
+    [
+      88,
+      88,
+      88,
+      88
+    ],
+    [
+      88,
+      88,
+      88,
+      85
+    ],
+    [
+      88,
+      88,
+      89,
+      88
+    ]
+  ],
+  "gaps_above_five": 1,
+  "gpu_hours": 25.93796233985159,
+  "healthy": true,
+  "leases": 15,
+  "max_gap": 5.6482,
+  "monitor": true,
+  "pending": 0,
+  "receipts": 41
+}

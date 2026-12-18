@@ -1,0 +1,64 @@
+{
+  "archive": "05f02bf1b72d187817eff8b35fc8712cd6e72100878979d2c1b1a70de6a8d54f",
+  "cost": {
+    "charged": 165960,
+    "exposures": 75214,
+    "final_checks": [
+      [
+        88,
+        88,
+        88,
+        88
+      ],
+      [
+        88,
+        88,
+        88,
+        85
+      ],
+      [
+        88,
+        88,
+        89,
+        88
+      ]
+    ],
+    "gaps_above_five": 1,
+    "gpu_hours": 25.93796233985159,
+    "healthy": true,
+    "leases": 15,
+    "max_gap": 5.6482,
+    "monitor": true,
+    "pending": 0,
+    "receipts": 41
+  },
+  "evaluation_lock": "44372122fe20eb6a32d1fc6b01f0bbde473f8a275e1df5f8988d0a6c192140b6",
+  "paper": "ac646e3ff4fb2c5bfe7fa0db33f91fe2f470f6320d0ce8f57f57bb28087d56e6",
+  "recovery_required": false,
+  "repair_verified": true,
+  "route_exit": 1,
+  "state": "DONE",
+  "terminal": [
+    [
+      88,
+      90,
+      88,
+      88
+    ],
+    [
+      88,
+      89,
+      88,
+      88
+    ],
+    [
+      88,
+      89,
+      88,
+      88
+    ]
+  ],
+  "training_lock": "979872cbca5bf538e0e736bc3f316d8fcf4f7d5fe04b03d735e7541f6c72c131",
+  "verdict": "LONG-READY FOR HUMAN REVIEW",
+  "watch_healthy": true
+}

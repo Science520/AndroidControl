@@ -1,0 +1,14 @@
+\section{Protocol}
+\paragraph{Data.}
+We use Qwen2.5-VL-3B-Instruct \citep{qwen} with fresh low-rank adapters \citep{lora}. The original AndroidControl training set contains 4,000 examples. A record with transposed dimensions and an out-of-range click was excluded before fitting. Across two passes the remaining examples give 7,998 image exposures. We optimize cross-entropy on answer tokens. No validation score selects a checkpoint.
+
+We exhausted the earlier screened AndroidControl ordering. For a new evaluation we used the training intersection of four GUIOdyssey splits. We excluded prior fitted and evaluated episodes, selected one interruption per episode by hash and rejected unsupported actions and near-duplicate screens. This left 562 additional episodes (N). This filtered sample tests transfer from AndroidControl. We keep results on the previously used E episodes separate.
+
+\paragraph{Language and content controls.}
+An unseen instruction, ``Use \texttt{"kind"} in place of KEY in the reply'', tests transfer of the binding. A role reminder explicitly separates records from the requested action. A neutral reminder adds the same number of tokens. We also swap histories in 159 pairs. Each pair has the same multiset of action types in a different order. Pairing uses no current target. The authentic-minus-donor contrast can reflect harm from a misleading record. We compare both against $D$ within the paired subset.
+
+\paragraph{Measurement.}
+We use greedy decoding with up to 96 generated tokens and reject nonconforming answers without repair. For pointing, agreement requires the demonstrated type and Euclidean distance at most 0.14 in independently normalized screen coordinates. Typing and app names use case folding and trimming. Scroll directions must match. For each contrast we jointly resample episodes 20,000 times after averaging within episode. Donor intervals resample intact pairs. Intervals condition on the fitted policies. Three seeds provide a check on variability, with little power to generalize over optimization runs.
+
+\paragraph{Tests and budgets.}
+We fixed the analysis locally before evaluation. The sole primary endpoint was two-sided $\theta$ on N with the trained instruction. We designated five points as material and targeted a 95\% interval at most six points wide. Two secondary tests, $K(.50)$ under the trained wording and $\theta$ under the paraphrase on N, use Bonferroni-adjusted 97.5\% intervals. Other intervals are descriptive at 95\%. Each of nine policies generates ten responses per interruption and wording, two without a log and four each with complete and abbreviated records. We reuse the same policies across samples.

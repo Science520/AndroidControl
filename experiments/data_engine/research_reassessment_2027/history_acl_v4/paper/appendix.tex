@@ -1,0 +1,22 @@
+\appendix
+\section{Data and measurement details}
+\paragraph{Screening.}
+The historical AndroidControl inventory included 13,526 episodes across training and validation partitions. Earlier uses and reservations removed 5,068. Requiring a noninitial interruption with a continuous history removed 943. Rejecting similar screens removed another 2,765. The resulting ordering of 4,750 had no unreserved block left. We reused a previously evaluated 1,000-episode block for development only, selecting 200 by a fixed hash ranking. The historical E and O outputs were independently decoded from generated token IDs and checked against archived aggregates. All E and O comparisons in the motivation condition on the same three trained adapters.
+
+We used only the intersection of GUIOdyssey training partitions by task, app, device and random split. Of 4,102 eligible episodes, 2,861 were already in earlier training, development or evaluation pools. We fixed the interruption in each remaining episode before checking its compatibility with the common ontology. We excluded 125 completion events, 11 incomplete events, one unsupported recent-apps action and seven unsupported histories. For the 1,097 remaining candidates, we compared decoded pixels and 256-bit difference hashes against the earlier image cache, the 9,500 accepted AndroidControl screens and earlier retained cuts. We excluded three exact pixel hits and 232 cases within Hamming distance two. The first 300 remaining cases reproduced O and were set aside. The other 562 were used as N, including 57 one-record, 61 two-record and 444 three-record histories. The earlier publication of source-level counts limits any claim of absolute freshness.
+
+\paragraph{Development screen.}
+The archived comparison policies scored 315/600 without a log and 716/1,200 across complete logs. For each answer key on each fit we require at least 95\% validity, agreement within five percentage points of the corresponding reference or higher, and at least 30\% strict agreement on click targets. We use 200 omitted and 400 full-history generations per key, respectively including 145 and 290 click targets. These engineering thresholds were fixed locally. Sampling variation makes them unsuitable for establishing equivalence.
+
+\paragraph{Serialization.}
+The system lists click and long press with normalized $x,y$, scrolling with direction, typing with text, opening an app with its name, and back, home and wait with no arguments. The goal is followed by the previous actions, numbered from one in chronological order, and the request to choose the next action. $D$ drops the entire previous-actions field. Compact JSON has no optional spaces. We replace only type keys in the record. A goal that contains either word stays unchanged.
+\input{prompts}
+\paragraph{Validation.}
+We require exactly one JSON object without duplicate or extra keys. Nonfinite literals, unknown types, missing fields, out-of-range coordinates and wrong contracts fail. Missing arguments count for $M$ even if a different argument value is invalid. Competing type fields invalidate the declaration. We preserve all predictions, including replies that reach the cap of 96 tokens without a stop token. Generation is greedy with left padding. Distances use unit screen width and height. Gold actions and future screens are absent from inference inputs.
+
+\paragraph{Cost curve.}
+The utility difference is the difference in unconditional matches less the assumed cost times the difference in unconditional mismatches. Figure~\ref{fig:utility} uses the same sampled episodes for both terms. No cost parameter was estimated.
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{utility.pdf}
+\caption{Historical rename of abbreviated logs. Shading gives pointwise 95\% intervals for assumed penalties, in utility units per 100 requests.}\label{fig:utility}
+\end{figure}

@@ -1,0 +1,16 @@
+\section{Can a simple instruction help?}
+\input{reminders}
+On N we compare interventions on the same balanced policies with one generation per decision. Keeping the requested key \act{}, we use a fixed historical alias selected on development, or insert a sentence distinguishing past records from the complete new action. The latter improves agreement by 2.25 points [1.18, 3.44] on abbreviated logs. Compared directly with an equal-length neutral insertion, the gain is 2.97 [1.78, 4.15]. The role reminder also adds 8.66 valid mismatches per hundred compared with the original. For full logs the agreement change is 0.47 [$-0.36$, 1.36].
+
+\begin{figure}[t]
+\centering\includegraphics[width=.97\linewidth]{newflow.pdf}
+\caption{N, balanced policies. Rows give outcomes before renaming an abbreviated log and columns give outcomes after renaming. Of 597 initially invalid requests, 176 turn into valid mismatches and 48 into matches.}
+\label{fig:newflow}
+\end{figure}
+Renaming increases agreement by 2.61 [1.54, 3.74] on abbreviated records and changes it by $-0.12$ [$-1.01$, 0.71] on complete records. Of the net 210 fewer invalid replies on abbreviated records, the net changes are 44 additional matches and 166 additional valid mismatches (Figure~\ref{fig:newflow}). At $\lambda=.5$ the hypothetical gain becomes $-2.31$ [$-3.91$, $-0.68$] per hundred. Under the paraphrase even the unpenalized agreement change is negative at $-1.07$ [$-2.14$, $-0.06$] (Table~\ref{tab:reminders}).
+
+\paragraph{A rival account.}
+A repeated field might simply make the next closing brace more likely after the action value. Our training examples never pair abbreviated records with complete targets. Learning the correct continuation of full records could leave this local effect intact. One earlier exploratory test on 127 E episodes changed which of two types carried a given label while keeping the vocabulary fixed. The change in relative preference for closing versus continuing was larger in abbreviated records by 2.26 nats. However, word position and repetition mattered, and adding a space in a development pilot left roughly 44\% of probability outside the two measured continuations. A token-level comparison does not identify an internal copying mechanism.
+
+\section{Conclusion}
+Describe the response contract whenever reporting a history ablation. Hold it fixed while varying a field inside the record, then switch which field the instruction requests. Report both simple contrasts, the averaging distribution and the counts that move between rejected, valid mismatched and matching replies. A single alias can make a demonstration score look better while admitting many more mismatches. An equivalent wording can change which alias appears preferable. For these fits, controlling the training marginals exposed this dependence even where the mean effect of training correspondence was small.

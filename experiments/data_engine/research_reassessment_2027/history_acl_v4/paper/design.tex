@@ -1,0 +1,34 @@
+\section{Varying correspondence at fixed exposure}
+Let $h$ label every historical action type and $o$ label the requested action type. We use the words \act{} ($a$) and \kin{} ($k$). A system instruction lists eight schemas with a common placeholder. The final user sentence says, for example, ``In your answer, replace KEY with \texttt{"kind"}.'' It changes exactly one token when we switch contracts. The historical substitution changes one token per record.
+
+\begin{figure}[t]
+\centering
+\begin{tabular}{lll}
+\toprule
+Item schedule & Pass one & Pass two\\
+\midrule
+Paired & $a\rightarrow a$ & $k\rightarrow k$\\
+Crossed & $k\rightarrow a$ & $a\rightarrow k$\\
+\bottomrule
+\end{tabular}
+\caption{One training item, written as historical field $\rightarrow$ answer field. Both schedules see each field once in each role. Other items start with the other answer.}\label{fig:pair}
+\end{figure}
+For each history-bearing item $i$, assign its first answer key by balanced random ranking within strata of log length and demonstrated action type. Reverse the answer on the second pass. An independent random rank within each stratum determines which fraction $c$ of items always receive the same key in both roles. The remainder always receive opposite keys (Figure~\ref{fig:pair}). Thresholds are nested and rounded to the nearest item. Across regimes, the same item at the same update has exactly the same image, goal, historical action values and target tokens. Empty histories have no paired positions. Both passes use full genuine records and valid targets. Abbreviated histories are new at evaluation.
+
+Encode the keys as $-1,+1$. Over two passes, each nonempty item satisfies
+\[
+ \bar h_i=\bar o_i=0,\qquad
+ \overline{h_i o_i}=2b_i-1,
+\]
+where $b_i$ is the pairing indicator. The mean product equals $2\hat c-1$ at the realized fraction. Preserving these marginals allows different gradients at different steps. We can compare schedules without identifying which model parameters encode correspondence.
+
+\paragraph{Testing presence of arguments.}
+Let $M$ indicate a recognized argument-taking action in the requested field that omits at least one required argument key. Malformed, ambiguous and wrong-contract replies score zero on $M$ and fail strict scoring. A present but null coordinate fails validation without counting as an omission. A bare back action is legal. Because competing errors can reduce $M$, we measure invalidity, contract errors and strict agreement over the same denominator.
+
+Write $m_{zho}$ for mean $M$ under history form $z$ at training fraction $c$, in percentage points. Each fit and each episode receive equal weight. Define
+\begin{align*}
+ d_z(c)&=(m_{zaa}-m_{zka}+m_{zkk}-m_{zak})/2,\\
+ K(c)&=d_T(c)-d_H(c),\\
+ \theta&=K(.75)-K(.25).
+\end{align*}
+A lexical effect additive in the historical key cancels in $d_z$. A positive $d_z$ could still be driven entirely by one answer contract. We inspect both differences separately. The subtraction of $d_H$ checks for sensitivity under full records, where omission may already be near its floor. Even unchanged $K$ across regimes can coexist with large diagonal differences.

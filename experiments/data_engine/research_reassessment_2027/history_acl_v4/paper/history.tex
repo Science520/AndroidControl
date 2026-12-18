@@ -1,0 +1,12 @@
+\section{A motivating failure of invariance}
+We first reconstruct an earlier experiment on three fixed history-trained adapters. Each predicts a single action from a screenshot and an English goal. $D$ omits the log. $H$ supplies up to three chronological actions and $T$ retains just their types. All replies in this experiment require \act{}. AndroidControl \citep{android} contributes 490 interruptions (E). GUIOdyssey \citep{odyssey} contributes 300 (O). Each interruption comes from a different episode within a set.
+
+The original criterion required simultaneous evidence that $T_a$ hurt and $T_k$ helped relative to $D$. It failed. On E the adjusted interval for $T_{\rm k}-D$ was $[-0.75,4.90]$ percentage points. A direct rename increased strict agreement by 9.66 points under $T$ but cost 1.36 under $H$. We keep that failed test separate from the following post hoc question.
+
+Let $Y$ indicate strict agreement with the demonstrated action, $W$ a valid but mismatched answer and $I$ an invalid one. At fixed historical key $h$ and required key $o$, define
+\begin{align*}
+ B(h,o)&=\mathrm{E}[Y(H,h,o)-Y(T,h,o)],\\
+ L(o)&= B(a,o)-B(k,o).
+\end{align*}
+The same $D$ would cancel in each difference. This comparison therefore survives any bias shared through the omission baseline. It remains sensitive to the length and structure of the records.
+\input{histtable}

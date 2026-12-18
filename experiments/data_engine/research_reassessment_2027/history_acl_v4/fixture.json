@@ -1,0 +1,30 @@
+{
+  "fixture": "synthetic only, 3000 nonempty histories and 1000 empty",
+  "two_pass_joint_counts_nonempty": {
+    "25": {
+      "kind->kind": 750,
+      "action->action": 750,
+      "kind->action": 2250,
+      "action->kind": 2250
+    },
+    "50": {
+      "kind->kind": 1500,
+      "action->action": 1500,
+      "action->kind": 1500,
+      "kind->action": 1500
+    },
+    "75": {
+      "kind->kind": 2250,
+      "action->action": 2250,
+      "kind->action": 750,
+      "action->kind": 750
+    }
+  },
+  "per_item_checks": "passed",
+  "main_fits": 9,
+  "main_exposures_if_4000": 72000,
+  "main_updates_if_accum4": 18000,
+  "episodes": 500,
+  "main_requests": 45000,
+  "requests_remaining_before_development_and_overhead": 305000
+}
