@@ -1,0 +1,19 @@
+model,version,sentence,length,key_position_1based,tokenizer_sha256
+3B,L1,"In your answer, replace KEY with ""{key}"".",10,9,c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+3B,E1,"Replace KEY with ""{key}"" in your answer.",10,5,c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+3B,L2,"In your reply, replace KEY with ""{key}"".",10,9,c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+3B,E2,"Replace KEY with ""{key}"" in your reply.",10,5,c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+3B,L3,"In your response, replace KEY with ""{key}"".",10,9,c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+3B,E3,"Replace KEY with ""{key}"" in your response.",10,5,c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+3B,L4,"In your output, replace KEY with ""{key}"".",10,9,c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+3B,E4,"Replace KEY with ""{key}"" in your output.",10,5,c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+3B,P,"Use ""{key}"" in place of KEY in the reply.",12,3,c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539
+9B,L1,"In your answer, replace KEY with ""{key}"".",10,9,5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42
+9B,E1,"Replace KEY with ""{key}"" in your answer.",10,5,5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42
+9B,L2,"In your reply, replace KEY with ""{key}"".",10,9,5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42
+9B,E2,"Replace KEY with ""{key}"" in your reply.",10,5,5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42
+9B,L3,"In your response, replace KEY with ""{key}"".",10,9,5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42
+9B,E3,"Replace KEY with ""{key}"" in your response.",10,5,5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42
+9B,L4,"In your output, replace KEY with ""{key}"".",10,9,5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42
+9B,E4,"Replace KEY with ""{key}"" in your output.",10,5,5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42
+9B,P,"Use ""{key}"" in place of KEY in the reply.",12,3,5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42

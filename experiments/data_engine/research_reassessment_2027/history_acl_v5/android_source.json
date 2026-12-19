@@ -1,0 +1,33 @@
+{
+  "api": 33,
+  "apps": [
+    "contacts",
+    "pro expense"
+  ],
+  "avd": "AndroidWorldAvd",
+  "clock": "2023-10-15T15:34:00Z",
+  "hashes": {
+    "env/actuation.py": "b979caca453f4b0885f94fd2a2a27073bfe7ba4522086bc61338fd3dc3f81360",
+    "env/device_constants.py": "259b41e545a2887e734991c389b0c85db8ff4824149a9e2458e93ec7741a731c",
+    "env/json_action.py": "142755d4e0a2d3f761562b726d849d906b49c83f4a91b09dfa3a779e24386127",
+    "env/setup_device/apps.py": "c635ff38557211c4f64ba1d1f0234b1cfaa6dbe467be008c2501c78e65411b79",
+    "registry.py": "47380849f428b231747365ac8ba50a83212cdc34180ab6376ff49e90b93af12b",
+    "task_evals/common_validators/contacts_validators.py": "54b610ed54d40f7d3bbf31ca5291482bd2debbfdf2d06615896f2c7e06850a87",
+    "task_evals/single/contacts.py": "bd8802eef0667f56449c1a769af00600d25862d9afa4200fe6ae960aeb435630",
+    "task_evals/single/expense.py": "cc57bd82831a17b427ea93eb4db559f6886cc1df402c0eac4bcb72064d7f3f81",
+    "task_evals/task_eval.py": "096d6f4e0a58343c472e58d68dc4effc4589976bc3c2a8853e745c9b7b3cbb96"
+  },
+  "language": "en-US",
+  "limit": 30,
+  "profiles": [
+    "ContactsAddContact",
+    "ContactsNewContactDraft",
+    "ExpenseAddSingle"
+  ],
+  "resolution": [
+    1080,
+    2400
+  ],
+  "revision": "55ddaf5edc6f6c25673aed343907d5b9dca66f84",
+  "source_archive": "c7adfc922246dd259c123f73681f33b5cd96aaf784f17d5fd7c0df854f539593"
+}

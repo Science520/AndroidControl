@@ -1,0 +1,55 @@
+[
+  {
+    "click": 145,
+    "errors": {
+      "unsupported": 1,
+      "valid": 199
+    },
+    "ground": 85,
+    "n": 200,
+    "o": "a",
+    "ok": true,
+    "v": 199,
+    "y": 110,
+    "z": "D"
+  },
+  {
+    "click": 145,
+    "errors": {
+      "valid": 200
+    },
+    "ground": 88,
+    "n": 200,
+    "o": "k",
+    "ok": true,
+    "v": 200,
+    "y": 112,
+    "z": "D"
+  },
+  {
+    "click": 290,
+    "errors": {
+      "valid": 400
+    },
+    "ground": 167,
+    "n": 400,
+    "o": "a",
+    "ok": true,
+    "v": 400,
+    "y": 236,
+    "z": "H"
+  },
+  {
+    "click": 290,
+    "errors": {
+      "valid": 400
+    },
+    "ground": 166,
+    "n": 400,
+    "o": "k",
+    "ok": true,
+    "v": 400,
+    "y": 234,
+    "z": "H"
+  }
+]

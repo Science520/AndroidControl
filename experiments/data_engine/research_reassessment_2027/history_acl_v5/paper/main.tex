@@ -1,0 +1,125 @@
+\input{setup}
+\begin{abstract}
+An action log can be accurate as a summary of the past and incomplete as a template for the next command. We test whether sharing a field name with a type-only log makes a GUI agent omit required arguments. We adapt Qwen2.5-VL-3B on AndroidControl with two paired schedules that preserve labels and joint field counts at every update. One schedule fixes alignment within each example. The other covers all four key combinations. Across ten paired seeds and 562 previously studied GUIOdyssey trajectories, 2,199 of 2,428 changes in omission status preserve the declared action. The same-action contribution to the alignment effect is positive for every adapter. Its means are 9.18 and 9.42 percentage points, respectively. The paired difference is $+0.24$ points (95\% interval $[-2.00,2.48]$). Balanced exposure leaves substantial sensitivity to the log's syntax. Removing an omission also frequently yields a valid action that disagrees with the demonstration.
+\end{abstract}
+\input{theory}
+\section{Experimental design}
+
+\paragraph{Training data.}
+We retain 3,999 AndroidControl examples from a fixed 4,000-example subset \citep{android}. One inconsistent image and click geometry was excluded before schedule construction. Training always supplies full arguments for the available records. The log contains a literal absence marker for 764 empty histories. Of the remaining examples, 3,224 can be paired within strata and 11 are singletons. Each singleton sees all four combinations under both schedules. Pairings vary by seed. Empty records offer no history key to manipulate.
+
+\paragraph{What the agent sees.}
+The input includes the current screenshot, goal, numbered records if present, and a request for the next action. The system schema uses a placeholder for the field that names the action. The final instruction reads \emph{In your answer, replace KEY with} \texttt{"action"}. or uses \kin{} in the same slot. Each sentence takes ten tokens in our tokenizer. The permitted actions are click, long press, type, open app, scroll, back, home and wait. The last three require no arguments. Changing the history key leaves all action names and the requested answer key intact. A change from H to T can also change length, the information available for planning and the positions of subsequent tokens.
+
+\paragraph{Optimization and verification.}
+We fit rank-eight LoRA adapters \citep{lora} on the query and value projections of Qwen2.5-VL-3B-Instruct \citep{qwen}, with 1,843,200 trainable parameters. Each fit uses 15,996 exposures and 3,999 four-example updates. For each of ten training seeds we verify identical initialization within the pair, distinct initializations between pairs, and the ordered hashes of images, prompts and supervised tokens against the schedules. Each pair differs on exactly 6,448 of 15,996 exposures. The first two passes coincide. In each of the last two passes the history key changes on 3,224 examples. These checks cover all 319,920 training exposures.
+
+\paragraph{Development gate.}
+On a separate panel of 200 AndroidControl cases we require, per answer key, at least 95\% validity and 30\% agreement on reference clicks. Overall agreement must reach 47.5\% for D and 54.67\% for H, pooling both history keys for H. All twenty final adapters passed before we opened their evaluation outputs. Minimum observed agreement was 54.0\% for D and 58.5\% for H. We keep only the final training step by design.
+
+\paragraph{Evaluation panel.}
+Each of 562 GUIOdyssey trajectories contributes a single noninitial screen \citep{odyssey}. The records cover one, two or three steps on 57, 61 and 444 screens, respectively. The panel lies in the intersection of the dataset's training partitions. It was screened for prior project use and duplicate images when constructed, then examined in our earlier study. The adapters and training randomizations are new. The evaluation screens are reused. We report a conditional research comparison, with no claim on an official test split.
+
+We decode greedily up to an end token or 96 tokens, without repair. For each adapter we evaluate two D, four H and four T prompts per screen. All 112,400 generations were matched to their input hashes and decoded again from token IDs. An independent parser reproduced omission, invalidity and strict agreement for every row. We also reconstruct the same-action contrast from integer counts before rounding.
+
+\paragraph{Inference.}
+We fixed the primary outcome, direction of interest, seed count and gates in a local protocol before fitting. The primary two-sided paired $t$ test uses ten differences and nine degrees of freedom. Its interval describes variation across training seeds on this panel. For sensitivity, we enumerate all $2^{10}$ sign assignments and resample whole trajectories, whole seed pairs, or both independently in 20,000 paired bootstrap draws. We retain all keys and forms together. The secondary family covers the differences in $K$, mean T omission, T agreement and the same-action contrast on one additional model. We apply Holm correction, assigning $p=1$ to an unavailable test. Additional breakdowns are descriptive.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.98\textwidth]{paired.pdf}
+\caption{A. Each row holds the requested key fixed. Switching to a matching history key increases omission for both requested keys in both training arms. B. The paired training difference in $K_{\rm same}$ varies in sign. Each dot is one seed pair. The diamond and line give the mean and its 95\% paired $t$ interval.}
+\label{fig:seeds}
+\end{figure*}
+
+\section{Results}
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+Measure & Fixed & All four & $\Delta$ & 95\% interval\\
+\midrule
+$K_{\rm same}$ &9.18&9.42&$+0.24$&$[-2.00,2.48]$\\
+$K_{\rm rest}$ &0.49&0.37&$-0.12$&$[-0.37,0.14]$\\
+$K$ &9.67&9.80&$+0.12$&$[-2.06,2.31]$\\
+\midrule
+$M$ (T)&14.11&15.61&$+1.49$&$[-2.00,4.99]$\\
+$I$ (T)&14.68&16.00&$+1.32$&$[-2.19,4.83]$\\
+$W$ (T)&53.51&52.58&$-0.92$&$[-3.46,1.62]$\\
+$Y$ (T)&31.81&31.41&$-0.40$&$[-1.48,0.68]$\\
+$Y$ (H)&37.33&37.45&$+0.12$&$[-0.42,0.66]$\\
+$Y$ (D)&29.48&29.16&$-0.32$&$[-1.19,0.55]$\\
+\bottomrule
+\end{tabular}
+\caption{Training effects on the fixed evaluation panel. Rates are percentages and contrasts are percentage points. Differences and paired intervals use unrounded seed values. Only the first row is primary.}
+\label{tab:main}
+\end{table}
+
+\paragraph{Alignment effects under both schedules.}
+Every fitted adapter has a positive $K_{\rm same}$. The estimate averages 9.18 points under fixed alignment and 9.42 under all four combinations (Table~\ref{tab:main}). The paired difference is $+0.24$ points ($p=.814$). Five pairs increase and five decrease. The standard deviation of the paired differences is 3.14 points. The largest changes are $-3.56$ and $+7.83$ points (Figure~\ref{fig:seeds}). The predicted attenuation has little support. Differences of roughly two points in either direction remain compatible with the primary interval.
+
+\paragraph{Sensitivity to the unit of analysis.}
+The sign-flip test gives $p=.867$. Deleting one seed pair at a time moves the estimate from $-0.60$ to $+0.66$. Resampling trajectories alone gives a narrow percentile interval $[-0.38,0.86]$. Resampling seeds and trajectories together gives $[-1.62,2.41]$. Exploratory resampling by 350 app sets or 68 meta-tasks, crossed with seed pairs, gives $[-1.62,2.44]$ and $[-1.68,2.48]$, respectively. Treating the 112,400 outputs as independent would miss the variation associated with training. None of the three completed secondary contrasts passes Holm correction.
+
+\paragraph{The preferred history key changes with the answer.}
+For fixed training, the omission rate with \act{} requested rises from 7.67\% to 14.84\% when the history changes from \kin{} to \act{}. With \kin{} requested it rises from 10.89\% to 23.06\% in the opposite direction. The corresponding matched-minus-mismatched gaps under all-four training are 8.77 and 10.82 points. One fixed preference for a particular history word cannot explain both directions. Both words also carry meaning, so the data leave open a learned interaction specific to this pair.
+
+\paragraph{Where omissions occur.}
+We observe 6,682 omissions in 44,960 T outputs, zero in 44,960 H outputs and zero in 22,480 D outputs. H nevertheless generates 260 invalid replies. The mean agreement in H exceeds that in T under each schedule. D illustrates why omission alone is a poor performance measure. Despite zero omissions, its agreement is lower than T in both arms.
+
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{llrrrr}
+\toprule
+Arm & Missing in & Flips & Same & $Y$ & $W$\\
+\midrule
+Fixed & Match &1,149&1,061&315&746\\
+Fixed & Other &62&29&14&15\\
+All four & Match &1,159&1,084&296&788\\
+All four & Other &58&25&11&14\\
+\bottomrule
+\end{tabular}
+\caption{Each arm has 11,240 T pairs. Other denotes omission only when the history key differs. Same counts flips preserving action type. The final columns classify the non-omitting reply within Same.}
+\label{tab:flips}
+\end{table}
+
+\paragraph{What changes when the key changes?}
+Among 22,480 T comparisons, 2,428 change omission status. Of these, 2,199 (90.6\%) preserve the declared action. These are gross counts across both directions. The net same-action contribution in the fixed arm is $(1{,}061-29)/11{,}240$ (Table~\ref{tab:flips}). In the all-four arm it is $(1{,}084-25)/11{,}240$. Both use the entire denominator.
+
+Of the 2,145 same-action pairs that lose an omission when we move from matching to different keys, 611 (28.5\%) agree with the reference after the switch. The other 1,534 (71.5\%) are valid disagreements. These are selected transitions. They do not estimate an overall gain from changing the interface.
+
+\paragraph{A counterexample to literal copying.}
+As an exploratory check we search the visible history for the type declared by each omitting reply. In 58 flips that type is absent. In 55 of those flips the action declaration is the same on both sides. Repeating an entire visible record cannot account for these cases. Generalization of an abbreviated structure to another action remains possible.
+
+\section{Discussion}
+The agent is trained to supply complete arguments. At evaluation a shorter historical record can be a legitimate description of a previous step. Its resemblance to the requested reply nevertheless predicts whether the model supplies the required arguments.
+
+\paragraph{A predictable key relation during adaptation.}
+Seeing all key pairs during adaptation is insufficient to prevent sensitivity on these examples. The intervention removes a particular item-level dependency while preserving stepwise counts. It leaves intact the distribution of complete records, pretrained knowledge, the instruction template and the lexical overlap at inference. The result challenges a strong account requiring fixed within-example alignment. Smaller training effects and sensitivity acquired before adaptation remain possible.
+
+\paragraph{A local preference for ending a record.}
+Free decoding cannot distinguish an early change in action planning from a later preference for closing a JSON object. Even identical declared actions need not reflect identical internal states. One falsifiable test fixes an action prefix and compares the log odds $L(x,u)$ of closing versus continuing under task context $x$ and history suffix $u$. For an additive account $L(x,u)=a(x)+b(u)$,
+\begin{align}
+ J={}& [L(x,u)-L(x,v)] \nonumber\\
+     &-[L(x',u)-L(x',v)]=0.
+\end{align}
+A weaker account predicts that the signs of the two differences agree. Testing it requires identical tokenized suffixes, calibrated numerical error and bounds on the probability outside the measured branches. Tokenization can alter the event being scored \citep{oh-schuler-2024-leading}. Localizing a cause further requires reciprocal perturbations and specificity controls \citep{patch}. We draw no internal localization conclusion from the present results.
+
+\paragraph{Practical evaluation.}
+Reporting schema validity alone would miss most of the remaining errors. A useful evaluation should include both requested keys, a complete-record baseline, a type-only baseline, and separate counts of invalidity and valid disagreement. A change in validity warrants a second check of the predicted arguments before deployment.
+
+\section{Conclusion}
+When past actions are abbreviated, sharing a field name with the requested answer increases omissions on average. The effect survives a change from predictable alignment to complete exposure within each paired training example. The controlled training comparison yields no detectable attenuation on this panel. Most same-action completions obtained by renaming the history key still disagree with the demonstration.
+
+\section*{Limitations}
+Our inference concerns one model, one trained instruction, two keys, greedy decoding and a previously analysed set of screens. The method and metric were motivated by prior analysis of these trajectories. Additional training seeds cannot establish generalization to independent tasks. The confidence interval does not establish equivalence. Only one ordering of the balanced four passes was tested. H and T conflate missing arguments with length and task information. A recorded action can be one of several reasonable choices. Reference agreement does not establish execution success. An AndroidWorld \citep{aw} preflight failed the common-state criterion for each of three templates. We report zero policy episodes and no online success estimate.
+
+\section*{Ethics and reproducibility}
+Screens and free-form arguments can contain sensitive information. Only aggregate statistics are included. Model weights, trajectories, identifiers and raw generations remain private under their respective access conditions. We did not open official test outcomes. The emulator used isolated synthetic data. Invalid predictions were never executed. We retain the local protocol, per-seed counts and code for independent scoring. This draft reports the completed primary experiment. Further model and mechanism results require separate verification.
+
+\bibliography{references}
+\appendix
+\input{appendix}
+\end{document}

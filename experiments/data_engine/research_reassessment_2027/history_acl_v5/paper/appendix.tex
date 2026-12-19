@@ -1,0 +1,53 @@
+\section{Implementation details}
+We use bfloat16 weights, scaled dot-product attention, gradient checkpointing and zero LoRA dropout. The LoRA scale parameter is 16. AdamW starts from a peak learning rate of $2\times 10^{-4}$ with weight decay 0.01. A 40-update linear warmup precedes linear decay. We clip the gradient norm at one. We average assistant-token cross entropy within each example and then across the four examples in the update. Prompt and padding tokens carry no loss. The visual budget is 64 to 448 tokens. We right-pad the training batch, left-pad consecutive batches of 24 for generation, and apply no training truncation.
+
+The primary training and evaluation waves occupy 40.80 aggregate A100 hours including their development gates and device checks. The training comparison uses 20 final adapters, 24,000 gate outputs, and 112,400 evaluation outputs. Separate interface development fits do not contribute to the primary estimates.
+
+\begin{table}[h]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrrr}
+\toprule
+Seed & Fixed & All four & Difference & Omit seed\\
+\midrule
+5101 & 5.34 & 5.87 & $+0.53$ & $+0.21$\\
+5102 & 2.94 & 3.11 & $+0.18$ & $+0.25$\\
+5103 &10.68 & 7.12 & $-3.56$ & $+0.66$\\
+5104 &10.50 &12.90 & $+2.40$ & $0.00$\\
+5105 &10.23 & 9.79 & $-0.44$ & $+0.32$\\
+5106 &15.66 &14.15 & $-1.51$ & $+0.43$\\
+5107 & 3.56 & 4.00 & $+0.44$ & $+0.22$\\
+5108 &13.79 &11.65 & $-2.14$ & $+0.50$\\
+5109 &12.90 &11.57 & $-1.33$ & $+0.42$\\
+5110 & 6.23 &14.06 & $+7.83$ & $-0.60$\\
+\bottomrule
+\end{tabular}
+\caption{Paired $K_{\rm same}$ estimates in points. The last column recomputes the mean difference on the other nine pairs. Each row shares the same trajectories.}
+\end{table}
+
+\section{Accounting for errors}
+We reject malformed objects, repeated keys, incorrect field names, unknown action types, missing arguments, extra fields, invalid values and incomplete generations. None of the primary outputs failed the requested key check. The stricter test of whether every argument is well-formed can still fail. For example, a click with only an $x$ field counts as missing an argument. A click with both fields and an out-of-range value is invalid for a different reason.
+
+\begin{table}[h]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrrr}
+\toprule
+Arm & Log & $M$ & $I$ & $W$ & $Y$\\
+\midrule
+Fixed & D &0&129&7,797&3,314\\
+      & H &0&128&13,961&8,391\\
+      & T &3,173&3,300&12,028&7,152\\
+All four & D &0&137&7,825&3,278\\
+      & H &0&132&13,930&8,418\\
+      & T &3,509&3,597&11,821&7,062\\
+\bottomrule
+\end{tabular}
+\caption{Raw totals. Missing arguments are a subset of invalid outputs. $I+W+Y$ is 11,240 for D and 22,480 for H and T within each arm.}
+\end{table}
+
+\section{Additional interface checks}
+Dedicated development fits test whether other models can use the requested interface. With 3,200 training examples, Qwen3.5-9B agrees with 132 and 129 of 200 D references, and 269 and 270 of 400 H references, in \act{}, \kin{} order. It passes the eligibility check for a separate replication. Gemma 3 4B IT produces valid replies but fails the competence gate. Even after its single allowed 3,400-exposure calibration, agreement is 38/200 for either D key and 122/400 and 120/400 for H. We exclude it from transfer estimates. These pilot results measure interface readiness only.
+
+\section{Execution boundary}
+The isolated Android emulator ran three initialization and restoration tests. All initial rewards were zero. The contacts creation and draft checks failed foreground verification. The expense entry check retained database and UI-tree signatures but differed in 624 screen pixels. We rejected all three branches before allocation to any policy. No invalid reply was repaired or executed.

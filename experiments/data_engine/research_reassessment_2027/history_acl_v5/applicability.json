@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "H1": 128,
+    "H2": 128,
+    "H3": 128,
+    "Hearly": 128,
+    "Hfull": 126,
+    "Hfull-gap": 2,
+    "Hneutral": 128,
+    "Hrev": 128,
+    "Hrole": 128,
+    "T1": 128,
+    "T2": 128,
+    "T3": 128,
+    "Tearly": 128,
+    "Tfull": 126,
+    "Tfull-gap": 2,
+    "Tneutral": 128,
+    "Trev": 128,
+    "Trole": 128,
+    "early_noop": 26,
+    "mask": 128,
+    "mask_noop": 0,
+    "no_args": 0,
+    "rev_noop": 10,
+    "swapped": 128,
+    "swapped_noop": 0,
+    "syntax": 256
+  },
+  "max_steps": 28,
+  "reconstructible": 555,
+  "total": 562
+}

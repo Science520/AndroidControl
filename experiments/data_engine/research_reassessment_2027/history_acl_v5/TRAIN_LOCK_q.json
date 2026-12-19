@@ -1,0 +1,72 @@
+{
+  "gate": "C",
+  "hashes": {
+    "FAMILIES.md": "28c89c77090eedd919c507434b565d191839d28fbe8eaaaa93a55722cddadbea",
+    "LOCK.md": "fd232851f00648f81eeb2072cf35d84c6d1528644381a6761567c6f20034d64a",
+    "base_q.json": "9d2422783cbeeb4323d520a72024da9dc2eebc176124918b7112d51117a53db9",
+    "checkgate.py": "d42e826cc147b7560fb2b34a1916d900390efa6966ecbdf88a7913c45db1ec58",
+    "cycle.py": "b74f803b475b2971375947874e7779bb3405b81ad5c28921801f3c594670ce0f",
+    "data.json": "ad64fea5d30108b090d5a5246fdca34a5bca4fe5363801caa2651abaea5d3e15",
+    "design5.py": "7002ae69a0bc5bf64aed206637992d23b4ab9bf3e785125e821d96dc0b4e530e",
+    "dispatch5.py": "75de7ddce42305430bc269744c6688b88030285c86701538cea9611e24af78f6",
+    "family.py": "a784beb9e77ca43186c8293d98e148901aaa286521b71fe5433606b2fc001de9",
+    "other.py": "3ccc8deda8fbc570d7778afc60cf30ad5332d24b34c20f82e87fc8ea015c5c4b",
+    "private/5101.plans": "29a9df5bef5f01280785fa00fef92d56df34832291d2fae883e1978cacdef687",
+    "private/5102.plans": "06eaeee02441d8acb7873370ccc953618ebf3796d589d19f8fc453502e261feb",
+    "private/5103.plans": "22ce5e9140b7cbe8fc6d66646f31703728cce09ed0b7411ca3195ac39c52c834",
+    "private/5104.plans": "0394d0b9af34c3931547af8d166120fe6203bd3439b6bd00e2b1e1d15f2cdf24",
+    "private/5105.plans": "ee5dab3c12b6b92b73cf66c3a1a596d30fc88808ee2ff74bb53e76c5b4d3126a",
+    "private/q.eligible": "eef92a1ed6130bfbe550efe6297fdcf19361e515e9cb2029d0cdb96af8969b9c",
+    "private/q/Nb": "42dcc59748c810d06cec2e4a79f45ae9e2c1786fe3739fb8ec68848baa91ffa0",
+    "private/q/gate": "7834902f6269e876608d0cb1e70415d77627050f157af71db28865f0068c2578",
+    "private/q/training": "4823a99778d54b1e0fbb3f05788d940a54745cdda17b989179e6f257df6728e8",
+    "route5.py": "36adca7448102e22abb389f4ad15a72efb307a55498ae4289114cf4189fa6ca9",
+    "schedule.py": "65c51abdc6432764ead97155b01927d754032b18dbbd237f15ce1fdf544a2cc1",
+    "score4.py": "6cdb7c80e3ff2c0e778b006ce9a32f96f716c790cf24a1726e5e201cbbbbcca4"
+  },
+  "model": "q",
+  "n": 562,
+  "order": [
+    [
+      5101,
+      "fixed"
+    ],
+    [
+      5101,
+      "all_four"
+    ],
+    [
+      5102,
+      "all_four"
+    ],
+    [
+      5102,
+      "fixed"
+    ],
+    [
+      5103,
+      "fixed"
+    ],
+    [
+      5103,
+      "all_four"
+    ],
+    [
+      5104,
+      "all_four"
+    ],
+    [
+      5104,
+      "fixed"
+    ],
+    [
+      5105,
+      "fixed"
+    ],
+    [
+      5105,
+      "all_four"
+    ]
+  ],
+  "panel": "N"
+}

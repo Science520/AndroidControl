@@ -1,0 +1,116 @@
+{
+  "gate": "C",
+  "hashes": {
+    "../history_acl_v4/private/Nb": "3faba6e13e59b9f99d040021128a88b27bb0732276fdb7b9004275466625647e",
+    "../history_acl_v4/private/gate": "8280d409e529dba172a20f611f722dfe017380976914bd426cd425e88011b358",
+    "../history_acl_v4/private/training": "1c2aa3ff1e8d006afe4e8621c748c1dba7ff6431165ee487754436c79245f5bd",
+    "FAMILIES.md": "28c89c77090eedd919c507434b565d191839d28fbe8eaaaa93a55722cddadbea",
+    "LOCK.md": "fd232851f00648f81eeb2072cf35d84c6d1528644381a6761567c6f20034d64a",
+    "checkgate.py": "d42e826cc147b7560fb2b34a1916d900390efa6966ecbdf88a7913c45db1ec58",
+    "cycle.py": "b74f803b475b2971375947874e7779bb3405b81ad5c28921801f3c594670ce0f",
+    "data.json": "ad64fea5d30108b090d5a5246fdca34a5bca4fe5363801caa2651abaea5d3e15",
+    "design5.py": "7002ae69a0bc5bf64aed206637992d23b4ab9bf3e785125e821d96dc0b4e530e",
+    "dispatch5.py": "75de7ddce42305430bc269744c6688b88030285c86701538cea9611e24af78f6",
+    "family.py": "a784beb9e77ca43186c8293d98e148901aaa286521b71fe5433606b2fc001de9",
+    "private/5101.plans": "29a9df5bef5f01280785fa00fef92d56df34832291d2fae883e1978cacdef687",
+    "private/5102.plans": "06eaeee02441d8acb7873370ccc953618ebf3796d589d19f8fc453502e261feb",
+    "private/5103.plans": "22ce5e9140b7cbe8fc6d66646f31703728cce09ed0b7411ca3195ac39c52c834",
+    "private/5104.plans": "0394d0b9af34c3931547af8d166120fe6203bd3439b6bd00e2b1e1d15f2cdf24",
+    "private/5105.plans": "ee5dab3c12b6b92b73cf66c3a1a596d30fc88808ee2ff74bb53e76c5b4d3126a",
+    "private/5106.plans": "4726d97a63bf266b7788aae27dda82468390c2edab429763d80223947edaf56c",
+    "private/5107.plans": "18f28fb2c6422268f6221f45a7d977c4225fe9d4f391facd7c5a84bf1c88e341",
+    "private/5108.plans": "806b524dc8a04c58a8b3596216c6502195fb33681b0df0203bca448f55785457",
+    "private/5109.plans": "ab51843f44a47e6f3f44702a7df0bda641e70cbf5b281b7548fa97816d1536b4",
+    "private/5110.plans": "f84def346a70777f78ceafc7a6e53f46ff640243d09fbdc1fa9fd98c435c1cb9",
+    "private/s.eligible": "241f22fb6841f420f7ce1a323a519a8483c3d58940257ef6609fcaa2191ede78",
+    "route5.py": "36adca7448102e22abb389f4ad15a72efb307a55498ae4289114cf4189fa6ca9",
+    "schedule.py": "65c51abdc6432764ead97155b01927d754032b18dbbd237f15ce1fdf544a2cc1",
+    "score4.py": "6cdb7c80e3ff2c0e778b006ce9a32f96f716c790cf24a1726e5e201cbbbbcca4",
+    "worker4.py": "4a0c1aead781cf42066d3ce58286404c5233860bcabc01a49b2d78946388159f"
+  },
+  "model": "s",
+  "n": 562,
+  "order": [
+    [
+      5101,
+      "fixed"
+    ],
+    [
+      5101,
+      "all_four"
+    ],
+    [
+      5102,
+      "all_four"
+    ],
+    [
+      5102,
+      "fixed"
+    ],
+    [
+      5103,
+      "fixed"
+    ],
+    [
+      5103,
+      "all_four"
+    ],
+    [
+      5104,
+      "all_four"
+    ],
+    [
+      5104,
+      "fixed"
+    ],
+    [
+      5105,
+      "fixed"
+    ],
+    [
+      5105,
+      "all_four"
+    ],
+    [
+      5106,
+      "all_four"
+    ],
+    [
+      5106,
+      "fixed"
+    ],
+    [
+      5107,
+      "fixed"
+    ],
+    [
+      5107,
+      "all_four"
+    ],
+    [
+      5108,
+      "all_four"
+    ],
+    [
+      5108,
+      "fixed"
+    ],
+    [
+      5109,
+      "fixed"
+    ],
+    [
+      5109,
+      "all_four"
+    ],
+    [
+      5110,
+      "all_four"
+    ],
+    [
+      5110,
+      "fixed"
+    ]
+  ],
+  "panel": "N"
+}

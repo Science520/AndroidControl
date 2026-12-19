@@ -1,0 +1,33 @@
+{
+  "binding": {
+    "eos": 151645,
+    "hashes": {
+      "Nb": "d9cc6718b5e0c862e3e6780ca74bfe7cace8aa06de873ec1894ead2c5a24ff94",
+      "gate": "34d35a0f344b8ab45d478b35ca28e83f5977779bbea317ecc94a3c559b39bd37",
+      "speed": "e4f28171f4dcffffad2322c69eb2863385195c75a16cb29a6a566bdaa2a3c0ec",
+      "training": "aa538f301123f19218355d7209a309f7d2cb170b9aa0f5c4fd9dc930cad5128c",
+      "words": "2b64de794c32de4ef6252ada10b545f6904dbe3e6ce840174232205bfc9200f7"
+    },
+    "pad": 151643,
+    "template": "046ea0534466f8eba48ec6588afe63b7624ef51bfce57458730a3b73c195b66f"
+  },
+  "files": {
+    "added_tokens.json": "482ced4679301bf287ebb310bdd1790eb4514232",
+    "chat_template.json": "732bd68bc5427d1fb6c06a59b3bf2456b2155d24",
+    "config.json": "58ee12a9fb3d8708a1e41e49cb9aa5ac5017b6a6",
+    "merges.txt": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+    "model-00001-of-00007.safetensors": "791690d15fbd7cb35c5024562a333b6962b4f399e8e00c1d039d516744fd8a9c",
+    "model-00002-of-00007.safetensors": "63fdb5528959e72f74516d7e4a5e66337e129428ad49ed82acef03ef648991ca",
+    "model-00003-of-00007.safetensors": "8cd4f439df9219991790e0bd557176445165bfcdcae6b98acd4b2a4e70b4adfb",
+    "model-00004-of-00007.safetensors": "8cd5267eecb26fd6c77a88cf76a52805b887f2c571c424eb244b97464d3071f2",
+    "model-00005-of-00007.safetensors": "68774baed4c0324a411f21b30d3a9e69959f0ac0713eef456dbaaa798d0076d0",
+    "model-00006-of-00007.safetensors": "4fce8e78b8af34aa378ab2e6b627711a2527a4de66256d81d444b5e95b956c05",
+    "model-00007-of-00007.safetensors": "7b9c3b8638e8cab6cacf3315f2326816ceef2afc0706647d71be37494b462d9c",
+    "model.safetensors.index.json": "80f386c21099e316f5547a1449bc642dd3694a03",
+    "preprocessor_config.json": "7f3b746825e5eef53ed8ed57a91df9e86ee62c0a",
+    "special_tokens_map.json": "ac23c0aaa2434523c494330aeb79c58395378103",
+    "tokenizer.json": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+    "tokenizer_config.json": "d24b2b81da60e4e29f925c292a0d77bd4ddf935c",
+    "vocab.json": "4783fe10ac3adce15ac8f358ef5462739852c569"
+  }
+}

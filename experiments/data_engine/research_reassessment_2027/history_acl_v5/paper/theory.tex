@@ -1,0 +1,71 @@
+\section{When a record resembles an answer}
+
+An agent receives a screenshot and a goal. Its log records a previous tap as \texttt{\{"action":"click"\}}. This can be a faithful summary of a past event. As an instruction to tap the screen now, it lacks a location. What makes a model keep writing after the word \texttt{click}?
+
+A plausible diagnosis is that models reuse the syntax of a recent record, especially when the answer repeats its field name. A different possibility is that one particular field happens to precede shorter replies. A third concerns learning. Even if both field names appear equally often, the key relation for each particular training example can be completely predictable. We design a paired training intervention that removes this predictability while retaining local counts.
+
+\paragraph{What motivated the test.}
+An earlier two-pass study varied the fraction of aligned nonempty training records from 25\% to 75\%. On 562 GUIOdyssey interruptions the high-minus-low change in $K$ (defined below) was $-0.15$ points, with a conditional trajectory interval $[-1.75,1.45]$ and three seed differences of $-1.07$, $4.72$ and $-4.09$. Even the balanced condition kept the relation for each example fixed across both passes. A retrospective audit of that condition found 694 pairs with different omission status, including 630 that preserved the declared action. In 63 pairs the omitted action type was absent from the visible history. Copying a full visible record cannot cover those cases. These observations motivate our test and share its evaluation tasks.
+
+\paragraph{Relation to prior work.}
+Research on GUI agents studies data scale, cross-app transfer and episodic reasoning \citep{android,odyssey,histgui}. An action history carries information about progress as well as examples of structured prose. Studies of structural priming probe how lexical overlap modulates repetition \citep{jumelet-etal-2024-language,pucci-etal-2026-patterns}. Tool names and schema keys are themselves part of the interface \citep{lee-etal-2026-dont,lekey}. We ask a narrower training question. Can two policies trained on the same ordered answers, with the same field combinations in every optimizer step, acquire different sensitivities to a record's shape?
+
+\section{Orthogonal schedules for paired training}
+
+Let $h,o\in\{-1,+1\}$ denote the history and requested output key. We encode \act{} as $+1$ and \kin{} as $-1$. The product $ho$ indicates alignment. Index an example's four exposures by $e=0,1,2,3$. Define
+\begin{equation}
+ w_e=(-1)^{\lfloor e/2\rfloor},\qquad
+ h_{ie}=o_{ie}\,\sigma_i\,w_e^b
+\end{equation}
+with arm $b=0$ (fixed) or $b=1$ (all four). Within strata of target type and history length, pair examples. Assign each pair opposite random signs $\sigma_i$ and one common answer sequence $(u,-u,v,-v)$, drawing $u,v$ independently. Carry each pair together through a shuffle of two-example blocks. Fill update boundaries with the same unpaired examples in both arms.
+
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\begin{tabular}{llcccc}
+\toprule
+Schedule & Item & 1 & 2 & 3 & 4\\
+\midrule
+Fixed & $i$ & aa & kk & aa & kk\\
+Fixed & $j$ & ka & ak & ka & ak\\
+All four & $i$ & aa & kk & ka & ak\\
+All four & $j$ & ka & ak & aa & kk\\
+\bottomrule
+\end{tabular}
+\caption{A paired block for $u=v=+1$. Letters give history then answer key. Reading down either block in a column gives the same multiset. Reading across an item changes its experience.}
+\label{tab:block}
+\end{table}
+
+\paragraph{What is held fixed.}
+At each exposure the two examples share $o$ and have opposite $h$. Changing $b$ permutes which member receives which $h$ while preserving the two joint cells. Thus every additive statistic of key pair, history length and reference type has exactly the same sum at each optimizer update. Within each item, both answer keys occur twice. So do the history keys, since the product sign is constant within each consecutive pair of passes. For any desired alignment schedule with one of each joint cell, four exposures are necessary and our construction attains that minimum.
+
+\paragraph{What changes.}
+Let $c_i=\tfrac14\sum_e h_{ie}o_{ie}$. The average of $c_i$ within every pair is zero in both arms. But
+\begin{equation}
+ \frac{1}{|\mathcal P|}\sum_{i\in\mathcal P} c_i^2 =
+ \begin{cases}1 & b=0,\\0 & b=1,\end{cases}
+\end{equation}
+where $\mathcal P$ contains all paired items. The intervention therefore changes a second moment hidden by marginal balance. The repeated exposure sequence can still change interactions of content with gradient order.
+
+\paragraph{Hadamard inspiration.}
+The sign changes in treatments of the Hadamard basis \citep{wolf,kockum} suggested moving alignment away from the constant row. The alignment vector is $\sigma_i(1,1,1,1)$ or $\sigma_i(1,1,-1,-1)$, two orthogonal Walsh rows. At evaluation the three-factor coefficient averages eight signed cell means. This is classical factorial analysis \citep{nist}. Our contribution is a training contrast that preserves stepwise counts and labels. It needs neither a quantum device nor an assumption about quantum dynamics.
+
+\section{Outcomes and competing predictions}
+
+Each episode supplies one screen and a high-level goal. We use no record (D), the last up to three complete records (H), or their types alone (T). H describes parameter completeness within the window. D receives both output keys. H and T receive both history keys crossed with both output keys. Only the history field varies within each omission pair. Free decoding never receives the reference type.
+
+An output has $M=1$ when it declares a recognized argument-taking action under the unique required key but omits a required field. Duplicates, malformed JSON, wrong contracts and truncated replies remain errors and receive $M=0$. Invalidity $I$, a valid disagreement $W$ and strict agreement $Y$ partition all outputs. A click or long press must match type and fall within normalized Euclidean distance $0.14$. For type and app arguments we compare stripped, case-folded text. Directions must match exactly.
+
+For form $z$ and output key $o$ write $\delta_z=M(z,o,o)-M(z,-o,o)$. Let $S_z$ indicate two recognized declarations under the requested key with identical type. All means include both answer keys and all episodes. Define
+\begin{align}
+ K&=\mathbb{E}[\delta_T-\delta_H],\\
+ K_{\rm same}&=\mathbb{E}[S_T\delta_T-S_H\delta_H],\\
+ K_{\rm rest}&=K-K_{\rm same}.
+\end{align}
+Multiplication by stability preserves the full denominator. Stability is measured after generation. It cannot identify a latent stage that selects the action. With $z=+1$ for T and $-1$ for H,
+\begin{equation}
+ K=4\,\widehat M_{\{z,h,o\}}=\tfrac12\sum_{z,h,o}zho M(z,h,o).
+\end{equation}
+A fixed additive effect of one history word cancels. The key-specific signs show whether the result reflects both diagonals. Improved completion may still increase valid mistakes. We report those flows alongside $K$.
+
+\paragraph{Test.}
+The primary contrast is $K_{\rm same}(1)-K_{\rm same}(0)$ for the trained English prompt on the 3B model. If predictable alignment teaches the model to treat matching records as templates, removing item-level predictability should attenuate this quantity. Increased sensitivity or a well-estimated small change would challenge that explanation. Even a negative contrast could result from action switching. We keep the total effect and both action types visible.

@@ -1,0 +1,34 @@
+{
+  "archive": {
+    "N.cases": "380436d929f29013ec969c4d6e2a14e28789b91f2552b28671dc02d716a76b1b",
+    "N.gold": "8023ade1a41b22f64a60902ec2cb7dba9386eb816ab3ff89dafbceef04f34964",
+    "N.groups": "4203ed4428bf182c253de05abe3767a418961bbffcfeaa7941132355811993ca",
+    "N.index": "1d471c98ee486ca59ccac073a6e1131f4c97ccbba8ac15fcb84a606651a0365d",
+    "Nb": "3faba6e13e59b9f99d040021128a88b27bb0732276fdb7b9004275466625647e",
+    "dev.index": "0e3f66a65a452b50917b322220de0bcafe04a26695cc3ae22e3bdc878ca724e3",
+    "gate": "8280d409e529dba172a20f611f722dfe017380976914bd426cd425e88011b358",
+    "pairs": "7dd56439f67978715d3183659a10c32f824b4995fb55b412b41332c85fffb2c7",
+    "speed": "0775c7f7ef80683865b96d71ffec3a279afb363a240ffb45857593e991324124",
+    "train.index": "e29ea0b9e29de69d7bdf115c578cf7dd9fb292ad9d031a67c1e556798b3632a4",
+    "training": "1c2aa3ff1e8d006afe4e8621c748c1dba7ff6431165ee487754436c79245f5bd"
+  },
+  "base": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "files": {
+    "experiments/gui_factory/registry/encoders.json": "488a49798df8397d2470bafa6208e0fe3bee642605ab8b43affc210b44f4f5ef",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/LICENSE": "b5c0e5cf74cf51af1ecbc4af597cfcd13fd9925611838884a681070838a14a50",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/README.md": "0b6da5a154b923da4dc66e416140c9b7f235f9b08fbbcc27fd9df7b586e3150d",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/config.json": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/generation_config.json": "533f191cc257b7de37a4fccd0a7a1706d75e1aa660f93efaa54e5a2a9f9aace9",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/model-00001-of-00002.safetensors": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/model-00002-of-00002.safetensors": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/model.safetensors.index.json": "c7dd78a4c6bea60b51332f1baf37b8f8124ecab2c35395a29a29825bf2619768",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+    "experiments/remote_a100/runtime/models/qwen25_vl_3b/66285546d2b821cf421d4f5eb2576359d3770cd3/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "history": "v4 reused N",
+  "test": false
+}

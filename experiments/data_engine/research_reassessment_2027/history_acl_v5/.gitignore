@@ -1,0 +1,8 @@
+private/
+__pycache__/
+paper/*.log
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.out
+core.*

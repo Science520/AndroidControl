@@ -1,0 +1,5 @@
+arm,form,matched_missing,flips,absent,stable,stable_absent,stable_valid_wrong,stable_invalid,stable_correct
+all_four,T,False,58,4,25,3,14,0,11
+all_four,T,True,1159,26,1084,25,788,0,296
+fixed,T,False,62,4,29,4,15,0,14
+fixed,T,True,1149,24,1061,23,746,0,315

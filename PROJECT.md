@@ -390,3 +390,15 @@ Running record of work done on this project. Append entries; preserve prior hist
 - Rechecked 60 checkpoint manifests across 15 adapters, 13 base files and archived predictions. Deleting history versus marking it empty changes accuracy by −9.98 points on first steps and +19.47 later. The paired interaction is 29.45 points [21.46, 37.56].
 - [Report](experiments/data_engine/research_reassessment_2027/reassessment_20261215/REASSESSMENT.md) and [separate proposed pilot](experiments/data_engine/research_reassessment_2027/reassessment_20261215/NEXT_EXPERIMENT.md) cover 116 Gmail states and 27 recipient groups. Prefer Qwen3-VL-8B-Instruct for a conditional replication. CPU simulations only.
 - Await approval and a matching v5 holder host. Both checks rejected the live UUID mapping. No leases, holder changes, inference, training, model or dataset downloads, sealed labels or Label Studio changes.
+
+## [2026-12-18 12:49 UTC] AndroidControl v5 opened
+
+- Isolated experiments/data_engine/research_reassessment_2027/history_acl_v5 at 9e2cf54. Preserved prior results and unrelated edits. Reproduced 145,260 archived outputs and all design CSVs, 10 paired schedules and 50 dose manifests. LOCK.md and data.json record the primary endpoint and fixed panel.
+- Implemented Walsh assignment, paired LoRA training, exposure checks and independent GPU receipts. First reload stress trial passed, then 3,200 development exposures. Four registered cards and original alert service retained. Caps authorized for this cycle are 500k exposures, 500k requests and 120 GPU hours.
+- Direct acquisition of the AndroidWorld configuration, 9B local validation, Gemma verification and UI-TARS download. Emulator has no KVM. Device outcomes and confirmatory results are pending.
+
+## [2026-12-19 06:44 UTC] AndroidControl v5 primary study and draft
+
+- [Report](experiments/data_engine/research_reassessment_2027/history_acl_v5/REPORT.md) and [seven-page draft](experiments/data_engine/research_reassessment_2027/history_acl_v5/paper/main.pdf). All 20 adapters passed. Replayed all 112,400 main outputs and verified the integer contrast. The paired change in same-action omission was +0.24 points with a 95% interval of [−2.00, +2.48] across ten training seeds on the reused 562-trajectory panel.
+- The primary snapshot records 333,016 training exposures, 141,344 generations and 43.27 GPU hours including pilots. All 47 handoffs across 19 completed leases were verified. No zero readings on unassigned cards. Assigned cards showed transient zeros, including during model loading.
+- Launched the authorized five-pair Qwen3.5-9B replication through the original controller. The detached continuation waits for clean exit and verified leases before further work. Gemma failed the capability gate. UI-TARS files verified. None of the three AndroidWorld restoration checks passed, so no policy episode was run. No Git submission or publication.
