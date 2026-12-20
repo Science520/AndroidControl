@@ -1,0 +1,17 @@
+\section{Testing transfer beyond the observed keys}
+The matched-field effect could depend on the specific pair \act{} and \kin{}. A second concern is that the original training comparison never includes the failing log form. We fix a follow-up protocol after observing both studies. Its three tests address different gaps in the evidence.
+
+\paragraph{Field generalization.}
+All twenty original 3B adapters receive \evt{} as the requested field. For each form we compare an \evt{} log with the mean of \act{} and \kin{} logs on the same screen. A capability check uses D and H on C. A failed check limits interpretation of the corresponding suite. We retain all runs.
+
+\paragraph{Training on incomplete records.}
+For each of five seeds we fork one fixed checkpoint at step 1,500, restoring optimizer state, learning rate and random states. Three arms continue for 6,000 identical examples in the same order. The control keeps H and the original assignments. Two arms use T with the history field always matched or always mismatched. All use the original targets. Only the comparison of the two T arms isolates field match during training. The comparison against H measures a joint intervention.
+
+We test on the held-out field and on prose records such as \emph{action is \texttt{"click"}.} The field and format are unseen in adaptation. Partial variants were previously inspected as development controls. We require evidence that fewer omissions survive these changes without a material increase in wrong fields or invalidity, or a loss of agreement.
+
+\paragraph{A separate panel.}
+Of 4,102 training-intersection episodes, 2,861 entered earlier training, probes or other project uses and 862 entered previous evaluation panels. From the remaining 379 we select one other eligible noninitial step per episode by a fixed hash order. Removing two exact and 100 near-duplicate images leaves 277 screens (R). No prior evaluation episode or exact goal from the 862 occurs in R. This changes the selection rule and may favor harder trajectories. In this study only the original adapters were scored on R. None of the fifteen continuation adapters were evaluated there in this comparison. Of 277 episodes, 276 use a task template also present in N. R tests new episodes with substantial template overlap.
+
+\input{results}
+\paragraph{Closed-loop pilot.}
+\input{online}
