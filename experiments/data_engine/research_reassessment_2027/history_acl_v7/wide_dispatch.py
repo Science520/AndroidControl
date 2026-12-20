@@ -10,7 +10,7 @@ def launch(ph,plans,timeout,k=1,extra=()):
     sp.update(allowed_gpu_indices=[0,1,2,3],max_parallel=len(plans),lease_timeout_seconds=timeout+150,jobs=sp['jobs'][:len(plans)])
     name=f'{ph}-{k}'
     tasks={}
-    files={W/f for f in ['wide_dispatch.py','wide_flow.py','wide_guard.py','wide_route.py','driver.py','prepare.py','common4.py','allocation5.py','telemetry.py','witness.py','LOCK.md','manifest.json','score4.py','analyze.py','parse.py']}|set(extra)
+    files={W/f for f in ['wide_dispatch.py','wide_flow.py','wide_guard.py','wide_route.py','driver.py','prepare.py','common4.py','allocation5.py','telemetry.py','witness.py','LOCK.md','manifest.json','continuation.json','AMENDMENT.md','score4.py','analyze.py','parse.py']}|set(extra)
     for j,t in zip(sp['jobs'],plans,strict=True):
         gpu=t['gpu']
         job=f'acl7_{ph}_{k}_{gpu}'

@@ -28,13 +28,15 @@ def main(paths):
             f=Path(t['inference'])
             if f not in cache:cache[f]=read(f)
             out=[]
-            for x,(sig,ids,raw) in zip(cache[f],records4(d/job/'outputs'),strict=True):
+            from itertools import chain
+            first=records4(Q/'probea0-1'/t['prefix']/'outputs') if t.get('prefix') else ()
+            for x,(sig,ids,raw) in zip(cache[f],chain(first,records4(d/job/'outputs')),strict=True):
                 assert sig==sha(dump(x)) and ids and len(ids)<=96 and not eos.intersection(ids[:-1]) and (len(ids)==96 or ids[-1] in eos)
                 assert tok.decode(ids,skip_special_tokens=True)==raw
                 panel=x['folder'];cases,gold=db[panel];u=cases[x['i']]
                 assert x['sha']==u['sha']
                 y=gold[u['source_id']]
                 out.append(dict(panel=panel,i=x['i'],cell=x['cell'],click=y['action']=='click',**measure(raw,x['cell'][2],y,ids[-1] not in eos)))
-            assert len(out)==t['r']
+            assert len(out)==t['r']+(144 if t.get('prefix') else 0)
             put(d/job/'scores',dump(out),True);log('parsed',job,len(out))
 if __name__=='__main__':main(sys.argv[1:])

@@ -74,11 +74,15 @@ def main():
     ends=set(ends if isinstance(ends,list) else [ends])
     total=0
     for f in sorted(Q.glob('*-1/launch.json')):
+        if f.parent.name=='probea0-1':continue
         for j,t in read(f)['tasks'].items():
             if not t['r']:continue
             p=f.parent/j
+            from itertools import chain
+            previous=lines(Q/'probea0-1'/t['prefix']/'outputs') if 'prefix' in t else []
+            replies=chain(previous,lines(p/'outputs'))
             n=0
-            for item,row,z in zip(inputs(Path(t['inference']).name),lines(p/'outputs'),read(p/'scores'),strict=True):
+            for item,row,z in zip(inputs(Path(t['inference']).name),replies,read(p/'scores'),strict=True):
                 sig,folder,i,c,y=item
                 code,ids,raw=row
                 assert sig==code and ids and (folder,i,c)==(z['panel'],z['i'],z['cell'])
@@ -87,7 +91,7 @@ def main():
                 for k,val in assess(raw,c[2],y,ids[-1] in ends).items():
                     assert z[k]==val,(j,n,k)
                 n+=1
-            assert n==t['r']
+            assert n==t['r']+(144 if 'prefix' in t else 0)
             total+=n
             print('independent',j,n,total,flush=True)
     assert total==195782

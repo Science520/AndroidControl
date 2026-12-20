@@ -18,9 +18,9 @@ for n in ('driver.log','flow.log'):
 if (Q/'status.json').exists():
     t=read(Q/'status.json')
     print(t['state'],t['phase'],'heartbeat',round(time.time()-t['heartbeat_unix']),'s','holders OK',t['holders_ok'])
-    print('exposures reserved',t['training_exposures'],'/210000, generations reserved',t['charged_sequences'],'/195782, GPU hours inc. reserve',round(t['gpu_hours'],2))
+    print('exposures reserved',t['training_exposures'],'/210000, generations reserved',t['charged_sequences'],'/195974, GPU hours inc. reserve',round(t['gpu_hours'],2))
     audits=[read(p) for p in Q.glob('*-1/audit.json')]
-    print('handoffs verified',sum(m['receipts'] for m in audits if m['verified']),'/70')
+    print('handoffs verified',sum(m['receipts'] for m in audits if m['verified']),'/74')
 if (Q/'driver.exit').exists():print('driver exit',(Q/'driver.exit').read_text().strip())
 print('final report present',(W/'FINAL.md').is_file())
 if (Q/'status.json').exists() and t['state']=='RUNNING':

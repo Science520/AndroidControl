@@ -18,6 +18,10 @@ def totals(path=ledger):
             else:
                 assert not b[name][3]
                 b[name][2:]=[z['actual'],True]
+    if 'probea0-1' in b:
+        r=b['probea0-1']
+        assert r[0]==6648 and r[3] and abs(r[2]-.24502384715610082)<1e-8
+        r[0]=768  # settle only after the verified interrupted lease, see AMENDMENT
     return b
 def allow(t,r,e,h,delay,end,flag,ph):
     if flag or time.time()+delay+21600>=end:return False

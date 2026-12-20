@@ -110,6 +110,9 @@ def main():
         eos=model.generation_config.eos_token_id
         ends=set(eos if isinstance(eos,list) else [eos])
         inputs=read(B4/task['inference'])
+        if task.get('prefix'):
+            assert len(inputs)==1662 and task['r']==1518
+            inputs=inputs[144:]
         assert len(inputs)==task['r']
         tick=time.time()
         with (dest/'outputs').open('x') as fp,torch.inference_mode():

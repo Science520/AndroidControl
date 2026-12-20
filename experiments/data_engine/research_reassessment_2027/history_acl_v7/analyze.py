@@ -30,6 +30,7 @@ def decision(i,h,rate):
 def load():
     data=[];initial={}
     for f in sorted(Q.glob('*-1/launch.json')):
+        if f.parent.name=='probea0-1':continue
         assert read(f.parent/'audit.json')['success']
         for j,t in read(f)['tasks'].items():
             if not t['r']:continue
@@ -115,7 +116,7 @@ def report(z,est,gate,joint,t,a,rerun):
     ha=t[t.group=='H']
     text=f"""On the 277 previously studied episodes, joint prose and event omissions numbered {mix} with mixed training and {control} with full records. The paired change across ten seeds was {fmt('joint_M')}. Under complete records, agreement changed by {fmt('H_Y_complete')} ({count(ha,'mixed','Y')} versus {count(ha,'complete','Y')}). {z['interpretation']} We retained all runs, including {z['failed_checks']} failed small development checks out of 30.
 
-In exploratory controls, the event interaction was {fmt('B_interaction')}. In the single repeated seed the within-run estimate was {z['bridge_pp']:.2f} pp. Across 3,372 repeated replies the omission indicator changed {int((rerun.M_x!=rerun.M_y).sum())} times. The earlier control, aligned and opposite continuations emitted the irrelevant status field in {count(a,'complete','status')}, {count(a,'match','status')} and {count(a,'mismatch','status')} replies respectively. These comparisons cannot establish schema learning. The mixed-minus-reminder omission contrast was {fmt('mixed_minus_reminder_M')}. Mixed versus type-only agreement under complete logs changed by {fmt('H_Y_type')}. All intervals condition on the selected screens."""
+After a technical interruption, four extra-field runs retained their first 144 replies in larger batches. Batch effects remain possible. In exploratory controls, the event interaction was {fmt('B_interaction')}. In the single repeated seed the within-run estimate was {z['bridge_pp']:.2f} pp. Across 3,372 repeated replies the omission indicator changed {int((rerun.M_x!=rerun.M_y).sum())} times. The earlier control, aligned and opposite continuations emitted the irrelevant status field in {count(a,'complete','status')}, {count(a,'match','status')} and {count(a,'mismatch','status')} replies respectively. These comparisons cannot establish schema learning. The mixed-minus-reminder omission contrast was {fmt('mixed_minus_reminder_M')}. Mixed versus type-only agreement under complete logs changed by {fmt('H_Y_type')}. All intervals condition on the selected screens."""
     (W/'decision.json').write_text(json.dumps(z,indent=2)+'\n')
     (W/'FINAL.md').write_text('# Mixed histories on panel R\n\n'+text+'\n\nSee counts.csv, seeds.csv, contrasts.csv and capability.csv. The v6 decision remains 0/4.\n')
     intro=r'''\paragraph{Prospective mixed-log comparison.}

@@ -435,3 +435,7 @@ Running record of work done on this project. Append entries; preserve prior hist
 
 - Archived and verified 38 private review files. Recomputed the exploratory v6 H loss and prose reversal, kept 0/4 and rebuilt the [paper](experiments/data_engine/research_reassessment_2027/history_acl_v7/paper/main.pdf).
 - [v7 protocol](experiments/data_engine/research_reassessment_2027/history_acl_v7/LOCK.md) covers two diagnostics, ten three-arm forks and a complete-log check. Updated prepare.py, worker4.py, controller client, parser, independent rescoring and paired analysis in the v7 directory. Authorized cumulative limits are 800,000 exposures, 900,000 decodes and 192 GPU hours. No new model outcomes at protocol freeze.
+
+## 2026-12-20 · v7 inference batch amendment
+
+- The first evaluation lease was interrupted through its registered owner for a projected timeout. Verified all four restorations. Preserved 576 complete rows and charged 192 possible in-flight requests. [Amendment](experiments/data_engine/research_reassessment_2027/history_acl_v7/AMENDMENT.md) records smaller decode batches, worker4.py slicing, controller settlement and both parsers' prefix checks. No scientific decisions or training changes.
