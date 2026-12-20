@@ -424,3 +424,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 
 - AndroidWorld 5102 closed, with 13 scored episodes, three successes and three null reset mismatches out of 16 planned. All four original holder contexts, supervisor identities and empty lease ledger passed the post-pilot audit. The [paper](experiments/data_engine/research_reassessment_2027/history_acl_v6/paper/main.pdf) was rebuilt with both pilots.
 - A progress helper shadowed the prior telemetry import before any GPU lease. Archived the failed launch, renamed the helper to progress6.py, checked input hashes and restarted the detached client. All four event0-1 workers generated their initial batches under one registered lease. There were brief zero samples at startup. The 55 new handoffs and scientific endpoints are pending.
+
+## 2026-12-20 · v6 completion and independent post-run checks
+
+- The driver closed at 14:54 UTC with exit 0. All 55 handoffs were verified. A fresh check at 16:15 UTC found the original holder supervisor, one context per GPU and no outstanding leases. Total v6 charges were 90,000 exposures, 329,300 generations and 42.7363 GPU hours.
+- Rechecked every decoded response and all training exposure traces offline. Independently reproduced the 12 primary tests and decisions. The field and panel findings replicated. Both type-only training arms recorded zero T omissions on the held-out conditions, but no training contrast passed the locked joint criteria. The event training suite failed its capability gate at seed 5102.
+- [Post-run audit](experiments/data_engine/research_reassessment_2027/history_acl_v6/POSTRUN_AUDIT.md) includes the paired transitions, checkpoint drift and sensitivity to clustering. [Independent reviewer prompt](experiments/data_engine/research_reassessment_2027/history_acl_v6/CLAUDE_POSTRUN_PROMPT.md) is ready for external review. No external reviewer contacted.

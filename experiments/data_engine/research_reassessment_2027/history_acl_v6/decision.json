@@ -1,0 +1,12 @@
+{
+  "beneficial": {
+    "T_event_match_complete": false,
+    "T_event_mismatch_complete": false,
+    "T_prose_match_complete": false,
+    "T_prose_mismatch_complete": false
+  },
+  "event_gate": {
+    "event": true,
+    "transfer": false
+  }
+}
