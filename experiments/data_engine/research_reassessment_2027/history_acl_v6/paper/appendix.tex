@@ -1,0 +1,31 @@
+\section{Implementation and inference}
+We train with rank 8, scaling parameter 16 and zero LoRA dropout. AdamW uses a peak learning rate of $2\times10^{-4}$, weight decay 0.01, 1\% warmup, linear decay and a gradient norm cap of one. Each example contributes its mean assistant-token loss. We verify ordered input and target hashes at training time. The earlier two-pass study uses three seeds per rate. Its uncertainty concerns those fitted policies. The paired four-pass study specifies the primary test in a local design document that first entered version control after results existed. There is no independent timestamp establishing preregistration.
+
+We decode greedily with a limit of 96 tokens and no postprocessing of invalid answers. Re-decoding repeated 3B prompts in different control batches gave different token sequences on 103/569 comparisons for fixed and 131/569 for all-four. These include repeated inputs. A change of any generated token can include a small coordinate change. The discrepancy limits attribution of individual flips to a single prompt token.
+
+Development thresholds on C require at least 95\% validity, at least 30\% agreement on reference clicks, and at least 47.5\% agreement for D and 54.67\% for H, separately by requested field. The original 3B and 9B runs passed. UI-TARS-1.5-7B passed a development check but lacks paired estimates. Gemma 3 4B IT failed its development check after calibration. Neither supplies evidence about transfer outside the evaluated lineage.
+
+For the original training contrasts we use 20,000 resamples retaining the two arms, requested fields and log forms together. A screen is the only cut from its episode. For the logistic model we aggregate successes and denominators by run, field, match and length before maximum likelihood estimation. The crossed bootstrap repeats whole pairs of adapters and independently repeats whole screens. The length manipulation uses one intercept per arm and resamples the 128 screens, including all available suffixes for each. The common subset removes short histories and unused full prefixes.
+
+\section{Intervention checks}
+\label{app:probes}
+The development noise floor is 1.487 log-odds units, giving a threshold of 2.975. We require a shift above that threshold in both directions. No key-swap patch satisfies it. For the separate reversal analysis, we discard reference-action comparisons because the forced action can change across contexts. We compare fixed prefixes only. A strong reversal requires opposite signs and both magnitudes above the threshold. We count each shared lower bound once per seed, form, action and contrast.
+
+Renaming yields zero strong reversals out of 3,072 comparisons per seed. Reordering yields 33 and 19. Filtering cells with mean uncovered probability mass above 0.05 leaves 31/2,688 and 19/3,072 order reversals. The associated lower bounds are 18 and 15. Dependence between comparisons and excess uncovered mass in one stratum preclude a localization claim.
+
+\section{Follow-up decision rules}\label{app:rules}
+The two original schedules are averaged within each seed for the new field and panel tests. The training study uses paired differences within each of five shared checkpoints. We test omission and wrong contract for each of the field and panel contrasts. For training, we test both outcomes for each type-only arm against H on two held-out conditions. Holm correction spans all twelve tests. We report paired $t$ intervals, crossed percentiles from 5,000 draws, and exact sign flips. With five seeds the smallest two-sided sign probability is 0.0625.
+
+A favorable transfer finding requires a Holm-adjusted reduction in omissions at 0.05, upper 95\% limits of at most two pp for increases in wrong contracts and invalidity, and a lower agreement limit of at least minus two pp. These margins are study choices. No model or checkpoint is selected by performance on N or R.
+
+\section{Wording and exposure diagnostics}
+\input{words}
+L1--L4 use \emph{In your [noun], replace KEY with [field].} E1--E4 move the initial phrase to the end. The four nouns are answer, reply, response and output. The key occupies token nine or five in a ten-token ending. P uses a different construction and changes length to twelve tokens. The position contrast therefore excludes P. Averaging the four E minus L contrasts gives $-1.36$ pp for fixed. P changes several features at once. Its low $K_{\rm same}$ is compatible with a loss of control over the answer field.
+
+The two reminder conditions both add a sentence before the request. The role reminder reads \emph{The records above describe the past. Return a complete new action.} The neutral control reads \emph{The information above appears here. Read the following sentence very carefully.} A change to either sentence also changes the position of the output cue relative to the image.
+
+\paragraph{Scope of the paired cancellation.}
+We check the ten actual assignment schedules in the original batches of four examples. Within each requested field the number of changed records going from $a$ to $k$ equals the count going from $k$ to $a$ on that update. A gradient contribution depending only on the requested field and the history key consequently sums to zero in the difference. This check would fail for a global field perturbation that modifies the joint counts. It concerns gradients evaluated at the same parameters and excludes nonlinear transformations applied by the optimizer.
+
+\paragraph{Reproducibility of the offline contrast.}
+We first score each row against the requested field and demonstration. For each screen we align two prompts that share the requested key and differ in the historical key. Recompute $M$ from the argument requirements of the declared type, keeping parse failures in the denominator. For the string analysis, serialize each previous type without surrounding whitespace using the requested key. Membership in this set is sufficient for $B_i$ even if a type occurred multiple times. Only the donor comparison uses the reference next-action type. No target, donor or future screenshot enters the original input through this analysis.

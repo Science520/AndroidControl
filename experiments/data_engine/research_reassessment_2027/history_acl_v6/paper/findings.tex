@@ -1,0 +1,136 @@
+\section{What changes when the fields match?}
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{3.5pt}\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Size & Log & Replies & $M$ & Field & $I$ & $Y$\\
+\midrule
+3B & D & 22,480 & 0 & 0 & 266 & 6,592\\
+& H & 44,960 & 0 & 0 & 260 & 16,809\\
+& T & 44,960 & 6,682 & 0 & 6,897 & 14,214\\
+\midrule
+9B & D & 11,240 & 17 & 2 & 450 & 5,171\\
+& H & 22,480 & 9 & 1 & 176 & 13,821\\
+& T & 22,480 & 1,690 & 2 & 2,585 & 12,065\\
+\bottomrule
+\end{tabular}
+\caption{Study 2 under the trained wording. Omissions ($M$) and field violations are subsets of invalid responses ($I$). Valid disagreements are the remaining replies after subtracting $I$ and agreement ($Y$).}
+\label{tab:totals}
+\end{table}
+
+\paragraph{The pattern depends on record form.}
+Table~\ref{tab:totals} covers 168,600 generations. At 3B the trained instruction yields no omissions under H or D. Under T, 4,435 of 22,480 matched requests and 2,247 of 22,480 mismatched requests omit an argument. Under the fixed schedule, matching raises omissions by 7.17 pp when \act{} is requested and 12.17 pp for \kin{}. Under all-four the changes are 8.77 and 10.82 pp. This direction holds for both requested fields in the aggregated 3B comparisons.
+
+At 9B, 1,020 of 11,240 matched requests and 670 of 11,240 mismatched requests omit an argument. For \kin{} under the fixed schedule the contrast is $-0.25$ pp $[-2.03,1.53]$. This limits the generality of the two-direction pattern. The models also differ in architecture and training, so we cannot interpret the difference as an effect of size alone.
+
+\paragraph{Does a field rename change the action?}
+Among 2,428 changes in 3B omission status, 2,199 keep the same declared action. A fixed declaration does not guarantee that its coordinates or text are right. Under T, 23,849 valid replies disagree with the demonstration, compared with 14,214 that agree. A method can reduce omissions by shifting probability to a wrong action that needs no arguments. We therefore track validity and agreement jointly.
+
+\subsection{How diagnostic is an exact match?}
+A striking 4,354 of 4,435 matched omissions (98.2\%) at 3B equal a visible type-only JSON object byte for byte. None of the 2,247 mismatched omissions equals one. In those cases the required field differs from the visible field, so a verbatim account cannot explain all omissions. The reverse inference is equally hazardous. The vocabulary of possible one-field objects is small.
+
+\paragraph{A symmetric comparison.}
+We rewrite the field of each visible object to the requested field, leaving the generated answer untouched. Let $C_i(o)$ be the set of these strings for screen $i$, and $R_i$ the raw reply. Split each omission into two indicators
+\begin{align}
+B_i &= M_i\,\mathbb{I}\{R_i\in C_i(o)\},\\
+U_i &= M_i-B_i .
+\end{align}
+This is an offline comparison of strings with no re-decoding. It makes it possible for a mismatched reply to qualify. Let $\Delta$ average the matched-minus-mismatched difference under T across screens, fields and runs. Then $\Delta M=\Delta B+\Delta U$ exactly. This partition uses the raw omission rate and differs from the $K_{\rm same}$ partition.
+
+\begin{table}[t]
+\centering
+\setlength{\tabcolsep}{3.5pt}\begin{tabular}{@{}lrrr@{}}
+\toprule
+3B under T & Same & Different & Gap (pp)\\
+\midrule
+All omissions & 4,435 & 2,247 & 9.73\\
+Rekeyed object & 4,354 & 2,211 & 9.53\\
+Residual & 81 & 36 & 0.20\\
+\bottomrule
+\end{tabular}
+\caption{Matched and mismatched requests have the same denominator of 22,480. Substitution allows the same action to match despite different fields.}
+\end{table}
+
+At 3B, $\Delta B$ is 9.53 pp $[6.62,12.45]$ and $\Delta U$ is 0.20 pp $[0.02,0.38]$. At 9B the corresponding estimates are 2.99 pp $[-0.47,6.45]$ and 0.12 pp $[-0.24,0.49]$. These exploratory intervals use the two schedules averaged within each seed. A near-total accounting of the difference by $B$ still does not demonstrate that the model read a particular record.
+
+\paragraph{A reference for coincidental matches.}
+For each screen $i$, take other screens $J_i$ with the same log length and demonstrated next action type. Keep $R_i$ fixed and compute
+\begin{equation}
+E_i=B_i-\frac{M_i}{|J_i|}\sum_{j\in J_i}\mathbb{I}\{R_i\in C_j(o)\}.
+\end{equation}
+Set $E_i=0$ for two screens without donors. This gives them zero weight in the numerator and keeps the denominator fixed. The second term estimates the compatibility of the reply with unrelated records in the same stratum. The gap $\Delta E$ is only 0.45 pp $[0.22,0.67]$ at 3B and 0.34 pp $[0.26,0.42]$ at 9B. A high exact-match fraction can therefore coexist with low specificity to the displayed trajectory. Donors may share apps and routines, and the reference type is used only during analysis. A counterfactual generation with different records would answer a separate causal question.
+
+\subsection{Length and the odds of omission}
+\begin{figure}[t]
+\centering\includegraphics[width=.99\linewidth]{length.pdf}
+\caption{Observed omission rates under T, pooled across runs and requested fields. The points compare different screens at each length. Lines connect empirical means.}
+\label{fig:length}
+\end{figure}
+We fit the following exploratory logistic model to T replies separately for each model family. Write $r$ for an adapter, $L$ for the number of displayed records and $m=\mathbb{I}\{h=o\}$.
+\begin{align}
+\operatorname{logit}\Pr(M=1\mid T)&=\alpha_r+\gamma\mathbb{I}\{o=k\}\nonumber\\
+&\quad+\kappa m+\beta\log L .
+\end{align}
+For $L>0$ this gives odds proportional to $L^\beta$ at a fixed field and run. The conditional odds ratio for a match is $\exp(\kappa)$. The probability difference varies with the baseline. If the unmatched probability is $p$, the model implies a difference of
+\begin{equation}
+\frac{p(1-p)(e^\kappa-1)}{1+p(e^\kappa-1)}.
+\end{equation}
+This explains why an apparently stronger difference at longer histories need not imply a stronger field coefficient. The observed 3B gaps are 4.96, 6.84 and 10.74 pp (Figure~\ref{fig:length}).
+
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{3.5pt}\begin{tabular}{@{}lrr@{}}
+\toprule
+Term & 3B & 9B\\
+\midrule
+$\kappa$ & $0.85\ [0.70,1.05]$ & $0.48\ [0.26,0.70]$\\
+$\exp(\kappa)$ & $2.35\ [2.02,2.85]$ & $1.61\ [1.30,2.01]$\\
+$\beta$ & $1.00\ [0.44,1.65]$ & $1.09\ [0.48,2.17]$\\
+$m\log L$ & $0.06\ [-0.32,0.33]$ & $0.08\ [-0.51,0.53]$\\
+\bottomrule
+\end{tabular}
+\caption{Exploratory estimates with 95\% percentile intervals from 2,000 crossed resamples of screens and seed pairs. The last row adds an interaction to the main model.}
+\end{table}
+
+Natural lengths reflect progress through a trajectory. In an additional manipulation at one seed pair, we vary the number of visible actions by retaining shorter suffixes and, where available, the full history. Using achieved lengths for feasible suffixes and full prefixes gives $\beta=1.56$ $[1.10,2.13]$ across 956 replies on 128 screens. Restricting to the 105 screens supporting all three short suffixes gives $2.17$ $[1.01,7.78]$. The intervals resample screens. Extending the log also changes which records are visible. These results provide little basis for assigning an equal causal contribution to every record.
+
+\section{Does changing exposure help?}
+\begin{figure}[t]
+\centering\includegraphics[width=.98\linewidth]{seed.pdf}
+\caption{All-four minus fixed $K_{\rm same}$ for each paired training seed. The same screens are used throughout. Positive values indicate greater sensitivity.}
+\label{fig:seed}
+\end{figure}
+The primary comparison is the paired difference in $K_{\rm same}$ at 3B. The fixed and all-four means are 9.18 and 9.42 pp. Their difference is $+0.24$ pp, with a two-sided paired $t$ interval of $[-2.00,2.48]$ and $p=.814$. Enumerating all sign assignments gives $p=.867$. Leaving out one seed at a time gives estimates from $-0.60$ to $+0.66$ pp. The corresponding difference in $K$ is $+0.12$ pp. This experiment provides no clear evidence for a reduction. Its interval also leaves room for effects in either direction.
+
+At 9B the corresponding means are 1.94 and 4.02 pp, with a difference of $+2.08$ pp $[-5.21,9.37]$, $p=.472$. The two sizes illustrate the importance of the sampling unit (Figure~\ref{fig:seed}). Resampling only screens at 9B gives $[1.41,2.76]$. Resampling seed pairs and screens independently gives $[-1.69,7.49]$. Removing seed 5102, whose difference is $+12.10$ pp, changes the mean to $-0.42$ pp. We retain that seed. The analogous crossed interval at 3B is $[-1.62,2.41]$.
+
+The four secondary tests cover $K$, T omission and T agreement at 3B and $K_{\rm same}$ at 9B. All Holm-adjusted $p$ values equal one. An exploratory paired comparison of log odds ratios, computed separately by run and requested key with a half-count correction, gives $-0.27$ $[-0.62,0.07]$ at 3B and $+0.14$ $[-0.31,0.59]$ at 9B. These averages give every seed equal weight. They differ from a pooled logistic interaction coefficient.
+
+\section{Can simpler controls prevent the error?}
+\paragraph{Wording.}
+We vary the final instruction in nine ways for one 3B seed pair, holding the other text fixed. Replacing the trained sentence with \emph{Use \texttt{"action"} in place of KEY in the reply} or its \kin{} counterpart reduces $K_{\rm same}$ from 5.34 to 1.69 pp for fixed and from 5.87 to 1.78 pp for all-four. With a complete \kin{} log and \act{} requested, the paraphrase produces 198 and 216 wrong-field replies out of 562. Counting only omissions hides this failure.
+
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{3.5pt}\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Fixed} & \multicolumn{2}{c}{All-four}\\
+Condition & $M$ & $Y$ & $M$ & $Y$\\
+\midrule
+Trained wording & 9 & 45 & 9 & 45\\
+Role reminder & 1 & 45 & 1 & 45\\
+Neutral reminder & 3 & 45 & 4 & 43\\
+Prose records & 3 & 47 & 7 & 41\\
+Constrained grammar & 0 & 37 & 0 & 36\\
+Full available prefix & 26 & 41 & 30 & 36\\
+\bottomrule
+\end{tabular}
+\caption{Type-only controls with \act{} in both roles on the first 128 screens. Full prefixes were available and within budget for 126. Counts use all replies within each row.}
+\label{tab:controls}
+\end{table}
+
+\paragraph{Role reminder and grammar.}
+The added sentence explicitly asks for a complete new action and labels preceding records as the past. A length-matched neutral sentence also helps (Table~\ref{tab:controls}). This weakens attribution to the reminder's meaning. Grammar enforcement eliminates omissions here but yields fewer agreements. These alternatives set a practical baseline for training interventions.
+
+\paragraph{Internal interventions.}
+Exploratory activation patching \citep{patch} did not meet the preset criterion for a local effect. The site chosen on development data is layer four at the last history key, the position changed by the intervention itself. A two-direction shift for the click probe averaged 1.00 and 0.20 log-odds units at two seeds. Neither passed the reciprocal noise criterion. Appendix~\ref{app:probes} reports the corrected reversal analysis.

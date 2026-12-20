@@ -402,3 +402,25 @@ Running record of work done on this project. Append entries; preserve prior hist
 - [Report](experiments/data_engine/research_reassessment_2027/history_acl_v5/REPORT.md) and [seven-page draft](experiments/data_engine/research_reassessment_2027/history_acl_v5/paper/main.pdf). All 20 adapters passed. Replayed all 112,400 main outputs and verified the integer contrast. The paired change in same-action omission was +0.24 points with a 95% interval of [−2.00, +2.48] across ten training seeds on the reused 562-trajectory panel.
 - The primary snapshot records 333,016 training exposures, 141,344 generations and 43.27 GPU hours including pilots. All 47 handoffs across 19 completed leases were verified. No zero readings on unassigned cards. Assigned cards showed transient zeros, including during model loading.
 - Launched the authorized five-pair Qwen3.5-9B replication through the original controller. The detached continuation waits for clean exit and verified leases before further work. Gemma failed the capability gate. UI-TARS files verified. None of the three AndroidWorld restoration checks passed, so no policy episode was run. No Git submission or publication.
+
+## 2026-12-19 14:15 UTC · AndroidControl scheduling and emulator status
+
+- The first six 9B fits passed training exposure audits. The third wave is active. Verified 53 returns in 21 closed leases. Four-card scheduling is armed after this wave using the original per-card manager. The former producers have stopped at their boundary checks. The active jobs, receipts, training locks and witness are preserved. See [the scheduling amendment](experiments/data_engine/research_reassessment_2027/history_acl_v5/FOUR_GPU.md).
+- Three AndroidWorld reset attempts timed out during system and launcher startup. No policy episode ran. One isolated recovery attempt is active, with unchanged scoring and image checks. [Status and recovery notes](experiments/data_engine/research_reassessment_2027/history_acl_v5_closedloop/README.md).
+
+## 2026-12-20 02:19 UTC · AndroidWorld development and independent review
+
+- The CPU pilot scored 16 of 16 episodes with one success. The 9B replication passed the gate and completed generation. The last offline wording block was running at this cutoff. The original manuscript is a primary-study snapshot.
+- Started separate CPU-only preflights for the two 5102 templates while awaiting the registered GPU handoff. The prior waiting process exited before any 5102 policy decision. Two approved GPU targets, strict reset gates, the original holders and the budget checks remain in place. See [parallel pilot](experiments/data_engine/research_reassessment_2027/history_acl_v5_closedloop/README.md).
+- Added an [English audit prompt](experiments/data_engine/research_reassessment_2027/history_acl_v5/CLAUDE_AUDIT_PROMPT.md) for an independent manuscript and evidence review. No external submission.
+
+## 2026-12-20 03:25 UTC · Claude audit and prospective transfer study
+
+- The previous offline controller finished all 84 verified handoffs. AndroidWorld 5102 completed 10 of 16 episodes at this checkpoint. GPU 3 did not pass all emulator reset checks. GPU 2 is processing the remaining episodes while all original holders stay registered.
+- Recomputed the post hoc logit, occurrence and exact-object counts, donor comparison, pre-divergence LoRA product distances and the cancellation argument. Corrected panel grouping and fixed-prefix summaries in a separate namespace. The [Chinese audit](experiments/data_engine/research_reassessment_2027/history_acl_v6/REVIEW.md) and [merged English manuscript](experiments/data_engine/research_reassessment_2027/history_acl_v6/paper/main.pdf) supersede earlier snapshots for review.
+- User increased the cumulative limits to 600,000 training exposures, 900,000 generations and 190 GPU hours. [Protocol](experiments/data_engine/research_reassessment_2027/history_acl_v6/LOCK.md) covers the event field, five three-arm checkpoint forks and 277 unscored GUIOdyssey episodes. All 55 task specifications passed a CPU dry run. Adapter and optimizer restore passed on CPU. The detached driver waits for clean AndroidWorld closure and the registered selective holder checks. See [live status instructions](experiments/data_engine/research_reassessment_2027/history_acl_v6/README.md). No new GPU result at this timestamp.
+
+## 2026-12-20 03:41 UTC · Registered four-card handoff
+
+- AndroidWorld 5102 closed, with 13 scored episodes, three successes and three null reset mismatches out of 16 planned. All four original holder contexts, supervisor identities and empty lease ledger passed the post-pilot audit. The [paper](experiments/data_engine/research_reassessment_2027/history_acl_v6/paper/main.pdf) was rebuilt with both pilots.
+- A progress helper shadowed the prior telemetry import before any GPU lease. Archived the failed launch, renamed the helper to progress6.py, checked input hashes and restarted the detached client. All four event0-1 workers generated their initial batches under one registered lease. There were brief zero samples at startup. The 55 new handoffs and scientific endpoints are pending.

@@ -1,0 +1,9 @@
+seed,contrast,coverage,n,strong,bound
+5101,name,all,3072,0,0
+5101,name,covered,2688,0,0
+5101,order,all,3072,33,19
+5101,order,covered,2688,31,18
+5102,name,all,3072,0,0
+5102,name,covered,3072,0,0
+5102,order,all,3072,19,15
+5102,order,covered,3072,19,15

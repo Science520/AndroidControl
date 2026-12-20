@@ -1,0 +1,25 @@
+\section{Training comparisons}
+\paragraph{Study 1. Varying the match rate.}
+Nine adapters cross three seeds and three pairing rates. Each item receives both answer fields and both history fields across two passes. A paired item uses the same field in its history and answer on both passes. A crossed item uses opposite fields on both. At 25\%, 50\% and 75\% pairing, $K$ on N is 19.54, 19.04 and 19.40 pp. The extreme-rate contrast is $-0.15$ pp $[-1.75,1.45]$, resampling episodes for these fixed fits. A held-out paraphrase yields 7.41, 7.95 and 10.94 pp. The large alignment effect at balanced exposure motivates a comparison with more seeds. The different training lengths preclude attributing differences between studies to one factor.
+
+\paragraph{Study 2. Changing correspondence per item.}
+We train rank-eight LoRA adapters \citep{lora} on query and value projections of Qwen2.5-VL-3B-Instruct \citep{qwen} and Qwen3.5-9B \citep{nine}. Ten seeds at 3B and five at 9B each define two runs. The fixed schedule repeats each item's field relation. The all-four schedule reverses it in passes three and four, covering the four possible combinations on paired items. The first two passes have identical inputs across the two arms. All four passes use H. We keep images, order, answer tokens and the joint field counts within each update unchanged. This is a blocked factorial design.
+
+Of 3,999 items, 764 have empty histories, 3,224 enter pairs and 11 are singletons. Singletons see all four combinations in both schedules. We verify 6,448 changed exposures per pair of runs out of 15,996. Each run takes 3,999 updates of four examples, yielding 479,880 audited exposures across 30 fits.
+
+\paragraph{What cancels.}
+At a common parameter vector, let $g_i(h)$ be the gradient of example $i$'s mean assistant-token loss with the requested answer held fixed, where $h\in\{-1,+1\}$ encodes the history field. Put $d_i=g_i(+1)-g_i(-1)$. In a changed pair $(i,j)$ the requested field is shared and $h_j=-h_i$. The change in the pair's summed gradient is
+\begin{align}
+\Delta G&=\sum_{u\in\{i,j\}}\{g_u(-h_u)-g_u(h_u)\}\nonumber\\
+&=-h_i(d_i-d_j).
+\end{align}
+Indeed, each summand is $-h_ud_u$. A common response to the key vanishes exactly. For a four-example update this pair contributes $\Delta G/4$ before clipping. Only heterogeneous responses survive this subtraction at common weights.
+
+It is tempting to take a second expectation over signs. That expectation vanishes if signs are centered conditional on the gradient differences. Earlier exposures can violate this condition. The parameters, batch interactions and optimizer states can depend on the assignments. The identity alone gives neither an impossibility result for learning nor evidence for memorization. Moreover, only about a quarter of the cumulative linear learning rate remains when the schedules first differ. The design has limited leverage on a shared response to compressed records.
+
+\paragraph{How close were the paired runs?}
+We compare adapters at step 1,500, before any input difference. Only 3 of 10 pairs at 3B and 0 of 5 at 9B have identical adapter tensors. Across all query and value modules let $U$ and $V$ denote the concatenated low-rank products $BA$ in the two runs. We compute
+\begin{equation}
+D_{\rm drift}=\frac{\|U-V\|_F}{\sqrt{(\|U\|_F^2+\|V\|_F^2)/2}}.
+\end{equation}
+The maximum at 3B is 0.665 for seed 5110. At 9B the range is 1.13--1.17. Thus the input pairing leaves substantial numerical drift. The common-weight identity describes the intervention locally, while the paired experiment also captures diverging optimization paths.

@@ -1,0 +1,75 @@
+\input{setup}
+\begin{abstract}
+A GUI agent may read its history as a template for its next command. We vary the field naming the action in past records independently of the field requested in the answer. Across twenty 3B adapters and 562 previously studied GUIOdyssey screens, omissions rise from 10.0\% to 19.7\% when type-only records share the requested field. Of 4,435 matched omissions, 4,354 reproduce a displayed JSON object exactly. Yet common actions make even unrelated logs easy to match. We quantify that ambiguity using a field substitution and a comparison with other trajectories. At 9B the association is smaller and varies by requested field. A paired training intervention changes the same-action component by $+0.24$ percentage points (95\% interval $[-2.00,2.48]$). We show which gradient differences this intervention cancels. A paraphrase reduces omissions but introduces wrong fields, even for complete logs. Evaluating these errors together distinguishes schema compliance from agreement with a demonstrated action.
+\end{abstract}
+
+\section{Introduction}
+Suppose a mobile agent has just tapped a search result. Its log says \texttt{\{"action":"click"\}}. This is a usable record of the type of the last action. Sent to the executor, the same string is missing both coordinates. The agent must infer which properties of the preceding text to preserve and which to supply from the current screen.
+
+History ablations change several properties at once. Removing coordinates shortens the context, hides evidence of what was touched and leaves behind examples of incomplete commands. A performance difference between a full and compressed log cannot separate those changes. We ask a narrower question. Given the same screen, goal and compressed records, does renaming their shared field change whether the agent supplies arguments? We change the requested field independently. This creates two directions of matching, so preference for one word alone cannot explain a symmetric effect.
+
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{2pt}\begin{tabular}{@{}ll@{}}
+\toprule
+Role & Example text or JSON object\\
+\midrule
+Full (H) & \texttt{\{"kind":"click","x":0.2,"y":0.4\}}\\
+Types (T) & \texttt{\{"kind":"click"\}}\\
+Request & \texttt{action}\\
+Omission & \texttt{\{"action":"click"\}}\\
+Wrong field & \texttt{\{"kind":"back"\}}\\
+Valid reply & \texttt{\{"action":"back"\}}\\
+\bottomrule
+\end{tabular}
+\caption{Illustrative alternatives with a different field requested from the one displayed. A valid reply may disagree with the demonstration.}
+\end{table}
+
+This paper combines two linked experiments. The first manipulates how often fields match during adaptation. The second holds each optimizer step's joint counts fixed while changing the history of an individual example. The experiments reuse the same screens. We report the first as motivation and estimate training variation in the second. Repeatedly decoding the same screens cannot measure how well a training change survives a new initialization.
+
+We make three contributions. First, we separate argument omissions, output-field violations and valid disagreements under a controlled field change. Second, we quantify how much of the omission difference is compatible with reproducing actual records and how much could also match other logs. Third, we derive the cancellation built into a paired training comparison and test the remaining effect at two model sizes. Together these analyses suggest a criterion for a repair. It should preserve the required field and action quality when the key vocabulary or record syntax changes.
+
+\section{Related work}
+\paragraph{Action histories.}
+History-aware GUI agents use prior interactions to inform a decision \citep{histgui}. CoCo-Agent already compares eight type-only records with eight full actions. Its scores rise from 67.80 to 69.92 on AITW General and from 86.99 to 88.27 on META-GUI \citep[Table~5]{coco}. These results establish the relevance of compression. Our field intervention preserves record content within each form. It targets the output error that follows the change, using a separate variable for the requested field.
+
+\paragraph{Interfaces and training.}
+\citet{shaping} observe that native tool names in histories can recur in subsequent calls when an agent must use a different interface. Cross-interface consistency training links outputs across alternative interfaces \citep{cipr}. Multi-format training varies how answers are rendered \citep{liuformat}. Our schedules keep supervised replies fixed across arms and change the input log. This distinction constrains the training signal. Neither original schedule shows the failing type-only form during training.
+
+\paragraph{Priming and wording.}
+Structural priming studies ask how a preceding construction changes the likelihood of a later one and how lexical overlap affects this relationship \citep{jumelet-etal-2024-language,pucci-etal-2026-patterns}. Schema keys themselves can influence behavior under constrained generation \citep{lekey}. We use a behavioral definition of alignment. Repeating a string can result from priming, reuse of a common action or failure to infer the demanded schema. We examine observable implications without identifying a unique internal process.
+
+\section{Design and outcomes}
+\paragraph{Interface.}
+The input contains the screenshot, English goal, up to three numbered records in chronological order and a request for one next action. The system instruction specifies eight schemas with a placeholder \texttt{KEY}. The trained instruction ends with \emph{In your answer, replace KEY with \texttt{"action"}.} We substitute \kin{} for \act{} independently in the records and the final instruction. Write $h$ for the field in the log and $o$ for the requested output field, each in $\{a,k\}$. One token changes per record and one token in the binding instruction at 3B. The goal and screen remain fixed.
+
+For each evaluation screen we cross H and T with the four $(h,o)$ pairs. D omits the log and retains the two answer instructions, giving ten requests per screen. H includes the available arguments, even though some actions require none. T retains only the action type. Thus H and T can coincide on some screens. We keep those observations.
+
+\paragraph{Strict outcomes.}
+Every generated reply contributes to the denominator. We parse one JSON object and reject duplicate keys, unsupported actions, truncated answers, invalid argument values and extra fields. $M$ indicates a recognized action with the requested field but at least one missing required argument. A wrong contract is a parsed object with the requested field absent or an alternate action field present. We report it alongside $M$ throughout the diagnostic analysis. It was added as a separate outcome after inspecting failures in the original study.
+
+Let $I$ denote any invalid output, $W$ a valid disagreement, and $Y$ a valid reply that agrees with the demonstration. Then $I+W+Y=1$ and $M\le I$. Clicks and long presses require the correct type and Euclidean distance at most 0.14 on independently normalized axes. Text and app names use case folding and trimming. Scroll directions must match. Other valid plans may disagree with the reference.
+
+\paragraph{Contrasts.}
+For a given run, screen, form $z$ and requested field $o$, let $\bar o$ be the other field. Define
+\begin{align}
+d_{zo}&=M_{zoo}-M_{z\bar o o},\\
+K&=\tfrac12\sum_o \mathbb{E}[d_{To}-d_{Ho}].
+\end{align}
+The expectation averages over screens. Reported differences are in percentage points (pp). Let $S_{zo}$ be one when both outputs in the comparison declare the same recognized action under the requested contract. We define
+\begin{equation}
+K_{\rm same}=\tfrac12\sum_o\mathbb E[S_{To}d_{To}-S_{Ho}d_{Ho}].
+\end{equation}
+The complement $K-K_{\rm same}$ accounts for changes in declared action and unrecognized declarations. Multiplying by $S$ retains the original denominator. Since $S$ depends on both responses, this is an accounting identity. It does not isolate a causal effect among a population selected before the intervention.
+
+\paragraph{Data and scope.}
+We adapt on a fixed AndroidControl subset \citep{android}. One of 4,000 examples had inconsistent image geometry and was excluded before constructing schedules. We use a separate 200-screen development set C for capability checks. The primary evaluation set N contains one noninitial screen per GUIOdyssey episode \citep{odyssey}, drawn from the intersection of four training partitions. The 562 screens have one, two and three records in 57, 61 and 444 cases. All were used in the first experiment. We excluded the union of official test episodes, earlier training and probe episodes and near-duplicate screens when constructing N. This is a conditional transfer comparison. We do not report an official benchmark score.
+
+\input{training}
+\input{findings}
+\input{follow}
+\input{limits}
+\bibliography{references}
+\appendix
+\input{appendix}
+\end{document}

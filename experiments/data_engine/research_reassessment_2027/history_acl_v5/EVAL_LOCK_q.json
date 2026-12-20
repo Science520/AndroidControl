@@ -1,0 +1,79 @@
+{
+  "gate_passed": true,
+  "hashes": {
+    "TRAIN_LOCK_q.json": "062e378807a624b19da9a1723e7ae4e56a5735e4344efe1de91c2bf424d2a974",
+    "acl5_qfit0_1_0.gate.json": "2ad5a60f2487823ecf235b347a2029b93ed67fdc3515938f0e10473831589a6a",
+    "acl5_qfit0_1_1.gate.json": "540478c79fc649863a5d7905858a66d65f1ac9af9733378d77e10d9e75c2ab96",
+    "acl5_qfit0_1_2.gate.json": "376753428fd00a825d84e7b8c62f4db83a3a75199f69e08ee1877f126bead1d8",
+    "acl5_qfit1_1_0.gate.json": "59719c462fc525728bddf2a93626638d17669c4d2c7fb8c72d7a1ea0c21c339a",
+    "acl5_qfit1_1_1.gate.json": "7e07b0710d5d89f848fe877b2fd5c2e77ed2f10e80167842a05c8a625819b416",
+    "acl5_qfit1_1_2.gate.json": "91632788bd3069093321564d07ba1b4c8fa34f65e3a1b6818a81f9332bbef425",
+    "acl5_qfit2_1_0.gate.json": "ce6d0326af0c6e00a8233d0a5ec8eac89ed8a6dd139954b914f5dfa0181cfb73",
+    "acl5_qfit2_1_1.gate.json": "f6bab381b56e8fde874553854d49be95f75d98f031732b53cba8319c4c48b0a2",
+    "acl5_qfit2_1_2.gate.json": "6c7ecdc22a165d8baf4dc2c3eaf719ebc6980f1f5be96e77ea46e39d26188718",
+    "acl5_qfit3_1_0.gate.json": "c5ff92e70b86407b78b2a73d3cdd7ef870bb0db74db2beac90e473326c6c6d63",
+    "private/qfit0-1/acl5_qfit0_1_0/3999/adapter_model.safetensors": "32fddf1f69fb4a8871321390b7a4d95bd898d4aa7a45de47e90a2eb9167a0ae2",
+    "private/qfit0-1/acl5_qfit0_1_0/checked.json": "1f3ad724333e99141acd1f57f56b980274c12e6848bb38a22e95ebbb27cfecfe",
+    "private/qfit0-1/acl5_qfit0_1_1/3999/adapter_model.safetensors": "9346382cf4f12aa8cde5c843f612e814191f623c46058b7ef2ec558da4a23892",
+    "private/qfit0-1/acl5_qfit0_1_1/checked.json": "37de89df7a1fc49ec8aa7b24f102cca7230e904b33d5428864c179bb0a8030a5",
+    "private/qfit0-1/acl5_qfit0_1_2/3999/adapter_model.safetensors": "ce26c2c96c7d6aa4da7b6ec169057941158c61a6a7e6a2a69a546a16f232143c",
+    "private/qfit0-1/acl5_qfit0_1_2/checked.json": "d3f909d911b94b3df1305570461d4b63b25925c3de5324caa1074bfd2ca33964",
+    "private/qfit1-1/acl5_qfit1_1_0/3999/adapter_model.safetensors": "d68d567695881dc851f1cc86d3ee0b250a3aa0b5b3be03a06c723b5d54e481d3",
+    "private/qfit1-1/acl5_qfit1_1_0/checked.json": "1d4e21a7403d8e323ff0421f79329ad26d8a1133ecd38afd76eb83378486874e",
+    "private/qfit1-1/acl5_qfit1_1_1/3999/adapter_model.safetensors": "73a5b0866a7684dc9ee14e373d51fd1e1bc4b7f91aaeabf018231138414889f3",
+    "private/qfit1-1/acl5_qfit1_1_1/checked.json": "13c66a155f1ec155f679750638839814b8b65043ea65118b32b0e4539384ee21",
+    "private/qfit1-1/acl5_qfit1_1_2/3999/adapter_model.safetensors": "b3bd6ee4b7c745a3e9e15262d9b1be2a2780ba412bdae26457808534a5f3a10d",
+    "private/qfit1-1/acl5_qfit1_1_2/checked.json": "acc2b09115909d193a9351af168f0f202a66ad8bb681c4628f09ef1a612f74af",
+    "private/qfit2-1/acl5_qfit2_1_0/3999/adapter_model.safetensors": "21ab74f0f5b5f1067cc0240af5bad68e70874cebe6ab5075bfe59660b3722bea",
+    "private/qfit2-1/acl5_qfit2_1_0/checked.json": "0b2bdefc8ea57c770990d1a7b6b019e23edef451115a4841854397f1c5e4e463",
+    "private/qfit2-1/acl5_qfit2_1_1/3999/adapter_model.safetensors": "755efe034289abb6305582fc4ca32fd622f4286ac437cdc2a27d32489801404a",
+    "private/qfit2-1/acl5_qfit2_1_1/checked.json": "08ea4516e0257e94c79ab05a52fcc1a8ef8bdb62891c9efdfcb75322370c2695",
+    "private/qfit2-1/acl5_qfit2_1_2/3999/adapter_model.safetensors": "4fc0d7bc8b724ebf481fc643eee429f9dd1d95cfa04961a132139ece6776b450",
+    "private/qfit2-1/acl5_qfit2_1_2/checked.json": "1f027180352fe4ec5df056790cec46de3ebebb37907f4aa8467c2ba1df0483aa",
+    "private/qfit3-1/acl5_qfit3_1_0/3999/adapter_model.safetensors": "ac37ee0729b52d043bf0017126351f8ceb1e92d4bb6ac85d2aa1d41c1049c9c9",
+    "private/qfit3-1/acl5_qfit3_1_0/checked.json": "6dbc40862ef0196f04f8ecdd2c01b7ab5f7ed85d5c694549fd65b25bfd1e908e"
+  },
+  "n": 562,
+  "order": [
+    [
+      5101,
+      "fixed"
+    ],
+    [
+      5101,
+      "all_four"
+    ],
+    [
+      5102,
+      "all_four"
+    ],
+    [
+      5102,
+      "fixed"
+    ],
+    [
+      5103,
+      "fixed"
+    ],
+    [
+      5103,
+      "all_four"
+    ],
+    [
+      5104,
+      "all_four"
+    ],
+    [
+      5104,
+      "fixed"
+    ],
+    [
+      5105,
+      "fixed"
+    ],
+    [
+      5105,
+      "all_four"
+    ]
+  ]
+}

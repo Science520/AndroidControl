@@ -1,0 +1,30 @@
+{
+  "hashes": {
+    "EVAL_LOCK_s.json": "55381bcbc292dd6e71f0bb0eabca7d627b7af8a00912917d7d455267b6e910fb",
+    "EXTRA.md": "18cd2fe1f5fc1a197993f87bc5d4a652963399cd8dc8bbe2cb7a3d1e7652d8b9",
+    "FOUR_GPU.md": "3cf278e464c12529f103f102b752c6126230a96f4c3937ef95417c88cacbebad",
+    "conditions.py": "841b4e83c27715b56aecebeeedda9eb7bbf097151d4513d80a5db7b0cf3b4d0e",
+    "constrained.py": "ed6e00e1f65471ed3144bc2305558f8374050ce12738fcbd72ebf1a1b24672aa",
+    "extras.py": "4fc6089dae3c4f0bd4d28157600f693849ca9b3c6906f0d9a181468b45fa22a2",
+    "grammar.py": "43faa4254073928e2b7fc466c207aa21b15049b46801e11375b3dae62728ae21",
+    "private/controls": "ee6c0178da8bb48bf404307ba3535f716b687fe63f7e9eafebecd8e6b5d94bdf",
+    "private/empty": "dfa1efd2463cc3ff04557831b716961e67b79aaf27aecb9c6910f693767742e3",
+    "private/grammar": "d65b86654ce02b533e295c00c28133c298efe4eb1ae382e67b1f013af5ce9a6b",
+    "private/novel": "db8eeaedad5d524a2ff494333313e3a81c0aa3c76d704b28785074c35d375a6e",
+    "private/noveldev": "ba4fde0de034e0c18b0484c18b0cefdf8822f45bb43306cc980f4a3a81be591f",
+    "private/wE1": "6a0ac9f0b077c5dcd6095ede38fc1df83891e983c870e284a09112f6336cec39",
+    "private/wE2": "9b68dfded144684fded6c61651a43dcf32b62173f8252946518c7f0a45cd850e",
+    "private/wE3": "cb0fa318bdb69b2e05fecb067242fb9fe56521537cbb07dcac7591c6a204e121",
+    "private/wE4": "91a6f8de8a479582020fcdaecfafb938ca771e948cef8e7e3e2b8c23856a5168",
+    "private/wL2": "b47c7fca60877982a24bac5a868d987b0b64d0b073919039f6066fa454767390",
+    "private/wL3": "3456ee0cd82278c6acc5ed7a9709bdab27a82fabc7248d1e84bce4354c4a9b7e",
+    "private/wL4": "a70b8cecfc89deaf65d135bc72842bb6eb75690bae89abdb9f2ba0d4df00f0f4",
+    "private/wP": "f1bd6e60e4e1c2406e0e242353a463ccdace543a70b24507f661a179fa8f5507",
+    "private/words0": "2e265337683170eba593b87981a79a6581bc0e4cf38c049a66b4e2a936e0d686",
+    "private/words1": "d193f2a496ad3d87eba5325b9cb384f9b1bf44e1a413a9fb810fcdda57f9431f",
+    "wide_batch.py": "803313655df12aceec1da9617bffe528a9e2a7db686db88993e9985d91463b6c",
+    "wide_supp.py": "5f1da3603a05981d4a5be98b1d1918903179c9ff071f650dd2ef7a3d66aef071",
+    "wording.csv": "c6e964a82d6e6b88b735142582cce7ea96ee0a4d804f7c2c16d7727cec443624"
+  },
+  "n": 562
+}

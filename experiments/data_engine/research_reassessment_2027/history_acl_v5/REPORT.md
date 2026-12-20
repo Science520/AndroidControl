@@ -1,5 +1,7 @@
 # 历史字段与 GUI 动作漏参
 
+> 本页保留 12 月 19 日阶段记录。9B 离线复现、探针和措辞实验已完成。最新结果见[合并英文稿](../history_acl_v6/paper/main.pdf)、[复核报告](../history_acl_v6/REVIEW.md)与[后续实验进度](../history_acl_v6/README.md)。
+
 **2026 年 12 月 19 日 · 主实验阶段报告**　[英文论文 PDF](paper/main.pdf) ｜ [LaTeX 源码](paper/main.tex) ｜ [逐种子表](primary/s_seed.csv) ｜ [区间估计](primary/s_estimates.csv) ｜ [预先锁定的检验](LOCK.md)
 
 ## 研究判断

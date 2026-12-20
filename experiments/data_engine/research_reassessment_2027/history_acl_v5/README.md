@@ -1,5 +1,12 @@
 # AndroidControl v5 · 历史字段与动作漏参
 
+## 12 月 19 日四卡接续更新
+
+[调度修订](FOUR_GPU.md)从 qfit2-1 清理完毕后生效。旧生产者 ac-v5-replication 与 ac-v5-follow 收到边界停止标记，以退出码 1 结束等待。训练、设备管理器与独立采样继续。ac-v5-wide 校验原三卡回执、训练清单与新调度脚本，接续同一账本。当前以 private/wide.log、private/flow.log、private/status.json 和 private/wide.exit 为准。不要手动删除 STOP_AFTER_PHASE。若需在交接前取消切换，可创建 private/CANCEL_WIDE，原控制器仍会完成当前批次和恢复。切换后可用原 STOP_AFTER_PHASE 机制在租约结束后停止派发。
+
+查看两条队列和逐卡任务可执行 `python -B ../history_acl_v5_closedloop/progress_aw.py`。以下为此前主实验的阶段记录。
+
+
 [中文阶段报告](REPORT.md) · [英文论文 PDF](paper/main.pdf) · [全部逐种子对照](primary/s_seed.csv) · [主实验图](paper/paired.pdf) · [原始设计分析](DESIGN.md)
 
 本目录的 3B 比较已完成。两种训练下，历史与答案同名时仍可观察到同动作漏参。训练差为 +0.24 个百分点，95% 配对区间为 [−2.00, +2.48]。9B 复制、内部干预与额外对照均未纳入这版论文。评估复用了 562 条轨迹。

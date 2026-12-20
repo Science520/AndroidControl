@@ -1,0 +1,19 @@
+{
+  "candidate": 379,
+  "cases": "aa8359465017ca005658d290caeb57f41d4a0b7a46a97e9379762513ba879148",
+  "eligible": 4102,
+  "excluded": 3723,
+  "goal_overlap": 0,
+  "gold": "f2eb3efdc206b379a0974712b40b173ec29d9266e4fd5942e4309396ee27763a",
+  "lengths": {
+    "1": 25,
+    "2": 41,
+    "3": 211
+  },
+  "old_episode_overlap": 0,
+  "screen_filters": {
+    "exact": 2,
+    "near": 100
+  },
+  "selected": 277
+}

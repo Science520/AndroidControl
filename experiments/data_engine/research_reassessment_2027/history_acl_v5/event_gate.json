@@ -1,0 +1,45 @@
+{
+  "both": true,
+  "results": [
+    {
+      "arm": "fixed",
+      "click": 145,
+      "correct": 111,
+      "correct_click": 86,
+      "n": 200,
+      "pass_gate": true,
+      "valid": 199,
+      "z": "D"
+    },
+    {
+      "arm": "fixed",
+      "click": 290,
+      "correct": 253,
+      "correct_click": 185,
+      "n": 400,
+      "pass_gate": true,
+      "valid": 400,
+      "z": "H"
+    },
+    {
+      "arm": "all_four",
+      "click": 145,
+      "correct": 112,
+      "correct_click": 87,
+      "n": 200,
+      "pass_gate": true,
+      "valid": 199,
+      "z": "D"
+    },
+    {
+      "arm": "all_four",
+      "click": 290,
+      "correct": 248,
+      "correct_click": 180,
+      "n": 400,
+      "pass_gate": true,
+      "valid": 400,
+      "z": "H"
+    }
+  ]
+}

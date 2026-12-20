@@ -1,0 +1,36 @@
+{
+  "run": "check-20261219-140900",
+  "results": {
+    "ContactsAddContact": {
+      "changed": 0,
+      "initial_reward": 0.0,
+      "stable_frames_per_restore": 2,
+      "focus": true,
+      "screen": "ce4670094fc737c18821a85f8da1cab68d4f653cddc39e060a5cefaf4bad445a",
+      "tree": "05311ea3883262bb7ab61c2c3bb1e7647f3a801a13b06e36b4756adeb6fd90f0",
+      "xml": "2e582198dc41c1a62ef269621617244a193ea70d2b0c79cc65eb8ce0683b557b",
+      "db": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "ContactsNewContactDraft": {
+      "changed": 0,
+      "initial_reward": 0.0,
+      "stable_frames_per_restore": 2,
+      "focus": true,
+      "screen": "ce4670094fc737c18821a85f8da1cab68d4f653cddc39e060a5cefaf4bad445a",
+      "tree": "05311ea3883262bb7ab61c2c3bb1e7647f3a801a13b06e36b4756adeb6fd90f0",
+      "xml": "2e582198dc41c1a62ef269621617244a193ea70d2b0c79cc65eb8ce0683b557b",
+      "db": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "ExpenseAddSingle": {
+      "changed": 0,
+      "initial_reward": 0.0,
+      "stable_frames_per_restore": 2,
+      "focus": true,
+      "screen": "5c5a8a26597c0c6323e1f2f76827376ed4bca18f5d4135dabe0ebda32f9b8c78",
+      "tree": "6cde5b8bf5ef1a9d1adc11f2f412c9731e633830aa87b8454aa223207dbcd04b",
+      "xml": "b6e08fb34118ef44d73cc085916cdd446adb4e0a0edd07c72d19fe6f673547f9",
+      "db": "f6293958df398661f7cc5fbf828c71c9c46a6427fdca873fdd2eac3f4b307f02"
+    }
+  },
+  "policy_episodes": 0
+}

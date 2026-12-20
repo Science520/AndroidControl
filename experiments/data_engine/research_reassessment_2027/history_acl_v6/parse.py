@@ -1,0 +1,34 @@
+from score4 import *
+def measure(text,o,y,cap):
+    try:v=json.loads(text,object_pairs_hook=unique,parse_constant=invalid)
+    except (ValueError,RecursionError):v=None
+    k=KEYS[o]
+    conflict=isinstance(v,dict) and (v.keys()&set(KEYS.values()))!={k}
+    if conflict and not cap:
+        t=score('{}',o,y)
+    else:t=score(text,o,y,cap)
+    t['decl']=v[k] if not cap and isinstance(v,dict) and not conflict and v[k] in T.TYPES else '-'
+    assert t['wrong']==int(conflict and not cap)
+    assert t['M']<=t['I'] and t['Y']+t['I']+t['W']==1
+    return t
+def main(paths):
+    tok,eos=tokenizer()
+    db={'dev':([x for i,x in dev()],read(V.parent/'history_format_v2/private/C.gold'))}
+    for k,b in [('R',Q),('N',B4)]:db[k]=read(b/(k+'.cases')),read(b/(k+'.gold'))
+    cache={}
+    for name in paths:
+        d=Q/name;assert read(d/'audit.json')['success']
+        for job,t in read(d/'launch.json')['tasks'].items():
+            f=Path(t['inference'])
+            if f not in cache:cache[f]=read(f)
+            out=[]
+            for x,(sig,ids,raw) in zip(cache[f],records4(d/job/'outputs'),strict=True):
+                assert sig==sha(dump(x)) and ids and len(ids)<=96 and not eos.intersection(ids[:-1]) and (len(ids)==96 or ids[-1] in eos)
+                assert tok.decode(ids,skip_special_tokens=True)==raw
+                panel=x['folder'];cases,gold=db[panel];u=cases[x['i']]
+                assert x['sha']==u['sha']
+                y=gold[u['source_id']]
+                out.append(dict(panel=panel,i=x['i'],cell=x['cell'],click=y['action']=='click',**measure(raw,x['cell'][2],y,ids[-1] not in eos)))
+            assert len(out)==t['r']
+            put(d/job/'scores',dump(out),True);log('parsed',job,len(out))
+if __name__=='__main__':main(sys.argv[1:])
