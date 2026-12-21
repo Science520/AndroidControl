@@ -1,0 +1,13 @@
+{
+  "AMENDMENT8_RECOVERY.md": "509259b1f236d2d7443a97345d4bed5bbce7d18c30fe1916d84f13e04690239b",
+  "live_D.py": "7ef3e339c9be190c7bb18c1bb68e08af72e8851b80cb1aef3cbfd9fc52872cb1",
+  "live_client.py": "4ab58600ef8b383b1de73748e64cacf2bbc3fc386d32e6fe5b5912b9494232cf",
+  "live_flow.py": "40e1365bbf35e3b3487f746fab1690e8bd70113fb720b41bef5e8c3661a2964d",
+  "live_guard.py": "24cd220bf6350acdccfb74fcbf556c41eea8e60fb1dbeacd282880434f1b2f32",
+  "live_resume.sh": "02d8ce834567663f1fb36553a0a8637fb70937b11aba79a5e2bac841cb15fff5",
+  "live_route.py": "7d06b4b0210cc83f3dffc5ba5735ecfcb1f39ccf33adc28808e2b13a8ff593d7",
+  "live_snapshot.py": "6fdb1231b8750c63c623b6d4c3d6991f166d5a52be45eacc62703e54edba1479",
+  "live_start.sh": "95d6b5c6037e8d14d7ac851e5713a596d961a35898e87b601d383e2fa1a0404f",
+  "manifestD.json": "41cb322560b3f277c8ced4821a28397ec5f9560a3cd6e210a15fbb6ee1ea8f9a",
+  "manifestQ.json": "17a3eb43da95bae6706c42bd623cfc4d69bc7a75e8b72a0e5fd43e55c4fb3156"
+}
