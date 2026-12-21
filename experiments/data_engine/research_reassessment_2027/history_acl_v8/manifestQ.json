@@ -1,0 +1,30 @@
+{
+  "hashes": {
+    "AMENDMENT8.md": "df57b0909d1b28ece51e368decca5bd10647e11ce837d615c06f3ff52f3c7427",
+    "PANEL_CHANGE.md": "e682b69a8350a08bb2b9d236e517de894fdf46da5564b71ed4df52dea89e3a3a",
+    "PANEL_Q_AMENDMENT.md": "461db951817532838f9c5326b594222df038e097d3c813a65d6c76fee8a4fcc3",
+    "Q_episodes.sha256": "501aba3604a9a8d42f64ee6bd65f131150ea0b66bcf1fdbb754af54765a5af81",
+    "Q_inventory.json": "245ea936eafc68ade88b64a982f429f38ab93f07210cc80cb5c052964c4db349",
+    "analyzeQ.py": "248c4aa8bcb65d4a21cef21c77f16c0fe61c9011bc311c4e2fe021e282f67d64",
+    "batchesQ.py": "f6cb99505525b8a0420ddee5fb519d1781ad5fcb458444a6e81b91022724bb63",
+    "cacheQ.py": "c9ff932c1858c8ec40b4e53b7cdc99640110d2505c66d6515e44c521a9ce1315",
+    "driverQ.py": "326a00f0cda3635e4052626ee39c512b2572bfbace8ba3eeb7f27664a449aba8",
+    "independentQ.py": "2b9c7dcfca44832b2787319a69cee1d7a5b2c7e861f1c81888fff90cf80d177a",
+    "manifest.json": "ad8574c85c2caf86d3e73adef3097a75affb96a271ce0e4ffc8a35c195ba091d",
+    "panel_handoff.sh": "dd7f8f9b875c5cc8dad1ea6e7aa57348c727a2cc1f8c5b0b5b3e95462de7cd29",
+    "parseQ.py": "d9d25ce911e6be9984a7e3c5f5ea5a061f3c9893f5f22caf5d872b715b2e8044",
+    "prepareQ.py": "6a666403f261e1f6f827b299daae450f7951ae480c599ea40d62644d3756597a",
+    "private/Cdual": "2496ca8f6be232b45eb11ae9ae8d9124d1177df9e3750b28d54d8bf7449c7b6b",
+    "private/Cprimary": "467bce033c08dcde8a0d9e4a3091a09c71d698e9f42f3bbf0a5151e48477f32b",
+    "private/Q.cases": "9172ccede31bbf46067e18b08f4f7f8e2e8192da1381a74399f574c5bf8a63b3",
+    "private/Q.gold": "b6e5aee071554de93e7feb822f0a9132cb7517f1140a4551a25fa6c310cdbd57",
+    "private/Q.groups": "3d9ba16bf6785005e3c7797c8cec9cef09b39e63f65c23b5f06c06c781a254ea",
+    "private/Q.index": "5412e5910a901f82f52cc8c77caddff7a3fe7820b3e9275f9884efe3f35a54c0",
+    "resume8.sh": "82e9684a62fc083c1839b6a3f533f767f1180969d37b6ce4e511aedf1d754bf4",
+    "sectionsQ.py": "cb1001f9304e257bd99ab27dc2f68275d9725c13a6423a428be5c9f0a25665a0",
+    "selectQ.py": "f13a1bc50a595a36781f28c66cd3aea5e4a28c4b5eb7aa1bfbc00f846ba0d7cc",
+    "testsQ.py": "d8de5b9dcf329ecd78f1ac4026dd28fd4dd52c4af61581fb422f9ed812ffd6e7",
+    "workerQ.py": "c89e7c78d34e635a282da8ac1859f4d25b1ac86603e91e7a4ddc68592daced83"
+  },
+  "utc": "2026-12-21T04:50:54.867618+00:00"
+}

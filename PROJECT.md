@@ -449,3 +449,8 @@ Running record of work done on this project. Append entries; preserve prior hist
 
 - Verified v7 type-conditioned errors and transitions. Strict probe exclusion left no unused local AndroidControl episodes. The owner approved using the earlier R panel, direct download of SmolVLM2, and stage-specific budgets in [v8](experiments/data_engine/research_reassessment_2027/history_acl_v8/AUTHORIZATION.md).
 - Added renderers, training schedules, paired analysis, independent scoring, lease checks and detached reviews. The [lock](experiments/data_engine/research_reassessment_2027/history_acl_v8/LOCK8.md) reserves a separate development gate for D. No v8 generation yet.
+
+## 2026-12-21 · v8 prospective C revision
+
+- B started under f27c64c on R. With explicit owner approval after B started, sealed 285 in-domain Q episodes in e1d48c7 before C. Prior frozen feature computation is disclosed. C uses Q as primary and R for two secondary comparisons. D remains on R.
+- [Amendment](experiments/data_engine/research_reassessment_2027/history_acl_v8/AMENDMENT8.md) includes a control informativeness rule, ratio intervals, app slice, phase boundary and unchanged ceilings. Tested batch identity and synthetic outcomes on CPU.
