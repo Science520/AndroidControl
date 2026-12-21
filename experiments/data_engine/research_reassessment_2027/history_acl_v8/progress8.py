@@ -1,6 +1,6 @@
 """Read-only status, no output parsing or access to test data."""
 from pathlib import Path
-import json,time,datetime
+import json,time,datetime,re
 p=Path(__file__).resolve().parent/'private'
 def read(f):return json.loads(f.read_bytes())
 def last(f):
@@ -26,7 +26,13 @@ for stage in 'bcd':
         if 'actual'in x:continue
         d=p/x['name']
         for j,t in read(d/'launch.json')['tasks'].items():
-            print(j,'train',count(d/j/'exposures'),'/',t['n'],'generated',count(d/j/'outputs'),'/',t['r'])
+            seen=count(d/j/'exposures')
+            # Open trace files may be invisible to other clients until close.
+            f=p.parents[4]/(d/'lease').read_text().strip()/'jobs'/(j+'.log')
+            if t['n'] and f.exists():
+                ticks=re.findall(rb' rows (\d+) of ',f.read_bytes())
+                if ticks:seen=max(seen,int(ticks[-1]))
+            print(j,'train',seen,'/',t['n'],'generated',count(d/j/'outputs'),'/',t['r'])
 print('Verified holder receipts',sum(read(f)['receipts']for f in p.glob('*-*/audit.json')))
 for name in ('driver.exit','driverQ.exit','review/A.exit','review/B.exit','review/C.exit','review/D.exit'):
     if (p/name).exists():print(name,(p/name).read_text().strip())
