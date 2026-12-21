@@ -439,3 +439,8 @@ Running record of work done on this project. Append entries; preserve prior hist
 ## 2026-12-20 · v7 inference batch amendment
 
 - The first evaluation lease was interrupted through its registered owner for a projected timeout. Verified all four restorations. Preserved 576 complete rows and charged 192 possible in-flight requests. [Amendment](experiments/data_engine/research_reassessment_2027/history_acl_v7/AMENDMENT.md) records smaller decode batches, worker4.py slicing, controller settlement and both parsers' prefix checks. No scientific decisions or training changes.
+
+## 2026-12-21 · v7 completed and audited
+
+- The amended driver closed with exit 0. Independently rescored 195,782 replies, checked 210,000 exposures and verified 74 handoffs. Terminal checks found four original holders and zero leases. Total v7 compute was 32.5344 GPU hours.
+- [Results](experiments/data_engine/research_reassessment_2027/history_acl_v7/REPORT.md) and [paper](experiments/data_engine/research_reassessment_2027/history_acl_v7/paper/main.pdf) report both criteria passed. Mixed training changed omissions by −3.39 pp and complete-history agreement by −0.26 pp. Added audit/check.py and exploratory cluster resampling in audit/sensitivity.py. No claim of general schema learning or online transfer.

@@ -1,0 +1,60 @@
+{
+  "cards": [
+    {
+      "assigned_zero": 493,
+      "gpu": 0,
+      "idle_min": 87,
+      "longest_zero": 27,
+      "monitor_ok": 135,
+      "monitor_total": 135,
+      "receipts": 21,
+      "samples": 33410,
+      "unassigned": 1040,
+      "unassigned_zero": 0,
+      "uuid": "GPU-9d2c57ef…"
+    },
+    {
+      "assigned_zero": 429,
+      "gpu": 1,
+      "idle_min": 70,
+      "longest_zero": 23,
+      "monitor_ok": 525,
+      "monitor_total": 525,
+      "receipts": 20,
+      "samples": 33410,
+      "unassigned": 2632,
+      "unassigned_zero": 0,
+      "uuid": "GPU-03872b04…"
+    },
+    {
+      "assigned_zero": 360,
+      "gpu": 2,
+      "idle_min": 70,
+      "longest_zero": 21,
+      "monitor_ok": 1629,
+      "monitor_total": 1629,
+      "receipts": 17,
+      "samples": 33410,
+      "unassigned": 7217,
+      "unassigned_zero": 0,
+      "uuid": "GPU-8fcec188…"
+    },
+    {
+      "assigned_zero": 371,
+      "gpu": 3,
+      "idle_min": 70,
+      "longest_zero": 19,
+      "monitor_ok": 1731,
+      "monitor_total": 1731,
+      "receipts": 16,
+      "samples": 33410,
+      "unassigned": 7676,
+      "unassigned_zero": 0,
+      "uuid": "GPU-19330757…"
+    }
+  ],
+  "gpu_hours": 32.53435782876279,
+  "interrupted": 4,
+  "max_gap": 2.5719,
+  "verified": 74
+}

@@ -7,3 +7,5 @@
 * The related work distinguishes history compression, stale actions, format specialization, imitation shortcuts and repetition of failed calls. We make no priority claim for mixing histories.
 * Use the v7 copy of audit_final_stats.py. The archived v6 command still writes locally if run. The revised command defaults to private/offline_audit. All earlier outcomes are untouched.
 * The new comparison retrains the control with identical field assignments across arms, checks intact records and combines unseen prose and event. The two required endpoints govern v7 only.
+* Ten new continuation seeds passed both v7 criteria. The paper now reports a bounded mean loss on R. We dropped the broader suggestion that mixed training guarantees compliance. Mixed models still returned status in 1,135 of 11,080 replies.
+* A throughput amendment changed inference batch sizes after the first 576 replies. No observed prefix was replaced. The manuscript records this and the differences on the repeated seed. The post-run cluster intervals are exploratory.

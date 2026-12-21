@@ -1,0 +1,25 @@
+\section{Additional controls for mixed training}\label{app:checks}
+\paragraph{Cells and scoring.}
+For each of H and T we cross two log keys (\evt{}, \kin{}) with two renderings (JSON, prose) for an \evt{} request. We add JSON logs keyed by \act{} or \kin{} for an \act{} request. Four more complete JSON cells add \texttt{status} to each record and request \act{} or \evt{} with the same log key or \kin{}. A recognized requested declaration with a key outside the allowed set counts as extra, even if a required field is missing. We also count any top-level \texttt{status} key. Truncated and malformed replies stay in the denominator.
+
+The H control additionally receives a reminder in the four T cells requesting \evt{}. We insert \emph{The records above describe the past. Return a complete new action.} The reminder condition produces 842 omissions in 11,080 replies, compared with zero in the corresponding mixed cells. Agreement favors mixed training by $2.24$ pp $[0.28,4.20]$. These and other secondary intervals are unadjusted. We make no claim about the best prompting strategy.
+
+\paragraph{Capability checks.}
+We use 16 development screens with H JSON logs under both log keys for an \evt{} request. Each run must have at least 31 valid answers, 18 agreements and 30\% agreement on click references. This is a descriptive check on 32 replies per run. We retain all seeds. This phase used 210,000 exposures and 145,000 generations, including 960 for capability checks.
+
+\paragraph{Earlier continuation controls.}
+For the 15 earlier continuations we cross three complete log keys with requests for \act{} and \evt{} on R. The H, aligned and opposite arms return \texttt{status} in 779, 1,072 and 1,095 of 8,310 replies respectively. This is the first evaluation of these adapters on R. Observed increases have wide intervals across five seeds. These results do not support learning a general rule to reject unrequested fields.
+
+\paragraph{Separating a word from an interaction.}
+Let $M(h,o)$ be the T JSON omission rate with log key $h$ and requested key $o$. On N, the twenty original adapters yield
+\begin{align*}
+D={}&[M(e,e)-M(k,e)]\\
+    &-[M(e,a)-M(k,a)].
+\end{align*}
+A request-independent preference for the log word cancels. A positive $D$ still allows request-specific lexical effects. Adding the two missing cells with \evt{} displayed and \act{} or \kin{} requested gives $D=11.09$ pp $[7.06,15.11]$ across ten schedule pairs. Three cells use earlier runs. For the first seed alone the estimate is $0.18$ pp with historical cells and $0.80$ pp when rerun together. The omission indicator changes on 13 of 3,372 repeated replies. One repeated seed cannot bound batch effects in other seeds.
+
+\paragraph{Technical amendment.}
+The diagnostic phase used 50,782 completed replies. Four extra-field jobs were interrupted for projected runtime before scoring. We retained the first 144 replies per job generated in batches of 48 and continued from the next input with batches of 12. The field interaction used batches of ten. The training evaluation used batches of eight with the same order across arms. Batch sizes were changed for throughput. Training, prompts, endpoints and thresholds were unchanged. An independent parser verified all 195,782 completed replies.
+
+\paragraph{Exploratory sensitivity to clustering.}
+We drew 20,000 paired bootstrap samples, resampling the ten training seeds independently of the screen clusters. Each draw includes all cells and arms on a selected screen. We sample entire clusters with replacement and retain equal episode weights within the resulting sample. Resampling the 58 task templates gives percentile intervals of $[-5.44,-1.63]$ pp for $\Delta_M$ and $[-1.26,0.77]$ for $\Delta_Y$. With 198 app sets the intervals are $[-5.49,-1.69]$ and $[-1.25,0.77]$. These checks preserve the direction of the omission change and exclude a mean loss of two points. They cannot test tasks absent from this panel.

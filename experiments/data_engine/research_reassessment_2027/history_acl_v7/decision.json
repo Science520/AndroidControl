@@ -1,0 +1,9 @@
+{
+  "omission": true,
+  "preservation": true,
+  "joint": true,
+  "interpretation": "Both criteria passed within the specified margin.",
+  "mixed_M": 0.0,
+  "bridge_pp": 0.8007117437722419,
+  "failed_checks": 0
+}

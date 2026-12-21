@@ -1,0 +1,32 @@
+\section{Can mixing protect action choice?}
+If every update includes both forms, can an agent supply missing arguments without losing agreement when full records are available?
+
+\paragraph{Paired continuations.}
+We fixed this comparison after the five-seed study and before new decoding. Ten seeds without outcomes in that continuation study provide ten parents at step 1,500. Five were available from the earlier field experiment and five were trained with the same recipe. Each parent yields three continuations of 6,000 examples in identical order with identical images and targets. Each update presents all four combinations of log and answer key once. We retrain the H control because this schedule differs from the earlier continuation. The T arm shortens all four histories. The mixed arm shortens two, varying which key pairs receive T by a balanced random schedule. Empty histories remain unchanged.
+
+\paragraph{Two requirements.}
+On the 277 episodes of R let $\Delta_M$ and $\Delta_Y$ denote mixed minus H training, averaging paired differences equally over seeds. We measure $M$ in two T prose cells with \evt{} requested and \evt{} or \kin{} displayed. This combines two changes previously tested separately. We require $\Delta_M<0$ with a two-sided paired $t$ test at .05 and a mixed omission rate at most 1\%. We also require the lower end of the two-sided 95\% paired interval for $\Delta_Y$ on six H cells to exceed $-2$ pp. Success requires both tests. This intersection rule controls false declarations of joint success without splitting the level.
+
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Training & Joint $M$ & H $Y$ & T $Y$ & Extra\\
+\midrule
+H & 188 & 36.44 & 29.57 & 16.06\\
+T & 0 & 33.75 & 33.38 & 24.13\\
+Mixed & 0 & 36.19 & 33.50 & 14.49\\
+\bottomrule
+\end{tabular}
+\caption{Ten paired seeds on R. Joint $M$ counts omissions in 5,540 prose replies per arm. Agreement (\%) uses 16,620 replies per form. Extra is the percentage with surplus keys in 11,080 replies to logs carrying an irrelevant field.}\label{tab:mix}
+\end{table}
+
+\paragraph{Both requirements held.}
+The mixed arm omitted arguments in 0/5,540 joint replies against 188/5,540 for H training (Table~\ref{tab:mix}). Omissions fell in all ten seeds. The change was $-3.39$ pp $[-5.32,-1.47]$, $p=.0031$. Under H, mixed training agreed on 6,014/16,620 replies against 6,057/16,620. The interval for the difference, $-0.26$ pp $[-0.84,0.32]$, excludes the prespecified loss. This bounds mean loss for the selected screens. It does not establish equality. All 30 continuations passed small descriptive capability checks.
+
+\paragraph{Where did the gain go?}
+Across six T cells the mixed arm eliminated 2,212 omissions. Agreement rose by 653 replies ($+3.93$ pp $[1.70,6.16]$). Invalid replies fell by 2,225 while valid disagreements rose by 1,572. These are net counts. Under H, mixed training gained $2.44$ pp $[1.66,3.21]$ over T training. The share of \texttt{wait} under H was 8.05\%, 11.22\% and 8.19\% for H, T and mixed training respectively.
+
+\paragraph{A remaining failure.}
+When each complete record contained \texttt{status} set to \texttt{ok}, mixed models returned that key in 1,135/11,080 replies. The change in any surplus field relative to H training was $-1.57$ pp $[-4.53,1.39]$. The omission result therefore gives little assurance that the agent can reject extraneous fields. Appendix~\ref{app:checks} reports the exploratory controls.

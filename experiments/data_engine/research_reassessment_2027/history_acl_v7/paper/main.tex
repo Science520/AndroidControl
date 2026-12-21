@@ -1,6 +1,6 @@
 \input{setup}
 \begin{abstract}
-Shortened action histories can leave a GUI agent with a sequence of incomplete commands as examples. We ask when the agent also omits arguments in its next command. Across twenty 3B adapters, omissions rise from 10.0\% to 19.7\% when a type-only JSON log uses the requested answer field. A similar gap recurs on 277 other episodes. In prose, five controls show a preference for one log word across requests. Rebalancing field assignments during complete-log training yields no detectable reduction. In five paired runs, continuing on type-only logs with complete targets yields zero omissions in 30,910 type-only replies per arm, including separate tests of a new key and prose. None of four comparisons clears our joint transfer rule. Only 27\% of corrected omissions agree with the demonstration. In exploratory analysis, agreement under complete logs falls by 2.63 percentage points (95\% interval 1.09 to 4.17 loss). Evaluating both log forms reveals a cost that omission counts alone would miss.
+Shortened GUI histories show a model exactly the kind of incomplete command that an executor must reject. We test whether agents omit required arguments when their logs retain only action types. Across twenty 3B adapters, omissions rise from 10.0\% to 19.7\% when JSON records use the requested answer field. In prose the pattern tracks the log word \act{} across requests. Training on type-only records removes observed omissions, but an exploratory analysis finds a 2.63 percentage point loss in agreement with demonstrations under complete records. We therefore train with two complete and two shortened histories per update. Across ten paired seeds on 277 GUIOdyssey episodes, mixing reduces omissions from 188/5,540 to 0/5,540 when prose and an unseen field occur together. Agreement under complete histories changes by $-0.26$ points (95\% interval $[-0.84,0.32]$), clearing a prespecified $-2$ point margin. The models still emit irrelevant fields. The evidence supports a targeted repair for omission, with no guarantee of general schema compliance or task success.
 \end{abstract}
 
 \section{Introduction}
@@ -25,7 +25,7 @@ Valid reply & \texttt{\{"action":"back"\}}\\
 \caption{Illustrative alternatives with a different field requested from the one displayed. A valid reply may disagree with the demonstration.}
 \end{table}
 
-Our central comparison forks each of five checkpoints into three continuations. Both continuations trained with incomplete records eliminate observed omissions, irrespective of key pairing. Yet agreement falls on complete records. We account for this discrepancy by separating repaired omissions from changes elsewhere. Earlier experiments with paired field assignments explain why varying key names alone can leave two rules for supplying arguments indistinguishable.
+Our first intervention changes which field names co-occur while every log is complete. A paired gradient calculation identifies a training signal this design cancels. Our second intervention removes the arguments from past actions. In five paired continuations this eliminates observed omissions but also changes decisions on complete histories. This exploratory cost motivates our third comparison. We fork ten further checkpoints and ask whether mixing histories within each update can preserve decisions under complete records while preventing omissions on an unseen combination of key and format. Both conditions must hold. We also test whether the repair extends to rejecting an irrelevant field.
 
 \section{Related work}
 \paragraph{What can history teach?}
@@ -45,7 +45,7 @@ Structural priming studies ask how a preceding construction changes the likeliho
 
 \section{Design and outcomes}
 \paragraph{Interface.}
-The input contains the screenshot, English goal, up to three numbered records in chronological order and a request for one next action. The system instruction specifies eight schemas with a placeholder \texttt{KEY}. The trained instruction ends with \emph{In your answer, replace KEY with \texttt{"action"}.} We substitute \kin{} for \act{} independently in the records and the final instruction. Write $h$ for the field in the log and $o$ for the requested output field, each in $\{a,k\}$. One token changes per record and one token in the binding instruction at 3B. The goal and screen remain fixed.
+The input contains the screenshot, English goal, up to three numbered records in chronological order and a request for one next action. The system instruction specifies eight schemas with a placeholder \texttt{KEY}. The trained instruction ends with \emph{In your answer, replace KEY with {\upshape\texttt{"action"}}.} We substitute \kin{} for \act{} independently in the records and the final instruction. Write $h$ for the field in the log and $o$ for the requested output field, each in $\{a,k\}$. One token changes per record and one token in the binding instruction at 3B. The goal and screen remain fixed.
 
 For each evaluation screen we cross H and T with the four $(h,o)$ pairs. D omits the log and retains the two answer instructions, giving ten requests per screen. H includes the available arguments, even though some actions require none. T retains only the action type. Thus H and T can coincide on some screens. We keep those observations.
 
@@ -72,7 +72,7 @@ We adapt on a fixed AndroidControl subset \citep{android}. One of 4,000 examples
 \input{training}
 \input{findings}
 \input{follow}
-\input{vseven}
+\input{mixed}
 \input{limits}
 \bibliography{references}
 \appendix

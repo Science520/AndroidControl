@@ -9,3 +9,9 @@ Run `python -B audit_final_stats.py` here for the prior aggregate audit. It writ
 On the registered node the driver checks manifest.json against the frozen commit and private inputs, schedules leases and checks exposure traces. The controller resumes each card on exit. Private telemetry samples can include zeros during loading and handoff. Rescore.py (lowercase filename) independently checks tokens and flags before analyze.py exports aggregated counts, contrasts, per-seed estimates, capability and batch checks. publish.py rebuilds the PDF. A failed job is never silently repeated.
 
 The [technical amendment](AMENDMENT.md) records smaller inference batches, a prefix-only recovery and conservative charges. See continuation.json for the amended hashes. The original launch, budget entries, restoration evidence and 576 retained replies remain in private storage.
+
+## Completed 2026-12-21 UTC
+
+[Results and limits](REPORT.md) · [primary counts](counts.csv) · [paired effects](contrasts.csv) · [seeds](seeds.csv) · [capability](capability.csv) · [restoration](restoration.json).
+
+The driver exited 0. Its generated summary is FINAL.md and the original generated TeX fragment is paper/vseven.tex. The final manuscript uses paper/mixed.tex and paper/checks.tex for the edited presentation. Run bash paper/build.sh to compile. Recheck public results with python -B audit/check.py. The --private option also verifies the continuation hashes, local evidence, budget and review backup. The separate exploratory analysis in audit/sensitivity.py needs local paired scores. Do not restart the completed queue.

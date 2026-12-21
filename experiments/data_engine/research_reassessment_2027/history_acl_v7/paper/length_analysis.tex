@@ -1,0 +1,33 @@
+\section{Length and the odds of omission}\label{app:length}
+\begin{figure}[t]
+\centering\includegraphics[width=.99\linewidth]{length.pdf}
+\caption{Observed omission rates under T, pooled across runs and requested fields. The points compare different screens at each length. Lines connect empirical means.}
+\label{fig:length}
+\end{figure}
+We fit the following exploratory logistic model to T replies separately for each model family. Write $r$ for an adapter, $L$ for the number of displayed records and $m=\mathbb{I}\{h=o\}$.
+\begin{align}
+\operatorname{logit}\Pr(M=1\mid T)&=\alpha_r+\gamma\mathbb{I}\{o=k\}\nonumber\\
+&\quad+\kappa m+\beta\log L .
+\end{align}
+For $L>0$ this gives odds proportional to $L^\beta$ at a fixed field and run. The conditional odds ratio for a match is $\exp(\kappa)$. The probability difference varies with the baseline. If the unmatched probability is $p$, the model implies a difference of
+\begin{equation}
+\frac{p(1-p)(e^\kappa-1)}{1+p(e^\kappa-1)}.
+\end{equation}
+This explains why an apparently stronger difference at longer histories need not imply a stronger field coefficient. The observed 3B gaps are 4.96, 6.84 and 10.74 pp (Figure~\ref{fig:length}).
+
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{3.5pt}\begin{tabular}{@{}lrr@{}}
+\toprule
+Term & 3B & 9B\\
+\midrule
+$\kappa$ & $0.85\ [0.70,1.05]$ & $0.48\ [0.26,0.70]$\\
+$\exp(\kappa)$ & $2.35\ [2.02,2.85]$ & $1.61\ [1.30,2.01]$\\
+$\beta$ & $1.00\ [0.44,1.65]$ & $1.09\ [0.48,2.17]$\\
+$m\log L$ & $0.06\ [-0.32,0.33]$ & $0.08\ [-0.51,0.53]$\\
+\bottomrule
+\end{tabular}
+\caption{Exploratory estimates with 95\% percentile intervals from 2,000 crossed resamples of screens and seed pairs. The last row adds an interaction to the main model.}
+\end{table}
+
+Natural lengths reflect progress through a trajectory. In an additional manipulation at one seed pair, we vary the number of visible actions by retaining shorter suffixes and, where available, the full history. Using achieved lengths for feasible suffixes and full prefixes gives $\beta=1.56$ $[1.10,2.13]$ across 956 replies on 128 screens. Restricting to the 105 screens supporting all three short suffixes gives $2.17$ $[1.01,7.78]$. The intervals resample screens. Extending the log also changes which records are visible. These results provide little basis for assigning an equal causal contribution to every record.
