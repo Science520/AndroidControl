@@ -1,0 +1,14 @@
+{
+  "B1": {
+    "mixed": 0.0,
+    "control": 0.0,
+    "transfer": false,
+    "specific": false
+  },
+  "B2": {
+    "mixed": 0.0,
+    "control": 0.005054151624548736,
+    "transfer": true,
+    "specific": false
+  }
+}

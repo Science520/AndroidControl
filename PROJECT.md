@@ -454,3 +454,8 @@ Running record of work done on this project. Append entries; preserve prior hist
 
 - B started under f27c64c on R. With explicit owner approval after B started, sealed 285 in-domain Q episodes in e1d48c7 before C. Prior frozen feature computation is disclosed. C uses Q as primary and R for two secondary comparisons. D remains on R.
 - [Amendment](experiments/data_engine/research_reassessment_2027/history_acl_v8/AMENDMENT8.md) includes a control informativeness rule, ratio intervals, app slice, phase boundary and unchanged ceilings. Tested batch identity and synthetic outcomes on CPU.
+
+## 2026-12-21 · v8 diagnostics and C handoff
+
+- Independently rescored 63,560 R replies and verified 30 holder receipts (5.5909 GPU hours). [Stage B](experiments/data_engine/research_reassessment_2027/history_acl_v8/STAGE_B.md) did not meet the joint diagnostic. Both arms had zero partial omissions. The closed grammar reduced agreement by 6.18 points relative to Mix.
+- The original client stopped intentionally at the B boundary. The amended C queue started under 7a09c90 with validated holders. The separate non-Qwen gate was frozen at c190055. Direct model assets and the miniature CPU architecture check passed.
