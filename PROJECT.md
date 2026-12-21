@@ -444,3 +444,8 @@ Running record of work done on this project. Append entries; preserve prior hist
 
 - The amended driver closed with exit 0. Independently rescored 195,782 replies, checked 210,000 exposures and verified 74 handoffs. Terminal checks found four original holders and zero leases. Total v7 compute was 32.5344 GPU hours.
 - [Results](experiments/data_engine/research_reassessment_2027/history_acl_v7/REPORT.md) and [paper](experiments/data_engine/research_reassessment_2027/history_acl_v7/paper/main.pdf) report both criteria passed. Mixed training changed omissions by −3.39 pp and complete-history agreement by −0.26 pp. Added audit/check.py and exploratory cluster resampling in audit/sensitivity.py. No claim of general schema learning or online transfer.
+
+## 2026-12-21 · v8 prospective coverage experiment
+
+- Verified v7 type-conditioned errors and transitions. Strict probe exclusion left no unused local AndroidControl episodes. The owner approved using the earlier R panel, direct download of SmolVLM2, and stage-specific budgets in [v8](experiments/data_engine/research_reassessment_2027/history_acl_v8/AUTHORIZATION.md).
+- Added renderers, training schedules, paired analysis, independent scoring, lease checks and detached reviews. The [lock](experiments/data_engine/research_reassessment_2027/history_acl_v8/LOCK8.md) reserves a separate development gate for D. No v8 generation yet.

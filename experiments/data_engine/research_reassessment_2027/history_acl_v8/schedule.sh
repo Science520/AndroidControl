@@ -1,0 +1,11 @@
+#!/bin/bash
+set -euo pipefail
+umask 077
+ulimit -c 0
+cd "$(dirname "$0")"
+W=$PWD
+cd ../../../..
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
+exec >> "$W/private/driver.log" 2>&1
+trap 'echo "$?" > "$W/private/driver.exit"' EXIT
+python -Bu "$W/driver.py" run

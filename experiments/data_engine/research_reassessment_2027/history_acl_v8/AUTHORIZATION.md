@@ -10,3 +10,7 @@
 | Cumulative ceiling | 1,110,000 | 1,216,000 | 274 |
 
 Prior charges conservatively bounded by 796,208 exposures, 899,674 generations and 181.83 GPU hours. No borrowing between stages.
+
+> 允许，优先直连，开发门槛未过则按协议停止 D
+
+This covers the SmolVLM2-2.2B-Instruct download and conditional replication. The approved panel fallback is recorded in PANEL_Q.md.
