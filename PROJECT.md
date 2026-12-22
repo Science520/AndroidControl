@@ -475,3 +475,8 @@ Running record of work done on this project. Append entries; preserve prior hist
 
 - [Reconciled filter comparisons](experiments/data_engine/research_reassessment_2027/history_acl_v9/STAGE0A.md) and rebuilt the [corrected manuscript](experiments/data_engine/research_reassessment_2027/history_acl_v9/paper/main.pdf). No historical outcomes changed.
 - [Model checks](experiments/data_engine/research_reassessment_2027/history_acl_v9/MODELS9.md) include direct asset verification for GLM and Gemma 4. [Q2](experiments/data_engine/research_reassessment_2027/history_acl_v9/PANEL_Q2.md) has 400 episodes. [First freeze](experiments/data_engine/research_reassessment_2027/history_acl_v9/protocol9.md) covers generations and Qwen training only. The secondary margin readout and other-family pilots remain separate.
+
+## 2026-12-22 · v9 server launch
+
+- Commit 01280b1 preceded new inference. The first 9,120 responses completed, with four restoration receipts, no unallocated zero samples and 0.151 to 1.120 seconds from each exit to observed active holder. The second four-device wave started at 16:49 UTC. Outcomes remain uninspected.
+- [Family supplement](experiments/data_engine/research_reassessment_2027/history_acl_v9/family9/LOCK.md) uses a separate queue after the primary client closes. All four backend checks loaded the real model and propagated a gradient on a synthetic CPU batch. No family efficacy claim follows. [Monitor](experiments/data_engine/research_reassessment_2027/history_acl_v9/progress9.py) reports progress without reading model content into the terminal.

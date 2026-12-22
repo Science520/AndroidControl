@@ -1,0 +1,54 @@
+"""Offline verification of frozen inputs, greedy tokens, outcomes, fits and lease evidence."""
+import csv, json, math, hashlib
+from collections import Counter, defaultdict
+from functools import lru_cache
+from pathlib import Path
+import numpy as np
+from common4 import BASE
+from render9 import CELLS
+
+Z=Path(__file__).resolve().parent
+R=Z.parents[3]
+Q=Z/'private'
+B=Z.parent/'history_acl_v4/private'
+C=Z.parent/'history_format_v2/private'
+KEY=dict(a='action', k='kind', e='event')
+FIELDS=dict(click='x y',long_press='x y',scroll='direction',open_app='app_name',
+            type='text',home='',back='',wait='')
+METRICS='M wrong I W Y free'.split()
+
+def read(f):return json.loads(f.read_bytes())
+def sha(b):return hashlib.sha256(b).hexdigest()
+def digest(f):return sha(f.read_bytes())
+def lines(f):
+    with f.open() as stream:
+        for line in stream:yield json.loads(line)
+def unique(items):
+    if len(dict(items))!=len(items):raise ValueError
+    return dict(items)
+
+def assess(text,o,gold,eos):
+    try:d=json.loads(text,object_pairs_hook=unique,parse_constant=lambda _:1/0)
+    except (ValueError,ZeroDivisionError,RecursionError):d=None
+    obj=eos and isinstance(d,dict)
+    wrong=obj and set(KEY.values())&d.keys()!={KEY[o]}
+    kind=d[KEY[o]] if obj and not wrong else None
+    decl=d.get(KEY[o]) if obj else None
+    extra=isinstance(decl,str) and decl in FIELDS and any(k not in [KEY[o]]+FIELDS[decl].split() for k in d)
+    status=obj and 'status' in d
+    valid=missing=agree=False
+    if isinstance(kind,str) and kind in FIELDS:
+        keys=set(FIELDS[kind].split())
+        missing=not keys.issubset(d)
+        valid=set(d)==keys|{KEY[o]}
+        agree=kind==gold['action']
+        if valid and len(keys)==2:
+            valid=all(type(d[k]) in (int,float) and 0<=d[k]<=1 for k in keys)
+            agree=valid and agree and math.hypot(d['x']-gold['x'],d['y']-gold['y'])<=.14
+        elif valid and keys:
+            k,=keys
+            valid=isinstance(d[k],str) and (kind!='scroll' or d[k] in ['up','down','left','right'])
+            agree=valid and agree and d[k].strip().casefold()==gold[k].strip().casefold()
+    else:kind='-'
+    return dict(extra=extra,status=status,wait=kind=="wait",A=kind==gold["action"],M=missing,wrong=wrong,I=not valid,W=valid and not agree,Y=valid and agree,
+                free=kind in ['back','home','wait'],decl=kind,click=gold['action']=='click')
