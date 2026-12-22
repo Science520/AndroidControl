@@ -1,0 +1,27 @@
+\section{Can other interventions do the same?}
+Before fitting additional policies, we fixed a diagnostic evaluation of the 30 existing adapters on R. It tests two alternative interventions on Full and four forms of corruption absent from the original comparison. The tests are exploratory. We made no selection of training arms contingent on the answers.
+
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Method & Omitted & Invalid & Agree (\%)\\
+\midrule
+Full & 1,379 & 1,430 & 29.58\\
+Full + list & 999 & 1,068 & 29.03\\
+Full + grammar & 0 & 0 & 27.37\\
+Mix & 0 & 43 & 33.56\\
+\bottomrule
+\end{tabular}
+\caption{Four shortened conditions requesting \evt{} on R, with 11,080 replies per method. The list names required arguments. The grammar restricts both fields and values. Full and Mix use earlier batches.}
+\label{tab:baseline}
+\end{table}
+
+\paragraph{Forcing a valid answer.}
+We added a sentence listing the required arguments for each action. Separately, we restricted decoding to a trie of valid commands. It covers coordinates on a grid of hundredths, all four scroll directions, operations without arguments and observed training strings for app names and typing, subject to the token cap. Both alternatives use the same Full weights. The list left 9.02\% omissions. The grammar produced only valid commands (Table~\ref{tab:baseline}). In a post hoc audit, none of the 37 typing references was in its vocabulary. Agreement on those trials was 0/1,480. On all 277 screens, grammar minus Mix was $-6.18$ pp $[-7.45,-4.91]$. On the 240 non-typing screens it was $-0.21$ pp $[-1.59,1.18]$. Against unrestricted Full the same contrasts were $-2.21$ pp $[-3.66,-0.76]$ and $+4.30$ pp $[2.58,6.02]$. Excluding typing changes the population and leaves other value constraints in place. These contrasts cannot isolate the effect of enforcing structure on action choice.
+
+\paragraph{Changing the corruption.}
+Removing only $y$ from displayed clicks and long presses yielded zero omissions for both Full and Mix in 2,720 replies each. The presence of $x$ may itself cue completion. Empty function calls produced 14/2,770 omissions for Full and zero for Mix, a change of $-0.51$ pp $[-1.04,0.03]$. The joint diagnostic required positive control omissions for both probes. The partial comparison supplies no opportunity to demonstrate improvement. Complete function calls changed Full agreement by $-0.65$ pp $[-1.54,0.24]$ relative to matched complete JSON.
+
+On records with unfamiliar extra names, Mix emitted surplus keys in 271/2,770 replies against 290 for Full. For plausible operation-specific extras the counts were 186 and 178. Neither interval excludes zero. These probes motivate testing whether examples with inserted fields supply a missing training signal.

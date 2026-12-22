@@ -1,0 +1,44 @@
+{
+  "P": 303,
+  "actions": {
+    "back": 3,
+    "click": 269,
+    "scroll": 62,
+    "type": 25,
+    "wait": 41
+  },
+  "allowed_images": 73067,
+  "app_names": 138,
+  "exact_goal_screens": 15,
+  "filters": {
+    "adapter_episodes": 3297,
+    "annotation": 60,
+    "earlier_models": 0,
+    "earlier_pilot": 121,
+    "exact": 3,
+    "history_inventory": 3690,
+    "no_eligible_step": 184,
+    "other_evaluations": 0,
+    "perceptual": 109,
+    "previous_cohort": 1060,
+    "review": 248,
+    "stage_a_images": 605,
+    "train_episodes": 13389,
+    "validation_probe": 600
+  },
+  "first": 476,
+  "last": 1171,
+  "length": {
+    "1": 148,
+    "2": 91,
+    "3": 161
+  },
+  "normalized_goals": 400,
+  "other_images": 1139,
+  "overlap_apps": 119,
+  "overlap_goal_screens": 20,
+  "panel": 400,
+  "source": "ab660e3728d918c99861cd959552ccba81c16dc081e7529565cadde607841ac7",
+  "unknown_screens": 197,
+  "unseen_screens": 23
+}

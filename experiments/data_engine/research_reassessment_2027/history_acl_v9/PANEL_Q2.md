@@ -1,0 +1,5 @@
+# Q2 selection before decoding
+
+The v8 training-split filters left 3,708 of 13,389 AndroidControl episodes. We replayed the first 475 visits and checked all 285 accepted identifiers and the order against Q. We retained its image hashes and near-neighbor exclusions. Positions 476 through 1,171 yielded 400 further episodes after excluding 184 without eligible steps, three exact image matches and 109 perceptual matches. All 400 selected images passed the geometry and pixel digest checks. The exclusion counts before position 476 and the full ledger are in Q2_inventory.json. Q2_episodes.sha256 preserves ordered episode digests.
+
+This is an in-domain evaluation with prior frozen-feature probe exposure. Among 138 identifiable app names, 119 overlap training. Of 400 screens, 197 have unknown apps and 23 have known app sets disjoint from training. There are 400 normalized goal templates. Twenty screens share a template with training and 15 have exactly matching goal strings. Each screen is from a separate episode. Q2 supplies no guarantee of novel tasks or apps.

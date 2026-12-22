@@ -465,3 +465,13 @@ Running record of work done on this project. Append entries; preserve prior hist
 - [Paper](experiments/data_engine/research_reassessment_2027/history_acl_v8/paper/main.pdf), [report](experiments/data_engine/research_reassessment_2027/history_acl_v8/FINAL8.md) and [claim changes](experiments/data_engine/research_reassessment_2027/history_acl_v8/CHANGES8.md). Reconciled 252,430 replies, 186,600 exposures, 14 paired contrasts and 82 verified holder handoffs.
 - Both yielded 0/8,550 T omissions and 0/5,700 familiar surplus errors on Q. Sham halved omissions. Specific attribution and joint transfer remain unsupported. All three preservation tests passed. SmolVLM2 did not clear development after one calibration.
 - The [technical amendment](experiments/data_engine/research_reassessment_2027/history_acl_v8/AMENDMENT8_RECOVERY.md) documents the departed standby. No output was repeated. The registered supervisor remained intact. A fresh three-sample check at 04:43 UTC on 22 December found all four cards at 88% with no leases.
+
+## 2026-12-22 · v9 CPU baseline audit
+
+- [Stage 0A](experiments/data_engine/research_reassessment_2027/history_acl_v9/STAGE0A.md) independently checked 132,990 replies and 240,000 existing exposure pairs. The audit's Q8 and Q9 table compares filtered outputs on both sides despite the raw Both column. Recomputed and retained both contrasts.
+- The 37 R typing references were unreachable. Training exposure and bootstrap checks reproduced. The four registered holders were verified with no leases. No new GPU work or download.
+
+## 2026-12-22 · v9 prospective study
+
+- [Reconciled filter comparisons](experiments/data_engine/research_reassessment_2027/history_acl_v9/STAGE0A.md) and rebuilt the [corrected manuscript](experiments/data_engine/research_reassessment_2027/history_acl_v9/paper/main.pdf). No historical outcomes changed.
+- [Model checks](experiments/data_engine/research_reassessment_2027/history_acl_v9/MODELS9.md) include direct asset verification for GLM and Gemma 4. [Q2](experiments/data_engine/research_reassessment_2027/history_acl_v9/PANEL_Q2.md) has 400 episodes. [First freeze](experiments/data_engine/research_reassessment_2027/history_acl_v9/protocol9.md) covers generations and Qwen training only. The secondary margin readout and other-family pilots remain separate.

@@ -1,0 +1,52 @@
+\section{Panel construction and chronology}
+\label{app:panel}
+The original eligibility rule excluded every prior probe exposure. The unrelated input-sufficiency probe included all 74,279 training and validation steps. This left zero eligible episodes under that rule. The original protocol consequently specified R for all three stages. After evaluation of existing adapters on R began, we adopted a prospective amendment for the new training comparison. At that point no diagnostic scores had been inspected, no new continuation had been trained, and no Q item had been decoded. We relaxed only the exclusion on frozen-feature computation. The probe heads were separate from the models evaluated here. R remained the diagnostic panel. The principal purpose of Q is to separate the training comparison from the items that motivated it.
+
+Of 13,389 AndroidControl training episodes, we excluded 3,297 represented in adaptation, 600 from development or probe subsets, 248 reviewed, 60 annotated, 121 from earlier pilot work, 605 containing screens from earlier studies, 1,060 from a previous cohort and 3,690 from an earlier history inventory. These sequential counts remove an episode only once. We visited 475 of the remaining 3,708 in SHA-256 order. Within an episode we selected the minimum-hash eligible step. Of those visited, 118 lacked eligible steps, three matched prior images exactly and 69 matched a 256-bit difference hash within two bits. The check covered training, earlier panels and previously accepted Q screens. We froze the first 285 surviving episode hashes.
+
+Q contains 93 histories of length one, 74 of length two and 118 of length three. Its references comprise 197 clicks, one long press, 36 scrolls, 20 typing actions, 30 waits and one back action. Launch actions anywhere in the episode provide an app proxy, leaving 147 screens unidentified. We group these together in the app-set sensitivity analysis and exclude them from the disjoint slice. Normalizing case, quoted strings, numbers, links, email, whitespace and punctuation leaves 283 goal groups, with 14 screens matching a training group. This lexical grouping can miss paraphrases. In contrast, 276 of 277 episodes in R use templates also present in an earlier 562-screen GUIOdyssey panel N. The previous five-seed continuation policies were never evaluated on R.
+
+\section{Training, conditions and audit}
+Rank-eight adapters use scaling parameter 16 and zero dropout. AdamW uses weight decay 0.01, a peak rate of $2\times10^{-4}$, 40 warmup steps, linear decay over a 3,999-update horizon and clipping at norm one. We average assistant-token loss within each example and weight the four examples equally. The parent starts at zero updates. The evaluated continuation ends at 3,000. The schedule extends beyond the evaluated step to keep earlier states comparable. Ordered image digests, input tokens, answer tokens and checkpoint state bind each continuation to its schedule.
+
+R uses six H and six T conditions per screen. For each form, four request \evt{} with either \evt{} or \kin{} in JSON or prose, and two request \act{} with \act{} or \kin{} in JSON. The four X conditions cross two requested keys with matching or \kin{} logs. Training in the insertion arm draws from \texttt{status}, \texttt{note}, \texttt{source}, \texttt{id}, \texttt{timestamp} and \texttt{confidence}. The disjoint test names are \texttt{result}, \texttt{comment}, \texttt{step} and \texttt{duration}. The plausible test adds, for example, a button to a click or speed to a scroll. These names are absent from the training corruption vocabulary.
+
+\begin{table}[ht]
+\centering\fontsize{10}{12}\selectfont
+\begin{tabular}{@{}clcc@{}}
+\toprule
+Cell& Log & Log key & Reply key\\
+\midrule
+1 & Complete JSON & e&e\\
+2 & Complete prose & k&e\\
+3 & Short JSON & e&e\\
+4 & Short JSON & a&a\\
+5 & Short JSON & k&e\\
+6 & Training extras & e&e\\
+7 & Fixed status & a&a\\
+8 & New names & e&e\\
+9 & Plausible extras & e&e\\
+10 & Remove $y$ & e&e\\
+11 & Empty function calls & --&e\\
+12 & Marked short JSON & e&e\\
+\bottomrule
+\end{tabular}
+\caption{The 12 conditions on Q. Letters a, k and e denote \act{}, \kin{} and \evt{}. Cell 12 labels the records as non-executable. Cells 3 and 7 also provide the secondary comparison on R.}
+\end{table}
+
+Each adapter receives 3,365 Q prompts and the same 32 development prompts. Each new arm also receives 554 R prompts. The first 3,397 prompts have identical batches across all arms. The older R controls were generated in different batches. An earlier re-decoding of 3,372 items under changed batching altered 13 omission indicators. Comparisons between current and historical batches carry this additional uncertainty.
+
+\section{Earlier evidence and alternative explanations}
+\label{app:prior}
+\paragraph{Field names.}
+We first varied the proportion of matched type keys under H training. At rates 25\%, 50\% and 75\%, the alignment contrasts on N were 19.54, 19.04 and 19.40 pp. A later comparison took ten pairs of 3B adapters and varied whether each item retained its field relationship across passes. Across the twenty fits, matching fields gave 4,435/22,480 omissions under shortened JSON, versus 2,247/22,480 with mismatched fields. The two training schedules differed by $+0.24$ pp $[-2.00,2.48]$ in the alignment contrast restricted in the numerator to pairs retaining the same recognized declaration. The contrast averages matched minus mismatched omissions across requested keys and subtracts the corresponding H difference.
+
+For a changed pair at common parameters, let $h_i=\pm1$ index the log key, $h_j=-h_i$ and $d_i=g_i(+1)-g_i(-1)$ be the difference between the two example gradients holding the answer fixed. The change in summed gradient is $-h_i(d_i-d_j)$. A common component cancels. This identity does not characterize the optimization path. Separately, excess exact string overlap relative to unrelated histories within strata gave an alignment contrast of 0.45 pp $[0.22,0.67]$ with replies held fixed. It estimates neither the copying share nor a bound when replies can change.
+
+\paragraph{Five-seed follow-up.}
+Two shortened-training arms varied whether keys matched. Each recorded 0/30,910 omissions. The continued H control gave 2,171/11,240 for JSON, 858/11,240 for prose and 1,075/8,430 for an unfamiliar key. Across the locked twelve-test family, adjusted $p$ was .135 for prose and .196 for the unfamiliar key. The latter also failed a capability check in all arms at seed 5102. Zero of four training contrasts met the joint criteria. These outcomes stand.
+
+Exploratory analysis of H revealed a missing safety check in the earlier design. Averaging the two arms gave a $-2.63$ pp agreement change $[-4.17,-1.09]$, a $-3.39$ pp type agreement change $[-5.26,-1.53]$, and an increase in waiting from 6.7\% to 11.0\%. N has no wait references. For control adapters, matching increased omission by 7.40 and 17.54 pp in JSON when requesting \act{} and \kin{}, respectively. In prose the changes were $+11.49$ and $-4.31$ pp. This reversal argues against a general matching effect. The choice of the word \act{} in the log matters in prose.
+
+\paragraph{Emulator pilot.}
+A development pilot on two AndroidWorld templates \citep{aw} used older field-schedule adapters. There were 0/15 successes under T and 4/14 under H, with three infrastructure failures across 32 attempted episodes. Hardware and precision changed across seeds. This pilot provides no test of mixed or insertion training.

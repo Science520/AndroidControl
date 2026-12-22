@@ -1,0 +1,40 @@
+\section{What examples distinguish}
+Let $t$ denote a declared operation. The instruction specifies a set $I(t)$ of required argument names, excluding the field that names the operation. For a click this is $\{x,y\}$, for a scroll it is $\{\texttt{direction}\}$, and for waiting it is empty. Define $L(h,t)$ to be the argument names shown alongside $t$ in history $h$. We first consider histories with a single such record or several with identical field sets. For an absent type we set $L(h,t)=I(t)$. This convention makes the hypothesis explicit and testable.
+
+Consider four rules for an answer's fields,
+\begin{align*}
+ \rho_I &= I(t), & \rho_L &= L(h,t),\\
+ \rho_{\cup} &= I(t)\cup L(h,t),&
+ \rho_{\cap} &= I(t)\cap L(h,t).
+\end{align*}
+They predict presence only. In particular, a model that follows $\rho_I$ can still choose an incorrect type or hallucinate two coordinates. On a supervised example with target type $t^*$ define
+\[
+ \ell_\rho(h,t^*)=|\rho(h,t^*)\mathbin{\triangle} I(t^*)|,
+\]
+where $\triangle$ is symmetric difference. This loss is a diagnostic for rule compatibility. Training itself minimizes assistant-token cross entropy.
+
+\begin{table}[t]
+\centering\fontsize{10}{12}\selectfont
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Displayed forms & $I$ & $L$ & $\cup$ & $\cap$\\
+\midrule
+Complete & yes & yes & yes & yes\\
+Also deletion & yes & -- & yes & --\\
+Also insertion & yes & -- & -- & yes\\
+Both changes & yes & -- & -- & --\\
+\bottomrule
+\end{tabular}
+\caption{Rules with zero field-set loss. Each added form must include a diagnostic example for the target type. All rows include complete records.}
+\label{tab:rules}
+\end{table}
+
+\paragraph{Coverage condition.}
+On complete histories $L=I$, so every rule agrees. Renaming the key that declares $t$ leaves this equality intact. Now suppose the target is a click and the log contains a click stripped of its coordinates. Then $L\subsetneq I$. Both $L$ and the intersection omit a required field. The union and instruction remain compatible. Conversely, a complete logged click with a surplus key gives $I\subsetneq L$. The union and displayed-set rules now include that key. The intersection remains compatible. These two witnesses prove Table~\ref{tab:rules}. A deletion on an unrelated operation provides no such witness. An empty log supplies none either.
+
+\paragraph{A testable restriction.}
+For one candidate key, let $i,l$ indicate requirement and display, and let $\eta_{il}$ be its inclusion logit. For $\eta_{11}>0>\eta_{00}$, the signs of $(\eta_{10},\eta_{01})$ are $(+,-),(-,+),(+,+),(-,-)$ for instruction, display, union and intersection. With an intercept and additive effects, the two complete cells give rank two and null vector $(0,1,-1)$. Neither missing cell is identified individually, but their sum is fixed. Adding interaction $b$ gives
+\[
+\eta_{10}+\eta_{01}-\eta_{11}-\eta_{00}=-b .
+\]
+At $b=0$, holding both complete logits fixed, raising $\eta_{10}$ forces an equal fall in $\eta_{01}$. With free $b$ both corruptions are needed. Comparing coordinates with status cannot test this identity. A fixed instruction and type fix $i$, so changing types can also confound the test. Memorizing a fixed schema mimics following it. The analysis excludes conflicting records and leaves the Sham effect unexplained.

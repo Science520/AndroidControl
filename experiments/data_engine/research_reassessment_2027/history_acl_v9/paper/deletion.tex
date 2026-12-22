@@ -1,0 +1,46 @@
+\section{Learning from shortened records}
+\label{sec:short}
+An initial five-seed comparison found no omissions in either of two shortening arms. None of its four training contrasts met the joint criteria. An exploratory analysis revealed a 2.63 pp loss on complete histories (Appendix~\ref{app:prior}). This suggested keeping some complete histories in each update and measuring the cost prospectively.
+
+\begin{table*}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Complete histories} & \multicolumn{2}{c}{Shortened histories} & \multicolumn{2}{c}{Status histories}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Training & $Y$ (\%) & $\Delta Y$ (pp) & $M$ count & $\Delta Y$ (pp) & $E$ (\%) & Type shown / absent\\
+\midrule
+Full & 36.44 & -- & 2,212 & -- & 16.06 & 15.9 / 3.9\\
+Short & 33.75 & $-2.70\ [-3.25,-2.14]$ & 0 & $+3.81\ [1.24,6.38]$ & 24.13 & 21.5 / 1.8\\
+Mix & 36.19 & $-0.26\ [-0.84,0.32]$ & 0 & $+3.93\ [1.70,6.16]$ & 14.49 & 14.0 / 1.8\\
+\bottomrule
+\end{tabular}
+\caption{Training form crossed with evaluation form on R. Full, Short and Mix use four, zero and two complete examples per update. Each arm has 16,620 replies per ordinary form and 11,080 with added status. Changes compare against Full with paired 95\% intervals over ten seeds. The final column gives percentages emitting status conditional on whether the declared operation appears in history. Every status history contains that key.}
+\label{tab:main}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.99\linewidth]{diagnosis.pdf}
+\caption{On R, (a) omissions among declarations requiring arguments and (b) status emission among all recognized declarations, each split by whether the declared operation is displayed. The splits are observational. (c) Change in agreement on complete logs relative to Full. Dots pair one seed at a time. The dashed line is the original $-2$ pp limit and the dotted line the subsequent $-1.25$ pp criterion.}
+\label{fig:arms}
+\end{figure*}
+
+\paragraph{Two prespecified requirements.}
+Full keeps all histories complete. Short removes arguments throughout continuation training. Mix assigns two of four examples to shortening. On R we require Mix to lower omissions relative to Full in the two prose T conditions requesting \evt{} with log keys \evt{} and \kin{}. This tests the previously separate changes of field and notation together. The paired two-sided test must give $p<.05$ and the Mix rate must be at most 1\%. We also require the lower 95\% endpoint for Mix minus Full agreement across six H conditions to exceed $-2$ pp. Both must pass. The intersection criterion controls a false claim of joint success without splitting the level.
+
+\paragraph{Complete arguments and the cost of shortening.}
+In the joint condition Full omitted arguments in 188 of 5,540 replies. Mix had zero, a change of $-3.39$ pp $[-5.32,-1.47]$ ($p=.0031$). All ten paired differences were negative. Since every Mix count was zero, the variance comes entirely from Full. For H agreement the change was $-0.26$ pp $[-0.84,0.32]$. Thus both requirements passed. All 30 development checks passed.
+
+Table~\ref{tab:main} extends the comparison to all six T conditions. Short and Mix each had zero omissions. Yet Short lost 2.70 pp of H agreement. Mix outperformed Short by 2.44 pp $[1.66,3.21]$ on H. The exploratory seed-by-template interval for Mix versus Full is $[-1.27,0.76]$. It excludes a two-point loss but permits a one-point loss. We cannot conclude exact preservation.
+
+For perspective, zero events in $n$ independent trials would give a one-sided 95\% binomial upper endpoint $1-.05^{1/n}$. This is 0.054\% for 5,540 replies, 0.108\% for 2,770 screen--seed pairs, and 0.018\% across all 16,620 T replies. Repeated screens and shared weights violate independence. These values illustrate the dependence on the chosen unit and provide no guarantee of future reliability.
+
+\paragraph{Where the omissions went.}
+Of the 2,212 Full omissions, Mix agreed with the reference on 628, gave a valid disagreement on 1,582, and remained invalid on two. It retained the declared operation in 2,014 and chose an argument-free operation in 77. On the same items Full agreed 674 times with access to H. Across all T conditions Mix gained 653 agreements. Of these, 628 came from the originally missing cases and the net change elsewhere was 25. This accounting measures transitions across paired outputs. It cannot isolate improvements in the underlying decision.
+
+Among 1,549 completed clicks with click references, 38.5\% landed within tolerance. A within-seed, within-condition shuffle of coordinates gave 11.4\% over 20 permutations. On the 1,491 cases where Full with H also returned a valid click, the rates were 39.1\% for Mix and 41.9\% for Full. This exploratory comparison suggests sensitivity to the screen but offers no evidence of better localization than the complete-history control.
+
+\paragraph{Two asymmetric errors.}
+Figure~\ref{fig:arms} conditions on the model's declaration. For Full under T, omission among operations requiring arguments was 2,197/11,986 when the type appeared in history and 15/3,049 otherwise. After mixing, the corresponding contrast for emitting status under X was 1,070/7,631 versus 61/3,390. One seed produced 438 of all 1,135 Mix status emissions. The overall Mix change in surplus fields was $-1.57$ pp $[-4.53,1.39]$. On ordinary H histories, surplus among argument-free declarations was 1/1,751 for Full, 18/2,038 for Short and 0/1,602 for Mix. Indiscriminate addition of arguments would struggle to explain this last pattern. The declared type is itself an outcome, so these splits do not identify a causal trigger.

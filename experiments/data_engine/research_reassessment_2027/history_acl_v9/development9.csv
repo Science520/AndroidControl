@@ -1,0 +1,11 @@
+model,condition,n,valid,agreement,clicks,hits,other_or_invalid,declared_click_miss,legacy_gate,v9_field_gate
+UI-TARS-1.5-7B,D,400,400,229,290,161,,,True,untested
+UI-TARS-1.5-7B,H,800,800,494,580,344,,,True,untested
+Qwen3.5-9B (one fit),D,400,400,258,290,196,,,True,untested
+Qwen3.5-9B (one fit),H,800,800,571,580,425,,,True,untested
+Gemma3-4B-IT,D,400,400,76,290,34,,,False,untested
+Gemma3-4B-IT,H,800,800,242,580,113,,,False,untested
+SmolVLM2-2.2B seed 413,D,400,400,54,290,33,107,150,False,untested
+SmolVLM2-2.2B seed 413,H,800,799,175,580,62,128,390,False,untested
+SmolVLM2-2.2B seed 414,D,400,400,50,290,30,100,160,False,untested
+SmolVLM2-2.2B seed 414,H,800,800,174,580,73,150,357,False,untested
