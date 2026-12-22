@@ -1,0 +1,46 @@
+[
+  {
+    "agreement": 27,
+    "clicks": 145,
+    "form": "D",
+    "hits": 17,
+    "key": "a",
+    "n": 200,
+    "passed": false,
+    "seed": 413,
+    "valid": 200
+  },
+  {
+    "agreement": 27,
+    "clicks": 145,
+    "form": "D",
+    "hits": 16,
+    "key": "k",
+    "n": 200,
+    "passed": false,
+    "seed": 413,
+    "valid": 200
+  },
+  {
+    "agreement": 88,
+    "clicks": 290,
+    "form": "H",
+    "hits": 33,
+    "key": "a",
+    "n": 400,
+    "passed": false,
+    "seed": 413,
+    "valid": 400
+  },
+  {
+    "agreement": 87,
+    "clicks": 290,
+    "form": "H",
+    "hits": 29,
+    "key": "k",
+    "n": 400,
+    "passed": false,
+    "seed": 413,
+    "valid": 399
+  }
+]

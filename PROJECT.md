@@ -459,3 +459,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 
 - Independently rescored 63,560 R replies and verified 30 holder receipts (5.5909 GPU hours). [Stage B](experiments/data_engine/research_reassessment_2027/history_acl_v8/STAGE_B.md) did not meet the joint diagnostic. Both arms had zero partial omissions. The closed grammar reduced agreement by 6.18 points relative to Mix.
 - The original client stopped intentionally at the B boundary. The amended C queue started under 7a09c90 with validated holders. The separate non-Qwen gate was frozen at c190055. Direct model assets and the miniature CPU architecture check passed.
+
+## 2026-12-22 · v8 closed and reconciled
+
+- [Paper](experiments/data_engine/research_reassessment_2027/history_acl_v8/paper/main.pdf), [report](experiments/data_engine/research_reassessment_2027/history_acl_v8/FINAL8.md) and [claim changes](experiments/data_engine/research_reassessment_2027/history_acl_v8/CHANGES8.md). Reconciled 252,430 replies, 186,600 exposures, 14 paired contrasts and 82 verified holder handoffs.
+- Both yielded 0/8,550 T omissions and 0/5,700 familiar surplus errors on Q. Sham halved omissions. Specific attribution and joint transfer remain unsupported. All three preservation tests passed. SmolVLM2 did not clear development after one calibration.
+- The [technical amendment](experiments/data_engine/research_reassessment_2027/history_acl_v8/AMENDMENT8_RECOVERY.md) documents the departed standby. No output was repeated. The registered supervisor remained intact. A fresh three-sample check at 04:43 UTC on 22 December found all four cards at 88% with no leases.

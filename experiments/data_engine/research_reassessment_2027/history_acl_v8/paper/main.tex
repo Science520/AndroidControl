@@ -1,0 +1,17 @@
+\input{setup}
+\begin{abstract}
+A mobile agent must recover arguments missing from its history and reject fields that belong only to the past. We study these two errors in Qwen2.5-VL-3B with ten paired training seeds. On 277 GUIOdyssey episodes, mixing complete and shortened histories removes all 2,212 observed omissions but leaves 1,135 status emissions in 11,080 replies to logs carrying that field. We derive four candidate rules for selecting fields and test five training conditions on 285 held-out AndroidControl episodes. Under combined deletion and insertion training we observe zero omissions in 8,550 shortened-history replies and zero surplus fields in 5,700 replies to familiar additions. Agreement with demonstrations on complete histories meets a prespecified noninferiority margin. Yet varying only key order and whitespace also more than halves omissions. This control prevents a corruption-specific explanation. The combined models reject most unfamiliar extras, while the joint test across four held-out changes remains inconclusive. These findings concern offline next-action predictions.
+\end{abstract}
+\input{motivation}
+\input{theory}
+\input{design}
+\input{deletion}
+\input{diagnostic}
+\input{factorial}
+\input{outcomes}
+\input{discussion}
+\bibliography{references}
+\appendix
+\input{appendix}
+\input{details}
+\end{document}

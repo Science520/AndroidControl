@@ -1,0 +1,25 @@
+\section{Testing both directions on Q}
+\label{sec:factorial}
+\paragraph{Training arms.}
+We retain Full and Mix from Section~\ref{sec:short}. We call Mix the deletion arm in this comparison. For each of the same ten parents, we train three other continuations, always retaining two H examples in a batch. Insertion appends one of six extra keys to each record of the other two examples. Both chooses independently for every record of those examples between stripping arguments and inserting an extra key with equal probability. Sham shuffles the order of keys and changes whitespace while preserving the parsed object. It tests whether exposure to any variation in the log could explain the change.
+
+The assignment of 3,000 modified examples per run overstates the effective dose. Empty logs cannot change, and deleting arguments from a record with no arguments leaves it intact. Comparing token sequences against Full gives a mean of 2,416.8 changed inputs for Insertion and Sham, and 2,381.0 for Both. The combined arm consequently provides less exposure to either corruption in isolation. The design holds optimizer updates and labels fixed, while the amount of experience with an individual corruption differs.
+
+\paragraph{Direct and cross-direction contrasts.}
+Let $m_a$ average omission under shortened JSON with matched keys \evt{} and \act{}, and let $e_a$ average surplus under two insertion conditions, one with sampled training names and one with fixed status. Subscript $a$ denotes the training arm. Use $e'_a$ for the sampled-name condition alone. Writing $F,D,A$ for Full, deletion and Insertion, our first family comprises
+\begin{align*}
+d_A &= e'_A-e'_F, \\
+r_A &= m_A-\tfrac12 m_F,\\
+s_D &= e_D-\tfrac12 e_F .
+\end{align*}
+We predict $d_A<0$ if insertion training teaches rejection of extra fields. Positive $r_A$ and $s_D$ indicate that more than half the respective control error remains in the opposite direction. A negative $r_A$ instead supports broader transfer from insertion training. The half-rate benchmark separates substantial from small changes in the cross-direction tests. It is a design choice independent of the set identities.
+
+\paragraph{Unfamiliar changes.}
+Our second family compares Both against half the Full error on four probes. Two measure surplus under names absent from the training additions, including plausible fields selected by operation. Two measure omission after removing just $y$ from clicks and long presses, or writing type-only records as function calls. Partial deletion is defined on 230 screens. To count as informative it must induce at least 1\% omission under Full with nonzero counts in seven or more seeds. We also compare full and partial deletion on these same screens.
+
+Within each family we apply Holm's procedure at .05 to the paired two-sided tests and require an interval excluding zero for a directional finding. The joint transfer claim requires all four held-out contrasts to be negative and pass, including an informative partial comparison. A large reduction on one probe cannot compensate for uncertainty on another.
+
+\paragraph{Preservation and controls.}
+We require the lower 95\% endpoint of H agreement change to exceed $-1.25$ pp for each new arm. This tighter limit is about half the earlier exploratory cost. A seed-level pass with a failing template limit is uncertain. All three comparisons must pass for joint preservation. A reduction of at least half in either error with a change interval below zero under Sham precludes attribution to a specific corruption. We also check for dose sensitivity when Both exceeds 1\% omission on matched shortened JSON while deletion stays at or below 1\%.
+
+Only Q determines these tests. We measure continuity on R using two matched conditions for the new arms alongside historical controls. A separate descriptive slice uses 25 Q screens with identifiable app sets disjoint from those in training. Neither comparison alters a failed test.

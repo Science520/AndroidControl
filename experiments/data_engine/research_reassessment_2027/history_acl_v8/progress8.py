@@ -11,6 +11,7 @@ def count(f):
     with f.open('rb')as h:return sum(b.count(b'\n') for b in iter(lambda:h.read(1<<20),b''))
 print(datetime.datetime.now(datetime.timezone.utc).isoformat())
 s=read(p/'status.json')
+if s['state']=='DONE':print('Terminal snapshot. The witness stopped after closure. Use nvidia-smi for current utilization.')
 print(s['state'],s['phase'],'heartbeat age',int(time.time()-s['heartbeat_unix']),'s','active leases',s['active_leases'])
 w=last(p/'witness.jsonl')
 print('Last witness sample age',int(time.time()-w['at']),'s')
@@ -34,5 +35,5 @@ for stage in 'bcd':
                 if ticks:seen=max(seen,int(ticks[-1]))
             print(j,'train',seen,'/',t['n'],'generated',count(d/j/'outputs'),'/',t['r'])
 print('Verified holder receipts',sum(read(f)['receipts']for f in p.glob('*-*/audit.json')))
-for name in ('driver.exit','driverQ.exit','review/A.exit','review/B.exit','review/C.exit','review/D.exit'):
-    if (p/name).exists():print(name,(p/name).read_text().strip())
+for name in ('driver.exit','driverQ.exit','live.exit','review/A.exit','review/B.exit','review/C.exit','review/D.exit'):
+    if (p/name).exists():print(name+(' (pre-recovery client)' if name=='driverQ.exit' and (p/'live.exit').exists() else ''),(p/name).read_text().strip())

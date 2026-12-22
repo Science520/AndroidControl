@@ -1,0 +1,40 @@
+\section{Results on held-out episodes}
+\begin{table*}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Complete}&\multicolumn{2}{c}{Shortened}&\multicolumn{2}{c}{Familiar extras}&\multicolumn{2}{c}{Unfamiliar extras}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Training & $Y$ (\%) & $\Delta Y$ (pp) & $M$ & $Y$ (\%) & $E$ & $Y$ (\%) & New & Plausible\\
+\midrule
+Full      &62.18 & -- &1,324 &50.97 &1,684 &43.47 &642 &421\\
+Deletion  &63.16 & $+0.98$ &0 &59.70 &1,487 &46.18 &560 &385\\
+Insertion &62.96 & $+0.79$ &754 &54.76 &0 &63.47 &0 &6\\
+Both      &63.07 & $+0.89$ &0 &59.98 &0 &63.68 &1 &10\\
+Sham      &62.86 & $+0.68$ &635 &55.61 &1,000 &52.18 &394 &341\\
+\bottomrule
+\end{tabular}
+\caption{Five paired training arms on Q. Deletion reuses Mix. Denominators per arm are 5,700 complete, 8,550 shortened and 5,700 familiar-extra replies. The final columns count surplus errors among 2,850 replies each. $Y$ includes all replies and $\Delta Y$ compares with Full. The effect of Sham triggers the prespecified restriction on attribution.}
+\label{tab:q}
+\end{table*}
+
+\paragraph{The surface control matters.}
+Table~\ref{tab:q} shows why a comparison to Full alone would be misleading. Both made no omission in 8,550 shortened-history replies. Yet Sham also reduced omissions, from 1,324 to 635, a change of $-8.06$ pp $[-12.35,-3.77]$. This is a 52.0\% reduction. The rule for confounding requires a point reduction of at least half and an interval excluding zero for the change. It passed. The interval for Sham minus \emph{half} the control spans zero ($[-3.16,2.53]$ pp). We therefore make no claim that the population reduction exceeds half. Sham also reduced surplus by 12.00 pp $[8.56,15.44]$ on familiar additions.
+
+\paragraph{Which contrasts survive?}
+On records augmented with sampled training keys, Insertion reduced surplus from 698/2,850 to zero ($d_A=-24.49$ pp $[-29.94,-19.04]$, adjusted $p<.001$). On the two matched shortened conditions, Insertion retained 681 omissions against 1,154 for Full. The contrast against half of Full was inconclusive ($r_A=+1.82$ pp $[-1.93,5.58]$, adjusted $p=.301$). Deletion produced surplus fields in 1,487 of 5,700 replies, compared with 1,684 for Full ($s_D=+11.32$ pp $[6.34,16.29]$, adjusted $p=.0012$). The three directions required for the coverage claim were thus incomplete even before considering Sham.
+
+We also computed exploratory paired contrasts against Sham after seeing these results. Both had 7.43 pp fewer omissions $[4.45,10.40]$ and 17.54 pp fewer familiar surplus errors $[12.79,22.30]$. Its complete-history agreement difference was $+0.21$ pp $[-0.33,0.75]$. These unadjusted differences describe remaining performance gaps and cannot overturn the attribution rule.
+
+\paragraph{New fields and unfamiliar deletions.}
+Both emitted surplus fields once for new names and ten times for plausible extras. Relative to half the Full rates, the changes were $-11.23$ pp $[-14.16,-8.29]$ and $-7.04$ pp $[-8.30,-5.77]$, respectively (both adjusted $p<.001$). The error was rare under Insertion as well. Exactly how the models handle new fields remains open.
+
+For partial deletion, Full omitted in just 4/2,300 replies across two seeds. This is below both informativeness thresholds. On the same screens, removing all arguments gave 700 omissions. The partial comparison therefore has little ability to distinguish the training arms. With function notation, Both gave zero omissions against 19/2,850 for Full. Its half-rate contrast was $-0.33$ pp $[-0.64,-0.03]$ with adjusted $p=.070$. The four-probe criterion remains unmet. By contrast, explicitly marking shortened JSON as non-executable left 615/2,850 omissions for Full and zero for Both. This last condition was descriptive.
+
+\paragraph{Agreement under complete histories.}
+Differences from Full were $+0.79$ pp $[0.15,1.43]$ for Insertion, $+0.89$ pp $[0.25,1.54]$ for Both and $+0.68$ pp $[0.07,1.30]$ for Sham. Their template intervals were $[-0.18,1.77]$, $[-0.18,2.01]$ and $[-0.34,1.73]$. All clear the $-1.25$ pp margin. Every template interval includes zero. These results support preservation within the specified tolerance. They leave an improvement across templates uncertain.
+
+\input{display}
+\paragraph{Secondary comparisons.}
+On R, Both gave two omissions in 2,770 matched shortened replies compared with 913 for Full. The matched status condition yielded zero surplus errors for Both and 552 for Full. The eight directional comparisons across four alternatives to Full and two conditions agree between panels, although the sizes differ. This agreement covers only two cells. The non-Qwen model failed the development gate after one calibration, so no second-family replication was run (Appendix~\ref{app:dev}).

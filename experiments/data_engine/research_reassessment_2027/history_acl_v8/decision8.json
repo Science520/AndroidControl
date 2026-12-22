@@ -1,0 +1,21 @@
+{
+  "partial_informative": false,
+  "1a": "negative",
+  "1b": "inconclusive",
+  "1c": "positive",
+  "2_Q8": "negative",
+  "2_Q9": "negative",
+  "2_Q10": "uninformative",
+  "2_Q11": "inconclusive",
+  "3_insertion": "pass",
+  "3_both": "pass",
+  "3_sham": "pass",
+  "sham_confounded": true,
+  "coverage": false,
+  "transfer": false,
+  "dose_sensitive": false,
+  "control_omits": true,
+  "deletion_at_most_one_percent": true,
+  "failed_capabilities": 5,
+  "preservation": true
+}

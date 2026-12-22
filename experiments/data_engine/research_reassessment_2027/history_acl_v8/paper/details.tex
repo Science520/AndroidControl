@@ -1,0 +1,21 @@
+\section{Development and additional controls}
+\label{app:dev}
+\paragraph{Capability checks.}
+All five training arms were evaluated on 16 development screens with two complete-log prompts, including 22 click references. We flag fewer than 31 valid responses, fewer than 18 agreements, or click agreement below 30\%. Five of 50 adapters missed the agreement threshold alone. Full at seed 5107, Deletion at 5109 and Insertion at 5109 and 5110 each scored 17. Insertion at 5111 scored 16. We retained all 50 adapters. No check depended on Q performance.
+
+\paragraph{A second language backbone.}
+We evaluated \href{https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct}{SmolVLM2-2.2B-Instruct}, with a SmolLM2 text decoder. We applied rank-eight adapters to its language query and value projections. We resized images to $384\times768$ and used two tiles and a global view. Distortion of the screen can affect pointing. Two independently initialized development fits used 3,200 and 3,400 exposures, respectively. The second used a broader set of examples as the single permitted calibration.
+
+For each requested field we required 95\% validity and 30\% click agreement. Agreement had to reach 95/200 without logs and 219/400 with complete logs. In the first fit both keys gave 27/200 without logs and 88/400 or 87/400 with complete logs. In the calibration both gave 25/200 without logs and 88/400 or 86/400 with complete logs. At least 399/400 responses were valid in each complete condition. No condition reached 13\% click agreement. We stopped at the gate. These observations concern the specified development recipe and supply no test of transfer to this model.
+
+\paragraph{Response length and extra fields.}
+In order Full, Deletion, Insertion, Both and Sham, mean H reply lengths on Q were 18.20, 18.25, 18.19, 18.24 and 18.24 tokens including termination. Omissions were 6, 0, 2, 0 and 0 per 5,700. There were no extra keys among the respective 708, 685, 695, 683 and 670 declarations requiring no arguments.
+
+\paragraph{App slice.}
+On the 25 screens with identifiable app sets disjoint from training, each matched cell provides 250 replies per arm. In the same arm order, matched \evt{} omissions were 30, 0, 22, 0 and 21. Surplus counts under matched \act{} with status were 67, 60, 0, 0 and 37. This small slice has no role in the primary decision.
+
+\paragraph{Partial deletion.}
+The Full partial-to-total deletion rate ratio on the eligible screens was $4/700=0.0057$ with a paired seed bootstrap interval $[0,0.0159]$. Both had one partial omission and no full deletion omissions, making its corresponding ratio undefined. Its partial omission rate relative to Full was 0.25, with a conditional percentile interval $[0,0.333]$. Of 20,000 resamples, 2,157 had zero partial omissions for Full and were excluded from this ratio. Sparse events make the interval unstable.
+
+\paragraph{Audit and computation.}
+The diagnostic evaluation on R used 63,560 replies. The factorial comparison used 180,000 training exposures and 186,470 replies across Q, the two secondary R conditions and development. The entrance checks used 6,600 exposures and 2,400 replies. A second parser checked all 252,430 replies. A technical pause after a reference batch concerned the liveness check of a superseded standby process. The registered service remained active. No fit or output was repeated. We account for 37.18 GPU hours on A100 devices, conservatively charging the full reservation for the interrupted audit.
