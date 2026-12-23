@@ -7,7 +7,7 @@ python -B publication/test_publish.py --build
 python -Bu publication/publish.py >>private/publication.log 2>&1
 ```
 
-The watcher checks every 45 seconds until the final report is pushed, the queue exits with an error and verified batches have been saved, or the December 31 UTC cutoff arrives. A transient push failure leaves a local commit for retry. It never force-pushes. A changed branch, unexpected local commit or divergent remote needs reconciliation. A dirty paper tree prevents automatic replacement of the manuscript.
+The watcher checks every 45 seconds until the final report is pushed, the queue exits with an error and verified batches have been saved, or the December 31 UTC cutoff arrives. A transient push failure leaves a local commit for retry. It never force-pushes. A fast-forward outside v9 can be adopted after both the local tracking ref and the live remote match HEAD. Unpublished commits, changed v9 files and divergent branches still require reconciliation. A dirty paper tree prevents automatic replacement of the manuscript.
 
 ## Reading the archive
 

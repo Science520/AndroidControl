@@ -255,6 +255,23 @@ def update_paper(state, results):
     store(state)
 
 
+def sync_published_tip(state):
+    """Allow already published work outside v9 without pushing others' commits."""
+    head = git("rev-parse", "HEAD")
+    if head == state["tip"]:
+        return
+    guard(head)
+    check(state["pushed"] == state["tip"], "unpublished local archive")
+    check(git("rev-parse", "origin/main") == head, "unpublished local work")
+    git("merge-base", "--is-ancestor", state["tip"], head)
+    check(not git("diff", "--name-only", state["tip"], head, "--", "."), "v9 changed")
+    check(git("ls-remote", "origin", "refs/heads/main").split()[0] == head, "remote changed")
+    guard(head)
+    state["tip"] = state["pushed"] = head
+    store(state)
+    log("Following published main", head)
+
+
 def run():
     statefile = SAVE / "state.json"
     if not statefile.exists():
@@ -265,6 +282,7 @@ def run():
     while datetime.now(timezone.utc) < datetime(2026, 12, 31, tzinfo=timezone.utc):
         state = read(statefile)
         try:
+            sync_published_tip(state)
             results = collect(state)
             push(state)  # Save counts even if the paper build fails.
             update_paper(state, results)

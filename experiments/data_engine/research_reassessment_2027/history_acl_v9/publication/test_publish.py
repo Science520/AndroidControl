@@ -66,6 +66,26 @@ def simulate(tmp):
         p.push(state)
         assert "families9.json" in state["saved"]
         assert p.git("rev-parse", "origin/main") == state["tip"]
+        # Simulate an unrelated commit and a concurrent, unpublished edit.
+        p.git("commit", "--allow-empty", "--only", "-m", "separate work")
+        try:
+            p.sync_published_tip(state)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("accepted unpublished commit")
+        p.git("push", "origin", "main")
+        p.sync_published_tip(state)
+        assert state["tip"] == p.git("rev-parse", "HEAD")
+        (base / "families9.json").write_text("{}")
+        p.git("commit", "--only", "-m", "changed v9 output", "--", "families9.json")
+        p.git("push", "origin", "main")
+        try:
+            p.sync_published_tip(state)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("accepted changed results")
         return results
 
 
