@@ -1,5 +1,7 @@
 # AndroidControl 成组指令标注工具
 
+> **需要恢复历史实验？** 请从 [实验恢复指南](reproduction/README.md) 开始。这里提供论文复核、私有数据恢复、适配器索引与免训练推理步骤。
+
 本地单人标注：一张原图、两个不同点击意图、每意图两种同义说法，固定为 A1/A2/B1/B2。
 界面使用 **Label Studio Community Edition 1.23.2**，Python SDK **2.1.2**，Python **3.12.12**。
 完整依赖在 `uv.lock`；当前 macOS arm64 环境的实际包清单另存于 `requirements-macos-arm64-py312.lock`。

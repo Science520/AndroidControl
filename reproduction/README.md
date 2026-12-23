@@ -83,3 +83,11 @@ python -B reproduction/restore.py dataset --root "$DEST"
 在 `history_acl_v9/private` 下，bp 是父模型，bc 是 Qwen 的 64 个续训。frg、fre、frt 分别对应 GLM、Gemma、UI-TARS。H、T、I、Z、S 对应 Full、Deletion、Insertion、Both、Sham。Sw、So、SC 分别为只改间距、只改顺序、输入与答案同时改间距。每批具体配对在 `launch.json` 的 tasks 中。已产出适配器不代表该批评测已通过。完整结论以 Git 中的 decision 和正式计数表为准，避免将分批快照与最终表重复相加。
 
 本备份不包含整套原始上游数据、封存测试集、第三方基座权重、完整虚拟环境、服务器凭证或运行中的 GPU 租约。原调度入口依赖原集群资源控制器。迁移到新平台时先完成离线复核和推理，再按当地作业系统配置训练与评测。不要重放旧租约或把旧状态视为新机器上正在运行的进程。
+
+## 如何判断哪些内容已经上传
+
+[Hugging Face 备份进度](https://huggingface.co/datasets/Science520/AndroidControl-reproduction/blob/main/backup-status.json) 记录最后核验的 UTC 时间、已保存的权重数、训练状态数、待传分片数和运行阶段。备份期间约每十分钟更新一次。若服务器被回收，最后的状态记录可能早于最后一次传输，请以两个仓库各自最新的索引为准。
+
+登录后运行 `python -B reproduction/coverage_check.py` 可直接对照 Git 初始清单和 Hub 两份索引，不下载权重。清单中的 556 份适配器包括同一训练过程的多个步骤。缺少初始权重或配置时返回 1，哈希不符时报错。训练状态单列统计。旧实验只有一部分目录保留了种子和训练条件，未知字段在清单中留空。
+
+在 2026 年 12 月 23 日的恢复演练中，使用从私有仓库重新下载的 v9 评分记录复核了四张表和主检验。另一项测试使用重新下载的种子 5116 Full 适配器、原始 Qwen 基座和本地缓存的首个屏幕张量，在 CPU 生成了与归档回复一致的文本。单条测试只验证该恢复路径。
