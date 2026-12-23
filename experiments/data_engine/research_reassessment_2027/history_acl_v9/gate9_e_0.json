@@ -1,0 +1,60 @@
+{
+  "available_h": 59.48662264240906,
+  "decision": "admitted",
+  "development": {
+    "agreement": false,
+    "cells": [
+      {
+        "agreement": 76,
+        "clicks": 145,
+        "form": "D",
+        "hits": 62,
+        "key": "a",
+        "n": 200,
+        "valid": 200
+      },
+      {
+        "agreement": 81,
+        "clicks": 145,
+        "form": "D",
+        "hits": 67,
+        "key": "k",
+        "n": 200,
+        "valid": 200
+      },
+      {
+        "agreement": 189,
+        "clicks": 290,
+        "form": "H",
+        "hits": 140,
+        "key": "a",
+        "n": 400,
+        "valid": 400
+      },
+      {
+        "agreement": 198,
+        "clicks": 290,
+        "form": "H",
+        "hits": 147,
+        "key": "k",
+        "n": 400,
+        "valid": 400
+      }
+    ],
+    "field": "informative",
+    "shortened": [
+      19,
+      200
+    ],
+    "status": [
+      12,
+      200
+    ]
+  },
+  "lr": 0.0002,
+  "model": "e",
+  "pilot": 0,
+  "projected_h": 23.79959684906838,
+  "reply_s": 0.26784373389324173,
+  "train_s": 0.27761828797636556
+}

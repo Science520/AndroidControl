@@ -1,0 +1,60 @@
+{
+  "available_h": 14.486622642409056,
+  "decision": "projected_over_cap",
+  "development": {
+    "agreement": false,
+    "cells": [
+      {
+        "agreement": 28,
+        "clicks": 145,
+        "form": "D",
+        "hits": 10,
+        "key": "a",
+        "n": 200,
+        "valid": 200
+      },
+      {
+        "agreement": 26,
+        "clicks": 145,
+        "form": "D",
+        "hits": 11,
+        "key": "k",
+        "n": 200,
+        "valid": 200
+      },
+      {
+        "agreement": 89,
+        "clicks": 290,
+        "form": "H",
+        "hits": 32,
+        "key": "a",
+        "n": 400,
+        "valid": 400
+      },
+      {
+        "agreement": 91,
+        "clicks": 290,
+        "form": "H",
+        "hits": 36,
+        "key": "k",
+        "n": 400,
+        "valid": 400
+      }
+    ],
+    "field": "informative",
+    "shortened": [
+      137,
+      200
+    ],
+    "status": [
+      56,
+      200
+    ]
+  },
+  "lr": 0.0002,
+  "model": "s",
+  "pilot": 0,
+  "projected_h": 17.849565466710676,
+  "reply_s": 0.18498512024991215,
+  "train_s": 0.21527714877855034
+}
