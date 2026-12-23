@@ -486,3 +486,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **File(s):** [Presentation, script, citation worksheet and backups](论文分享_5分钟/).
 - **Why:** Select two widely cited papers from the project literature for a short classroom presentation.
 - **Result / effect:** Checked presentation structure, speaker notes, GIF frames, offline browser navigation and PDF layout. The OpenAlex snapshot covers 236 distinct matched records. No experiment or training files changed.
+
+## [2026-12-23 16:27 UTC]
+- **What changed / was done:** Wrote a Chinese literature review connecting low-rank adaptation, shortcut learning and instruction following in mobile GUI agents.
+- **File(s):** [Word review](论文分享_5分钟/手机智能体如何学会按指令操作_中文综述.docx).
+- **Why:** Extend the two-paper presentation with evidence on transfer and behavioral evaluation.
+- **Result / effect:** Verified the single-column layout in LibreOffice Writer (10 pages including references), four tables and 23 distinct linked sources. The email example is illustrative.
