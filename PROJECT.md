@@ -492,3 +492,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **File(s):** [Word review](论文分享_5分钟/手机智能体如何学会按指令操作_中文综述.docx).
 - **Why:** Extend the two-paper presentation with evidence on transfer and behavioral evaluation.
 - **Result / effect:** Verified the single-column layout in LibreOffice Writer (10 pages including references), four tables and 23 distinct linked sources. The email example is illustrative.
+
+## [2026-12-23 16:48 UTC]
+- **What changed / was done:** Expanded the Chinese review of mobile GUI agents with comparative evidence on visual grounding, sequential decisions, language variation and end-to-end evaluation.
+- **File(s):** [Revised Word review](论文分享_5分钟/手机智能体如何学会按指令操作_中文综述.docx).
+- **Why:** Relate parameter-efficient adaptation and shortcut learning to the evidence needed for instruction following.
+- **Result / effect:** Verified an 18-page single-column rendering in LibreOffice Writer, including three reference pages, seven illustrations, four tables and 46 linked publications and reports.
