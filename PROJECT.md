@@ -480,3 +480,9 @@ Running record of work done on this project. Append entries; preserve prior hist
 
 - Commit 01280b1 preceded new inference. The first 9,120 responses completed, with four restoration receipts, no unallocated zero samples and 0.151 to 1.120 seconds from each exit to observed active holder. The second four-device wave started at 16:49 UTC. Outcomes remain uninspected.
 - [Family supplement](experiments/data_engine/research_reassessment_2027/history_acl_v9/family9/LOCK.md) uses a separate queue after the primary client closes. All four backend checks loaded the real model and propagated a gradient on a synthetic CPU batch. No family efficacy claim follows. [Monitor](experiments/data_engine/research_reassessment_2027/history_acl_v9/progress9.py) reports progress without reading model content into the terminal.
+
+## [2026-12-23 15:54 UTC]
+- **What changed / was done:** Prepared a five-minute Chinese talk on LoRA and shortcut learning, with paired mobile instructions as an illustrative application.
+- **File(s):** [Presentation, script, citation worksheet and backups](论文分享_5分钟/).
+- **Why:** Select two widely cited papers from the project literature for a short classroom presentation.
+- **Result / effect:** Checked presentation structure, speaker notes, GIF frames, offline browser navigation and PDF layout. The OpenAlex snapshot covers 236 distinct matched records. No experiment or training files changed.
