@@ -1,0 +1,109 @@
+model,trained_condition,seed,inference,role,eval,source,n,step_accuracy,step_ci_low,step_ci_high,step_sd_across_seeds,action_type_accuracy,balanced_accuracy,macro_f1,strict_validity,invalid_outputs,episode_macro_step_accuracy,pointer_error_median,pointer_error_mean,pointer_pairs,seconds_per_example,peak_gpu_memory_gib
+A,screen,20261125,I0,native,probe_labelled,reused,600,32.3,,,,72.7,45.4,46.7,100.0,0,32.3,0.206,0.2947,326,1.1634,8.18
+A,screen,20261126,I0,native,probe_labelled,reused,600,33.2,,,,73.0,47.5,48.8,100.0,0,33.2,0.2253,0.3007,320,1.1426,8.19
+A,screen,20261127,I0,native,probe_labelled,reused,600,34.2,,,,72.2,48.2,49.0,100.0,0,34.2,0.1873,0.2754,311,1.3253,8.18
+A,screen,mean,I0,native,probe_labelled,reused,600,33.2,29.8,36.6,0.95,72.6,47.03,48.17,100.0,0.0,33.23,0.2062,,,1.21,8.18
+A,screen,20261125,I0,native,validation,reused,690,32.0,,,,72.0,46.9,49.3,100.0,0,27.0,0.2148,0.2855,351,1.1572,8.18
+A,screen,20261126,I0,native,validation,reused,690,31.3,,,,69.7,46.8,47.7,100.0,0,26.5,0.2061,0.2963,328,1.0825,8.19
+A,screen,20261127,I0,native,validation,reused,690,31.7,,,,70.0,47.9,49.0,100.0,0,27.3,0.225,0.2953,327,2.1253,8.18
+A,screen,mean,I0,native,validation,reused,690,31.7,28.1,35.2,0.35,70.6,47.2,48.67,100.0,0.0,26.93,0.2153,,,1.46,8.18
+A,screen,20261125,I0_swap,image-swap control (exploratory),validation,new,690,7.0,,,,41.4,14.8,14.4,100.0,0,6.4,0.4558,0.4769,258,1.414,7.21
+A,screen,20261126,I0_swap,image-swap control (exploratory),validation,new,690,6.8,,,,39.1,14.3,13.7,100.0,0,6.1,0.455,0.4786,239,1.3802,7.21
+A,screen,20261127,I0_swap,image-swap control (exploratory),validation,new,690,6.1,,,,37.1,13.4,13.0,100.0,0,5.5,0.4626,0.4841,228,0.9764,7.21
+A,screen,mean,I0_swap,image-swap control (exploratory),validation,new,690,6.6,4.9,8.5,0.47,39.2,14.17,13.7,100.0,0.0,6.0,0.4578,,,1.26,7.21
+A,screen,20261125,I1,OOD,validation,new,690,51.6,,,,78.1,52.9,54.7,100.0,0,52.9,0.0917,0.2089,379,1.0315,7.23
+A,screen,20261126,I1,OOD,validation,new,690,49.9,,,,75.9,51.7,50.4,100.0,0,50.1,0.0935,0.2255,361,0.9935,7.23
+A,screen,20261127,I1,OOD,validation,new,690,48.4,,,,73.8,51.2,48.8,99.9,1,48.7,0.1155,0.2174,345,0.927,7.23
+A,screen,mean,I1,OOD,validation,new,690,50.0,45.8,54.3,1.6,75.9,51.93,51.3,99.97,0.33,50.57,0.1002,,,0.98,7.23
+A,screen,20261125,I2,OOD,validation,new,690,49.6,,,,76.1,53.0,55.5,94.9,35,49.4,0.1079,0.2197,360,1.0035,7.25
+A,screen,20261126,I2,OOD,validation,new,690,48.8,,,,78.8,56.7,54.7,100.0,0,49.0,0.1458,0.2414,364,0.9808,7.25
+A,screen,20261127,I2,OOD,validation,new,690,48.4,,,,77.4,58.9,57.4,99.4,4,47.4,0.1443,0.2367,347,0.9762,7.25
+A,screen,mean,I2,OOD,validation,new,690,48.9,45.2,52.8,0.61,77.4,56.2,55.87,98.1,13.0,48.6,0.1327,,,0.99,7.25
+A,screen,20261125,I3,OOD,validation,new,690,76.8,,,,93.2,89.1,89.6,100.0,0,76.8,0.034,0.0855,417,0.9726,7.22
+A,screen,20261126,I3,OOD,validation,new,690,77.7,,,,93.6,89.5,89.8,100.0,0,77.5,0.0344,0.0912,418,0.9378,7.22
+A,screen,20261127,I3,OOD,validation,new,690,70.9,,,,92.6,88.0,87.3,100.0,0,71.9,0.0353,0.0977,417,0.9654,7.22
+A,screen,mean,I3,OOD,validation,new,690,75.1,71.6,78.5,3.69,93.1,88.87,88.9,100.0,0.0,75.4,0.0346,,,0.96,7.22
+B,goal_history,20261125,I0,"ablation, field removed (robustness)",validation,new,690,28.8,,,,64.1,37.5,38.7,100.0,0,27.4,0.2529,0.3249,333,0.9724,7.21
+B,goal_history,20261126,I0,"ablation, field removed (robustness)",validation,new,690,30.9,,,,66.7,39.5,41.7,100.0,0,29.8,0.2315,0.316,340,0.9479,7.21
+B,goal_history,20261127,I0,"ablation, field removed (robustness)",validation,new,690,32.2,,,,65.9,42.4,43.3,100.0,0,29.2,0.2128,0.305,320,0.9206,7.21
+B,goal_history,mean,I0,"ablation, field removed (robustness)",validation,new,690,30.6,26.7,34.8,1.72,65.6,39.8,41.23,100.0,0.0,28.8,0.2324,,,0.95,7.21
+B,goal_history,20261125,I0_Bm,"ablation, marker (primary)",probe_labelled,new,600,30.0,,,,56.5,44.9,43.8,100.0,0,30.0,0.1592,0.2779,223,0.7968,7.21
+B,goal_history,20261126,I0_Bm,"ablation, marker (primary)",probe_labelled,new,600,29.5,,,,57.7,43.5,43.2,100.0,0,29.5,0.1924,0.3059,233,1.2207,7.21
+B,goal_history,20261127,I0_Bm,"ablation, marker (primary)",probe_labelled,new,600,28.8,,,,58.3,45.9,43.2,100.0,0,28.8,0.1805,0.3066,232,0.8184,7.21
+B,goal_history,mean,I0_Bm,"ablation, marker (primary)",probe_labelled,new,600,29.4,26.1,33.0,0.6,57.5,44.77,43.4,100.0,0.0,29.43,0.1774,,,0.95,7.21
+B,goal_history,20261125,I0_Bm,"ablation, marker (primary)",validation,new,690,24.3,,,,50.1,43.7,43.7,100.0,0,20.9,0.247,0.311,206,0.7582,7.21
+B,goal_history,20261126,I0_Bm,"ablation, marker (primary)",validation,new,690,27.2,,,,54.9,44.6,44.5,100.0,0,24.4,0.2315,0.3084,235,0.7839,7.21
+B,goal_history,20261127,I0_Bm,"ablation, marker (primary)",validation,new,690,28.6,,,,57.5,47.5,46.7,100.0,0,24.6,0.2462,0.3196,238,0.7869,7.21
+B,goal_history,mean,I0_Bm,"ablation, marker (primary)",validation,new,690,26.7,23.0,30.8,2.19,54.2,45.27,44.97,100.0,0.0,23.3,0.2416,,,0.78,7.21
+B,goal_history,20261125,I1,"ablation, field removed (robustness)",validation,new,690,49.0,,,,71.0,53.4,52.4,99.7,2,51.5,0.074,0.2011,344,0.9183,7.23
+B,goal_history,20261126,I1,"ablation, field removed (robustness)",validation,new,690,52.0,,,,73.2,53.3,53.5,99.6,3,53.1,0.073,0.195,352,0.9266,7.23
+B,goal_history,20261127,I1,"ablation, field removed (robustness)",validation,new,690,52.2,,,,73.3,53.5,53.1,100.0,0,53.3,0.0628,0.1875,350,0.9165,7.23
+B,goal_history,mean,I1,"ablation, field removed (robustness)",validation,new,690,51.1,46.0,56.0,1.79,72.5,53.4,53.0,99.77,1.67,52.63,0.0699,,,0.92,7.23
+B,goal_history,20261125,I1_Bm,"ablation, marker (primary)",probe_labelled,new,600,37.8,,,,54.8,42.1,37.1,100.0,0,37.8,0.0725,0.2026,228,0.8762,7.25
+B,goal_history,20261126,I1_Bm,"ablation, marker (primary)",probe_labelled,new,600,35.8,,,,51.7,38.8,34.4,100.0,0,35.8,0.0732,0.2006,214,1.3052,7.25
+B,goal_history,20261127,I1_Bm,"ablation, marker (primary)",probe_labelled,new,600,38.8,,,,54.2,41.4,37.5,100.0,0,38.8,0.0736,0.1877,222,0.864,7.25
+B,goal_history,mean,I1_Bm,"ablation, marker (primary)",probe_labelled,new,600,37.5,33.9,41.1,1.53,53.6,40.77,36.33,100.0,0.0,37.47,0.0731,,,1.02,7.25
+B,goal_history,20261125,I1_Bm,"ablation, marker (primary)",validation,new,690,38.6,,,,53.6,43.7,36.3,100.0,0,44.6,0.0714,0.1916,257,0.8642,7.23
+B,goal_history,20261126,I1_Bm,"ablation, marker (primary)",validation,new,690,36.2,,,,49.3,39.0,31.3,99.9,1,42.6,0.0655,0.1715,237,0.8623,7.23
+B,goal_history,20261127,I1_Bm,"ablation, marker (primary)",validation,new,690,37.5,,,,51.6,43.4,36.2,99.9,1,44.1,0.0633,0.181,236,0.8444,7.23
+B,goal_history,mean,I1_Bm,"ablation, marker (primary)",validation,new,690,37.4,32.4,43.0,1.2,51.5,42.03,34.6,99.93,0.67,43.77,0.0667,,,0.86,7.23
+B,goal_history,20261125,I2,native,probe_labelled,reused,600,62.5,,,,83.7,65.8,64.2,100.0,0,62.5,0.0459,0.1718,337,1.1656,8.51
+B,goal_history,20261126,I2,native,probe_labelled,reused,600,62.7,,,,83.8,65.8,64.3,100.0,0,62.7,0.0507,0.1722,336,1.1464,8.51
+B,goal_history,20261127,I2,native,probe_labelled,reused,600,62.2,,,,83.0,65.4,63.4,100.0,0,62.2,0.0525,0.1644,330,1.8253,8.51
+B,goal_history,mean,I2,native,probe_labelled,reused,600,62.4,58.8,65.9,0.25,83.5,65.67,63.97,100.0,0.0,62.47,0.0497,,,1.38,8.51
+B,goal_history,20261125,I2,native,validation,reused,690,62.6,,,,82.0,67.3,64.8,99.9,1,62.2,0.0562,0.1736,359,1.1412,8.51
+B,goal_history,20261126,I2,native,validation,reused,690,62.3,,,,81.2,67.5,64.3,100.0,0,62.4,0.0487,0.1622,348,1.0754,8.51
+B,goal_history,20261127,I2,native,validation,reused,690,61.6,,,,79.0,65.9,62.6,100.0,0,61.0,0.0484,0.1612,338,2.1823,8.51
+B,goal_history,mean,I2,native,validation,reused,690,62.2,58.2,66.2,0.51,80.7,66.9,63.9,99.97,0.33,61.87,0.0511,,,1.47,8.51
+B,goal_history,20261125,I2_swap,image-swap control (exploratory),validation,new,690,18.4,,,,40.9,36.7,27.8,99.9,1,15.3,0.4215,0.4629,172,0.7789,7.25
+B,goal_history,20261126,I2_swap,image-swap control (exploratory),validation,new,690,17.7,,,,39.1,35.9,26.9,99.7,2,15.8,0.4718,0.4932,159,1.1491,7.25
+B,goal_history,20261127,I2_swap,image-swap control (exploratory),validation,new,690,17.8,,,,38.1,35.9,26.4,100.0,0,15.8,0.4815,0.5028,152,0.7645,7.25
+B,goal_history,mean,I2_swap,image-swap control (exploratory),validation,new,690,18.0,14.4,21.8,0.38,39.4,36.17,27.03,99.87,1.0,15.63,0.4583,,,0.9,7.25
+B,goal_history,20261125,I3,OOD,validation,new,690,78.1,,,,91.3,85.2,84.9,99.9,1,77.2,0.0281,0.0803,418,1.0345,7.22
+B,goal_history,20261126,I3,OOD,validation,new,690,71.9,,,,89.6,82.1,82.5,99.7,2,72.2,0.0278,0.0839,415,1.41,7.22
+B,goal_history,20261127,I3,OOD,validation,new,690,76.2,,,,90.4,83.0,82.5,100.0,0,75.9,0.0253,0.0808,418,1.4,7.22
+B,goal_history,mean,I3,OOD,validation,new,690,75.4,72.0,78.9,3.18,90.4,83.43,83.3,99.87,1.0,75.1,0.0271,,,1.28,7.22
+B,goal_history,20261125,IH_Bm,"ablation, marker (exploratory)",validation,new,690,34.6,,,,65.1,54.5,51.0,100.0,0,29.2,0.1606,0.2718,273,0.7923,7.24
+B,goal_history,20261126,IH_Bm,"ablation, marker (exploratory)",validation,new,690,34.6,,,,63.9,52.6,50.1,100.0,0,31.1,0.1606,0.2738,268,1.1899,7.24
+B,goal_history,20261127,IH_Bm,"ablation, marker (exploratory)",validation,new,690,35.2,,,,63.5,52.1,49.6,100.0,0,29.9,0.1165,0.2644,264,1.1934,7.24
+B,goal_history,mean,IH_Bm,"ablation, marker (exploratory)",validation,new,690,34.8,30.9,39.0,0.35,64.2,53.07,50.23,100.0,0.0,30.07,0.1459,,,1.06,7.24
+C,step,20261125,I0,"ablation, field removed (robustness)",validation,new,690,16.5,,,,39.1,31.2,24.1,100.0,0,14.3,0.2435,0.2895,174,0.6804,7.21
+C,step,20261126,I0,"ablation, field removed (robustness)",validation,new,690,16.5,,,,35.7,31.2,24.3,100.0,0,14.0,0.2282,0.276,146,0.6276,7.21
+C,step,20261127,I0,"ablation, field removed (robustness)",validation,new,690,17.0,,,,37.0,31.3,25.2,100.0,0,15.2,0.2717,0.2967,157,0.637,7.21
+C,step,mean,I0,"ablation, field removed (robustness)",validation,new,690,16.7,13.8,19.4,0.29,37.2,31.23,24.53,100.0,0.0,14.5,0.2478,,,0.65,7.21
+C,step,20261125,I0_Cm,"ablation, marker (primary)",probe_labelled,new,600,7.0,,,,13.3,24.3,13.8,100.0,0,7.0,0.133,0.2173,24,0.6217,7.21
+C,step,20261126,I0_Cm,"ablation, marker (primary)",probe_labelled,new,600,8.3,,,,14.5,23.5,13.6,100.0,0,8.3,0.1224,0.2243,35,0.6639,7.21
+C,step,20261127,I0_Cm,"ablation, marker (primary)",probe_labelled,new,600,8.8,,,,16.2,25.0,14.8,100.0,0,8.8,0.0577,0.1902,41,0.6899,7.21
+C,step,mean,I0_Cm,"ablation, marker (primary)",probe_labelled,new,600,8.1,6.1,10.1,0.93,14.7,24.27,14.07,100.0,0.0,8.03,0.1044,,,0.66,7.21
+C,step,20261125,I0_Cm,"ablation, marker (primary)",validation,new,690,10.7,,,,16.5,24.8,15.2,100.0,0,9.6,0.0266,0.1592,22,0.4502,7.21
+C,step,20261126,I0_Cm,"ablation, marker (primary)",validation,new,690,10.6,,,,14.2,19.8,11.4,100.0,0,9.5,0.0306,0.1396,25,0.4463,7.21
+C,step,20261127,I0_Cm,"ablation, marker (primary)",validation,new,690,12.3,,,,19.1,24.7,16.2,100.0,0,10.9,0.0446,0.1868,43,0.4641,7.21
+C,step,mean,I0_Cm,"ablation, marker (primary)",validation,new,690,11.2,8.9,13.5,0.95,16.6,23.1,14.27,100.0,0.0,10.0,0.0339,,,0.45,7.21
+C,step,20261125,I1,substitution,validation,new,690,37.1,,,,54.1,44.2,37.2,99.6,3,41.6,0.1066,0.2031,238,0.7612,7.23
+C,step,20261126,I1,substitution,validation,new,690,34.9,,,,50.0,41.6,34.8,99.9,1,39.0,0.0856,0.1984,218,0.7542,7.23
+C,step,20261127,I1,substitution,validation,new,690,38.6,,,,54.5,43.3,36.3,100.0,0,43.0,0.0788,0.1858,247,0.7792,7.23
+C,step,mean,I1,substitution,validation,new,690,36.9,32.0,41.7,1.86,52.9,43.03,36.1,99.83,1.33,41.2,0.0903,,,0.76,7.23
+C,step,20261125,I1_Cs,"substitution, slot (robustness)",validation,new,690,37.0,,,,52.9,44.5,36.3,99.3,5,41.6,0.0971,0.1973,227,1.0726,7.23
+C,step,20261126,I1_Cs,"substitution, slot (robustness)",validation,new,690,35.1,,,,49.7,41.9,35.1,100.0,0,38.7,0.0879,0.1822,213,1.0209,7.23
+C,step,20261127,I1_Cs,"substitution, slot (robustness)",validation,new,690,37.5,,,,53.3,43.2,35.6,100.0,0,42.1,0.0788,0.1874,237,0.7731,7.23
+C,step,mean,I1_Cs,"substitution, slot (robustness)",validation,new,690,36.5,31.7,41.3,1.27,52.0,43.2,35.67,99.77,1.67,40.8,0.0879,,,0.96,7.23
+C,step,20261125,I2,substitution,probe_labelled,new,600,34.3,,,,54.0,46.4,39.1,100.0,0,34.3,0.1193,0.224,223,1.0905,7.27
+C,step,20261126,I2,substitution,probe_labelled,new,600,31.5,,,,50.0,45.4,39.7,100.0,0,31.5,0.1348,0.2302,196,1.0984,7.27
+C,step,20261127,I2,substitution,probe_labelled,new,600,33.0,,,,52.8,45.7,38.0,100.0,0,33.0,0.1062,0.2133,218,1.161,7.27
+C,step,mean,I2,substitution,probe_labelled,new,600,32.9,29.4,36.6,1.4,52.3,45.83,38.93,100.0,0.0,32.93,0.1201,,,1.12,7.27
+C,step,20261125,I2,substitution,validation,new,690,35.8,,,,52.5,47.3,39.3,99.6,3,40.2,0.1274,0.2151,214,0.716,7.25
+C,step,20261126,I2,substitution,validation,new,690,33.8,,,,48.4,44.5,37.7,100.0,0,36.9,0.1124,0.2031,193,0.712,7.25
+C,step,20261127,I2,substitution,validation,new,690,35.7,,,,51.6,45.6,38.7,100.0,0,39.8,0.1144,0.1957,215,0.7464,7.25
+C,step,mean,I2,substitution,validation,new,690,35.1,30.9,39.1,1.13,50.8,45.8,38.57,99.87,1.0,38.97,0.1181,,,0.72,7.25
+C,step,20261125,I3,native,probe_labelled,reused,600,84.2,,,,95.0,85.5,87.6,100.0,0,84.2,0.0228,0.0706,369,1.4308,8.25
+C,step,20261126,I3,native,probe_labelled,reused,600,83.2,,,,95.0,93.5,92.7,100.0,0,83.2,0.0235,0.0747,367,1.1265,8.25
+C,step,20261127,I3,native,probe_labelled,reused,600,84.0,,,,94.8,85.9,87.8,100.0,0,84.0,0.0242,0.0726,367,1.8031,8.25
+C,step,mean,I3,native,probe_labelled,reused,600,83.8,80.9,86.5,0.53,94.9,88.3,89.37,100.0,0.0,83.8,0.0235,,,1.45,8.25
+C,step,20261125,I3,native,validation,reused,690,85.1,,,,95.5,94.0,94.1,100.0,0,85.6,0.0205,0.0664,412,1.4536,8.25
+C,step,20261126,I3,native,validation,reused,690,85.9,,,,95.9,95.2,95.0,100.0,0,86.0,0.02,0.0663,410,1.0964,8.25
+C,step,20261127,I3,native,validation,reused,690,85.2,,,,95.8,94.5,94.6,100.0,0,84.6,0.021,0.0673,412,2.3222,8.25
+C,step,mean,I3,native,validation,reused,690,85.4,82.4,88.2,0.44,95.7,94.57,94.57,100.0,0.0,85.4,0.0205,,,1.62,8.25
+C,step,20261125,I3_swap,image-swap control (exploratory),validation,new,690,35.5,,,,49.4,63.3,57.3,99.7,2,34.5,0.2992,0.3648,121,1.003,7.22
+C,step,20261126,I3_swap,image-swap control (exploratory),validation,new,690,33.3,,,,44.1,60.0,54.3,100.0,0,32.7,0.2972,0.3544,91,0.5807,7.22
+C,step,20261127,I3_swap,image-swap control (exploratory),validation,new,690,34.5,,,,47.5,62.3,56.1,99.9,1,33.0,0.2964,0.3699,109,0.6051,7.22
+C,step,mean,I3_swap,image-swap control (exploratory),validation,new,690,34.4,29.9,39.6,1.1,47.0,61.87,55.9,99.87,1.0,33.4,0.2976,,,0.73,7.22

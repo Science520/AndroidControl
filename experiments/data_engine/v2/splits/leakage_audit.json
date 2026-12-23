@@ -1,0 +1,74 @@
+{
+ "thresholds_bits_of_256": {
+  "near": 2,
+  "similar": 10
+ },
+ "exact_cross_split_screens_before_quarantine": {
+  "test|train": 65,
+  "train|validation": 6,
+  "reserved|train": 3
+ },
+ "exact_shared_screens_after_quarantine:train|validation": 0,
+ "exact_shared_screens_after_quarantine:train|test": 0,
+ "exact_shared_screens_after_quarantine:validation|test": 0,
+ "validation_screens": 826,
+ "validation_screens_min_hamming_to_train": {
+  "==0": 107,
+  "<=2": 199,
+  "<=10": 325
+ },
+ "test_screens": 9748,
+ "test_screens_min_hamming_to_train": {
+  "==0": 696,
+  "<=2": 1276,
+  "<=10": 2361
+ },
+ "train_unique_screens": 86217,
+ "train_near_duplicate_clusters(size>1)": 9668,
+ "train_screens_in_near_duplicate_clusters": 25709,
+ "train_largest_near_duplicate_cluster": 354,
+ "train_steps": 73589,
+ "train_step_screens_unique": 73067,
+ "train_duplicate_step_screens(steps beyond first use)": 522,
+ "pools": {
+  "train": {
+   "episodes": 13389,
+   "steps": 73589
+  },
+  "validation": {
+   "episodes": 137,
+   "steps": 690
+  },
+  "test": {
+   "episodes": 1525,
+   "steps": 8336
+  }
+ },
+ "excluded_by_reason": {
+  "empty_step_instruction/train": 127,
+  "empty_step_instruction/test": 13,
+  "missing_fields/train": 9,
+  "reserved_pilot/train": 35,
+  "reserved_pilot/test": 5,
+  "cross_split_exact_screenshot/train": 43
+ },
+ "validation_dev_episodes": 68,
+ "validation_eval_episodes": 69,
+ "episode_in_multiple_pools": 0,
+ "official_episodes": {
+  "test": 1543,
+  "validation": 137,
+  "train": 13603
+ },
+ "official_missing_from_release": {},
+ "train_action_types": {
+  "open_app": 4971,
+  "wait": 5024,
+  "click": 45709,
+  "scroll": 9733,
+  "input_text": 5322,
+  "navigate_back": 2648,
+  "long_press": 153,
+  "navigate_home": 29
+ }
+}

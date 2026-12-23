@@ -1,0 +1,13 @@
+{
+  "record_category_counts": {
+    "valid_original_context": 1600,
+    "missing_context": 8000,
+    "redundant_context": 1600,
+    "contradictory_context": 766,
+    "visually_inapplicable_context": 0,
+    "visually_plausible_but_semantically_incorrect_context": 0,
+    "ambiguous_or_unverified_context": 0
+  },
+  "unverified_review_candidates": 25,
+  "note": "Missing semantic categories are not fabricated; ambiguous near-miss candidates are in the separate review-only package. Contradiction labels denote literal/source-prefix inconsistency, not a validated recovery decision."
+}

@@ -1,0 +1,62 @@
+{
+  "groups": 800,
+  "records": 11966,
+  "by_dataset_split": {
+    "android_control/train": 400,
+    "android_control/validation": 100,
+    "gui_odyssey/train": 200,
+    "gui_odyssey/validation": 100
+  },
+  "by_action": {
+    "android_control/click": 302,
+    "android_control/scroll": 59,
+    "android_control/wait": 43,
+    "android_control/open_app": 39,
+    "android_control/type": 34,
+    "android_control/back": 21,
+    "android_control/long_press": 2,
+    "gui_odyssey/click": 196,
+    "gui_odyssey/complete": 17,
+    "gui_odyssey/home": 23,
+    "gui_odyssey/type": 33,
+    "gui_odyssey/scroll": 28,
+    "gui_odyssey/back": 1,
+    "gui_odyssey/incomplete": 1,
+    "gui_odyssey/recent_apps": 1
+  },
+  "transformations": {
+    "original": 800,
+    "remove_goal": 800,
+    "remove_history": 800,
+    "remove_goal_history": 800,
+    "remove_step_instruction": 800,
+    "remove_goal_step_instruction": 800,
+    "remove_history_step_instruction": 800,
+    "remove_goal_history_step_instruction": 800,
+    "marker_goal": 800,
+    "marker_history": 800,
+    "marker_step_instruction": 800,
+    "repeat_instruction": 800,
+    "goal_append_instruction": 800,
+    "wrong_history_last_action": 682,
+    "wrong_step_instruction_argument": 52,
+    "wrong_goal_argument": 32,
+    "format_reordered": 800
+  },
+  "validation_status": {
+    "source_verified": 800,
+    "verified_transformation": 10400,
+    "verified_provenance_conflict": 682,
+    "verified_action_conflict_not_semantic_recovery": 84
+  },
+  "same_episode_cross_split": 0,
+  "sealed_episode_records": 0,
+  "near_miss_verified": 0,
+  "human_review_tasks": 25,
+  "action_supervision": "original only; variants remain evaluation/reference until identifiability reviewed",
+  "explicit_conflict_axes": {
+    "history_observed_source_prefix": 682,
+    "goal_instruction_literal_argument": 64
+  },
+  "masked_review_tasks": 24
+}
