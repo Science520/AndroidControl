@@ -1,0 +1,33 @@
+
+\section{Confirmation on new episodes}
+\label{sec:confirm}
+\paragraph{A separate test.}
+We freeze four predictions before decoding a further 400 AndroidControl screens, one per episode. We refer to this panel as Q400 (Q2 in the data files), distinct from prompt condition Q2. We continue the original sampling order and exclude duplicates of Q. Eight fresh seeds (5116--5123) yield eight parents and 64 continuations with the same update counts as before. Alongside the five existing arms, we vary spacing alone (Space), order alone (Order), or add spaces to both logs and targets (Match). Match uses exactly the inputs of Space. On the two assigned examples per update it also inserts spaces after commas and colons in the answer, including when the history is empty.
+
+\begin{table*}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Contrast & Outcome & Difference (pp) & 95\% interval & Holm $p$ & Leave-one-out range\\
+\midrule
+A1 Deletion $-$ Sham & Omission & $-6.81$ & $[-10.57,-3.05]$ & .0073 & $[-7.21,-5.25]$\\
+A2 Insertion $-$ Sham & Surplus & $-23.13$ & $[-30.09,-16.16]$ & $<.001$ & $[-24.73,-21.75]$\\
+A3 Deletion $-$ Sham & Surplus & $+6.48$ & $[2.02,10.94]$ & .0109 & $[5.61,8.04]$\\
+A4 Match $-$ Space & Omission & $+12.78$ & $[7.43,18.14]$ & .0023 & $[11.64,13.95]$\\
+\bottomrule
+\end{tabular}
+\caption{Prespecified contrasts on Q400. Each interval pairs eight seeds. The final column gives the smallest and largest estimates when dropping one seed at a time. A1--A3 jointly test the two error directions. A4 tests surface correspondence separately within the same multiplicity correction.}
+\label{tab:confirm}
+\end{table*}
+
+\paragraph{Which errors change together?}
+We average omission over type-only JSON with matched \evt{}, matched \act{}, and \kin{} bound to \evt{} (Q3--Q5). Surplus averages a sampled training addition and fixed status (Q6--Q7). We require the predicted sign, a paired 95\% interval excluding zero and a two-sided paired $t$ test passing Holm correction over four contrasts at .05.
+
+All four predictions pass (Table~\ref{tab:confirm}). Deletion reduces omissions from 663 to 9 in 9,600 replies compared with Sham, yet increases surplus from 1,482 to 1,897 in 6,400. Insertion leaves just two surplus errors. Its omission rate exceeds Sham by $4.08$ pp $[2.19,5.97]$, a descriptive reverse contrast. Both yields 14 omissions and six surplus errors. The zeros on Q do not recur, but the two training interventions have distinct effects beyond surface variation.
+
+\paragraph{Does the answer format matter?}
+With identical histories, Match produces 2,356 omissions against 1,129 for Space. This comparison holds the meaning of the answer fixed. Matching the two serializations during adaptation more than doubles the error count even though evaluation uses the same compact logs for both arms.
+
+\paragraph{Agreement and inexpensive repairs.}
+Averaging the two complete conditions (Q1 and Q2), Full agrees in 3,839/6,400 cases. Changes for Deletion, Insertion, Both and Sham are $+0.64$, $+0.41$, $+0.28$ and $+0.88$ pp. All four lower limits exceed $-1.25$ pp, including under crossed resampling (Appendix~\ref{app:checks}). On familiar additions, dropping surplus keys raises Full from 2,474 to 3,841 agreements in 6,400 replies. Both gives 3,842 before filtering and 3,844 after it. Filtering cannot supply missing arguments. These counts establish neither equivalence nor a deployment advantage.

@@ -1,0 +1,24 @@
+\section{Replication across models}
+\label{app:families}
+We fit each candidate on 3,200 presentations with seed 5124, using its native template and language query and value adapters. We preserve image aspect ratio and invert the padded SmolVLM2 coordinates before scoring. The four pilots cover 200 development screens each, with eight prompts per screen. All four yield 800/800 valid complete-log replies. We require at least 95\% validity and at least ten omissions on Q3 or ten surplus errors on Q7. All four qualify for field analysis (Table~\ref{tab:pilots}). The separate agreement requirement in Appendix~\ref{app:dev} passes only for UI-TARS, which shares Qwen ancestry.
+
+\begin{table}[!htbp]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Pilot & $M$ & $E$ & Agreement gate\\
+\midrule
+SmolVLM2-2.2B & 137 & 56 & fail\\
+GLM-4.1V-9B & 107 & 134 & fail\\
+Gemma 4 E4B & 19 & 12 & fail\\
+UI-TARS-1.5-7B & 48 & 15 & pass\\
+\bottomrule
+\end{tabular}
+\caption{Development counts per 200 replies for each field endpoint. No pilot contributes to the confirmatory estimates.}
+\label{tab:pilots}
+\end{table}
+
+The projected 17.85 GPU hours for SmolVLM2 exceeded its remaining 14.49 hours. We excluded it on cost grounds before replication. The other three studies each specify six parents and five continuations per parent, 6,000 presentations per fit and eight conditions per screen on Q400. We use only the two matched bindings for shortened histories (Q3 and Q4), retaining Q6 and Q7 for surplus. Replication requires A1--A3 to pass jointly using paired intervals and Holm correction within each model. We do not pool models. We report agreement descriptively only for models passing its gate.
+
+\input{replication}

@@ -1,0 +1,66 @@
+\section{Additional tests and sensitivity}
+\label{app:checks}
+\begin{table*}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & Complete & \multicolumn{3}{c}{Shortened} & \multicolumn{3}{c}{Familiar additions}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Arm & $Y$ & $M$ & $M$ shown / absent & $Y$ & $E$ & $E$ shown / absent & $Y$ raw / filtered\\
+\midrule
+Full &3839 &1540 &1530/5793, 10/3807 &4786 &2227 &2041/3780, 186/2620 &2474 / 3841\\
+Deletion &3880 &9 &9/5610, 0/3990 &5678 &1897 &1736/3772, 161/2628 &2655 / 3840\\
+Insertion &3865 &1055 &1050/5812, 5/3788 &5081 &2 &2/3785, 0/2615 &3832 / 3833\\
+Both &3857 &14 &14/5678, 0/3922 &5670 &6 &6/3776, 0/2624 &3842 / 3844\\
+Sham &3895 &663 &662/5798, 1/3802 &5273 &1482 &1374/3788, 108/2612 &2937 / 3888\\
+Space &3866 &1129 &1126/5795, 3/3805 &5023 &1898 &1772/3789, 126/2611 &2664 / 3830\\
+Order &3872 &638 &637/5795, 1/3805 &5305 &1695 &1550/3786, 145/2614 &2812 / 3867\\
+Match &3842 &2356 &2287/5773, 69/3827 &4379 &2551 &2337/3786, 214/2614 &2268 / 3840\\
+\bottomrule
+\end{tabular}
+\caption{Counts on Q400 per 6,400 complete, 9,600 shortened and 6,400 familiar-addition replies per arm. Shown means that the declared operation appears in history. All other replies enter the second fraction, including unrecognized declarations. This split conditions on a model outcome.}
+\label{tab:qprime}
+\end{table*}
+
+\paragraph{Reusing Q.}
+We generated 114,000 replies from the 50 original policies on eight further prompts. Full also supplied 19,950 open-grammar replies. The grammar fixes the type key first and permits both coordinate orders, restricting each coordinate to decimal representations in $[0,1]$. Text and application names use JSON strings without a vocabulary list. Agreement for Full with this decoder on the two unfamiliar additions is 1,790 and 1,785 of 2,850, respectively. A separate diagnostic using the two original SmolVLM2 fits with their original resize gave 634 omissions in 1,200 shortened development replies. These comparisons account for 135,150 additional predictions.
+
+Adding spaces to type-only logs reduces Full omissions by 11.09 pp $[8.00,14.18]$ relative to compact Q3. Permuting and spacing complete records lowers Full agreement by 1.79 pp $[1.03,2.55]$. Placing status immediately after the type leaves 38 surplus errors for Insertion and 27 for Both in 2,850 responses each. Appending two keys with randomized values instead leaves zero and one. Placement after the type is still final on records without arguments. Neither manipulation isolates position alone.
+
+\paragraph{Can the answer follow a renamed schema?}
+We replace the argument names for coordinates, direction, typed text and application in the system instruction alone. For example, a click now requires \texttt{px} and \texttt{py}. Both agrees in 1,412/2,850 cases without history but only 641 with complete records retaining the original names. The paired change is $-27.05$ pp $[-30.98,-23.12]$. The loss across all five arms ranges from 25.96 to 28.53 pp. Rejecting extra keys under the ordinary schema does not establish general instruction following.
+
+\paragraph{Construction of Q400.}
+After the initial 475 visits, we visit 696 further episodes. Of these, 184 lack eligible steps, three duplicate a screen exactly and 109 fail the perceptual check. The 400 retained screens have distinct normalized goal templates. Twenty templates and 15 exact goals overlap training. Of 138 identifiable apps, 119 overlap training. App identity is unknown for 197 screens, and 23 have known app sets disjoint from training. Prior frozen-feature exposure also applies here.
+
+
+
+\paragraph{Computation and retention.}
+The new Qwen study used 432,000 training presentations and 283,648 predictions. Each continuation supplied 11 prompts per screen and 32 development checks. The latter flagged Space, Order and Match at seed 5121 with 17, 17 and 16 agreements respectively. All were retained. The two supplemental Qwen stages together used 71.71 GPU hours. We did not estimate the logit interaction from token margins. No primary contrast requires this estimate.
+
+\paragraph{Secondary tests.}
+In a spacing by order design using Full, Space, Order and Sham, marginal effects on omission are $-2.01$ and $-7.13$ pp, respectively. Their difference-in-differences is $+4.54$ pp. All three Holm-adjusted $p$ values are below .012. On surplus the respective effects are $-4.23$ and $-7.41$ pp (adjusted $p=.032$ and $.0016$), with interaction $+1.81$ pp ($p=.127$ adjusted). Each endpoint uses a separate correction. In another family of three tests, Both reduces surplus relative to Sham by 17.50 pp on new keys, 13.66 pp on operation-specific additions and 12.28 pp on a field borrowed from another schema (all adjusted $p<.001$). The last probe adds direction to records containing $x$ and $x$ otherwise. It differs from the partial deletion probe on Q.
+
+\begin{table}[!htbp]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Contrast & Seed and goal & Seed and app\\
+\midrule
+A1 & $[-10.54,-4.21]$ & $[-10.38,-3.83]$\\
+A2 & $[-29.45,-17.06]$ & $[-29.30,-14.59]$\\
+A3 & $[2.55,9.97]$ & $[2.39,10.00]$\\
+A4 & $[8.51,17.31]$ & $[7.39,17.21]$\\
+Deletion & $[-0.50,1.78]$ & $[-0.31,2.24]$\\
+Insertion & $[-0.55,1.36]$ & $[-0.54,1.46]$\\
+Both & $[-0.89,1.45]$ & $[-0.69,2.02]$\\
+Sham & $[-0.27,2.00]$ & $[-0.19,1.99]$\\
+\bottomrule
+\end{tabular}
+\caption{Crossed 95\% percentile intervals in pp on Q400. We independently resample paired seeds and goal templates or exact app sets 10,000 times, grouping unknown apps together. The last four rows compare complete-history agreement to Full.}
+\label{tab:sensitivity}
+\end{table}
+
+Table~\ref{tab:sensitivity} reports sensitivity to cluster sampling. The paired seed intervals for complete-history agreement relative to Full are $[-0.07,1.35]$ for Deletion, $[-0.18,0.99]$ for Insertion, $[-0.61,1.17]$ for Both and $[-0.06,1.81]$ for Sham. None rules out zero. Table~\ref{tab:qprime} gives counts by declared operation overlap.
