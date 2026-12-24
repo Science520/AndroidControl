@@ -1,6 +1,7 @@
-\section{Replication across models}
+\section{Development checks and replication details}
 \label{app:families}
-We fit each candidate on 3,200 presentations with seed 5124, using its native template and language query and value adapters. We preserve image aspect ratio and invert the padded SmolVLM2 coordinates before scoring. The four pilots cover 200 development screens each, with eight prompts per screen. All four yield 800/800 valid complete-log replies. We require at least 95\% validity and at least ten omissions on Q3 or ten surplus errors on Q7. All four qualify for field analysis (Table~\ref{tab:pilots}). The separate agreement requirement in Appendix~\ref{app:dev} passes only for UI-TARS, which shares Qwen ancestry.
+\input{replication}
+We fit each candidate on 3,200 presentations with seed 5124, using its native template and language query and value adapters. We preserve image aspect ratio and invert the padded SmolVLM2 coordinates before scoring. The four pilots cover 200 development screens each, with eight prompts per screen. All four yield 800/800 valid complete-log replies. We require at least 95\% validity and at least ten omissions on Q3 or ten surplus errors on Q7. All four qualify for field analysis (Table~\ref{tab:pilots}). Only UI-TARS, which shares Qwen ancestry, meets the separate agreement requirement in Appendix~\ref{app:dev}.
 
 \begin{table}[!htbp]
 \centering\fontsize{10}{12}\selectfont
@@ -19,6 +20,15 @@ UI-TARS-1.5-7B & 48 & 15 & pass\\
 \label{tab:pilots}
 \end{table}
 
-The projected 17.85 GPU hours for SmolVLM2 exceeded its remaining 14.49 hours. We excluded it on cost grounds before replication. The other three studies each specify six parents and five continuations per parent, 6,000 presentations per fit and eight conditions per screen on Q400. We use only the two matched bindings for shortened histories (Q3 and Q4), retaining Q6 and Q7 for surplus. Replication requires A1--A3 to pass jointly using paired intervals and Holm correction within each model. We do not pool models. We report agreement descriptively only for models passing its gate.
+The projected 17.85 GPU hours for SmolVLM2 exceeded its remaining 14.49 hours. We excluded it on cost grounds before replication. The remaining models were \href{https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking}{GLM-4.1V-9B-Thinking}, \href{https://huggingface.co/google/gemma-4-E4B-it}{Gemma 4 E4B IT} and \href{https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B}{UI-TARS-1.5-7B}. For each we used seeds 5116--5121, with 6,000 presentations per parent and another 6,000 for each continuation. The primary contrasts compare Deletion and Insertion to Sham. Full and Both provide reference counts at the same training budget.
 
-\input{replication}
+\paragraph{Implementation and accounting.}
+Each model uses rank-eight language adapters with scaling 16 and zero dropout. Two microbatches of two examples make up an update. AdamW uses a peak rate of $2\times10^{-4}$, 40 warmup steps and a 3,999-step schedule. We train on the JSON answer and its terminator and score the generated text as emitted, including any reasoning. GLM inputs use an aspect-preserving thumbnail bounded by 444 by 784 pixels in portrait orientation, with the dimensions reversed for landscape. We use each model's native template.
+
+Each of the 30 continuations per model is evaluated on Q1, Q3, Q4, Q6, Q7, Q8, the borrowed-field probe and the no-history prompt. The four pilots and three replications together use 660,800 training presentations and 294,400 predictions in 89.70 GPU hours. The three completed studies contribute 288,000 of these predictions. The development fits remain separate.
+
+\paragraph{Additional contrasts.}
+Table~\ref{tab:repcounts} separates low error counts from the paired comparisons against Sham. The descriptive Insertion minus Sham changes in omission are $+14.71$ pp $[7.75,21.67]$ for GLM, $+6.71$ pp $[-4.79,18.20]$ for Gemma and $+4.94$ pp $[0.87,9.00]$ for UI-TARS. These estimates do not enter the three-test criterion.
+
+\paragraph{Agreement on complete records.}
+For UI-TARS, Q1 agreement changes relative to Full are $-1.21$ pp $[-2.66,0.24]$ for Deletion, $-0.62$ pp $[-1.78,0.53]$ for Insertion, $-0.12$ pp $[-0.93,0.68]$ for Both and $+0.04$ pp $[-1.39,1.47]$ for Sham. These unadjusted intervals are descriptive. Only Both has a lower endpoint above the original $-1.25$ pp margin.

@@ -1,0 +1,27 @@
+\input{model_effects}
+\section{Replication across models}
+\label{sec:families}
+Does the contrast with Sham recur beyond the original model? We fixed four candidates and tested each on 200 development screens. All four met the field criteria. The projected cost for SmolVLM2 exceeded its remaining budget, so three models entered the full comparison (Appendix~\ref{app:families}).
+
+\begin{table*}[t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Model & Contrast with Sham & Change (pp) & 95\% interval & Holm $p$\\
+\midrule
+\modeleffects
+\bottomrule
+\end{tabular}
+\caption{Three prespecified tests per model on Q400. A1 measures the change in omissions after Deletion training. A2 and A3 measure the change in surplus fields after Insertion and Deletion training. Intervals are unadjusted and pair six seeds. We correct $p$ values within each model. Only GLM and UI-TARS pass all three tests.}
+\label{tab:models}
+\end{table*}
+
+\paragraph{Replication criterion.}
+For each model, we train six parents and five continuations per parent on the same schedules as the first six Q400 seeds. We evaluate 96,000 replies per model. The replication uses the two matched type-only conditions (Q3, Q4) for omissions and the same two additions (Q6, Q7) for surplus fields. It omits Q5 and the spacing experiment. Each of A1--A3 must have the predicted sign, a paired 95\% interval excluding zero and a two-sided Holm-adjusted $p<.05$ within that model. We keep the models separate.
+
+\paragraph{Two of three meet the criterion.}
+GLM and UI-TARS both show the predicted cost of Deletion training on surplus fields (Table~\ref{tab:models}). For GLM the count rises from 946 to 1,876 in 4,800 replies. The increase occurs in five of six seeds. Its interval spans 0.30 to 38.45 pp, so the size of the effect remains uncertain. For UI-TARS the count rises from 211 to 412, with an increase in every seed. UI-TARS shares the Qwen lineage. Of the two other lineages tested, only GLM meets the joint criterion. This falls short of our prespecified threshold of two successful non-Qwen replications for a broader claim.
+
+\paragraph{Why Gemma is inconclusive.}
+All three estimates have the predicted signs. Insertion eliminates all 50 surplus errors seen under Sham, but those 50 errors represent just 1.04\% of the replies. The unadjusted interval for A2 excludes zero while the adjusted $p$ value is .1095. For A1, two seeds account for 136 of the 155 Sham omissions. The remaining four contribute only 19. The paired intervals for A1 and A3 include zero. We cannot resolve the joint pattern in Gemma from these six seeds.

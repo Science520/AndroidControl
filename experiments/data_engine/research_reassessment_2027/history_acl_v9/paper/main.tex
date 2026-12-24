@@ -1,6 +1,6 @@
 \input{setup}
 \begin{abstract}
-A mobile agent reading a compressed history may omit coordinates from its next click. Reading a detailed log, it may instead emit a status field meant only for past actions. We ask whether the same training examples prevent both errors. In Qwen2.5-VL-3B, changing only key order and spacing already reduces both errors, making this a critical control. We then test predictions from an initial study on eight new training seeds and 400 additional AndroidControl episodes. Relative to that control, deleting arguments from training histories reduces omissions by 6.81 percentage points but increases surplus fields by 6.48 points. Inserting irrelevant keys reduces surplus fields by 23.13 points. Matching answer spacing to log spacing raises omissions by 12.78 points relative to changing log spacing alone. Training on both corruptions preserves complete-history agreement within a prespecified tolerance. A simple output filter recovers nearly the same agreement on extra-field inputs. These results distinguish two directions of format error in offline predictions.
+A mobile agent may copy the format of its history into its next command, omitting coordinates from a click or adding a field such as status. Can training on one error prevent the other? In Qwen2.5-VL-3B, varying only the order and spacing of keys reduces both errors. We use this field-preserving control to test four predictions on eight fresh seeds and 400 additional AndroidControl episodes. Relative to this control, deleting arguments from training histories reduces omissions by 6.81 percentage points but increases surplus fields by 6.48 points. Inserting irrelevant keys reduces surplus fields by 23.13 points. Matching answer spacing to log spacing increases omissions by 12.78 points over changing log spacing alone. GLM-4.1V and UI-TARS meet the joint criterion for the first three effects. Gemma 4 does not. UI-TARS shares Qwen ancestry, so only one of two non-Qwen families meets the criterion. On familiar additions, filtering surplus keys from the Qwen baseline recovers nearly all the agreement gained by training on both corruptions.
 \end{abstract}
 \input{motivation}
 \input{theory}
@@ -8,6 +8,7 @@ A mobile agent reading a compressed history may omit coordinates from its next c
 \input{deletion}
 \input{discovery}
 \input{confirmation}
+\input{crossmodel}
 \input{discussion}
 \bibliography{references}
 \appendix

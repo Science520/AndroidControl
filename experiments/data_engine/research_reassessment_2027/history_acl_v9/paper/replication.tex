@@ -1,19 +1,16 @@
-\paragraph{Completed comparisons.}
-Studies meeting all three criteria account for 2 of 3 completed evaluations. Only complete six-seed studies enter this denominator. UI-TARS is a same-lineage check. Each study comprises 96,000 replies. Estimates below are percentage-point differences from Sham with paired 95\% intervals and Holm-adjusted two-sided $p$ values.
-\paragraph{GLM-4.1V-9B} This model meets the joint criterion.
-Deletion on omission (A1) gives $-2.88$ $[-4.36,-1.39]$ ($p=0.0084$).
-Insertion on surplus (A2) gives $-19.71$ $[-26.04,-13.37]$ ($p=0.0015$).
-Deletion on surplus (A3) gives $+19.38$ $[0.30,38.45]$ ($p=0.0476$).
-\paragraph{Gemma 4 E4B} This model does not meet the joint criterion.
-Deletion on omission (A1) gives $-3.19$ $[-7.54,1.16]$ ($p=0.1366$).
-Insertion on surplus (A2) gives $-1.04$ $[-1.99,-0.10]$ ($p=0.1095$).
-Deletion on surplus (A3) gives $+1.40$ $[-0.15,2.94]$ ($p=0.1366$).
-\paragraph{UI-TARS-1.5-7B} This model meets the joint criterion.
-Deletion on omission (A1) gives $-4.96$ $[-8.16,-1.75]$ ($p=0.0184$).
-Insertion on surplus (A2) gives $-4.40$ $[-7.14,-1.65]$ ($p=0.0184$).
-Deletion on surplus (A3) gives $+4.19$ $[2.24,6.14]$ ($p=0.0081$).
-Descriptive agreement differences from Full on Q1 with unadjusted intervals follow.
-Deletion gives $-1.21$ $[-2.66,0.24]$.
-Insertion gives $-0.62$ $[-1.78,0.53]$.
-Both gives $-0.12$ $[-0.93,0.68]$.
-Sham gives $+0.04$ $[-1.39,1.47]$.
+\input{model_counts}
+\begin{table*}[!t]
+\centering\fontsize{10}{12}\selectfont
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{GLM-4.1V-9B}&\multicolumn{3}{c}{Gemma 4 E4B}&\multicolumn{3}{c}{UI-TARS-1.5-7B}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Training & $M$ & $E$ & $E_{\rm new}$ & $M$ & $E$ & $E_{\rm new}$ & $M$ & $E$ & $E_{\rm new}$\\
+\midrule
+\modelcounts
+\bottomrule
+\end{tabular}
+\caption{Replication counts on Q400. Each arm contributes 4,800 type-only replies for omission ($M$) and 4,800 familiar-addition replies for surplus ($E$). New keys ($E_{\rm new}$) use 2,400 replies to Q8 and are descriptive. These totals give the denominators for the contrasts in Table~\ref{tab:models}.}
+\label{tab:repcounts}
+\end{table*}
