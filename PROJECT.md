@@ -498,3 +498,7 @@ Running record of work done on this project. Append entries; preserve prior hist
 - **File(s):** [Revised Word review](论文分享_5分钟/手机智能体如何学会按指令操作_中文综述.docx).
 - **Why:** Relate parameter-efficient adaptation and shortcut learning to the evidence needed for instruction following.
 - **Result / effect:** Verified an 18-page single-column rendering in LibreOffice Writer, including three reference pages, seven illustrations, four tables and 46 linked publications and reports.
+
+## [2026-12-24 03:27 UTC]
+- Prepared the Chinese 算法续论 course report [Grover 搜索的停止策略与查询复杂度](算法综述/算法续论课程报告_Grover搜索的停止策略与查询复杂度.docx) using the supplied Fudan cover and both quantum computing lecture notes.
+- Checked 10 body pages plus the cover and references in LibreOffice Writer. Verified 17 Word equations, 4 illustrations and 14 linked references. Recomputed all six rows of the query cost comparison by direct summation.
