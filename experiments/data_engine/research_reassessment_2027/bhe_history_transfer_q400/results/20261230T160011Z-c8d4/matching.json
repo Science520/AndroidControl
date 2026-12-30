@@ -1,0 +1,22 @@
+{
+  "checked": 400,
+  "inputs": "14cb81b4675164f02d7080f238af0f275b1bf78ff9360d31f2e95c452913d759",
+  "limit": 2048,
+  "matched": 41,
+  "original_prompts": 800,
+  "over_limit": [],
+  "reply": 96,
+  "signatures": "7605dd69902208e7191665057c72b591fb0a39d768737508ca78153ea237c7eb",
+  "unmatched": 0,
+  "verified": [
+    "goal",
+    "schema",
+    "outside_history",
+    "image tokens and positions",
+    "grid",
+    "screen",
+    "pixels",
+    "step sequence",
+    "unchanged non-taps"
+  ]
+}

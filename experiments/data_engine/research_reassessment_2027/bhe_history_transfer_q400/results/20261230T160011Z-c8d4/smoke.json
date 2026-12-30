@@ -1,0 +1,28 @@
+{
+  "batches": 4,
+  "config": "37f3652dbf23711cc708ffb1e2cda23b0a637e64c7e184435bb6b258958b3d42",
+  "count": 32,
+  "generate_s": 16.276405587792397,
+  "peak_bytes": 9485585920,
+  "receipts": [
+    {
+      "checks": 8,
+      "contexts_restored": true,
+      "device": "GPU-f0fc9cec-3a44-2590-2b7d-0c0d0f7c06d3",
+      "end": 1798646817.4621673,
+      "epoch": 1798646821.6073751,
+      "exit_code": 0,
+      "restored": "2026-12-30T16:07:01+00:00",
+      "same_identity": true,
+      "start": 1798646779.4704025,
+      "util": [
+        100,
+        100,
+        100
+      ]
+    }
+  ],
+  "run": "20261230T160011Z-c8d4",
+  "seal": "56d136a2759547c87d13d8b396d1ad30e6883ba520c0323899dc6067061374ef",
+  "stage": "smoke"
+}

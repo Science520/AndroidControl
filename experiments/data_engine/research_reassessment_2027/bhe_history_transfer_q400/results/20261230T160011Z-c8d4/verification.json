@@ -1,0 +1,43 @@
+{
+  "freeze": "37f3652dbf23711cc708ffb1e2cda23b0a637e64c7e184435bb6b258958b3d42",
+  "plot": [
+    "effects.pdf 26769 99896949503c8e00b221aaecf16b640010035dd1b66365dd7900b81ba42fb884",
+    "effects.png 201715 f777e4848c9e78414e9d566ff08cf57c9c9e32aecb3683bc083e48ca21af44d6",
+    "(2820, 1272) RGBA"
+  ],
+  "plot_packages": {
+    "Pillow": "12.0.0",
+    "PyMuPDF": "1.27.2.3",
+    "matplotlib": "3.10.6"
+  },
+  "post": [
+    "2026-12-30T16:11:37+00:00 PASS freeze, cases, denominators, rates, paired estimands, intervals, Holm, receipts and hours",
+    "2026-12-30T16:11:37+00:00 PASS raw hashes, assignment, 144-tensor switches, all cell counts, all 50,000 bootstrap values, private permissions",
+    "2026-12-30T16:11:41+00:00 PASS independent redecoding and scoring of 1312 sealed replies and eight synthetic checks"
+  ],
+  "prior_runner": {
+    "analyze.py": "62636b8b95e7813c2cf524c58ba8fdadc37da0e601dc9de1ffff4186c7d6e0be",
+    "audit.py": "0e5eb63b831cfacda85524f0eb38ab6a4171aed9c71c9ce33fe7231da6ef531f",
+    "core.py": "2d2d98b58dba9b379ea5b40ef000b8635f487cc371cad4537ead789d07c6432b",
+    "devices.py": "539c942154a815cb0ff74b6a3d5c6c8d6e8549777d4d50c409266043f72c26cc",
+    "execute.py": "fe5738b8f6a46861376c5aa03d1cbcbe9fa8e7bcd2eef783cc7994c33d6c65e5",
+    "infer.py": "c94fa661d24772afdd2949984e744ac8b2cef829b2831348619bedc027095095",
+    "score_run.py": "463b6772ec634dc53f2f6efd8d6a178b7e60aba663d47cd7fb96cf505db7acf5"
+  },
+  "private_log_sha256": {
+    "audit.log": "9e5edc6b8e30490eef0c42648212e5e8eb1f39dc51363290a0867269d32058f1",
+    "eligibility.log": "ae6d4c20db4c61f8d3508f2c48c27f537d228bd77abf8aa734159700d603878d",
+    "flow.log": "f8d044d24622c3817c204554b0146b569ff1de8ff5dd050f828826c7f4d1dd8f",
+    "freeze.log": "a7f8f58ccb0184c0098175a1cf825bdd02b1250672f2b5f9f75c20ecd51650d0",
+    "plot-final.log": "097a44b3a0c36d7ccbe1fd50a380e0fe333dfd65d749eb5165062bef865f1b02",
+    "post.log": "445f087d99376b22fd6a9ca989a12d70feda7b7b2e294e482c0511d0bbd39b07",
+    "preflight-png.log": "7438d2e9f0ab99ffb34c97ebd8e2799499c5791486a03325dd649583d99e7b48",
+    "scorer_checks.log": "43a0cae86b8a6a3c3eb328fb1f74a6eb08a9f6a5da12f4c3f0a347332af83ba7",
+    "templates.log": "7fb95255ca3b2d7c6b0103451e39249a27411a3b89d7dd699c2e92a752ac1c39",
+    "warm.log": "7ec54c807b088ff0b5ba7f4d5b1493c20bd3c30cadc0e894fa1ac9c3cc8c3df6"
+  },
+  "production_seal": "5186f3516582fdd09a852e94ce8b1060d116f7658181f288e9049332256768fa",
+  "run": "20261230T160011Z-c8d4",
+  "unchanged_guard": true,
+  "verified_utc": "2026-12-30T16:13:28+00:00"
+}

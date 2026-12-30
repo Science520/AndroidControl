@@ -1,0 +1,21 @@
+# History transfer on Q400 · pre-inference freeze · 30 December 2026 UTC
+
+Exploratory sensitivity analysis on a previously studied panel. Test whether naming prior tap targets lowers Sham full-action agreement and whether BHE attenuates that loss. No claims about the frequency of any interface, causal copying or behavior of a third-party system.
+
+## Decision rule and fixed data
+
+Use [source and exclusion rules](sources.md), eligibility.py and templates.py. R replays complete compact commands. N replaces every tap including long presses by its operation and bracketed name. O and NO respectively add a separate indented outcome line to R and N after each tap, requiring recorded agent-available outcomes for all those events. With both sources use R/N on the name set and O/NO on the common intersection, matching the baseline within each comparison. With only outcomes use R/O. With neither, compare identical synthetic Q7 status outside versus inside on all screens with R descriptive. No model-dependent branch.
+
+The CPU audit fixes the name-only branch. Of 400 episodes, 41 have at least one tap and verified names throughout (44 taps). No outcome-eligible screen. No fallback. All 800 Q4/Q7 originals checked, zero unmatched, no overflow. Keep each case's screen, goal, schema, image grid, pixels, vision positions, ordered history of up to three events and reply key action. All 41 contribute equally. Matching includes the final short batch. No accuracy filters or additional prompts.
+
+## Execution and checks
+
+Use 16 verified Qwen2.5-VL-3B-Instruct adapters at step 3000, paired S (Sham) and Z (Both, BHE), all 5116–5123 regardless of flags. Greedy F only, BF16 SDPA, original tokenizer and generation config, repetition penalty 1.05, one beam, cache, 96-token cap, pad left with 151643, stops 151645 and 151643, total bound 2048. Preserve batch membership and position across both arms and formats, left pad to current batch maximum. Order by hash of history-transfer-v1| and zero-based index. Even seeds on card 0, odd on card 1, exact sequence in freeze.json. Unchanged holder guard, fresh registration, supervised stop and resume with identity, context and utilization verification. Record one-second utilization. Cache base weights per worker. Check all tensors S/Z/S and at switches.
+
+Technical smoke uses first eight ordered cases on seed 5116 across four cells. No accuracy check or prompt revision. After verifying response ID, order, hash, device, adapter, prefix, lengths and stop policy, run 1,312 production replies. Smoke excluded. Atomic write-once shards. Resume only infrastructure interruptions with validated prefix. Retain malformed and capped replies. No model retry. Seal hashes for every shard and check exact coverage before reference access in a separate CPU process.
+
+## Analysis
+
+Run v9 measure, independent assess and corrections.score. Raw Y requires a valid full action matching the reference, normalized Euclidean tap tolerance 0.14 inclusive. Undeclared keys invalidate. Caps are invalid. A measures declared operation agreement and may include invalid arguments. Count I invalid, M missing, surplus independently (may overlap), filtered Y after removing surplus without filling fields, valid disagreement and caps. Report counts and rates by arm and format per seed and pooled descriptively.
+
+Compute d_S and d_Z as N minus R in full-action percentage points, D = d_Z − d_S, plus Z minus S for each format. The directional expectations are d_S < 0 and D > 0. Test exactly d_S and D against zero, two-sided paired t tests over eight seed differences, df 7, Holm across both at 0.05. Report all seed differences, unadjusted 95% t intervals for all five estimates. Zero variance gives undefined t, use p=1 for all ties at zero and mark other degenerate tests unavailable, retaining two Holm slots. Sensitivity uses 10,000 percentile draws from independently resampled eight seed and 41 episode indices crossed with replacement, sharing weights across all four conditions (NumPy PCG64 seed 20261230). No reply-level inference. A positive D alone cannot establish attenuation absent a Sham loss. Sparse data and changed semantic content, representation and token lengths limit interpretation.
