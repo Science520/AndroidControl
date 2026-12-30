@@ -1,0 +1,9 @@
+{
+  "group_n": 400,
+  "groups": 160,
+  "identical_signatures_batch_width_device": true,
+  "paired": 16000,
+  "rows": 64000,
+  "seal": "c4a8c65035d1843f79ee2c1277489ed10b78f135d7dfcc0a27c4dfd0fd30fe13",
+  "unique": true
+}

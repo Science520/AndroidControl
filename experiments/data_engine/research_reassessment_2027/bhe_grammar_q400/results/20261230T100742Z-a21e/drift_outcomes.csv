@@ -1,0 +1,9 @@
+family_arm,changed_width,n,changed,changed_declaration,same_tap_declaration_changed,validity_changed,lost_Y,gained_Y
+TS,False,3032,428,31,385,24,35,26
+TS,True,6568,1009,66,922,42,63,68
+TZ,False,3032,419,34,378,0,28,28
+TZ,True,6568,1120,76,1022,2,77,74
+XS,False,2336,364,20,327,54,18,29
+XS,True,4064,708,44,636,65,51,44
+XZ,False,2336,311,19,286,0,12,11
+XZ,True,4064,654,42,602,1,35,27

@@ -502,3 +502,19 @@ Running record of work done on this project. Append entries; preserve prior hist
 ## [2026-12-24 03:27 UTC]
 - Prepared the Chinese 算法续论 course report [Grover 搜索的停止策略与查询复杂度](算法综述/算法续论课程报告_Grover搜索的停止策略与查询复杂度.docx) using the supplied Fudan cover and both quantum computing lecture notes.
 - Checked 10 body pages plus the cover and references in LibreOffice Writer. Verified 17 Word equations, 4 illustrations and 14 linked references. Recomputed all six rows of the query cost comparison by direct summation.
+
+## [2026-12-30 10:10 UTC]
+- Created [the Q400 BHE and grammar follow-up](experiments/data_engine/research_reassessment_2027/bhe_grammar_q400/) with an isolated input audit, inference worker, migrated-pod holder handoff, CPU fixtures and protocol. Run 20261230T100742Z-a21e.
+- Verified 16 continuations, 400 screenshots and arrays, 2,000 prompts and the CPU replay. Protocol SHA-256 73840540d12032e6e382bedf4f9d15dfb32086d6e04cdab0b83168c79c9b1ce2 predates the technical runs. No historical outcome files changed.
+
+## [2026-12-30 10:15 UTC]
+- Sealed 256 technical smoke replies with a verified holder return. Implemented the read-only scoring wrapper, independent crossed and paired analyses, monitoring, timing audit, reproducible plotting and local documentation under bhe_grammar_q400.
+- All four synthetic study designs passed, including Holm, sign symmetry and crossed resampling checks. Tested vector and raster output on a synthetic fixture. No pilot scoring.
+
+## [2026-12-30 11:32 UTC]
+- The 1,600-reply timing pilot passed. Both original holder identities and contexts were verified on return. Production continued across the chat interruption under the same frozen configuration. No resubmission.
+- Added verify_run.py and its post.sh invocation in bhe_grammar_q400 to independently check all integer outcomes, the 40,000 crossed estimates, archived F batch position and width, and private permissions after sealing.
+
+## [2026-12-30 12:58 UTC]
+- Completed [BHE × grammar on Q400](experiments/data_engine/research_reassessment_2027/bhe_grammar_q400/results/20261230T100742Z-a21e/REPORT.md). Sealed and independently scored 64,000 replies in 16,000 complete four-way trials. All five holder returns verified. Total charge 5.3980 GPU-hours including pilots.
+- The grammar attenuated BHE's advantage on both families. Residual differences under grammar were +0.5000 and −0.8125 points, both inconclusive after Holm correction. Verified every bootstrap estimate, compared archived free replies and compiled the local ACL draft, plot and table. No v9 or manuscript edits.

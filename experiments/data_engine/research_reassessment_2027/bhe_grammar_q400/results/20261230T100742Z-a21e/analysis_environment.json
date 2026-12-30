@@ -1,0 +1,12 @@
+{
+  "packages": {
+    "matplotlib": "3.10.6",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "pillow": "12.0.0",
+    "pymupdf": "1.27.2.3",
+    "scipy": "1.16.3",
+    "statsmodels": "0.14.5"
+  },
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:16:10) [GCC 11.2.0]"
+}

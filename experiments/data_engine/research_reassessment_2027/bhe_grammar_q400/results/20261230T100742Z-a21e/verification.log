@@ -1,0 +1,66 @@
+2026-12-30T10:07:45+00:00 pinned study hashes and source archive 65
+2026-12-30T10:07:53+00:00 verified base, tokenizer, EOS, radius 66285546d2b821cf421d4f5eb2576359d3770cd3
+2026-12-30T10:07:55+00:00 inventory, parents and archived totals verified 16
+2026-12-30T10:07:56+00:00 screens and pixels 100
+2026-12-30T10:07:57+00:00 screens and pixels 200
+2026-12-30T10:07:58+00:00 screens and pixels 300
+2026-12-30T10:07:59+00:00 screens and pixels 400
+2026-12-30T10:08:02+00:00 all inputs, archived signatures and environment checked 2000
+
+2026-12-30T10:08:33+00:00 operations and open-string paths passed event
+2026-12-30T10:08:35+00:00 operations and open-string paths passed action
+2026-12-30T10:08:36+00:00 PASS negative masks, EOS, padding, cap, scores, selection
+
+2026-12-30T10:13:08+00:00 independent trial-pair path and scipy/statsmodels matched all four contrasts
+2026-12-30T10:13:08+00:00 verified null
+2026-12-30T10:13:08+00:00 independent trial-pair path and scipy/statsmodels matched all four contrasts
+2026-12-30T10:13:08+00:00 verified additive
+2026-12-30T10:13:08+00:00 independent trial-pair path and scipy/statsmodels matched all four contrasts
+2026-12-30T10:13:08+00:00 verified attenuation
+2026-12-30T10:13:08+00:00 independent trial-pair path and scipy/statsmodels matched all four contrasts
+2026-12-30T10:13:08+00:00 verified crossover
+2026-12-30T10:13:09+00:00 PASS denominator rejection, variance, sign symmetry, common crossed weights
+
+2026-12-30T10:14:44+00:00 verified read-only modules 250
+2026-12-30T10:14:45+00:00 checked full inventory, counts and launch bindings 556 832 16
+
+Wed Dec 30 12:54:29 UTC 2026 starting CPU verification
+2026-12-30T12:55:16+00:00 independent raw verification 1000 8000
+2026-12-30T12:55:17+00:00 independent raw verification 2000 16000
+2026-12-30T12:55:18+00:00 independent raw verification 3000 24000
+2026-12-30T12:55:19+00:00 independent raw verification 4000 32000
+2026-12-30T12:55:19+00:00 independent raw verification 5000 40000
+2026-12-30T12:55:20+00:00 independent raw verification 6000 48000
+2026-12-30T12:55:21+00:00 independent raw verification 7000 56000
+2026-12-30T12:55:22+00:00 independent raw verification 8000 64000
+2026-12-30T12:55:22+00:00 paired seal verified, scoring enabled
+2026-12-30T12:55:23+00:00 triple-scored cumulative replies 8000 archived 4000
+2026-12-30T12:55:24+00:00 triple-scored cumulative replies 16000 archived 8000
+2026-12-30T12:55:24+00:00 triple-scored cumulative replies 24000 archived 12000
+2026-12-30T12:55:25+00:00 triple-scored cumulative replies 32000 archived 16000
+2026-12-30T12:55:26+00:00 triple-scored cumulative replies 40000 archived 20000
+2026-12-30T12:55:27+00:00 triple-scored cumulative replies 48000 archived 24000
+2026-12-30T12:55:28+00:00 triple-scored cumulative replies 56000 archived 28000
+2026-12-30T12:55:29+00:00 triple-scored cumulative replies 64000 archived 32000
+2026-12-30T12:55:30+00:00 completed CPU scoring, flagged grammar rows 0
+2026-12-30T12:55:56+00:00 independent trial-pair path and scipy/statsmodels matched all four contrasts
+2026-12-30T12:55:56+00:00 crossed bootstrap 10000
+2026-12-30T12:55:57+00:00 aggregate-only verification passed 160 groups 10000 crossed draws
+2026-12-30T12:55:57+00:00 archived scores matched, F suffix and text matches 26987 26987
+2026-12-30T12:55:57+00:00 all statistical exports verified
+2026-12-30T12:55:59+00:00 verified timing and restoration smoke 256
+2026-12-30T12:56:02+00:00 verified timing and restoration pilot 1600
+2026-12-30T12:56:04+00:00 verified timing and restoration production 64000
+2026-12-30T12:56:13+00:00 checked interaction.pdf 15326 6dfababfff76b4ac639f358b1ae1cad5dc76dae62772e84ac7b7c6731a12edd7
+2026-12-30T12:56:13+00:00 checked interaction.svg 15618 f8f96b37ea4f7ed553c91a08f7b385f7e23291d00fdb0478c4d9e50abec0d9ce
+2026-12-30T12:56:13+00:00 raster (2720, 1180) RGBA
+2026-12-30T12:56:13+00:00 checked interaction.png 156720 13c6b2f96a30d54463ca408a63012403317c9d716e5cbce58595587f65211a5b
+2026-12-30T12:56:14+00:00 aggregate-only verification passed 160 groups 10000 crossed draws
+2026-12-30T12:56:16+00:00 independent seal and receipt checks smoke 256
+2026-12-30T12:56:16+00:00 independent seal and receipt checks pilot 1600
+2026-12-30T12:56:16+00:00 independent seal and receipt checks production 64000
+2026-12-30T12:56:17+00:00 validated trial alignment and all integer numerators
+2026-12-30T12:56:17+00:00 reproduced paired means, intervals, leave-one-out ranges, 256 flips and 40,000 bootstrap estimates
+2026-12-30T12:56:19+00:00 archived F comparisons by padding and position verified 5013 5013
+2026-12-30T12:56:19+00:00 PASS private permissions, v9 integrity, seals and independent estimates
+Wed Dec 30 12:56:19 UTC 2026 CPU verification, analysis and graphics complete

@@ -1,0 +1,48 @@
+{
+  "batches": 8000,
+  "config": "8664893392a7a109ac9ec0410f8f5ba5f71a3dcb4801d72805d91f78c8ee3492",
+  "count": 64000,
+  "peak_bytes": 9801061888,
+  "projection_h": 5.091685089757324,
+  "rates": {
+    "F": 3.5501091077991873,
+    "G": 3.4348551826584393
+  },
+  "receipts": [
+    {
+      "checks": 1831,
+      "contexts_restored": true,
+      "device": "GPU-c2474c59-9fa2-006e-d1e2-b054d3024a2f",
+      "end": 1798635189.7313776,
+      "epoch": 1798635193.3782167,
+      "exit_code": 0,
+      "restored": "2026-12-30T12:53:13+00:00",
+      "same_identity": true,
+      "start": 1798625850.9679847,
+      "util": [
+        98,
+        100,
+        100
+      ]
+    },
+    {
+      "checks": 1833,
+      "contexts_restored": true,
+      "device": "GPU-f0fc9cec-3a44-2590-2b7d-0c0d0f7c06d3",
+      "end": 1798635201.7264624,
+      "epoch": 1798635205.2799628,
+      "exit_code": 0,
+      "restored": "2026-12-30T12:53:25+00:00",
+      "same_identity": true,
+      "start": 1798625851.0177472,
+      "util": [
+        100,
+        100,
+        100
+      ]
+    }
+  ],
+  "run": "20261230T100742Z-a21e",
+  "seal": "c4a8c65035d1843f79ee2c1277489ed10b78f135d7dfcc0a27c4dfd0fd30fe13",
+  "stage": "production"
+}
