@@ -1,0 +1,14 @@
+unit,reason,n
+episode,train_subset,2461
+episode,eval_validation,200
+episode,eval_probe_labelled,200
+episode,stage4,0
+episode,O,300
+episode,N,562
+episode,R,277
+episode,no_eligible,1
+episode,exact,0
+episode,near,44
+episode,after_cap,0
+step_before_first_eligible,no_arguments,3
+step_before_first_eligible,unsupported,18

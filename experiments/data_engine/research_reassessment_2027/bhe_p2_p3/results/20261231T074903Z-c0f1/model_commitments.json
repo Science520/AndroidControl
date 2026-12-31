@@ -1,0 +1,22 @@
+{
+  "e": {
+    "base_commitment": "40eb53d4c7d2e2fb339d036dc89ba56e148452883d6f0b37833c2238a8be946a",
+    "shards": 1,
+    "weights_commitment": "266bd32869dff0ed73da759cb0f7bda23e0cc3eb9f14a0a5331529ec2e635e02"
+  },
+  "g": {
+    "base_commitment": "6c0fb1809e22730fa6382e2e8c0df880297742ca7b50c6eba935c04312e20eed",
+    "shards": 4,
+    "weights_commitment": "f78aeff4dbf7d8816cee794dc33ff3fa66ca0ecb7d17b41e9026eec4b2589080"
+  },
+  "q": {
+    "base_commitment": "7388cfaee29b7b36b9a4dd24d0b8f2292ee958589937161e95c2b40b7b6cb7a2",
+    "shards": 2,
+    "weights_commitment": "172f3be5360554d7fbde6bb7d4995ae66014f48545aa602e940247d1b37cd849"
+  },
+  "t": {
+    "base_commitment": "de3d8e02ffc39bd6bfa8d0ae1abfa5db8fbdd87b25672d2f0e0aab90b0d531fe",
+    "shards": 7,
+    "weights_commitment": "c3374a7989b87c81fb2fc2685eb5ae2e977159c40f1b4c06b86db8c542a24815"
+  }
+}

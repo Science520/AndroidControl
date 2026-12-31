@@ -1,0 +1,13 @@
+reason,count,remaining_unassigned
+train_subset,2461,1641
+eval_validation,200,1441
+eval_probe_labelled,200,1241
+stage4,0,1241
+O,300,941
+N,562,379
+R,277,102
+no_eligible,1,101
+exact,0,101
+near,44,57
+after_cap,0,57
+selected,57,0

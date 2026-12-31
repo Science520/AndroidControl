@@ -1,0 +1,127 @@
+{
+  "code": {
+    "batchcheck.py": "9d2574560a3579954017ea58deb2f6b119d27172e3e230b19f7967f0d6084f7c",
+    "contrasts.py": "3bd6a01aafd66b66fd2fb20d78edd46b1781bc989256296020ef5c339c2b3a73",
+    "exposure.py": "d49421cf24f42cb08016e849e4ef7040be3d66be755159591455554b0c2bee04",
+    "formats.py": "dfea98e112951a72df59773ee77a3cb6ff6932b1fd9b805f5c8c75c70dbc161c",
+    "freeze.py": "c26468e19232843f771a08fa3e45762db7851b4f06b88770f1d81cf3955f925f",
+    "grid.py": "2224fd3dbabe2c27a0e51f7e362136917957529757f4cef68e34c1bcd5fa28ff",
+    "infer.py": "fe19f37d80ceb46641f78cd22310c7607c26c0d2123c5166e1eb0e64254c741d",
+    "measure.py": "d32869e9e99ef48aed3d930bb00b77c8903c7e821f9e489a94e7452db9f96efa",
+    "panels.py": "48a209293133141e813d2b6fd2ec1f1ba88a1dc20c7d05421e283a3766011614",
+    "precheck.py": "6f15b2801d1401e023f5021c443eecadbe2c0a7db6b8e74b07bbd56d6c8cf357",
+    "prepare.py": "2e8e026ea4d088bea7c15a5363f1aeac26e2dce3b04e450c38c2788f556289a5",
+    "protocol.md": "8d6634aa137c1bb47815d8473f2715b627c787d4ed0b19b86b9a30f35093bfc8",
+    "scoring.py": "fa34abf1ae34ebcec228375703fc80bfd498507a2d36cf0719b6f3752327635e",
+    "seal.py": "4b88d784fde675cb10686ee90325804d1ea8c37b6312f29d6b724d003c99ae93",
+    "study.py": "e0a38a464ac0dae1444ef960bc5d2b34e46ab0598c1b05de9db834e1234e54ea"
+  },
+  "dated": "2026-12-31T08:03:47+00:00",
+  "expected": {
+    "e": 63480,
+    "g": 63480,
+    "q": 49344,
+    "t": 63480
+  },
+  "family_slots": [
+    [
+      "q",
+      "A",
+      "C_S"
+    ],
+    [
+      "q",
+      "A",
+      "B"
+    ],
+    [
+      "q",
+      "B",
+      "L_S"
+    ],
+    [
+      "q",
+      "B",
+      "L_gap"
+    ],
+    [
+      "q",
+      "B",
+      "K_S"
+    ],
+    [
+      "q",
+      "B",
+      "K_gap"
+    ],
+    [
+      "q",
+      "B",
+      "C_S"
+    ],
+    [
+      "q",
+      "B",
+      "B"
+    ],
+    [
+      "g",
+      "A",
+      "L_gap"
+    ],
+    [
+      "g",
+      "A",
+      "K_gap"
+    ],
+    [
+      "e",
+      "A",
+      "L_gap"
+    ],
+    [
+      "e",
+      "A",
+      "K_gap"
+    ],
+    [
+      "t",
+      "A",
+      "L_gap"
+    ],
+    [
+      "t",
+      "A",
+      "K_gap"
+    ]
+  ],
+  "private_commitment": "8c1a58e609c457876114d53255530282bacf8689fa4ae03ff38b66c73f6f0093",
+  "run": "20261231T074903Z-c0f1",
+  "smoke_per_model": 288,
+  "versions": {
+    "e": {
+      "pad": 0,
+      "peft": "0.18.1",
+      "torch": "2.13.0+cu126",
+      "transformers": "5.6.2"
+    },
+    "g": {
+      "pad": 151329,
+      "peft": "0.18.1",
+      "torch": "2.13.0+cu126",
+      "transformers": "5.4.0"
+    },
+    "q": {
+      "pad": 151643,
+      "peft": "0.15.2",
+      "torch": "2.6.0+cu124",
+      "transformers": "4.51.3"
+    },
+    "t": {
+      "pad": 151643,
+      "peft": "0.15.2",
+      "torch": "2.6.0+cu124",
+      "transformers": "4.51.3"
+    }
+  }
+}

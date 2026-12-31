@@ -1,0 +1,9 @@
+source,episodes,same_goal,same_normalized_template,same_app_set,same_meta_task,any_shared_app
+N,562,0,0,41,57,57
+O,300,0,0,28,57,56
+R,277,0,0,40,55,57
+all_prior,4000,1,1,56,57,57
+eval_probe_labelled,200,0,0,33,56,57
+eval_validation,200,0,0,29,56,57
+stage4,300,1,1,31,57,57
+train_subset,2461,1,1,51,57,57

@@ -1,0 +1,18 @@
+{
+  "status":"blocked_before_initialization",
+  "task_templates_considered":["ContactsAddContact","ExpenseAddSingle"],
+  "maximum_rollouts":192,
+  "maximum_policy_calls":2304,
+  "ceiling_gpu_hours":6,
+  "attempts":0,
+  "charged_gpu_hours":0,
+  "evaluable_paired_blocks":0,
+  "environment_successes":null,
+  "invalid_first":null,
+  "legal_unsuccessful":null,
+  "reset_failures":null,
+  "timeouts":null,
+  "per_template_estimates":null,
+  "completion_bounds":null,
+  "reason":"No verified clean snapshot or isolated networking. No resets or policy steps attempted."
+}
