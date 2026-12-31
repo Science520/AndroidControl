@@ -1,0 +1,10 @@
+reason,episodes
+conflicting_labels,5
+duplicate_label,32
+eligible,41
+missing_own_label,105
+multiple_actionable_nodes,88
+no_actionable_node,15
+no_tap,97
+unsafe_or_unclear,12
+window_count,5

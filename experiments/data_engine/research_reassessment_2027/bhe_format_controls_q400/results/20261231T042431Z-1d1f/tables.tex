@@ -1,0 +1,82 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrrrrr}
+\toprule
+Run & Format & Arm & All 400 & Named 41 & Rest 359 & Tap 303 & Other 262 \\
+\midrule
+V9 & Q4 & S & 4.69 & 3.05 & 4.87 & 6.19 & 6.68 \\
+V9 & Q4 & Z & 0.19 & 0.61 & 0.14 & 0.25 & 0.19 \\
+V9 & Q7 & S & 26.03 & 22.56 & 26.43 & 28.34 & 29.25 \\
+V9 & Q7 & Z & 0.16 & 0.30 & 0.14 & 0.21 & 0.19 \\
+\midrule
+GR & Q4 & S & 4.84 & 3.35 & 5.01 & 6.39 & 6.87 \\
+GR & Q4 & Z & 0.19 & 0.61 & 0.14 & 0.25 & 0.19 \\
+GR & Q7 & S & 25.91 & 21.34 & 26.43 & 28.05 & 29.10 \\
+GR & Q7 & Z & 0.12 & 0.30 & 0.10 & 0.17 & 0.14 \\
+\midrule
+P1 & Q4 & S & 4.78 & 3.35 & 4.94 & 6.31 & 6.77 \\
+P1 & Q4 & Z & 0.12 & 0.30 & 0.10 & 0.17 & 0.14 \\
+P1 & IN & S & 26.31 & 21.95 & 26.81 & 28.71 & 29.77 \\
+P1 & IN & Z & 0.06 & 0.30 & 0.03 & 0.08 & 0.05 \\
+\bottomrule
+\end{tabular}
+\caption{Invalid free replies (\%) on the full panel, the eligible subset, its complement, all histories with taps and other histories with taps. Each episode has eight parents per arm. V9, GR and P1 are separate evaluations.}
+\label{tab:ctrl-selection}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+Group & Prompt & Arm & $n$ & M & E & Key & I & A & Y & Filter \\
+\midrule
+Named & R & S & 328 & 0.00 & 0.00 & 0.00 & 0.00 & 78.96 & 59.45 & 59.45 \\
+Named & R & Z & 328 & 0.00 & 0.00 & 0.00 & 0.00 & 79.27 & 59.45 & 59.45 \\
+Named & Q4 & S & 328 & 3.35 & 0.00 & 0.00 & 3.35 & 81.40 & 55.49 & 55.49 \\
+Named & Q4 & Z & 328 & 0.30 & 0.00 & 0.00 & 0.30 & 79.88 & 58.54 & 58.54 \\
+Named & TJ & S & 328 & 0.91 & 0.00 & 0.00 & 0.91 & 76.83 & 53.96 & 53.96 \\
+Named & TJ & Z & 328 & 0.00 & 0.00 & 0.00 & 0.00 & 78.66 & 57.01 & 57.01 \\
+Named & TP & S & 328 & 0.00 & 0.00 & 0.00 & 0.00 & 78.35 & 57.62 & 57.62 \\
+Named & TP & Z & 328 & 0.00 & 0.00 & 0.00 & 0.00 & 78.05 & 56.10 & 56.10 \\
+Named & N & S & 328 & 0.00 & 0.00 & 0.00 & 0.00 & 78.05 & 59.45 & 59.45 \\
+Named & N & Z & 328 & 0.00 & 0.00 & 0.00 & 0.00 & 78.35 & 60.06 & 60.06 \\
+\midrule
+Tap & R & S & 2,424 & 0.00 & 0.00 & 0.00 & 0.00 & 87.17 & 61.76 & 61.76 \\
+Tap & R & Z & 2,424 & 0.00 & 0.00 & 0.00 & 0.00 & 86.55 & 60.89 & 60.89 \\
+Tap & Q4 & S & 2,424 & 6.31 & 0.00 & 0.00 & 6.31 & 86.10 & 56.39 & 56.39 \\
+Tap & Q4 & Z & 2,424 & 0.17 & 0.00 & 0.00 & 0.17 & 85.81 & 59.65 & 59.65 \\
+Tap & TJ & S & 2,424 & 4.46 & 0.00 & 0.00 & 4.58 & 86.88 & 57.80 & 57.80 \\
+Tap & TJ & Z & 2,424 & 0.12 & 0.00 & 0.00 & 0.17 & 86.26 & 60.19 & 60.19 \\
+Tap & TP & S & 2,424 & 0.37 & 0.00 & 0.00 & 0.45 & 84.90 & 58.17 & 58.17 \\
+Tap & TP & Z & 2,424 & 0.00 & 0.00 & 0.00 & 0.08 & 84.90 & 58.75 & 58.75 \\
+\midrule
+All & R & S & 3,200 & 0.00 & 0.00 & 0.00 & 0.00 & 85.12 & 60.97 & 60.97 \\
+All & R & Z & 3,200 & 0.00 & 0.00 & 0.00 & 0.00 & 84.59 & 60.44 & 60.44 \\
+All & IN & S & 3,200 & 0.00 & 26.31 & 24.22 & 26.31 & 85.09 & 43.66 & 60.59 \\
+All & IN & Z & 3,200 & 0.00 & 0.06 & 0.06 & 0.06 & 84.78 & 60.38 & 60.41 \\
+All & OUT & S & 3,200 & 0.00 & 0.00 & 0.00 & 0.00 & 84.44 & 59.94 & 59.94 \\
+All & OUT & Z & 3,200 & 0.00 & 0.00 & 0.00 & 0.00 & 83.75 & 59.00 & 59.00 \\
+\bottomrule
+\end{tabular}
+\caption{P1 rates (\%) by matched population. M is omission, E surplus, Key an exact top-level status key, I invalidity, A operation agreement and Y strict full agreement. Filter removes surplus only. S is Sham and Z is BHE. The denominator is replies.}
+\label{tab:ctrl-rates}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Effect & Mean & 95\% seed CI & 95\% crossed & $p$ & Holm & Signs \\
+\midrule
+$L_{S}$ & +4.08 & [1.98, 6.19] & [2.02, 6.60] & 0.002494 & 0.004988 & 8/0/0 \\
+$L_{S}-L_{Z}$ & +3.96 & [1.76, 6.16] & [1.94, 6.48] & 0.0037831 & 0.004988 & 8/0/0 \\
+$K_{S}$ & +26.31 & [17.47, 35.15] & [18.69, 33.91] & 0.00020474 & 0.00081895 & 8/0/0 \\
+$K_{S}-K_{Z}$ & +26.25 & [17.40, 35.10] & [18.62, 33.84] & 0.00020844 & 0.00081895 & 8/0/0 \\
+\bottomrule
+\end{tabular}
+\caption{P1 focal effects (pp). $L$ compares TJ minus TP omissions on 303 episodes. $K$ compares IN minus OUT surplus on 400. Interactions subtract BHE from Sham. Intervals use paired $t_7$ and a crossed bootstrap. Signs count positive, negative and tied seeds.}
+\label{tab:ctrl-effects}
+\end{table*}

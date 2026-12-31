@@ -1,0 +1,53 @@
+{
+  "selection": "First private randomized token then seed per nonempty class. Only the observed binary pair and its frequency are retained.",
+  "examples": [
+    {
+      "condition": "N",
+      "sham": 0,
+      "bhe": 0,
+      "eligible_pairs": 125
+    },
+    {
+      "condition": "N",
+      "sham": 0,
+      "bhe": 1,
+      "eligible_pairs": 11
+    },
+    {
+      "condition": "N",
+      "sham": 1,
+      "bhe": 0,
+      "eligible_pairs": 5
+    },
+    {
+      "condition": "N",
+      "sham": 1,
+      "bhe": 1,
+      "eligible_pairs": 187
+    },
+    {
+      "arm": "S",
+      "replay": 0,
+      "named": 1,
+      "eligible_pairs": 28
+    },
+    {
+      "arm": "S",
+      "replay": 1,
+      "named": 0,
+      "eligible_pairs": 33
+    },
+    {
+      "arm": "Z",
+      "replay": 0,
+      "named": 1,
+      "eligible_pairs": 29
+    },
+    {
+      "arm": "Z",
+      "replay": 1,
+      "named": 0,
+      "eligible_pairs": 27
+    }
+  ]
+}
