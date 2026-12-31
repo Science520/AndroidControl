@@ -1,0 +1,19 @@
+{
+  "release": "aggregate numerical evidence and original research code",
+  "no_trial_identifiers": true,
+  "private_only": [
+    "episode membership, mappings, source order, per-case hashes, prompt and pixel signatures",
+    "screens, goals, histories, references, action values, token streams and generated text",
+    "weights, local paths, controller and environment records, device and operator identities",
+    "linked trial indicators and joint bootstrap ordering",
+    "metric counts for incomplete fragments with fewer than ten responses"
+  ],
+  "equivalents": [
+    "selection flow and exposure counts",
+    "per-parent cell numerators and denominators",
+    "paired indicator changes and state transition tables",
+    "sorted marginal bootstrap distributions",
+    "aggregate model commitments, schedule verification and anonymized runtime counts"
+  ],
+  "rights_scope": "No source dataset, benchmark instance, third-party implementation, checkpoint or manuscript is redistributed. Original study code and statistical summaries only. Source rights remain with the respective providers."
+}

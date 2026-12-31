@@ -1,0 +1,17 @@
+stage,model,issue,replies,returned,recovery
+smoke,g,unresolved_generation_defaults,0,1,effective_values_rechecked
+smoke,e,unresolved_generation_defaults,0,1,effective_values_rechecked
+prelaunch,all,allocation_script_import_path,0,-1,local_python_path_corrected
+production,q,unexpected_context,6672,1,delayed
+production,q,unexpected_context,6664,1,delayed
+production,q,unexpected_context,1224,1,controller
+production,q,unexpected_context,248,1,delayed
+production,q,unexpected_context,2588,1,controller
+production,q,unexpected_context,1792,1,delayed
+production,q,unexpected_context,472,1,later_upper
+production,q,unexpected_context,488,1,later_upper
+production,q,unexpected_context,456,1,later_upper
+production,q,unexpected_context,1432,0,unconfirmed_upper
+production,q,unexpected_context,1424,0,unconfirmed_upper
+production,q,unexpected_context,1416,0,unconfirmed_upper
+production,q,unexpected_context,1040,0,unconfirmed_upper

@@ -1,0 +1,12 @@
+{
+  "additional_solo_calls": 8,
+  "disjoint_device_seconds": 59612.68177652359,
+  "excluded_smoke": 1152,
+  "production_gaps_seconds_by_worker": {
+    "1": 1763.1289792060852,
+    "2": 1787.9688131809235,
+    "3": 1558.9219994544983,
+    "4": 846.2823162078857
+  },
+  "wall_seconds": 16539.997342586517
+}

@@ -1,18 +1,30 @@
-# BHE P2 and P3 · interim methods and input audit
+# When Action Logs Look Like Commands · P2 and P3
 
-**In progress.** This snapshot documents the design and technical checks. It contains no new performance estimates. At 12:44 UTC on 31 December 2026, private shards held 216,356 of 239,784 planned new replies. The remaining 23,428 were Qwen rows. Concurrent device use interrupted generation. Retain completed batches and revalidate assignment before resuming missing batches. No scores are joined until sealing.
+**Partial offline snapshot, 31 December 2026.** Three backbones completed the full design. Qwen was interrupted. The online pilot did not pass isolation checks. No online estimate is available.
 
-- [Design](protocol.md) and [limitations](limitations.md)
-- [Run directory](results/20261231T074903Z-c0f1/) with the [effective freeze](results/20261231T074903Z-c0f1/freeze2.json), [selection](results/20261231T074903Z-c0f1/selection.csv), [overlap](results/20261231T074903Z-c0f1/exposure_audit.csv), [model inventory](results/20261231T074903Z-c0f1/model_inventory.csv) and [online gate](results/20261231T074903Z-c0f1/online/README.md)
-- [Archived P1](../bhe_format_controls_q400/PAPER_INDEX.md) contributed 35,296 previously generated observations to the planned comparison. Keep these separate from new responses.
+Start with the [results](PAPER_RESULTS.md), [machine-readable summary](paper_summary.json), [claim decisions](CLAIMS.md) or [中文摘要](SUMMARY_ZH.md). The [run](results/20261231T074903Z-c0f1/) contains every aggregate listed below. The [design](protocol.md), [deviations](deviations.md), [limits](limitations.md), [dictionary](DATA_DICTIONARY.md) and [withheld inventory](withheld.json) specify how to read them.
 
-From this directory, use Python 3.11 or later. The design check uses only the standard library.
+## Reproduce on CPU
+
+From this directory, use Python 3.13 with the versions in [requirements.txt](requirements.txt). No data, accelerator, credentials or network are needed with dependencies installed.
+
+```sh
+python -B verify_paper.py
+```
+
+Expect PASS with 216356 new and 35296 reused. The [audit](AUDIT.md) describes coverage. Optional independent design check, checksum check and new rendering outside the inventory follow.
 
 ```sh
 python -B verify_design.py
 sha256sum -c SHA256SUMS
+python -B plot.py ../p23-preview
 ```
 
-The initial technical check encountered unresolved generation defaults in two Transformers 5.x loaders. The effective freeze records a change to read the native default beam count and repetition penalty and adds the CPU scoring script. No treatment or statistical slot changed. All four models passed technical smoke. The smoke counts exclude eight additional single-row comparisons from the 1,152 batched responses. Technical checks are not accuracy estimates. The private controller, device records, model assets, datasets, identifiers and predictions are intentionally excluded. The site-dependent code documents provenance and inference and needs the approved local infrastructure. No redistribution rights for third-party artifacts are conveyed.
+The verifier regenerates manuscript text, tables, summary and figure data in memory. The study uses the earlier [v9 lock](../history_acl_v9/LOCK9.md), [P0 evidence](../bhe_history_transfer_q400/results/20261230T160011Z-c8d4/paper_export/README.md), [P1 controls](../bhe_format_controls_q400/PAPER_INDEX.md) and [grammar comparison](../bhe_grammar_q400/results/20261230T100742Z-a21e/REPORT.md). These links are context only.
 
-本阶段仅公开方案、输入与技术核验。外部面板只有 57 例，全部有历史点击。真实反馈和在线成功率均未测试。正式推理尚未结束，请勿将计划数当作完成数。
+## File map
+
+- [Coverage](results/20261231T074903Z-c0f1/coverage.csv), pairs, snapshot and all_observed separate generated, reused and unpaired responses. Freeze manifests, model inventory and commitments, selection, overlap, exposure audit, exclusion reasons, input identity and format lengths document construction.
+- [Seed counts](results/20261231T074903Z-c0f1/per_seed.csv), [summary](results/20261231T074903Z-c0f1/summary.csv), factorial_cells, spelling_errors, subsets and subgroups describe the paired analysis. [Focal](results/20261231T074903Z-c0f1/focal.csv), corrections, [contrasts](results/20261231T074903Z-c0f1/contrasts.csv), schema_effects, sensitivity and percentiles.npz give the estimates and uncertainty. Transitions and changes give paired counts. Anchor drift and determinism audit repeated inputs. Runtime, elapsed, failures and technical checks account for resource use. [Online feasibility](results/20261231T074903Z-c0f1/online/README.md) is separate.
+- [Subsection](results/20261231T074903Z-c0f1/subsection.tex), [appendix](results/20261231T074903Z-c0f1/appendix.tex), [tables](results/20261231T074903Z-c0f1/tables.tex) and [captions](results/20261231T074903Z-c0f1/figures.tex) use ACL with booktabs, graphicx and amsmath. Include from the run directory. See [forest](results/20261231T074903Z-c0f1/figures/forest.pdf) and [schema](results/20261231T074903Z-c0f1/figures/schema.pdf) with same-stem PNG and CSV files. Edit plot.py and paper.py to reproduce the artifacts.
+- Private reconstruction requires licensed sources and the original checkpoints. Study, revisions and precheck define resources. Exposure, panels, formats, prepare, grid and batchcheck construct inputs. Freeze and infer define generation. Seal, interruption, seal_recovered, verify_block and snapshot handle complete and interrupted coverage. Measure, score_block, scoring and anchors check references. Contrasts, aggregate, accounting and build_snapshot produce numerical evidence. The study-specific private environment and device controller are intentionally absent. Only the public audit is standalone.
