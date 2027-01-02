@@ -1,12 +1,12 @@
 {
-  "commitment": "cecd335997479540c7e3d82ab0925c97f66440d98ac3b8945e284439e063601c",
-  "missing": 23428,
-  "observed": 216356,
+  "commitment": "029835bb250d3d13767be80e536876882512cd589eadaa4380ad1a644f43bf13",
+  "missing": 0,
+  "observed": 239784,
   "online": "unavailable",
   "planned": 239784,
   "reused": 35296,
   "run": "20261231T074903Z-c0f1",
-  "shards": 27635,
-  "status": "partial",
-  "utc": "2026-12-31T17:43:32+00:00"
+  "shards": 30672,
+  "status": "offline complete",
+  "utc": "2027-01-02T07:07:05+00:00"
 }

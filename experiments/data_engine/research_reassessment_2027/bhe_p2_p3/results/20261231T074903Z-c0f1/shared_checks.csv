@@ -1,0 +1,6 @@
+worker,sample_count,holders,jobs_at_start,holder_signals,post_verified,late_verified,min_free_mib,exit
+W1,16670,1,2,0,1,0,47454,0
+W2,290,1,2,0,1,0,56722,0
+W2,13227,1,2,0,0,1,47124,-15
+W3,7380,2,2,0,1,0,47770,0
+W4,667,2,2,0,1,0,45694,0

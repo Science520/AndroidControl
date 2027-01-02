@@ -1,9 +1,42 @@
 """Return evidence audit. A delayed check remains distinct from a controller receipt."""
 from study import *
 import csv
+def shared_evidence(path,task,intent):
+    # An explicit co-resident lease has its own live assignment. Pairing still
+    # requires the original physical device. Holders never receive a signal.
+    i=task['gpu']; card=intent['card']
+    assert digest(path/'assignment.json')==task['assignment'] and read(path/'assignment.json')==card
+    assert all(card[k]==read(D/'assignment.json')[i][k] for k in ('uuid','index','minor','device'))
+    assert task['policy']==digest(D/'shared/policy.json')
+    p=read(D/'shared/policy.json')['settings']
+    assert task['config']==p['original']==digest(D/'freeze2.json')
+    assert p['prefix']==digest(D/'snap1/production.seal')
+    assert p['inference']==digest(B/'infer_shared.py')
+    assert p['controller']==digest(D/'shared_control.py')
+    assert p['seeds'][i]==task['seeds'] and task['model']=='q' and task['stage']=='production'
+    assert task['duty']==p['duty']==.8 and task['allocator_gib']==p['allocator_gib']==12
+    assert len(card['peers'])<=2 and len(card['members'])==[1,1,2,2][i]
+    assert all(r['context'] in card['contexts'] for r in card['members'])
+    r=read(path/'receipt.json')
+    assert r['device']==card['uuid'] and r['start']==intent['start']
+    assert r['mode']==task['mode']=='shared-v1' and r['holder_signals']==0
+    if not r['post_verified']:
+        assert r['exit_code']!=0 and not (path/'done.json').exists()
+        late=read(path/'shared_late.json')
+        assert late['receipt']==digest(path/'receipt.json') and late['epoch']>r['epoch']
+        assert min(late['samples'][-2:])>0
+        assert all(card[k]==late['observed'][k] for k in ('uuid','index','host','boot','device','minor','members'))
+        assert all(m['context'] in late['observed']['contexts'] for m in card['members'])
+        return dict(r,kind='shared_delayed',physical=i,charge_end=r['epoch'],
+                    util=late['samples'],same_identity=True,contexts_restored=True)
+    assert r['contexts_restored'] and r['same_identity'] and min(r['util'][-2:])>0
+    if r['exit_code']==0:assert (path/'done.json').exists() and r['min_free_mib']>=p['free_stop_mib']
+    return dict(r,kind='shared',physical=i,charge_end=r['epoch'])
+
 def evidence(path):
     task=read(path/'task.json');intent=read(path/'intent.json')
     assert digest(path/'task.json')==intent['task']
+    if task.get('mode')=='shared-v1':return shared_evidence(path,task,intent)
     i=task.get('physical_slot',task['gpu'])
     card=intent['card']
     assert card==read(D/'assignment.json')[i]

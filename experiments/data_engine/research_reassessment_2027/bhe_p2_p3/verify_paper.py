@@ -152,9 +152,36 @@ def transitions(seed):
         for j,m in enumerate('IWY'):
             close(z[m].to_numpy()[same],mat.sum(axis=1 if side=='left' else 2)[same,j])
     print('Paired transitions',len(tr))
+def continuation():
+    c=read(O/'continuation.json')
+    assert c['dated']>read(O/'freeze2.json')['dated']
+    assert digest(ROOT/'infer_shared.py')==c['code']['infer_shared.py']
+    snapshot=read(O/'snapshot.json')
+    assert snapshot['observed']==239784 and snapshot['missing']==0 and snapshot['shards']==c['final_shards']==30672
+    pairs=csv('pairs')
+    assert (pairs.planned==pairs.paired).all() and pairs.unpaired.sum()==0
+    assert (csv('focal').complete==1).all()
+    cells=csv('reconciliation')
+    assert (cells.unchanged+cells.added==cells.total).all() and cells.unchanged.sum()==216356 and cells.added.sum()==23428
+    assert set(cells.query('added>0').model)=={'q'}
+    k=['model','block','panel']
+    close(cells.set_index(k).sort_index().total,csv('coverage').query('produced>0').groupby(k).produced.sum().sort_index())
+    rt=csv('runtime').query("receipt in ['shared','shared_delayed']")
+    sh=csv('shared_checks')
+    assert sh.holder_signals.sum()==0 and (sh.post_verified+sh.late_verified==1).all() and (sh.loc[sh.late_verified==1,'exit']!=0).all()
+    assert sh.jobs_at_start.between(0,2).all() and (sh.sample_count>0).all()
+    assert (sh.query('exit==0').min_free_mib>=24576).all()
+    assert sh.query('exit==0').groupby('worker').holders.last().to_dict()==dict(W1=1,W2=1,W3=2,W4=2)
+    assert rt.groupby('worker').n.sum().to_dict()==dict(W1=9912,W2=9960,W3=3088,W4=468)
+    close(cells.groupby('block').added.sum(),rt.groupby('block').n.sum())
+    assert rt.peak_bytes.max()<=c['allocator_gib']*2**30
+    assert len(rt.attempt.unique())==len(sh)
+    assert csv('determinism').query("stage=='production'").different.sum()==0
+    print('Complete follow-up, shared execution and prior snapshot reconciliation verified')
+
 def main():
     assert __debug__
-    inventory();measure.tests()
+    inventory();measure.tests();continuation()
     seed,z=totals();estimates(seed);transitions(seed)
     from paper import audit
     audit()

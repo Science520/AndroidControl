@@ -1,0 +1,18 @@
+{
+  "added": 23428,
+  "allocator_gib": 12,
+  "code": {
+    "infer_shared.py": "3f869b638bc441afdef021bdb438d1d675b365d8c3f258f41f419ed9a5934d7c"
+  },
+  "confirmed_unchanged": 216356,
+  "dated": "2027-01-01T15:38:44+00:00",
+  "final_shards": 30672,
+  "free_start_mib": 40960,
+  "free_stop_mib": 24576,
+  "mode": "shared-v1",
+  "original_observations": 216356,
+  "original_shards": 27635,
+  "previous_archive_unchanged": 35296,
+  "settings_commitment": "84b1e0cadb45b831dd2137b92641ff24bfe4b0466eaf00feb711ff7d0c106fdf",
+  "wall_duty_target": 0.8
+}

@@ -3,12 +3,14 @@ from grid import *
 from formats import *
 from measure import strict,tests
 from collections import Counter
+from interruption import evidence
 def capture(root):
     setup('q')
     from transformers import AutoTokenizer
     from render9 import cut_tokens
     tok=AutoTokenizer.from_pretrained(BASE,local_files_only=True)
     cfg=read(D/'freeze2.json');models=read(D/'models');files={};runs=[];checks=[];saw=set()
+    verified=set()
     for m in MODELS:
         data=read(D/(m+'.inputs'))['panels'];plan=plans(m,data,'production')
         other=read(D/(m+'.sealed')) if m!='q' else {}
@@ -26,17 +28,23 @@ def capture(root):
                 assert t['config']==digest(D/'freeze2.json') and digest(job/'task.json')==intent['task']
                 assert s in t['seeds'] and m==t['model'] and t['stage']=='production'
                 card=intent['card'];i=t.get('physical_slot',t['gpu'])
-                assert card==read(D/'assignment.json')[i]
+                if t.get('mode')=='shared-v1':
+                    if job not in verified:
+                        evidence(job);verified.add(job)
+                else:assert card==read(D/'assignment.json')[i]
                 cards.add(card['uuid'])
                 assert z['sig']==sha(dump([t['config'],name,a,h,b,models[m+str(s)+a]['weight']]))
                 assert [z[k] for k in ['arm','seed','model','panel','block','cell','width']]==[a,s,m,p,b['block'],h,b['width']]
                 assert z['hash']==sha(dump(z['rows'])) and [v['i'] for v in z['rows']]==b['ix']
                 files[rel]=digest(f)
                 if m!='q':assert files[rel]==other[rel]
+                assert z['model']==m and z['arm']==a and z['seed']==s
                 for row in z['rows']:
                     k=(m,s,a,h,p,row['i']);assert k not in saw;saw.add(k)
                     suffix=row['ids']
                     if m=='q':
+                        assert 0<len(suffix)<=96 and not set(suffix[:-1]).intersection(ENDS)
+                        assert not row['cap'] or len(suffix)==96
                         assert suffix==cut_tokens(suffix,ENDS,tok.pad_token_id) and row['cap']==(suffix[-1] not in ENDS)
                         assert tok.decode(suffix,skip_special_tokens=True)==row['text']
                     sig=(a,p,row['i'],sha(dump(data[p][row['i']]['inputs'][h])))
@@ -48,6 +56,10 @@ def capture(root):
         checks.append(dict(model=m,test='identical',n=repeated,different=changed))
         log('verified',m,len(files),len(saw))
     assert all(files[k]==v for k,v in read(D/'interruption.seal').items())
+    if verified:
+        prefix=read(D/'snap1/production.seal')
+        assert all(files[k]==v for k,v in prefix.items())
+        assert len(saw)==239784 and len(files)==30672
     put(root/'native_checks',checks);put(root/'production.seal',files)
     put(root/'observed',dict(n=len(saw),shards=len(files),seal=digest(root/'production.seal'),date=stamp()))
 def join(root,old):

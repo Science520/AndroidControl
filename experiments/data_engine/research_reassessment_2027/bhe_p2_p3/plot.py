@@ -27,7 +27,7 @@ def draw(name,folder):
     fig,axes=plt.subplots(1,2 if forest else 4,figsize=(7.0,3.25 if forest else 4.45))
     fig.subplots_adjust(left=.18 if forest else .19,right=.98,wspace=.18 if forest else .26,bottom=.21 if forest else .16,top=.88)
     pairs=[(p,m) for p in 'AB' for m in 'qget']
-    labels=[('A   ' if p=='A' else 'B   ')+NAMES[m]+(' *' if forest and p+m=='Aq' else ' †' if m=='q' else '') for p,m in pairs]
+    labels=[('A   ' if p=='A' else 'B   ')+NAMES[m]+(' *' if forest and p+m=='Aq' else '') for p,m in pairs]
     def dot(ax,y,r,style,color):
         ax.plot([r.cross_lo,r.cross_hi],[y,y],lw=.65,color=color,solid_capstyle='butt')
         ax.plot([r.lo,r.hi],[y,y],lw=1.65,color=color,solid_capstyle='butt')

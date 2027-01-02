@@ -11,7 +11,7 @@ smoke,0,e,88,repeat
 smoke,0,t,2,solo
 smoke,0,t,16,identical
 smoke,0,t,88,repeat
-production,0,q,176,identical
+production,0,q,432,identical
 production,0,g,2340,identical
 production,0,e,2340,identical
 production,0,t,2340,identical
